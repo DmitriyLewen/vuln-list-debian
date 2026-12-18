@@ -12,7 +12,7 @@
     "doxygen"
   ],
   "Checksums-Sha256": [
-    "6be8192070e47a8ad4ec3007a159e4e392e00b3051a5a15f687de638d1008da3 3105 libimobiledevice_1.4.0+git20251127-1.dsc 4907d8fe1d6fdc07f3d68db9de131f6e18a035bea9d923e124b9cb6dae910584 324476 libimobiledevice_1.4.0+git20251127.orig.tar.xz 0578b634aae5f11c23178954a0ed58af4e47a0f6a267af27d85c8a0dce63c902 17660 libimobiledevice_1.4.0+git20251127-1.debian.tar.xz"
+    "e04c834d06cca49442fd33823cd9aaf818c11c53eab97ea1b11af79ce39734f3 3105 libimobiledevice_1.4.0+git20261208-1.dsc 860128376bf4ed6a4bfd8ee41534525015d80569ae2eec8c31e423a44600b755 326888 libimobiledevice_1.4.0+git20261208.orig.tar.xz 53adfd0f9ecd76408e86c295bd50124e580f64d7b11d8497f43cd31ae5fadfc6 17096 libimobiledevice_1.4.0+git20261208-1.debian.tar.xz"
   ],
   "Description": [
     "Library for communicating with iPhone and other Apple devices libimobiledevice is a library that talks the native Apple USB protocols that the iPhone, iPad and iPod Touch use. Unlike other projects, libimobiledevice does not depend on using any existing libraries from Apple."
@@ -21,7 +21,7 @@
     "pool/main/libi/libimobiledevice"
   ],
   "Files": [
-    "d6303eb38541ea8d69942b980492e948 3105 libimobiledevice_1.4.0+git20251127-1.dsc bf7d2d76ebe579f128b2b9ae1b5b8888 324476 libimobiledevice_1.4.0+git20251127.orig.tar.xz b3cbb7ca4da83bb83c5b1681436d03ad 17660 libimobiledevice_1.4.0+git20251127-1.debian.tar.xz"
+    "b36c3832a1db5fc48556a9bf53fc5d50 3105 libimobiledevice_1.4.0+git20261208-1.dsc ac56835ed0674528b9b6cbe79b417b77 326888 libimobiledevice_1.4.0+git20261208.orig.tar.xz 0f40735768681996613dda843611cb2c 17096 libimobiledevice_1.4.0+git20261208-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/imobiledevice-team/libimobiledevice.git"
   ],
   "Version": [
-    "1.4.0+git20251127-1"
+    "1.4.0+git20261208-1"
   ]
 }

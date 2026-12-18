@@ -6,16 +6,16 @@
     "hilive"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), cmake, libboost-filesystem-dev, libboost-iostreams-dev, libboost-program-options-dev, libhts-dev, libseqan2-dev, zlib1g-dev, liblz4-dev, chrpath, discount"
+    "debhelper-compat (= 14), architecture-is-little-endian, chrpath, cmake, discount, libboost-filesystem-dev, libboost-iostreams-dev, libboost-program-options-dev, libhts-dev, liblz4-dev, libseqan2-dev, zlib1g-dev"
   ],
   "Checksums-Sha256": [
-    "d5101a70bcb6366dacabe853588bda6c879ea1d652a23e1fa972ea93c34c24a3 2100 hilive_2.0a-6.dsc a60e7675988b35d9ebf9472ca7515b40f790654c04e67d35fabf069d91d73bf6 161788 hilive_2.0a.orig.tar.gz ac47e808493ff72b98ddbff1f2561afd541c0a7863e439925f4633247284d307 14904 hilive_2.0a-6.debian.tar.xz"
+    "e84b4391dca369e65f96cacdb2e2016d3f10ab05e3e32a3e4462b9d4ef51c560 2131 hilive_2.0a-9.dsc a60e7675988b35d9ebf9472ca7515b40f790654c04e67d35fabf069d91d73bf6 161788 hilive_2.0a.orig.tar.gz ff1618cb8aeaf23bb0ffcb66a5eaf9a0721d2630c70add7aab74b5e26da5dd98 18056 hilive_2.0a-9.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/h/hilive"
   ],
   "Files": [
-    "d164e339aeecb07d212c15b1b9ba5dfd 2100 hilive_2.0a-6.dsc 8d393041a814071b4ac6a3db1f1f10e6 161788 hilive_2.0a.orig.tar.gz df60c03e8ea2b39fa9d1f50c642b9ef9 14904 hilive_2.0a-6.debian.tar.xz"
+    "5ea7c0c325dbd39e95c528c44832e64c 2131 hilive_2.0a-9.dsc 8d393041a814071b4ac6a3db1f1f10e6 161788 hilive_2.0a.orig.tar.gz 501386b07ff13b88da1fb6a4c1a67b98 18056 hilive_2.0a-9.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/med-team/hilive.git"
   ],
   "Version": [
-    "2.0a-6"
+    "2.0a-9"
   ]
 }

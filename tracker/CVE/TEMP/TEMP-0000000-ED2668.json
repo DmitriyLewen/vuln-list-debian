@@ -1,0 +1,47 @@
+{
+  "Header": {
+    "Original": "CVE-2026-XXXX [tryton-server: Authenticated stored cross-user XSS in generic HTML editor]",
+    "ID": "TEMP-0000000-ED2668",
+    "Description": "[tryton-server: Authenticated stored cross-user XSS in generic HTML editor]"
+  },
+  "Annotations": [
+    {
+      "Original": "- tryton-server 7.0.62-1",
+      "Type": "package",
+      "Package": "tryton-server",
+      "Kind": "fixed",
+      "Version": "7.0.62-1"
+    },
+    {
+      "Original": "[trixie] - tryton-server 7.0.30-1+deb13u3",
+      "Type": "package",
+      "Release": "trixie",
+      "Package": "tryton-server",
+      "Kind": "fixed",
+      "Version": "7.0.30-1+deb13u3"
+    },
+    {
+      "Original": "[bookworm] - tryton-server \u003cnot-affected\u003e (Vulnerable code not present in 6.x)",
+      "Type": "package",
+      "Release": "bookworm",
+      "Package": "tryton-server",
+      "Kind": "not-affected",
+      "Description": "Vulnerable code not present in 6.x"
+    },
+    {
+      "Original": "NOTE: https://discuss.tryton.org/t/security-release-for-issue-15032/9411",
+      "Type": "NOTE",
+      "Description": "https://discuss.tryton.org/t/security-release-for-issue-15032/9411"
+    },
+    {
+      "Original": "NOTE: https://bugs.tryton.org/15032",
+      "Type": "NOTE",
+      "Description": "https://bugs.tryton.org/15032"
+    },
+    {
+      "Original": "NOTE: https://foss.heptapod.net/tryton/tryton/-/commit/50500d0c24b5fecedae3804269e7a9067375cd40",
+      "Type": "NOTE",
+      "Description": "https://foss.heptapod.net/tryton/tryton/-/commit/50500d0c24b5fecedae3804269e7a9067375cd40"
+    }
+  ]
+}

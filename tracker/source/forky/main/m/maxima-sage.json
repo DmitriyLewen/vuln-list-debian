@@ -6,16 +6,16 @@
     "maxima-sage, maxima-sage-doc, maxima-sage-share"
   ],
   "Build-Depends": [
-    "ecl (\u003e= 21.2.1+ds-2), libecl-dev, texinfo, libffi-dev, libgmp3-dev, automake, debhelper (\u003e= 10), texlive-latex-recommended, tex-common, python3-dev"
+    "debhelper-compat (= 12), automake, ecl, libecl-dev, python3-dev, texinfo, tex-common, texlive-latex-recommended, node-mathjax-full"
   ],
   "Checksums-Sha256": [
-    "79cab75098e985c386814f0ae63cad6c0890a074d2b7d0705d6eb32cd6aa12ed 2185 maxima-sage_5.50.0-2.dsc 0bc4b5e11fe153ef20b24a3a816b668ece5378cc738fa24ca426b62fd6d8fc37 46496212 maxima-sage_5.50.0.orig.tar.gz dc0ae112ed15a0dabd8cb0ed9080f68934ab149608e3e05c615da24920672fbc 15764 maxima-sage_5.50.0-2.debian.tar.xz"
+    "b0bab67834ff2bafd38816387ab5d15f264ba51ab473c14689f9ba2d3462c74a 2973 maxima-sage_5.50.0+ds-1.dsc 4a1f16b0ca25b5af04550b82a37f43e1e8b256c1dfef50eefc6b4a9ccd4de264 34825592 maxima-sage_5.50.0+ds.orig.tar.xz e89035e4070ae006055aaac01add550c9ade2d83b3c0af72d3795dc11c63fb18 21860 maxima-sage_5.50.0+ds-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/m/maxima-sage"
   ],
   "Files": [
-    "25df635e7cc55ef7ef42b5678fb9847e 2185 maxima-sage_5.50.0-2.dsc 2954728aa0f36b50c4784715d5383281 46496212 maxima-sage_5.50.0.orig.tar.gz 1e91d6012ae5387e019fd7c05957672e 15764 maxima-sage_5.50.0-2.debian.tar.xz"
+    "ad06e49b1cbbf1451a270e17a690450e 2973 maxima-sage_5.50.0+ds-1.dsc 5b999a77af552ba74e70b504b01c19a5 34825592 maxima-sage_5.50.0+ds.orig.tar.xz e99a5febb498783ffd0a4d99c9ca3aa0 21860 maxima-sage_5.50.0+ds-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -41,8 +41,11 @@
   "Standards-Version": [
     "4.7.4"
   ],
+  "Testsuite": [
+    "autopkgtest"
+  ],
   "Uploaders": [
-    "Tobias Hansen \u003cthansen@debian.org\u003e"
+    "Tobias Hansen \u003cthansen@debian.org\u003e, Jerome Benoit \u003ccalculus@rezozer.net\u003e"
   ],
   "Vcs-Browser": [
     "https://salsa.debian.org/math-team/maxima-sage"
@@ -51,6 +54,6 @@
     "https://salsa.debian.org/math-team/maxima-sage.git"
   ],
   "Version": [
-    "5.50.0-2"
+    "5.50.0+ds-1"
   ]
 }

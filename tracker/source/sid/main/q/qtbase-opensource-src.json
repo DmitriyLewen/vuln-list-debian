@@ -12,13 +12,13 @@
     "qdoc-qt5 (\u003e= 5.15~) \u003c!nodoc\u003e, qhelpgenerator-qt5 (\u003e= 5.15~) \u003c!nodoc\u003e, qtattributionsscanner-qt5 \u003c!nodoc\u003e"
   ],
   "Checksums-Sha256": [
-    "cc82571b0c4a5d4175d45ee082a7db097ef7944c7bd39ffbd2dbfdfd7e60e43a 5470 qtbase-opensource-src_5.15.19+dfsg-6.dsc 2006f201fcbc74e23b75589d72b6ce9524d8a9be376fb1fdf7c6f14bc6736db0 49249892 qtbase-opensource-src_5.15.19+dfsg.orig.tar.xz c103171702456b33da3e637c9c8dc24a2d8941d09eff1cf93a135d9a3c96ca92 235672 qtbase-opensource-src_5.15.19+dfsg-6.debian.tar.xz"
+    "11e72cdf012fdf78b03eb859f9316cb4e87b8a4c51c706ae3457adc032b9ff2f 5474 qtbase-opensource-src_5.15.19+dfsg-11.dsc 2006f201fcbc74e23b75589d72b6ce9524d8a9be376fb1fdf7c6f14bc6736db0 49249892 qtbase-opensource-src_5.15.19+dfsg.orig.tar.xz 907f6bf8f894801ad6752dc6a0bec812ce8c36d412e48d637553c14d9b76b3b2 265040 qtbase-opensource-src_5.15.19+dfsg-11.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/q/qtbase-opensource-src"
   ],
   "Files": [
-    "f4768d59c45e060b3aafa79f844e4e30 5470 qtbase-opensource-src_5.15.19+dfsg-6.dsc 52f1046e775b3b1cf93c165dec3876a3 49249892 qtbase-opensource-src_5.15.19+dfsg.orig.tar.xz dd4fd4d7150f15b893f15815b13164d8 235672 qtbase-opensource-src_5.15.19+dfsg-6.debian.tar.xz"
+    "c9753347f90b231663e20e302fea1577 5474 qtbase-opensource-src_5.15.19+dfsg-11.dsc 52f1046e775b3b1cf93c165dec3876a3 49249892 qtbase-opensource-src_5.15.19+dfsg.orig.tar.xz 4755792e8d67743ad9fb94c9700c6bc5 265040 qtbase-opensource-src_5.15.19+dfsg-11.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/qt-kde-team/qt/qtbase.git"
   ],
   "Version": [
-    "5.15.19+dfsg-6"
+    "5.15.19+dfsg-11"
   ]
 }

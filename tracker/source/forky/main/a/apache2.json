@@ -12,13 +12,13 @@
     "debhelper-compat (= 13), dh-autoreconf, dh-sequence-zz-debputy-rrr (\u003e= 0.1.43~), dpkg-dev (\u003e= 1.16.1~), bison, gawk | awk, jdupes, libapr1-dev, libaprutil1-dev, libbrotli-dev, libcrypt-dev, libcurl4-openssl-dev | libcurl4-dev, libjansson-dev, liblua5.4-dev, libnghttp2-dev, libpcre2-dev, libssl-dev, libsystemd-dev [linux-any], libxml2-dev, lsb-release, perl:any, zlib1g-dev"
   ],
   "Checksums-Sha256": [
-    "5202337963371a646ae279d5843f56a36f85f32610278d1a2cc57f6e69b1ef3b 3585 apache2_2.4.69-1.dsc c551b9861e26f146f57e1b1765e69c89a60b3db0ec252ccab0d36283487016bb 10822928 apache2_2.4.69.orig.tar.gz 68c3ec70702d49fb2f0f9fd9ff6788bfcd88a9f7e4786c0ee0a0b8d6d9741f8e 870 apache2_2.4.69.orig.tar.gz.asc 48d7c1586d4e85b68f4d0b46114d1cc82c5e81913af4b058d66a456ab73a0b3f 823464 apache2_2.4.69-1.debian.tar.xz"
+    "1a2908d0a40f55a93af03e609dd3dc392ac06b4c1e2be6d8ec663c39ff3ebbee 3585 apache2_2.4.72-1.dsc 4eafe4aeb1066a1b070c50752524be8ab2a4fad82958148035bc0d05fcce1eb9 11145096 apache2_2.4.72.orig.tar.gz b734a7300a803498d78ea2830c7f3035b54f7a0cd0d2d9d5549d7ef6f2c253e3 870 apache2_2.4.72.orig.tar.gz.asc 7efce1a66961111e9dd3d0cdd3ea140da8fb9b67212d252adb0073c0acbfd2d1 823164 apache2_2.4.72-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/a/apache2"
   ],
   "Files": [
-    "9f13fa3355152f41a5da28dd227851a8 3585 apache2_2.4.69-1.dsc 50f1f032352ec68748931f07d3aa18ac 10822928 apache2_2.4.69.orig.tar.gz e3625a36235750adbaa99369700ec8ae 870 apache2_2.4.69.orig.tar.gz.asc d6df35a064b669beb15742e9e1aad02a 823464 apache2_2.4.69-1.debian.tar.xz"
+    "244679dd5cec38d157349ec8f25a9c67 3585 apache2_2.4.72-1.dsc ddf3300c38a2beb1a6bf4b257450b8d0 11145096 apache2_2.4.72.orig.tar.gz 29249450a7ead2e7d705379c24e5040a 870 apache2_2.4.72.orig.tar.gz.asc 71c1e04b35b80b999733b809005703d9 823164 apache2_2.4.72-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/apache-team/apache2.git"
   ],
   "Version": [
-    "2.4.69-1"
+    "2.4.72-1"
   ]
 }

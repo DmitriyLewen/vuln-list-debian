@@ -9,25 +9,25 @@
     "debhelper-compat (= 14), dh-sequence-python3, dh-sequence-single-binary, pybuild-plugin-pyproject, python3-all, python3-setuptools"
   ],
   "Build-Depends-Indep": [
-    "nodejs \u003c!nocheck\u003e, python3-aiohttp \u003c!nocheck\u003e, python3-awesomeversion \u003c!nocheck\u003e, python3-dateutil \u003c!nocheck\u003e, python3-pytest \u003c!nocheck\u003e, python3-pytest-asyncio \u003c!nocheck\u003e, python3-pytest-cov \u003c!nocheck\u003e, python3-pytest-timeout \u003c!nocheck\u003e"
+    "python3-aiohttp \u003c!nocheck\u003e, python3-awesomeversion \u003c!nocheck\u003e, python3-dateutil \u003c!nocheck\u003e, python3-pytest \u003c!nocheck\u003e, python3-pytest-asyncio \u003c!nocheck\u003e, python3-pytest-cov \u003c!nocheck\u003e, python3-pytest-timeout \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "9d8e7d134f441ea58b12da741172b001ff1917ec07b797403cae3396f0750ac9 2707 python-aiopnsense_1.3.2-1.dsc 5ffc3328d4579aea548a501d092f9c90ee4262ea7ef59844e1592e552e9ee0b1 235268 python-aiopnsense_1.3.2.orig.tar.xz 559d5b37dcbe6f66563aadbacdd1813905bec89e8ba62cba18581ad23cf07c7e 2784 python-aiopnsense_1.3.2-1.debian.tar.xz"
+    "782ecb1898ccca957481561a95db95cee94715c2e2a5acc54f94a45da8dd1ebc 2688 python-aiopnsense_1.6.3-1.dsc 395d8713cfd750ac4c589c40864474464d96f43ca5d0add1448f06f7e57c8541 360600 python-aiopnsense_1.6.3.orig.tar.xz fc5dd9598ae89a3e13fc05907cd36cd1995f4ea6a4b844bb26b26b6370581a8a 4564 python-aiopnsense_1.6.3-1.debian.tar.xz"
   ],
   "Dgit": [
-    "b25c1b5f3ec0958e3c1d176b3ca6294aae9653bb debian archive/debian/1.3.2-1 https://git.dgit.debian.org/python-aiopnsense"
+    "a315ae07a764574f9e32b0d8e564e0b7e33ea2bc debian archive/debian/1.6.3-1 https://git.dgit.debian.org/python-aiopnsense"
   ],
   "Directory": [
     "pool/main/p/python-aiopnsense"
   ],
   "Files": [
-    "f03a9b13a7019e06b4a634ad3e573f41 2707 python-aiopnsense_1.3.2-1.dsc 204c5eeb36c209295238c4f3374f7790 235268 python-aiopnsense_1.3.2.orig.tar.xz f48faed6a02d9564a5ea0a60035cc234 2784 python-aiopnsense_1.3.2-1.debian.tar.xz"
+    "99346c667cd41d0b1cc06b653ea13be8 2688 python-aiopnsense_1.6.3-1.dsc 8d6be2ad36de4a7776e4d57d1ad9aab5 360600 python-aiopnsense_1.6.3.orig.tar.xz bd64a44bb7b6481f342bbd0774219639 4564 python-aiopnsense_1.6.3-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Git-Tag-Info": [
-    "tag=52be7e1f0d144b2df7d38f102ebf8f437b3c7c4d fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
+    "tag=4c907ca8e9b776d85236c686f7e8a2d182fc1094 fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
   ],
   "Git-Tag-Tagger": [
     "Edward Betts \u003cedward@4angle.com\u003e"
@@ -66,6 +66,6 @@
     "https://salsa.debian.org/homeassistant-team/deps/python-aiopnsense.git"
   ],
   "Version": [
-    "1.3.2-1"
+    "1.6.3-1"
   ]
 }

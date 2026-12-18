@@ -12,22 +12,22 @@
     "python3-aiodns \u003c!nocheck\u003e, python3-pytest \u003c!nocheck\u003e, python3-pytest-asyncio \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "3e914fe9054e2964e89c1abc6637951ba6709df74c1a6565e246e761f99e3222 2540 pyjvcprojector_2.1.0-1.dsc 55731892a2cb616d15c2d2ee67b26f07b95a84b35c8855c5e7537cfa9ead767e 55320 pyjvcprojector_2.1.0.orig.tar.xz 7929b770002fe6dc568ff54cd53397669d299ec164acb146ead119a22deb1fdb 2592 pyjvcprojector_2.1.0-1.debian.tar.xz"
+    "e05e1b9b1de2f87968cfca2894234e9cd5fc887453d774e11735187412b32ad1 2540 pyjvcprojector_2.2.0-1.dsc 86f72e2daccd51af560e7e3507509262dac247daac3c27fc03e3728261dda9b5 56564 pyjvcprojector_2.2.0.orig.tar.xz 9e8a31ae9be458499b22023bb30adbccfdf83c2ff43ddc573074154407ce5ade 2632 pyjvcprojector_2.2.0-1.debian.tar.xz"
   ],
   "Dgit": [
-    "2aa234be42e5abe54e0a6713e8557878809a6a21 debian archive/debian/2.1.0-1 https://git.dgit.debian.org/pyjvcprojector"
+    "49a3919b9073d9b161afc621325548436d5d8a7d debian archive/debian/2.2.0-1 https://git.dgit.debian.org/pyjvcprojector"
   ],
   "Directory": [
     "pool/main/p/pyjvcprojector"
   ],
   "Files": [
-    "95fa3c1f742d8e1b71655e4f98fe93fe 2540 pyjvcprojector_2.1.0-1.dsc 9e6459df5349f6efb50cd365380d2336 55320 pyjvcprojector_2.1.0.orig.tar.xz c30ef4e1f47cbaac3f31d19a35065454 2592 pyjvcprojector_2.1.0-1.debian.tar.xz"
+    "586dc2acec03d9049ab998d0817140e8 2540 pyjvcprojector_2.2.0-1.dsc db613fd27c5ac5fcb3c6cb3f3c43d53a 56564 pyjvcprojector_2.2.0.orig.tar.xz df0fe33c8cbab391acf6e2e10bf56fac 2632 pyjvcprojector_2.2.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Git-Tag-Info": [
-    "tag=c52ba37fd6f528c3ae7dcd6a1e1bc63d84deaf23 fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
+    "tag=529bbfa960d84fabc060ba3fcdfe93bb1221fb5b fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
   ],
   "Git-Tag-Tagger": [
     "Edward Betts \u003cedward@4angle.com\u003e"
@@ -66,6 +66,6 @@
     "https://salsa.debian.org/homeassistant-team/deps/pyjvcprojector.git"
   ],
   "Version": [
-    "2.1.0-1"
+    "2.2.0-1"
   ]
 }

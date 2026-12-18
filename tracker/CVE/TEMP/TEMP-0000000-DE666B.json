@@ -1,0 +1,26 @@
+{
+  "Header": {
+    "Original": "CVE-2026-XXXX [RUSTSEC-2026-0392]",
+    "ID": "TEMP-0000000-DE666B",
+    "Description": "[RUSTSEC-2026-0392]"
+  },
+  "Annotations": [
+    {
+      "Original": "- rust-zstd 0.11.2-1",
+      "Type": "package",
+      "Package": "rust-zstd",
+      "Kind": "fixed",
+      "Version": "0.11.2-1"
+    },
+    {
+      "Original": "NOTE: https://rustsec.org/advisories/RUSTSEC-2026-0392.html",
+      "Type": "NOTE",
+      "Description": "https://rustsec.org/advisories/RUSTSEC-2026-0392.html"
+    },
+    {
+      "Original": "NOTE: Fixed by: https://github.com/gyscos/zstd-rs/commit/006e1d1ad1eeaf6b5d4c28329e70217adabcec43 (v0.14.3)",
+      "Type": "NOTE",
+      "Description": "Fixed by: https://github.com/gyscos/zstd-rs/commit/006e1d1ad1eeaf6b5d4c28329e70217adabcec43 (v0.14.3)"
+    }
+  ]
+}

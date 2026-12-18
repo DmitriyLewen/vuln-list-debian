@@ -1,0 +1,56 @@
+{
+  "Architecture": [
+    "all"
+  ],
+  "Binary": [
+    "puppet-module-tempest"
+  ],
+  "Build-Depends": [
+    "debhelper-compat (= 11), openstack-pkg-tools, python3-all, python3-pbr, python3-setuptools"
+  ],
+  "Checksums-Sha256": [
+    "9f46bab873231bb6770d48a471f0c80f758dc633d67862d0e50231a60572e883 2138 puppet-module-tempest_29.0.0-1.dsc 49b85b0d1d3edd39d7810fc720c30b5879d8e1bc18d72f78e279f0ddb4f8b68a 32216 puppet-module-tempest_29.0.0.orig.tar.xz 486ca278d06e668fbfcaf437dc372056ef01ec759cbd5f47f026c37afde932f8 5028 puppet-module-tempest_29.0.0-1.debian.tar.xz"
+  ],
+  "Directory": [
+    "pool/main/p/puppet-module-tempest"
+  ],
+  "Files": [
+    "6344496dd44cdf472d21b19ebee26181 2138 puppet-module-tempest_29.0.0-1.dsc 7cf80370453dfccd513e09bead4679e5 32216 puppet-module-tempest_29.0.0.orig.tar.xz b3df0f3d6449cd0b47e75451cedd3513 5028 puppet-module-tempest_29.0.0-1.debian.tar.xz"
+  ],
+  "Format": [
+    "3.0 (quilt)"
+  ],
+  "Homepage": [
+    "https://github.com/openstack/puppet-tempest"
+  ],
+  "Maintainer": [
+    "Debian OpenStack \u003cteam+openstack@tracker.debian.org\u003e"
+  ],
+  "Package": [
+    "puppet-module-tempest"
+  ],
+  "Package-List": [
+    "puppet-module-tempest deb admin optional arch=all"
+  ],
+  "Priority": [
+    "extra"
+  ],
+  "Section": [
+    "misc"
+  ],
+  "Standards-Version": [
+    "4.5.0"
+  ],
+  "Uploaders": [
+    "Thomas Goirand \u003czigo@debian.org\u003e"
+  ],
+  "Vcs-Browser": [
+    "https://salsa.debian.org/openstack-team/puppet/puppet-module-tempest"
+  ],
+  "Vcs-Git": [
+    "https://salsa.debian.org/openstack-team/puppet/puppet-module-tempest.git"
+  ],
+  "Version": [
+    "29.0.0-1"
+  ]
+}

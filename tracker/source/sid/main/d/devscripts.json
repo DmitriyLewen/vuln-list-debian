@@ -6,16 +6,16 @@
     "devscripts"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 14), dh-sequence-single-binary, dh-sequence-python3, apt \u003c!nocheck\u003e, autodep8 \u003c!nocheck\u003e, bash-completion, black \u003c!nocheck\u003e, docbook-xml, docbook-xsl, faketime \u003c!nocheck\u003e, file \u003c!nocheck\u003e, git \u003c!nocheck\u003e, gnupg \u003c!nocheck\u003e, gpg-agent \u003c!nocheck\u003e, gpgv \u003c!nocheck\u003e, help2man, isort \u003c!nocheck\u003e, libconfig-inifiles-perl \u003c!nocheck\u003e, libdistro-info-perl \u003c!nocheck\u003e, libdpkg-perl \u003c!nocheck\u003e, libfile-dirlist-perl \u003c!nocheck\u003e, libfile-homedir-perl \u003c!nocheck\u003e, libfile-touch-perl \u003c!nocheck\u003e, libgitlab-api-v4-perl \u003c!nocheck\u003e, libio-string-perl \u003c!nocheck\u003e, libjson-perl \u003c!nocheck\u003e, liblwp-protocol-psgi-perl \u003c!nocheck\u003e, libmoo-perl \u003c!nocheck\u003e, libstring-shellquote-perl \u003c!nocheck\u003e, libtest-output-perl \u003c!nocheck\u003e, libtimedate-perl \u003c!nocheck\u003e, liburi-perl \u003c!nocheck\u003e, libwww-perl \u003c!nocheck\u003e, libyaml-libyaml-perl \u003c!nocheck\u003e, lsb-release \u003c!nocheck\u003e, perl:any, perltidy \u003c!nocheck\u003e, pkgconf, plzip \u003c!nocheck\u003e | lzip-compressor \u003c!nocheck\u003e, po4a, procps \u003c!nocheck\u003e, pylint \u003c!nocheck\u003e, python3-all:any, python3-apt \u003c!nocheck\u003e, python3-debian \u003c!nocheck\u003e, python3-flake8 \u003c!nocheck\u003e, python3-junit.xml \u003c!nocheck\u003e, python3-magic \u003c!nocheck\u003e, python3-pycurl \u003c!nocheck\u003e, python3-pyftpdlib \u003c!nocheck\u003e, python3-requests \u003c!nocheck\u003e, python3-setuptools, python3-unidiff \u003c!nocheck\u003e, python3-xdg \u003c!nocheck\u003e, shunit2 \u003c!nocheck\u003e, subversion [!i386] \u003c!nocheck\u003e, unzip \u003c!nocheck\u003e, wdiff \u003c!nocheck\u003e, xsltproc, xz-utils \u003c!nocheck\u003e, zip \u003c!nocheck\u003e, zstd \u003c!nocheck\u003e"
+    "debhelper-compat (= 14), dh-sequence-single-binary, dh-sequence-python3, apt \u003c!nocheck\u003e, autodep8 \u003c!nocheck\u003e, bash-completion, black \u003c!nocheck\u003e, docbook-xml, docbook-xsl, faketime \u003c!nocheck\u003e, file \u003c!nocheck\u003e, git \u003c!nocheck\u003e, gnupg \u003c!nocheck\u003e, gpg-agent \u003c!nocheck\u003e, gpgv \u003c!nocheck\u003e, help2man, isort \u003c!nocheck\u003e, libconfig-inifiles-perl \u003c!nocheck\u003e, libdistro-info-perl \u003c!nocheck\u003e, libdpkg-perl \u003c!nocheck\u003e, libfile-dirlist-perl \u003c!nocheck\u003e, libfile-homedir-perl \u003c!nocheck\u003e, libfile-touch-perl \u003c!nocheck\u003e, libgitlab-api-v4-perl \u003c!nocheck\u003e, libio-string-perl \u003c!nocheck\u003e, libjson-perl \u003c!nocheck\u003e, liblwp-protocol-psgi-perl \u003c!nocheck\u003e, libmoo-perl \u003c!nocheck\u003e, libstring-shellquote-perl \u003c!nocheck\u003e, libtest-output-perl \u003c!nocheck\u003e, libtimedate-perl \u003c!nocheck\u003e, liburi-perl \u003c!nocheck\u003e, libwww-perl \u003c!nocheck\u003e, libyaml-libyaml-perl \u003c!nocheck\u003e, lsb-release \u003c!nocheck\u003e, perl:any, perltidy \u003c!nocheck\u003e, pkgconf, plzip \u003c!nocheck\u003e | lzip-compressor \u003c!nocheck\u003e, po4a, procps \u003c!nocheck\u003e, pybuild-plugin-pyproject, pylint \u003c!nocheck\u003e, python3-all:any, python3-apt \u003c!nocheck\u003e, python3-debian \u003c!nocheck\u003e, python3-flake8 \u003c!nocheck\u003e, python3-junit.xml \u003c!nocheck\u003e, python3-magic \u003c!nocheck\u003e, python3-pycurl \u003c!nocheck\u003e, python3-pyftpdlib \u003c!nocheck\u003e, python3-requests \u003c!nocheck\u003e, python3-setuptools, python3-unidiff \u003c!nocheck\u003e, python3-xdg \u003c!nocheck\u003e, shunit2 \u003c!nocheck\u003e, subversion [!i386] \u003c!nocheck\u003e, unzip \u003c!nocheck\u003e, wdiff \u003c!nocheck\u003e, xsltproc, xz-utils \u003c!nocheck\u003e, zip \u003c!nocheck\u003e, zstd \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "4fe9eec084f0306a739a8a91a358fa5abe8e08f0c5f73a43a15f1c68362ecadb 3585 devscripts_2.26.13.dsc 1126dffb3846acf119120a1136c66a8122224ed4f02920de8d993faaa1bed52d 1124916 devscripts_2.26.13.tar.xz"
+    "5bf9c3abc57d87d76c741500f282b1e85e58f59641ff1f3cb6f9d43d8e906bd1 3611 devscripts_2.26.18.dsc d155c986ded158c93ad6cde9951d93330ed3cc66654599ce9a4780c7cdd197f1 1129360 devscripts_2.26.18.tar.xz"
   ],
   "Directory": [
     "pool/main/d/devscripts"
   ],
   "Files": [
-    "de8068fb8870d7a442ce2bcb68ef0063 3585 devscripts_2.26.13.dsc 226c4cdc631bcb80358c54e38a98329a 1124916 devscripts_2.26.13.tar.xz"
+    "638e3d43991c8efbe469351df694e979 3611 devscripts_2.26.18.dsc 8c49fc913e063552e91f61cfe58dfe92 1129360 devscripts_2.26.18.tar.xz"
   ],
   "Format": [
     "3.0 (native)"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/debian/devscripts.git"
   ],
   "Version": [
-    "2.26.13"
+    "2.26.18"
   ]
 }

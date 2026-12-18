@@ -6,16 +6,16 @@
     "ruby-google-apis-container-v1"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 14), gem2deb (\u003e= 1), ruby-google-apis-core (\u003c\u003c 2.a), ruby-google-apis-core (\u003e= 0.15.0)"
+    "debhelper-compat (= 14), dh-sequence-single-binary, gem2deb (\u003e= 1), ruby-google-apis-core (\u003c\u003c 2.a), ruby-google-apis-core (\u003e= 0.15.0)"
   ],
   "Checksums-Sha256": [
-    "d2830bfe6475555d038f23d1aa6437c44b1d67e3bf629564627b5a3351e73226 2282 ruby-google-apis-container-v1_0.121.0-1.dsc 2d4c9435e963165366b7cd1719b2e573d47052340f6f51b6313bf5f86a8ccfa5 125274 ruby-google-apis-container-v1_0.121.0.orig.tar.gz ae3c68eb5b1f10095ebc364cd33ac6198cd431577708fe8404cbe4235ebcf93e 2348 ruby-google-apis-container-v1_0.121.0-1.debian.tar.xz"
+    "100c67370f136a9088f511532e6e1781ed9b6f85034e0f5635fd78c8e07897fa 2309 ruby-google-apis-container-v1_0.125.0-1.dsc c4fa721737209357754f548782887351832832486381d0be391ee8bdc7001e40 129495 ruby-google-apis-container-v1_0.125.0.orig.tar.gz 47fca530459f3fe3427283212101f16177ede7d1193d5e97d099d33c80c0f31f 2612 ruby-google-apis-container-v1_0.125.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/ruby-google-apis-container-v1"
   ],
   "Files": [
-    "a47518a40223706218be4a20443d420a 2282 ruby-google-apis-container-v1_0.121.0-1.dsc 703d21a1cd383f20e542d6a31a67a932 125274 ruby-google-apis-container-v1_0.121.0.orig.tar.gz f320b0d3d45922ff8b7ff15c3360fdd5 2348 ruby-google-apis-container-v1_0.121.0-1.debian.tar.xz"
+    "068bb0b59a9fe7e6f6e595f0fc9cfe24 2309 ruby-google-apis-container-v1_0.125.0-1.dsc b9820d0ed7f62920236fc4709bc6c530 129495 ruby-google-apis-container-v1_0.125.0.orig.tar.gz d1ee1d1ce0dc267eecb93fabf60c9d08 2612 ruby-google-apis-container-v1_0.125.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/ruby-team/ruby-google-apis-container-v1.git"
   ],
   "Version": [
-    "0.121.0-1"
+    "0.125.0-1"
   ]
 }

@@ -6,16 +6,16 @@
     "lemonade-server, lemonade-desktop"
   ],
   "Build-Depends": [
-    "cmake, debhelper-compat (= 13), dh-cmake, dh-cmake-compat (= 1), dh-sequence-cmake, fonts-katex, jq, libcli11-dev, libdrm-dev, libcpp-httplib-dev (\u003e\u003e 0.26), libcurl4-openssl-dev, libjs-katex, libmbedtls-dev, libssl-dev, libsystemd-dev, libwebsockets-dev, libzstd-dev, ninja-build, node-buffer, node-css-loader, node-highlight.js, node-html-webpack-plugin, node-markdown-it, node-markdown-it-texmath, node-process, node-react, node-react-dom, node-style-loader, node-ts-loader, node-typescript, node-webpack, node-webpack-cli, nodejs, nlohmann-json3-dev, pkgconf, python3-requests"
+    "cmake, debhelper-compat (= 13), dh-cmake, dh-cmake-compat (= 1), dh-sequence-cmake, fonts-katex, jq, libcli11-dev, libdrm-dev, libcpp-httplib-dev (\u003e\u003e 0.26), libcurl4-openssl-dev, libjs-katex, libssl-dev, libsystemd-dev, libwebsockets-dev, libzstd-dev, ninja-build, node-buffer, node-dompurify, node-css-loader, node-highlight.js, node-html-webpack-plugin, node-markdown-it, node-markdown-it-texmath, node-process, node-react, node-react-dom, node-style-loader, node-ts-loader, node-typescript, node-webpack, node-webpack-cli, nodejs, nlohmann-json3-dev, pkgconf, python3-requests"
   ],
   "Checksums-Sha256": [
-    "1e1d28bafdf0fd7aef4d6577708ef8b6a5236a6356d2c058a821e16e1621b8a2 2599 lemonade_2026.39.1-2.dsc 7d42145811a41f22d40bd99eaf23773b042bf13adb910a2bd4f2ed7c42c733b4 4341444 lemonade_2026.39.1.orig.tar.gz 9eac76317328b4181039911958ef3dd80abd7309e78e6f4d251a9488b2085714 12220 lemonade_2026.39.1-2.debian.tar.xz"
+    "c0a69e2e09e530fe6b7e7790b0aa1ea776732b4ea3527143e18996c5352205f0 2606 lemonade_2026.50.10-1.dsc 945fd59a6e7c9dcb2a760647c288a1cecae002c779d6313fc127e2d27febe965 6382775 lemonade_2026.50.10.orig.tar.gz 853a94caa3e8598d6b293f14a929c9b9a6aad21098d16c59ce89a6aa677fd4ff 23552 lemonade_2026.50.10-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/l/lemonade"
   ],
   "Files": [
-    "41490af8608194d230d4d929e327cad8 2599 lemonade_2026.39.1-2.dsc eaa37aef0437cdf0325eb6e58ee181e2 4341444 lemonade_2026.39.1.orig.tar.gz 95d888131daef514bec1cd93a9832f3a 12220 lemonade_2026.39.1-2.debian.tar.xz"
+    "ab174ed69112b392c50ac93cf84ed350 2606 lemonade_2026.50.10-1.dsc f6ab931952ce27ba36f2f0130aa60f63 6382775 lemonade_2026.50.10.orig.tar.gz 1b63bb93fca7feb9b2ccdc787ad1c24d 23552 lemonade_2026.50.10-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/debian/lemonade.git"
   ],
   "Version": [
-    "2026.39.1-2"
+    "2026.50.10-1"
   ]
 }

@@ -6,19 +6,19 @@
     "castxml"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), cmake, help2man \u003c!nodoc\u003e, libclang-21-dev, llvm-21-dev, libmlir-21-dev, mlir-21-tools, clang-tools-21, clang-format-21, clang-tidy-21, clangd-21, libedit-dev, zlib1g-dev"
+    "debhelper-compat (= 14), cmake, help2man \u003c!nodoc\u003e, libclang-23-dev, llvm-23-dev, libmlir-23-dev, mlir-23-tools, clang-tools-23, clang-format-23, clang-tidy-23, clangd-23, libedit-dev, zlib1g-dev"
   ],
   "Checksums-Sha256": [
-    "ee511364258e257c8dd2b1fa3a6c244d8670d364f8d26e380ce63fdc0f789705 2248 castxml_0.7.0-1.dsc f888960ebe82d330faa4f31688391d59347f1229bee21ec69e2148684a65ef36 125978 castxml_0.7.0.orig.tar.gz 0850e43023ffcd42f83ac1dad4d47b56a030117c7d10483f657f16c21925d171 5036 castxml_0.7.0-1.debian.tar.xz"
+    "eb40c1b91ed8369bdddf493b281fcceee3ed4a4c70bf6acdc59ca099a3309317 2248 castxml_0.8.0-2.dsc da2602519911bc9932360aefa5e2f1035766d48a3ee4fd3ca4f31c7d0decda58 126388 castxml_0.8.0.orig.tar.gz d84daf1091daf717c8950f06813eb828580375631be3c3e419985c9a90cd1bd6 5120 castxml_0.8.0-2.debian.tar.xz"
   ],
   "Dgit": [
-    "75fbffb1a2532d9b0a71e97ce9621e229d33c6ce debian archive/debian/0.7.0-1 https://git.dgit.debian.org/castxml"
+    "f7fcbea58fac106ce45d13b6eb751a5a450d8d7d debian archive/debian/0.8.0-2 https://git.dgit.debian.org/castxml"
   ],
   "Directory": [
     "pool/main/c/castxml"
   ],
   "Files": [
-    "70639d45f1772731ce243518ec53a854 2248 castxml_0.7.0-1.dsc 0a47d047870fd4ba3d03d52246385d8c 125978 castxml_0.7.0.orig.tar.gz ffb0fb8c28826342a18c5c631d144491 5036 castxml_0.7.0-1.debian.tar.xz"
+    "a3fd58b3aba1598028ec693514e724f1 2248 castxml_0.8.0-2.dsc 8defd2f6bb2dbbf07ef581f4b487754a 126388 castxml_0.8.0.orig.tar.gz 1cf708d74b8903d8ead3f5f86399f502 5120 castxml_0.8.0-2.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -42,7 +42,7 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.7.3"
+    "4.7.4"
   ],
   "Uploaders": [
     "Gert Wollny \u003cgewo@debian.org\u003e, Étienne Mollier \u003cemollier@debian.org\u003e"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/med-team/castxml.git"
   ],
   "Version": [
-    "0.7.0-1"
+    "0.8.0-2"
   ]
 }

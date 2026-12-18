@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), help2man, libssl-dev"
   ],
   "Checksums-Sha256": [
-    "8dd7467b3be4f6522e4c7380bade0f4f3cbc095c94740026f6b05c8f9b7e79e3 2001 nim_2.2.12-1.dsc 2639a06a5ea7a7fcf57df1e7e1ef4d1b2bee58c7ac9bd00dbd2aa5bea1e5a56a 10259940 nim_2.2.12.orig.tar.xz 462709bce326306bba6092209bbee146e80e62a5e55beaeffedb080ca035c129 9444 nim_2.2.12-1.debian.tar.xz"
+    "d213986eb1b85b779a0295709af41a8cf0578113f097aafa77a6f2280ecd21b4 1973 nim_2.4.4-1.dsc cbca6a1e440c2b76bd79ba0de4930c7095431609f916c99835a96eb9d67418f0 17598556 nim_2.4.4.orig.tar.xz c5b3379742b8c46cbe935835606eedf61a6a875020d6b6f46305a65b26fce5e9 9608 nim_2.4.4-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/n/nim"
   ],
   "Files": [
-    "715e89da733a73f8ab7d988c9a56c244 2001 nim_2.2.12-1.dsc 20a150930ec865ae4428e8cbbc079550 10259940 nim_2.2.12.orig.tar.xz 89c67f90c03e9cbaf8295139ccb726ba 9444 nim_2.2.12-1.debian.tar.xz"
+    "0b7774c42024525268ecc74151f46caa 1973 nim_2.4.4-1.dsc 275c194c117163e2f92351447569a497 17598556 nim_2.4.4.orig.tar.xz f379c86f3585a1304892627bae8a8e99 9608 nim_2.4.4-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/debian/nim.git"
   ],
   "Version": [
-    "2.2.12-1"
+    "2.4.4-1"
   ]
 }

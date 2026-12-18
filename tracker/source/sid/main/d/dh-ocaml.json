@@ -12,22 +12,22 @@
     "ocaml-dune \u003cpkg.dh-ocaml.bootstrap\u003e, libyojson-ocaml-dev \u003cpkg.dh-ocaml.bootstrap\u003e, js-of-ocaml \u003cpkg.dh-ocaml.bootstrap\u003e, babeljs \u003cpkg.dh-ocaml.bootstrap\u003e, esbuild \u003cpkg.dh-ocaml.bootstrap\u003e, node-text-encoding \u003cpkg.dh-ocaml.bootstrap\u003e, docbook-xml, docbook-xsl, xsltproc, libxml2-utils, lynx"
   ],
   "Checksums-Sha256": [
-    "c89463f001193dbbe5f6fe044c7a9257631f3562bbbed2f9fec34ca17163410d 2232 dh-ocaml_3.9.dsc 7c3cc34f1910334683ab64d17cd3e949847ab1333e59309b6640793053072b62 185028 dh-ocaml_3.9.tar.xz"
+    "cb09db89c571a1b39bd601dd48d1af0c0d8a90613f9ff3184b93fe2e5a6f51c6 2237 dh-ocaml_3.12.dsc a7325a77ee3d898984223b4dabe6c57175d6435dbf70c3049f21e9ff12f3129b 185796 dh-ocaml_3.12.tar.xz"
   ],
   "Dgit": [
-    "b193788bf3f9dd5ba4ab31895a3ba7ac0a21421f debian archive/debian/3.9 https://git.dgit.debian.org/dh-ocaml"
+    "3d7abe0924850a99d6c117832dc46154062290d5 debian archive/debian/3.12 https://git.dgit.debian.org/dh-ocaml"
   ],
   "Directory": [
     "pool/main/d/dh-ocaml"
   ],
   "Files": [
-    "f57436b9219fadf9be6985130e065a9c 2232 dh-ocaml_3.9.dsc 1cb859721d17fd072028eea6f4a67a43 185028 dh-ocaml_3.9.tar.xz"
+    "45431cefb231c0ced9c2afdc0f581f96 2237 dh-ocaml_3.12.dsc f3657c47e382c7dd46445e3fed853dc9 185796 dh-ocaml_3.12.tar.xz"
   ],
   "Format": [
     "3.0 (native)"
   ],
   "Git-Tag-Info": [
-    "tag=faf3f50e6c05cb18415406dc8500713263686379 fp=6de24e97eca886cc56e6250e21b8eef1b1893081"
+    "tag=87a7ec58a20734235dbc53fa6e1c16ec4bb20f6a fp=6de24e97eca886cc56e6250e21b8eef1b1893081"
   ],
   "Git-Tag-Tagger": [
     "Stéphane Glondu \u003csteph@glondu.net\u003e"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/ocaml-team/dh-ocaml.git"
   ],
   "Version": [
-    "3.9"
+    "3.12"
   ]
 }

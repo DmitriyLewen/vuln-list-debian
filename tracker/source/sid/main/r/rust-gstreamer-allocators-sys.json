@@ -12,13 +12,13 @@
     "cargo:native \u003c!nocheck\u003e, rustc:native (\u003e= 1.92) \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-glib-sys-0.22+default-dev \u003c!nocheck\u003e, librust-gobject-sys-0.22+default-dev \u003c!nocheck\u003e, librust-gstreamer-sys-0.25+default-dev \u003c!nocheck\u003e, librust-libc-0.2+default-dev \u003c!nocheck\u003e, librust-system-deps-9+default-dev \u003c!nocheck\u003e, libgstreamer-plugins-base1.0-dev (\u003e= 1.28) \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "e7036c8a57fda2697802077581a00fc742994c3631fdcca0a3cbe0e38ff9a9e2 2742 rust-gstreamer-allocators-sys_0.25.4-1.dsc 1c56f6a624f91b9cffbfcab33ce87743836ab36a1d14c1bb743c4fc3849bbe7c 42417 rust-gstreamer-allocators-sys_0.25.4.orig.tar.gz ea046caf7364e8a2dd9fe448a3618f0b8bff26d78eb0d0901c90f9262392d6e3 3924 rust-gstreamer-allocators-sys_0.25.4-1.debian.tar.xz"
+    "204f9943efc156ff6859495b8d7aef1014dde5a4863bb47618ecff793bde7017 2742 rust-gstreamer-allocators-sys_0.25.4-4.dsc 1c56f6a624f91b9cffbfcab33ce87743836ab36a1d14c1bb743c4fc3849bbe7c 42417 rust-gstreamer-allocators-sys_0.25.4.orig.tar.gz aa20528a4e026d41d99053449d164b832bdfc79392d0b77fbb8facc9ee7f8ebe 5248 rust-gstreamer-allocators-sys_0.25.4-4.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/rust-gstreamer-allocators-sys"
   ],
   "Files": [
-    "edc09921179b5c0a777e9175c37f6591 2742 rust-gstreamer-allocators-sys_0.25.4-1.dsc c904b3c1046911999bb90d78324fac19 42417 rust-gstreamer-allocators-sys_0.25.4.orig.tar.gz b4634b9a33c2f56070d6c82353814b09 3924 rust-gstreamer-allocators-sys_0.25.4-1.debian.tar.xz"
+    "147c478ff88432b95990f997375352b1 2742 rust-gstreamer-allocators-sys_0.25.4-4.dsc c904b3c1046911999bb90d78324fac19 42417 rust-gstreamer-allocators-sys_0.25.4.orig.tar.gz 70765a2ae3c11c6d85c75ed1d66cfc82 5248 rust-gstreamer-allocators-sys_0.25.4-4.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/rust-team/debcargo-conf.git [src/gstreamer-allocators-sys]"
   ],
   "Version": [
-    "0.25.4-1"
+    "0.25.4-4"
   ]
 }

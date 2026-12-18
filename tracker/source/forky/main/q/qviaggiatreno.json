@@ -6,22 +6,22 @@
     "qviaggiatreno"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), libglib2.0-dev, libsqlite3-dev, libxml2-dev, libxslt1-dev, pkgconf, qt6-base-dev"
+    "cmake, debhelper-compat (= 13), qt6-base-dev, qt6-base-dev-tools"
   ],
   "Checksums-Sha256": [
-    "2e0648c5f8791f887ebad01be174db334c40098bddb3ca8e7fdc413f3a4b058c 1927 qviaggiatreno_2013.7.3-15.dsc 3c1fd75075c716c58b307209a7d2e5b231379d07f4f3c2f02ae342e5ae9e05d7 200570 qviaggiatreno_2013.7.3.orig.tar.gz 8b4475e6e5dfc7620bf44a1a569af44a11edd1424399baf19d6b19f6b1ccbe75 22516 qviaggiatreno_2013.7.3-15.debian.tar.xz"
+    "f362d5c8b77e9f75e4616ea70d4c99ef9e8fbf2ed31ca47d4d1203475dddeb73 1884 qviaggiatreno_2026.12-2.dsc eafb0ad37707c6d151a3e09ba756ea9bba6b25bfac8c87e973dd64ebd8bf85ea 235749 qviaggiatreno_2026.12.orig.tar.gz 6a43caa1d7dcf2de7bf66b08af5dbeb554a4e9d3abf487bcba63c373297db334 5520 qviaggiatreno_2026.12-2.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/q/qviaggiatreno"
   ],
   "Files": [
-    "7df868c805a4d779ff17ec645983b3c4 1927 qviaggiatreno_2013.7.3-15.dsc b8bdeb7a1eea9225d17191c3a96d381c 200570 qviaggiatreno_2013.7.3.orig.tar.gz 5f08a9f5d268eb8eed351748cd4b769f 22516 qviaggiatreno_2013.7.3-15.debian.tar.xz"
+    "c74f0fcd60890b232e90a9ea051e9c2e 1884 qviaggiatreno_2026.12-2.dsc 623515455fc36443627ca5706c016d3a 235749 qviaggiatreno_2026.12.orig.tar.gz a12db5f16d199469778bae17cd1628a3 5520 qviaggiatreno_2026.12-2.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Homepage": [
-    "https://xp-dev.com/forum/57"
+    "https://github.com/M0Rf30/qviaggiatreno"
   ],
   "Maintainer": [
     "Davide Puricelli (evo) \u003cevo@debian.org\u003e"
@@ -45,6 +45,6 @@
     "Gianfranco Costamagna \u003clocutusofborg@debian.org\u003e"
   ],
   "Version": [
-    "2013.7.3-15"
+    "2026.12-2"
   ]
 }

@@ -6,16 +6,16 @@
     "ruby-google-apis-compute-v1"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 14), gem2deb (\u003e= 1), ruby-google-apis-core (\u003c\u003c 2.a), ruby-google-apis-core (\u003e= 0.15.0)"
+    "debhelper-compat (= 14), dh-sequence-single-binary, gem2deb (\u003e= 1), ruby-google-apis-core (\u003c\u003c 2.a), ruby-google-apis-core (\u003e= 0.15.0)"
   ],
   "Checksums-Sha256": [
-    "906036adf3104510da501b28ff5ac922416f3ec913597cbc0d0b00f054e08bdc 2272 ruby-google-apis-compute-v1_0.155.0-1.dsc 59615bed1c5031551b96cfa117cd5993f731495f91d08a8d43b8141a2eaead8d 651421 ruby-google-apis-compute-v1_0.155.0.orig.tar.gz b0296ac588f84f76c24683d9ff089bfa019dfcbab789873a69cea9cf0b1b176b 2384 ruby-google-apis-compute-v1_0.155.0-1.debian.tar.xz"
+    "e5e48aa2d28c77cc934f49fb7aec64f75ff195d34a9e4305452a1a86ca62e989 2299 ruby-google-apis-compute-v1_0.159.0-1.dsc e5d0d7e3d2587b3e1da477b8d1762d944a17028ae85f9efe8750e70c7bc25504 659922 ruby-google-apis-compute-v1_0.159.0.orig.tar.gz dbb6297e72d07d612ed42f172285dcdbf2fa84c4ed164bbdd4cefb9a717000f1 2628 ruby-google-apis-compute-v1_0.159.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/ruby-google-apis-compute-v1"
   ],
   "Files": [
-    "acbe4a46af2a9123877d4c6c2a5c80dd 2272 ruby-google-apis-compute-v1_0.155.0-1.dsc 7b693240a42c748926c92de58c471c56 651421 ruby-google-apis-compute-v1_0.155.0.orig.tar.gz 27dd64ec8820e8759c85f37fb8ae0805 2384 ruby-google-apis-compute-v1_0.155.0-1.debian.tar.xz"
+    "8cb57e984cf98c01ded7eb0c94b8741b 2299 ruby-google-apis-compute-v1_0.159.0-1.dsc bc5d7e716fc1fd0af67e01fbe923e6f5 659922 ruby-google-apis-compute-v1_0.159.0.orig.tar.gz 8258d0c6c3e6644954b9bbe362e69b40 2628 ruby-google-apis-compute-v1_0.159.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/ruby-team/ruby-google-apis-compute-v1.git"
   ],
   "Version": [
-    "0.155.0-1"
+    "0.159.0-1"
   ]
 }

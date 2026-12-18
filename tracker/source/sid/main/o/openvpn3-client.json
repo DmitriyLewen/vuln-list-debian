@@ -9,13 +9,13 @@
     "autoconf, autoconf-archive, debhelper-compat (= 13), dh-python, libgdbuspp-dev, libasio-dev, libcap-ng-dev, libdbus-1-dev, libglib2.0-dev, libjsoncpp-dev, liblz4-dev, libnl-3-dev, libnl-genl-3-dev, libprotobuf-dev, libprotoc-dev, protobuf-compiler, libssl-dev, systemd-dev | systemd (\u003c\u003c 253-2~), libtinyxml2-dev, libxml2-utils, meson, pkgconf, polkitd, python3, python3-dbus, python3-docutils, python3-jinja2, python3-minimal, python3-systemd, uuid-dev"
   ],
   "Checksums-Sha256": [
-    "a3e74c434b36943190c93fb5ab6ff759af9b63ee0d7005e0a9ce0bddd49e8283 2402 openvpn3-client_27.1+dfsg-2.dsc a0258438b051effbf4393e001121b29319f21d5ecf57f9afb3dffeb6e4cfa56b 2957592 openvpn3-client_27.1+dfsg.orig.tar.xz 76b3dbbfec178a2f3e922e834e0feb0cad8f3d35b03ae6237cc925ec3e733bb4 23796 openvpn3-client_27.1+dfsg-2.debian.tar.xz"
+    "db4d4c47fe93e579c445772a1b786e68a76f01132addc7fc8b8771780328a2a6 2402 openvpn3-client_27.2+dfsg-2.dsc 96f215941af0c976c145b7ad94aeda7c28e81e6bd938da8ccb7d82a3831fcac1 2986316 openvpn3-client_27.2+dfsg.orig.tar.xz 3be3d2b00ce769f39fd567f6a26dfa5d408609102cc524d98a5a1df4076148f9 25340 openvpn3-client_27.2+dfsg-2.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/o/openvpn3-client"
   ],
   "Files": [
-    "5fef47a7e416c16ac28bffb4a008d92d 2402 openvpn3-client_27.1+dfsg-2.dsc 062091d0f1fec313c232cffef23beb03 2957592 openvpn3-client_27.1+dfsg.orig.tar.xz 47df9c4d1df4bd67a82a388ab58c7380 23796 openvpn3-client_27.1+dfsg-2.debian.tar.xz"
+    "d5723fa9b8f338c5093f4837839b4277 2402 openvpn3-client_27.2+dfsg-2.dsc b17eaf5086e5d1393d1038d2d03c4ad7 2986316 openvpn3-client_27.2+dfsg.orig.tar.xz cbf34221e8c48935b23c9b4ffc1bc191 25340 openvpn3-client_27.2+dfsg-2.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -48,6 +48,6 @@
     "https://salsa.debian.org/erpel/openvpn3-client.git"
   ],
   "Version": [
-    "27.1+dfsg-2"
+    "27.2+dfsg-2"
   ]
 }

@@ -6,16 +6,19 @@
     "gvproxy, golang-github-containers-gvisor-tap-vsocks-dev"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-golang, golang-any, golang-github-apparentlymart-go-cidr-dev, golang-github-areyoulazy-libhosty-dev, golang-github-coreos-stream-metadata-go-dev, golang-github-dustin-go-humanize-dev, golang-github-google-gopacket-dev, golang-github-insomniacslk-dhcp-dev, golang-github-linuxkit-virtsock-dev, golang-github-mdlayher-vsock-dev, golang-github-miekg-dns-dev, golang-github-onsi-ginkgo-dev, golang-github-opencontainers-go-digest-dev, golang-github-pkg-errors-dev, golang-github-inetaf-tcpproxy-dev, golang-gvisor-gvisor-dev (\u003e= 0.0~20240729.0~), golang-github-sirupsen-logrus-dev"
+    "debhelper-compat (= 14), dh-go, golang-any, golang-github-dustin-go-humanize-dev, golang-github-foxcpp-go-mockdns-dev, golang-github-google-gopacket-dev, golang-github-insomniacslk-dhcp-dev, golang-github-mdlayher-vsock-dev, golang-github-miekg-dns-dev, golang-github-onsi-ginkgo-v2-dev, golang-github-inetaf-tcpproxy-dev (\u003e= 0.0~git20260515.c159a60-1~), golang-gvisor-gvisor-dev (\u003e= 0.0~20240729.0~), golang-github-sirupsen-logrus-dev, golang-gopkg-yaml.v3-dev"
   ],
   "Checksums-Sha256": [
-    "07dfc554d03e8ce6d039b1b8763cfe092a3632f7129e408036d192b57def79a0 3053 golang-github-containers-gvisor-tap-vsocks_0.8.1-4.dsc f2584ba0f9211fe1880aa5062145b34c6b962db2e64153f8ccc1963cd3ac0270 118868 golang-github-containers-gvisor-tap-vsocks_0.8.1.orig.tar.xz a1271fd845c9c192046f5bc31b5d2a5ac344ef1aa939614150aa721fb11cd87e 4316 golang-github-containers-gvisor-tap-vsocks_0.8.1-4.debian.tar.xz"
+    "ea4c022607d6df0b5ea5096b4d4654103bbec815339ffac0a857ccd37b909cd4 3094 golang-github-containers-gvisor-tap-vsocks_0.9.1+ds1-1.dsc e18ffcbc951125d15ffa59b152f5d201b4fdffbf37ae4bd90975d487e1279405 157840 golang-github-containers-gvisor-tap-vsocks_0.9.1+ds1.orig.tar.xz 52f3fd50714663d8228849d1d949980a62fa5d2a0bac821ef70b2ab9c0b98fe8 4896 golang-github-containers-gvisor-tap-vsocks_0.9.1+ds1-1.debian.tar.xz"
+  ],
+  "Dgit": [
+    "1123ca723e20fb64cce369a28f12e17c569f23b6 debian archive/debian/0.9.1+ds1-1 https://git.dgit.debian.org/golang-github-containers-gvisor-tap-vsocks"
   ],
   "Directory": [
     "pool/main/g/golang-github-containers-gvisor-tap-vsocks"
   ],
   "Files": [
-    "bdd2991ff54b0149e7708a3435cfbe23 3053 golang-github-containers-gvisor-tap-vsocks_0.8.1-4.dsc adf1fec2704728a2f8231593c2f23ce1 118868 golang-github-containers-gvisor-tap-vsocks_0.8.1.orig.tar.xz 8b4f1330167cb6602108c7b03f7d7987 4316 golang-github-containers-gvisor-tap-vsocks_0.8.1-4.debian.tar.xz"
+    "c9fbeb85df52df369d5516a8d000ec25 3094 golang-github-containers-gvisor-tap-vsocks_0.9.1+ds1-1.dsc e02c3c548179750d2333b0bf92dfd382 157840 golang-github-containers-gvisor-tap-vsocks_0.9.1+ds1.orig.tar.xz a93107332fce7e7df53b77cd26d731b9 4896 golang-github-containers-gvisor-tap-vsocks_0.9.1+ds1-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -42,7 +45,7 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.6.2"
+    "4.7.4"
   ],
   "Testsuite": [
     "autopkgtest-pkg-go"
@@ -57,6 +60,6 @@
     "https://salsa.debian.org/go-team/packages/golang-github-containers-gvisor-tap-vsocks.git"
   ],
   "Version": [
-    "0.8.1-4"
+    "0.9.1+ds1-1"
   ]
 }

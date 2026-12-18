@@ -1,0 +1,62 @@
+{
+  "Architecture": [
+    "any"
+  ],
+  "Binary": [
+    "snphost"
+  ],
+  "Build-Depends": [
+    "debhelper-compat (= 13), dh-sequence-cargo, asciidoctor"
+  ],
+  "Build-Depends-Arch": [
+    "cargo:native, rustc:native (\u003e= 1.85.0), libstd-rust-dev, librust-anyhow-1+default-dev, librust-bitflags-2+default-dev, librust-clap-4+default-dev (\u003e= 4.5), librust-clap-4+derive-dev (\u003e= 4.5), librust-colorful-0.2+default-dev, librust-curl-0.4+default-dev, librust-env-logger-0.11+default-dev, librust-hex-0.4+default-dev, librust-libc-0.2+default-dev, librust-msru-0.2+default-dev, librust-serde-1+default-dev, librust-serde-1+derive-dev, librust-serde-json-1+default-dev, librust-sev-8+default-dev, librust-sev-8+openssl-dev, librust-strip-ansi-escapes-0.2+default-dev"
+  ],
+  "Checksums-Sha256": [
+    "7306ee569994287dfac5cb8e22bed89423a0668caa02c74da9fb67e6738c8ac0 2627 rust-snphost_0.9.0-1.dsc d852d3fcfef6a6b754b425cd6d5732c041734e48b8dc0c48be9d6b115d09979f 48884 rust-snphost_0.9.0.orig.tar.gz c418b0555bfa59c851a5b1d79d8d0fa4aaf831e0e8e5f45310c9f17821bd469a 2804 rust-snphost_0.9.0-1.debian.tar.xz"
+  ],
+  "Directory": [
+    "pool/main/r/rust-snphost"
+  ],
+  "Files": [
+    "59e86c31e7c8c095c88f6ac0b653efc4 2627 rust-snphost_0.9.0-1.dsc d2ca5a9867d41f1003c376d0086538f8 48884 rust-snphost_0.9.0.orig.tar.gz ae839fc2fc2105a3dff2b81019715085 2804 rust-snphost_0.9.0-1.debian.tar.xz"
+  ],
+  "Format": [
+    "3.0 (quilt)"
+  ],
+  "Homepage": [
+    "https://github.com/virtee/snphost"
+  ],
+  "Maintainer": [
+    "Debian Rust Maintainers \u003cpkg-rust-maintainers@alioth-lists.debian.net\u003e"
+  ],
+  "Package": [
+    "rust-snphost"
+  ],
+  "Package-List": [
+    "snphost deb admin optional arch=any"
+  ],
+  "Priority": [
+    "optional"
+  ],
+  "Section": [
+    "admin"
+  ],
+  "Standards-Version": [
+    "4.7.4"
+  ],
+  "Testsuite": [
+    "autopkgtest"
+  ],
+  "Uploaders": [
+    "Simon Quigley \u003ctsimonq2@debian.org\u003e"
+  ],
+  "Vcs-Browser": [
+    "https://salsa.debian.org/rust-team/debcargo-conf/tree/master/src/snphost"
+  ],
+  "Vcs-Git": [
+    "https://salsa.debian.org/rust-team/debcargo-conf.git [src/snphost]"
+  ],
+  "Version": [
+    "0.9.0-1"
+  ]
+}

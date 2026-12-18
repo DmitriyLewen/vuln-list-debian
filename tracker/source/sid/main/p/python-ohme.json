@@ -12,22 +12,22 @@
     "python3-aiohttp \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "a6b63532841c295500578e1d375fee9c94caea15ffc72de6dcec5d36633bd452 2412 python-ohme_1.9.2-1.dsc a84d03622c3b91c244306c86d5c5321ac577b1f982b21440de4546cace97a3e2 8832 python-ohme_1.9.2.orig.tar.xz 2bf01313c2e554e236c521e0ec0906dd7349b336b6aaf080e2dae64c631fbbca 2268 python-ohme_1.9.2-1.debian.tar.xz"
+    "d95eed68ffcfd13a266dc9d9c844e1bcdf33b197a026831806f1624d59762227 2423 python-ohme_1.10.0-1.dsc 8d49b419cc993b796a60e120498655b703bd47cd0fd97cf0698355f2df5713a2 11392 python-ohme_1.10.0.orig.tar.xz 24ba572d7b1ca2b2f128898c7f0ad4f39334eec1a5a51777192e5230b87a813d 2300 python-ohme_1.10.0-1.debian.tar.xz"
   ],
   "Dgit": [
-    "8c47014608e8ff4a79a4b21d6ade68937eed380f debian archive/debian/1.9.2-1 https://git.dgit.debian.org/python-ohme"
+    "81c90eabcda783230b6294bc82a116d4fe4c9d30 debian archive/debian/1.10.0-1 https://git.dgit.debian.org/python-ohme"
   ],
   "Directory": [
     "pool/main/p/python-ohme"
   ],
   "Files": [
-    "dd98f761fe37d30a31782401b665a50f 2412 python-ohme_1.9.2-1.dsc 6fed529975a71426c217b88b6a7fd580 8832 python-ohme_1.9.2.orig.tar.xz 535fa3489aaf8002bd3c96f0390c7087 2268 python-ohme_1.9.2-1.debian.tar.xz"
+    "b46603773f5afb18a1a7b26ae46b47e1 2423 python-ohme_1.10.0-1.dsc 91ed820d438ea915362447ca6602e43f 11392 python-ohme_1.10.0.orig.tar.xz 35df0473dc12a7ab88a8bb85e36478f2 2300 python-ohme_1.10.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Git-Tag-Info": [
-    "tag=7c3f4971402c778da337ad40d7d184b38dd7b7a5 fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
+    "tag=b4eb7fefbfe9c957ee9101e6d73f3fa4a3a97a56 fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
   ],
   "Git-Tag-Tagger": [
     "Edward Betts \u003cedward@4angle.com\u003e"
@@ -66,6 +66,6 @@
     "https://salsa.debian.org/homeassistant-team/deps/python-ohme.git"
   ],
   "Version": [
-    "1.9.2-1"
+    "1.10.0-1"
   ]
 }

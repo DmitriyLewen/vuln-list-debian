@@ -9,13 +9,13 @@
     "ant-optional, debhelper-compat (= 13), default-jdk-headless | default-jdk, help2man, junit4, junit5, libcommons-io-java, libmaven-plugin-tools-java, libmaven3-core-java, libplexus-velocity-java, maven-ant-helper (\u003e= 8.9~), maven-repo-helper (\u003e= 1.13~)"
   ],
   "Checksums-Sha256": [
-    "1519b711d011bea1f70248ccae24928c2cd261ed415a321497b04b7da559f45a 2034 maven-debian-helper_2.8.4.dsc c15032de2a9f000b62f2778f70ba929c60f61060d00993934bd4edd15cc28a2d 89124 maven-debian-helper_2.8.4.tar.xz"
+    "e45ccbfffb271147587a39179ba02da7ec31b453588bcbc48a4aaa4b58f3c50f 2034 maven-debian-helper_2.8.6.dsc 0724ecbb2b14d881a75be6106ac8c9ca536da8f229c8c4c2f3ecb2f0e8a82f91 89808 maven-debian-helper_2.8.6.tar.xz"
   ],
   "Directory": [
     "pool/main/m/maven-debian-helper"
   ],
   "Files": [
-    "a35e7fcd1138de52c579d652791b02a9 2034 maven-debian-helper_2.8.4.dsc c528bab0fbf51a4c09321b8a4d097e21 89124 maven-debian-helper_2.8.4.tar.xz"
+    "6eae8f013fe9cdfbfa57fc4a10481573 2034 maven-debian-helper_2.8.6.dsc 49855c1d65a04e6558a82973602f7f1f 89808 maven-debian-helper_2.8.6.tar.xz"
   ],
   "Format": [
     "3.0 (native)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/java-team/maven-debian-helper.git"
   ],
   "Version": [
-    "2.8.4"
+    "2.8.6"
   ]
 }

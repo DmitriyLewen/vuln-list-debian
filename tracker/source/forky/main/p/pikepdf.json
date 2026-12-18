@@ -6,19 +6,28 @@
     "python3-pikepdf, pikepdf-doc"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-sequence-python3, libqpdf-dev (\u003e= 12.2.0), pybuild-plugin-pyproject, python3-all-dev, python3-deprecated, python3-ipython, python3-lxml, python3-matplotlib, python3-myst-parser, python3-packaging, python3-pil, python3-pybind11 (\u003e= 3.0.0), python3-setuptools (\u003e= 77.0.3), python3-setuptools-scm, python3-sphinx, python3-sphinx-autoapi, python3-sphinx-issues, python3-sphinx-rtd-theme"
+    "debhelper-compat (= 13), dh-sequence-python3, cmake, libqpdf-dev (\u003e= 12.2.0), pybuild-plugin-pyproject, python3-all-dev, python3-ipython, python3-lxml, python3-matplotlib, python3-myst-parser, python3-nanobind, python3-packaging, python3-pil, python3-scikit-build-core, python3-sphinx, python3-sphinx-autoapi, python3-sphinx-issues, python3-sphinx-rtd-theme"
   ],
   "Checksums-Sha256": [
-    "6f8e92250e2d83c75793146810154e213bdf9572e287bd82a4c5561daf8397b9 2648 pikepdf_10.5.0+dfsg-2.dsc ec3852a7a27b8c44183ed0ebc90dc7fb7c50ed5ab0c3573b262b1bb46000d5cc 4486764 pikepdf_10.5.0+dfsg.orig.tar.xz b338028d5c88cb3ceda5807807171e022647a64c7cab925d36034d62566d1164 1927268 pikepdf_10.5.0+dfsg-2.debian.tar.xz"
+    "3462b287843b12438f8b55d418089b313d099b7eed705cad80c49676112106f8 2907 pikepdf_10.18.4-1.dsc efa56a25cca24dd892cdd1dadba6701a67ec919392e36c7b1887676779a9cedc 7708984 pikepdf_10.18.4.orig.tar.xz d9df1c6eb0d75c5e0b9f287ac4b509781b141316f2824fc38c5326d444122a8e 1927828 pikepdf_10.18.4-1.debian.tar.xz"
+  ],
+  "Dgit": [
+    "a03b6e60827600df35d950db41ef071e0e8de37e debian archive/debian/10.18.4-1 https://git.dgit.debian.org/pikepdf"
   ],
   "Directory": [
     "pool/main/p/pikepdf"
   ],
   "Files": [
-    "ac6c3e2a31f2b9728cd1d0eb31aed658 2648 pikepdf_10.5.0+dfsg-2.dsc d969cca9bdf0fb0790c37031a5c978d6 4486764 pikepdf_10.5.0+dfsg.orig.tar.xz 07b12b392f517918a72c749223fc8d54 1927268 pikepdf_10.5.0+dfsg-2.debian.tar.xz"
+    "4074235a10a0849ee58967d159a0689c 2907 pikepdf_10.18.4-1.dsc b06207807bc42253e90412685a70f246 7708984 pikepdf_10.18.4.orig.tar.xz 7bf0bed08e188d34934299f523851706 1927828 pikepdf_10.18.4-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
+  ],
+  "Git-Tag-Info": [
+    "tag=136728267e7e77296bc23fa37f6e7b81c6ac3733 fp=ac0a4ff12611b6fccf01c111393587d97d86500b"
+  ],
+  "Git-Tag-Tagger": [
+    "Colin Watson \u003ccjwatson@debian.org\u003e"
   ],
   "Homepage": [
     "https://github.com/pikepdf/pikepdf"
@@ -45,7 +54,7 @@
     "autopkgtest, autopkgtest-pkg-pybuild"
   ],
   "Testsuite-Triggers": [
-    "python3-attr, python3-hypothesis, python3-numpy, python3-pil, python3-psutil, python3-pytest, python3-pytest-timeout, python3-pytest-xdist"
+    "python3-attr, python3-dateutil, python3-fonttools, python3-hypothesis, python3-jsonschema, python3-nanobind, python3-numpy, python3-pil, python3-psutil, python3-pytest, python3-pytest-timeout, python3-pytest-xdist, python3-referencing"
   ],
   "Uploaders": [
     "Vincent Cheng \u003cvcheng@debian.org\u003e"
@@ -57,6 +66,6 @@
     "https://salsa.debian.org/python-team/packages/pikepdf.git"
   ],
   "Version": [
-    "10.5.0+dfsg-2"
+    "10.18.4-1"
   ]
 }

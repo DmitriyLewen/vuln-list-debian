@@ -6,10 +6,10 @@
     "rime-data-terra-pinyin"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 14), librime-bin (\u003e= 1.7.3+dfsg1-2~), rime-essay, rime-prelude"
+    "debhelper-compat (= 14), dh-sequence-rime, librime-bin (\u003e= 1.18.0+dfsg2-1~), rime-essay (\u003e= 0.0~git20261112.d95eeae), rime-prelude"
   ],
   "Checksums-Sha256": [
-    "119ced75635f6908ffb367afebc21c906aeb290be5c8424ec876c61e6d2ecd67 2853 rime-terra-pinyin_0.0~git20260717.8a2c895-1.dsc a49dc291075a670368da930c1926f4de262732e31bb4a8ed13884acdf806d8c7 581064 rime-terra-pinyin_0.0~git20260717.8a2c895.orig.tar.xz b7264843f8d0b27c70b8d0c035d375c2843b5372b3da3e14afb691539de2229d 2380 rime-terra-pinyin_0.0~git20260717.8a2c895-1.debian.tar.xz"
+    "b1bceab3833d4774f2f5697c7fa7715eadd967962e38ab3eca6b3e14f9c1d966 2901 rime-terra-pinyin_0.0~git20260918.723e51b-3.dsc 9e238bfa73fda9011f2591e7a41f7420aa19f2d47ed13b0f8129e202779ed465 580848 rime-terra-pinyin_0.0~git20260918.723e51b.orig.tar.xz d387b23895d398c7b424f4a9cf252b403b72e03c15ec513f983c1aff89ae173c 2564 rime-terra-pinyin_0.0~git20260918.723e51b-3.debian.tar.xz"
   ],
   "Description": [
     "Rime Input Method Engine schema data - Terra Pinyin RIME is the acronym of Rime Input Method Engine. . RIME is a lightweight, extensible input method engine supporting various input schematas including glyph-based input methods, romanization-based input methods as well as those for Chinese dialects. It has the ability to compose phrases and sentences intelligently and provide very accurate traditional Chinese output. RIME's cross-platform core library is written in C++, and can work consistently on different platforms with OS-specific wrappers. . This package provides the terra pinyin schema data of RIME."
@@ -18,7 +18,7 @@
     "pool/main/r/rime-terra-pinyin"
   ],
   "Files": [
-    "e583d43e8cf1fb1376314de6787bb67d 2853 rime-terra-pinyin_0.0~git20260717.8a2c895-1.dsc fad0eb36cf04efecaa05d8eed0716dac 581064 rime-terra-pinyin_0.0~git20260717.8a2c895.orig.tar.xz 23a1fd6b5ac5747ee93f189c6d43a489 2380 rime-terra-pinyin_0.0~git20260717.8a2c895-1.debian.tar.xz"
+    "807a8a875ff91b478762c4459ac61625 2901 rime-terra-pinyin_0.0~git20260918.723e51b-3.dsc 6e970b4671600e045301d1aebcbec01e 580848 rime-terra-pinyin_0.0~git20260918.723e51b.orig.tar.xz 994d1ceae09005db473dd094ecf6fb87 2564 rime-terra-pinyin_0.0~git20260918.723e51b-3.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/input-method-team/rime-terra-pinyin.git"
   ],
   "Version": [
-    "0.0~git20260717.8a2c895-1"
+    "0.0~git20260918.723e51b-3"
   ]
 }

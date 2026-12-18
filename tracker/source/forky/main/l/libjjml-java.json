@@ -15,13 +15,13 @@
     "cmake, default-jdk"
   ],
   "Checksums-Sha256": [
-    "a006de49c9929a3bbe8625ba7d38719c277077939faee136b035fe920f315e48 2138 libjjml-java_2.1.4-1.dsc 23c7d43135878d21b197441347d7246e06d7ece9ff8f29482f4d244e44648143 197039 libjjml-java_2.1.4.orig.tar.gz 39c5d926b84bc1d990b8ab01f876fc7abbe87acdae0873dfb9a660bc657ba22c 11504 libjjml-java_2.1.4-1.debian.tar.xz"
+    "81e9a72fad79291b08b4eaf3fd51375e71b90cedb6d55772caf4f674615c03ca 2138 libjjml-java_2.1.6-2.dsc 47eb80ac12fcf90be57e48fa1bf453fb42c9c8b6dda9f934994eff0f70d9e0cb 193593 libjjml-java_2.1.6.orig.tar.gz c67ff6fe2707fedf70bea877eccf3cbd8ef5f19f2b6cee277770e178d3140c9e 11984 libjjml-java_2.1.6-2.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/libj/libjjml-java"
   ],
   "Files": [
-    "eff514f9ce36e8ec6148b083838b886b 2138 libjjml-java_2.1.4-1.dsc 85675694d03a2869c95e9392472c57c6 197039 libjjml-java_2.1.4.orig.tar.gz e6f11c7268142604546d304f11cb7942 11504 libjjml-java_2.1.4-1.debian.tar.xz"
+    "35c03ad59245178822697375f88700a5 2138 libjjml-java_2.1.6-2.dsc f417e37bb3cbe4e504aae42a91770d26 193593 libjjml-java_2.1.6.orig.tar.gz 978b87e3b30dd28955378f07d5119486 11984 libjjml-java_2.1.6-2.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/mbaudier/libjjml-java.git"
   ],
   "Version": [
-    "2.1.4-1"
+    "2.1.6-2"
   ]
 }

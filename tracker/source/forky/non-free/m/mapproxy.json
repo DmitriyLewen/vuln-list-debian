@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), dh-python, dh-sequence-python3, libgdal-dev, pybuild-plugin-pyproject, python3-all, python3-babel, python3-dateutil, python3-jinja2, python3-jsonschema, python3-lxml, python3-multiprocess, python3-pil, python3-pyproj, python3-pytest \u003c!nocheck\u003e, python3-redis \u003c!nocheck\u003e, python3-requests, python3-setuptools, python3-shapely, python3-webtest \u003c!nocheck\u003e, python3-werkzeug, python3-yaml, docbook2x, docbook-xsl, docbook-xml, xsltproc"
   ],
   "Checksums-Sha256": [
-    "4c74b884407e2cc74f6d525d260ab2e8530f27adc0322cbbaed3b7673738f772 2491 mapproxy_7.0.0+dfsg-1.dsc 03757c495b406c71cfea3f443425f2a9dab703e298af73df7bac38f372cf641b 4089704 mapproxy_7.0.0+dfsg.orig.tar.xz d6759940f59247c7dd51a66f5636b870bc7a372820192e57289cdfce113c02d9 22688 mapproxy_7.0.0+dfsg-1.debian.tar.xz"
+    "d45828387254235eeb42016203646c57780ec0c5003d2c8c29d1bce8bd049f04 2491 mapproxy_8.1.1+dfsg-1.dsc 1420597b9d571be4489ef2c686dedac6f730d7b375f9cf6008508a3932093bb9 4095988 mapproxy_8.1.1+dfsg.orig.tar.xz 3af678a15e6cc5efc6319cba16c6599300b2505f8838ecd60d984dc9cbca1090 22744 mapproxy_8.1.1+dfsg-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/non-free/m/mapproxy"
   ],
   "Files": [
-    "a43224d8dc86ee5fead9c60bc5525987 2491 mapproxy_7.0.0+dfsg-1.dsc 286f96ac93ae34ce8ed13242209bd4ba 4089704 mapproxy_7.0.0+dfsg.orig.tar.xz 5b2c231b177ca2f88c7581cfc35e7c93 22688 mapproxy_7.0.0+dfsg-1.debian.tar.xz"
+    "037b8e6d523b42bdef05191117dc1514 2491 mapproxy_8.1.1+dfsg-1.dsc d25c7c31c008e75c32afaebb0fd362a5 4095988 mapproxy_8.1.1+dfsg.orig.tar.xz d10cb4bc3704028767fe3fffdd806572 22744 mapproxy_8.1.1+dfsg-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/debian-gis-team/mapproxy.git"
   ],
   "Version": [
-    "7.0.0+dfsg-1"
+    "8.1.1+dfsg-1"
   ]
 }

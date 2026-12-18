@@ -9,13 +9,13 @@
     "debhelper-compat (= 14), dh-sequence-python3, appstream, desktop-file-utils, gettext, libadwaita-1-dev, libglib2.0-dev, libgstreamer1.0-dev, libgtk-4-dev, libshumate-dev, libzbar-dev, meson, ninja-build, python3, python3-gi, python3-pycryptodome, python3-pytest \u003c!nocheck\u003e, python3-pyzbar, python3-segno, python3-serial"
   ],
   "Checksums-Sha256": [
-    "e382c0d75ffc0c8b89f67f441ca9c7ef19253e1e90971f198834fa78df8df1a5 2265 meshy_26.10-1.dsc d22c6deb501198ad34fcd81b13a715437cbf7b51c11abcfb56f83090eb34308a 952663 meshy_26.10.orig.tar.gz cad45f2bd1d5ba1d56cc5623b96df651ddcc84e6e5df2c9aa97e1d11365875f5 2780 meshy_26.10-1.debian.tar.xz"
+    "33d803a24999eacee65bf1bea09b2d150f85d76b284c70503314a0e8eca26cc0 2282 meshy_26.11.1-1.dsc 2cea2f0f6fc8033664de7f9c4dd7836ea3e37613c72cbf643b7621e752f82198 1090011 meshy_26.11.1.orig.tar.gz 5fc529ff5bbf32ff30e30dc093ece3058d0b047e83f757b7fe5049ef53d02b0c 2832 meshy_26.11.1-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/m/meshy"
   ],
   "Files": [
-    "f1b13649123367f14e8e09839929585f 2265 meshy_26.10-1.dsc d2dd6c7198d7cd978ea8085544b34645 952663 meshy_26.10.orig.tar.gz 03468f662e6c712f2ef9a01bd310022e 2780 meshy_26.10-1.debian.tar.xz"
+    "c861a0156318cfc717dea640ed99ea27 2282 meshy_26.11.1-1.dsc c1905a68160d9fe2d2d3bf9491f24714 1090011 meshy_26.11.1.orig.tar.gz 6a1ac7ee2dab7c10d3ed7345874f613a 2832 meshy_26.11.1-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/DebianOnMobile-team/meshy.git"
   ],
   "Version": [
-    "26.10-1"
+    "26.11.1-1"
   ]
 }

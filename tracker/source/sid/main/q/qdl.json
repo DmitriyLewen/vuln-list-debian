@@ -3,19 +3,19 @@
     "any"
   ],
   "Binary": [
-    "qdl"
+    "qdl, nbdkit-plugin-qdl"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 14), help2man, libcmocka-dev, libusb-1.0-0-dev, libxml2-dev, libzip-dev, meson, pkgconf, systemd-dev, zip"
+    "debhelper-compat (= 14), cross-exe-wrapper \u003ccross !nodoc\u003e, help2man \u003c!nodoc\u003e, libcmocka-dev \u003c!nocheck\u003e, libusb-1.0-0-dev, libxml2-dev, libzip-dev, meson, nbdkit-plugin-dev, pkgconf, systemd-dev, zip \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "047e7cb2b38488ddbe6b7fe24b1aee2a189ec9f609e7194f210a063cdf74e5c8 1925 qdl_2.9-1.dsc 29cbc9649ad21a537b4a94d1de163c87353dbffc2b3263dde8d584aac31893f2 186246 qdl_2.9.orig.tar.gz a174f45e2236b92d427674b0bb8da6f03182ce512df72a2c4a24fc5b01661504 6624 qdl_2.9-1.debian.tar.xz"
+    "d1b65597874d399ad7d6938334c92d9eb1f2a1ce8c0b13d5ae41b3ed1c20d9cd 2075 qdl_2.9-3.dsc 29cbc9649ad21a537b4a94d1de163c87353dbffc2b3263dde8d584aac31893f2 186246 qdl_2.9.orig.tar.gz b71b3128aee8adbdb20594a5096703edc7065d7c9d6cde5108c6fc18fa79387d 8692 qdl_2.9-3.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/q/qdl"
   ],
   "Files": [
-    "fe880f47b733d344be7a888a9d7458d7 1925 qdl_2.9-1.dsc f426a7bdd45379333b0d2cbe232f2be7 186246 qdl_2.9.orig.tar.gz 6c80b397bedf6090065c1cbfa10c2a85 6624 qdl_2.9-1.debian.tar.xz"
+    "4247b14faeeef822e7db72fe08381a21 2075 qdl_2.9-3.dsc f426a7bdd45379333b0d2cbe232f2be7 186246 qdl_2.9.orig.tar.gz 2b8699e655e6bacc3d20f4134dfaf22b 8692 qdl_2.9-3.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -30,7 +30,7 @@
     "qdl"
   ],
   "Package-List": [
-    "qdl deb utils optional arch=any"
+    "nbdkit-plugin-qdl deb admin optional arch=any qdl deb utils optional arch=any"
   ],
   "Priority": [
     "optional"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/debian/qdl.git"
   ],
   "Version": [
-    "2.9-1"
+    "2.9-3"
   ]
 }

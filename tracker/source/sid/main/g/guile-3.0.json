@@ -9,13 +9,13 @@
     "autoconf, automake, debhelper-compat (= 10), flex, gperf, guile-3.0:native \u003ccross\u003e, libcrypt-dev, libffi-dev, libgc-dev, libgmp-dev, libltdl-dev, libncurses-dev, libreadline-dev, libtool, libunistring-dev, pkgconf, texinfo"
   ],
   "Checksums-Sha256": [
-    "44e9a1ad54301ba2fa0a8639c7f9ab86baccd44dac3b8884e75bad317d8ea9d0 2191 guile-3.0_3.0.11-2.dsc e6c721be159f79ad40d1ba478035939897b555e13d52a7d4b6f59a2f0d2c5aea 4316308 guile-3.0_3.0.11.orig.tar.xz e8cd3c211a54c9aea95512fbf7aeb2dafe708f85a05f3d1e16c63fdbc49c6272 37728 guile-3.0_3.0.11-2.debian.tar.xz"
+    "24d3fc3b5cf539ef6ba9f258ea557898c8567ad07ee16960cafeab4ffa86d4cb 2191 guile-3.0_3.0.12-2.dsc 2094f2315d6e61aa9d315757c54bb1283ce46db8463ab1a3fdb91cbd359d222c 4509340 guile-3.0_3.0.12.orig.tar.xz 27778272ec60163dfdf4570443f67187bfe071c9417259501fd1c8e92681c48c 39896 guile-3.0_3.0.12-2.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/g/guile-3.0"
   ],
   "Files": [
-    "46d5f2904ca4ca33b524db0247331196 2191 guile-3.0_3.0.11-2.dsc 902e47845d365ad9380d5b917d4c39b3 4316308 guile-3.0_3.0.11.orig.tar.xz 50bc3424998925ac1ccf9221b21643f4 37728 guile-3.0_3.0.11-2.debian.tar.xz"
+    "ac4bb4075e1c83982690d0b7c80ff4fb 2191 guile-3.0_3.0.12-2.dsc b2f4cd4752a416b2eba1994ae40b9983 4509340 guile-3.0_3.0.12.orig.tar.xz b849f87f2c06adb96fbab96afe8cb8f8 39896 guile-3.0_3.0.12-2.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -48,6 +48,6 @@
     "man-db"
   ],
   "Version": [
-    "3.0.11-2"
+    "3.0.12-2"
   ]
 }

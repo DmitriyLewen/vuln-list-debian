@@ -6,19 +6,31 @@
     "python3-pykodi"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-setuptools"
+    "debhelper-compat (= 14), dh-sequence-python3, dh-sequence-single-binary, pybuild-plugin-pyproject, python3-all, python3-setuptools"
+  ],
+  "Build-Depends-Indep": [
+    "python3-pytest \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "82fc58aca13951c740759d1932c68e85878cf263d548c295c430af7be356f64e 1997 pykodi_0.2.7-2.dsc f4d6970d155090698f7c3720d12b6ca4f295845e67a4d35eb2e9c460c8d4a79f 5886 pykodi_0.2.7.orig.tar.gz edf0dc6fbc56117ac2161dc1560cd549e4f240d5b9d14274af22945b172fb817 2220 pykodi_0.2.7-2.debian.tar.xz"
+    "263b2b5b064b174a22b34c834bd154419761eb95d0fd6610f60af927fd67085b 2371 pykodi_0.4.0-1.dsc ef7682a6a6dcc7789f4e360583b11689b7ae6a04bf676c8d98e56263f83b1aab 19512 pykodi_0.4.0.orig.tar.xz 028a6090e6abcce998fbf5e45ec4fe5a2201871e5d7d7145c23dfcd74d67842c 2424 pykodi_0.4.0-1.debian.tar.xz"
+  ],
+  "Dgit": [
+    "216d3a52e4dc1853022453ba783559c89eb6411e debian archive/debian/0.4.0-1 https://git.dgit.debian.org/pykodi"
   ],
   "Directory": [
     "pool/main/p/pykodi"
   ],
   "Files": [
-    "f8beebaea9da6efaf2e220312df88334 1997 pykodi_0.2.7-2.dsc 9054e7b204efe7ee5aee069a81dc15ad 5886 pykodi_0.2.7.orig.tar.gz d3be5c8eb35ef13285b481a0c3b03c3f 2220 pykodi_0.2.7-2.debian.tar.xz"
+    "22e4c5230cd001561d49f812964cc3c1 2371 pykodi_0.4.0-1.dsc 2f8060489bcf382f249e0046857968c4 19512 pykodi_0.4.0.orig.tar.xz 79035e32c18c765b3833950f81fb20a2 2424 pykodi_0.4.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
+  ],
+  "Git-Tag-Info": [
+    "tag=9ee0cf8ad7f51ab31d0dadc3d299b7192ab89d73 fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
+  ],
+  "Git-Tag-Tagger": [
+    "Edward Betts \u003cedward@4angle.com\u003e"
   ],
   "Homepage": [
     "https://github.com/OnFreund/PyKodi"
@@ -39,10 +51,13 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.7.0"
+    "4.7.4"
+  ],
+  "Testsuite": [
+    "autopkgtest-pkg-pybuild"
   ],
   "Uploaders": [
-    "Edward Betts \u003cedward@4angle.com\u003e,"
+    "Edward Betts \u003cedward@4angle.com\u003e"
   ],
   "Vcs-Browser": [
     "https://salsa.debian.org/homeassistant-team/deps/pykodi"
@@ -51,6 +66,6 @@
     "https://salsa.debian.org/homeassistant-team/deps/pykodi.git"
   ],
   "Version": [
-    "0.2.7-2"
+    "0.4.0-1"
   ]
 }

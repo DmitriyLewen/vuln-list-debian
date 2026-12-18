@@ -6,31 +6,22 @@
     "libtatsu0, libtatsu-dev"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), pkgconf, libplist-dev (\u003e= 2.6.0), libcurl4-openssl-dev"
+    "debhelper-compat (= 14), pkgconf, libplist-dev (\u003e= 2.8), libcurl4-openssl-dev"
   ],
   "Checksums-Sha256": [
-    "cd02b83ab1b08aa6cfb28c37ee9f015fb3aea8ed40f5d97210641a115d4515a6 2479 libtatsu_1.0.5-2.dsc aa8bb58d6d8fb1abde23de4fe56ebae240a05dd974e04d0c1138f457d5155443 252836 libtatsu_1.0.5.orig.tar.xz 52e60dc473387969243e8342d218682e6e927a0ad1f1bcbd03985a2233d20c9e 1812 libtatsu_1.0.5-2.debian.tar.xz"
+    "e9b5380267a9d53e6fd6d1a36ba1ecedaeb19d853fa678f490fd38f658841366 2283 libtatsu_1.1.1-2.dsc 18f471f131c1d55ccc02fa09565d870030c6ce92f737b89fe1b3849941ebb303 309461 libtatsu_1.1.1.orig.tar.bz2 6192e60fed16244c0c2584df0b1ccb2062f08183f11809df9e4c9994ba661052 4560 libtatsu_1.1.1-2.debian.tar.xz"
   ],
   "Description": [
     "Library handling communication with Apple Tatsu Signing Server This library provides functionality to handle the communication with Apple's Tatsu Signing Server (TSS)."
-  ],
-  "Dgit": [
-    "583a1123e28b02cf7953bfe74d218a84cfe73fd4 debian archive/debian/1.0.5-2 https://git.dgit.debian.org/libtatsu"
   ],
   "Directory": [
     "pool/main/libt/libtatsu"
   ],
   "Files": [
-    "b027b27f5e0b43cb35a941331b0030ba 2479 libtatsu_1.0.5-2.dsc 44cb106db93b6a436b78e9bf4a817031 252836 libtatsu_1.0.5.orig.tar.xz edc4a1621b56a9b5c83a075408950f70 1812 libtatsu_1.0.5-2.debian.tar.xz"
+    "3e0b50aa35d7cef829e4c90c69649044 2283 libtatsu_1.1.1-2.dsc 189fed5ae9b226c14fefdc38324e2c01 309461 libtatsu_1.1.1.orig.tar.bz2 b8ad8d9046d99b9b87c34804d179d0d9 4560 libtatsu_1.1.1-2.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
-  ],
-  "Git-Tag-Info": [
-    "tag=70171571cb0ff4a92b266af61f80ab4802f0f216 fp=7e7729476d87d6f11d91accbc293e7b461825ace"
-  ],
-  "Git-Tag-Tagger": [
-    "Boyuan Yang \u003cbyang@debian.org\u003e"
   ],
   "Homepage": [
     "https://www.libimobiledevice.org/"
@@ -51,10 +42,16 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.7.2"
+    "4.7.4"
+  ],
+  "Testsuite": [
+    "autopkgtest"
+  ],
+  "Testsuite-Triggers": [
+    "build-essential, pkgconf"
   ],
   "Uploaders": [
-    "Boyuan Yang \u003cbyang@debian.org\u003e,"
+    "Boyuan Yang \u003cbyang@debian.org\u003e"
   ],
   "Vcs-Browser": [
     "https://salsa.debian.org/imobiledevice-team/libtatsu"
@@ -63,6 +60,6 @@
     "https://salsa.debian.org/imobiledevice-team/libtatsu.git"
   ],
   "Version": [
-    "1.0.5-2"
+    "1.1.1-2"
   ]
 }

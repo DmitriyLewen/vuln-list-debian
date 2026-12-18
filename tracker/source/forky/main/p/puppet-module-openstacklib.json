@@ -1,0 +1,56 @@
+{
+  "Architecture": [
+    "all"
+  ],
+  "Binary": [
+    "puppet-module-openstacklib"
+  ],
+  "Build-Depends": [
+    "debhelper-compat (= 11), openstack-pkg-tools, python3-all, python3-pbr, python3-setuptools"
+  ],
+  "Checksums-Sha256": [
+    "ae935b895171c4da612d2ccbe72935b9135e827d095530e85d83af3df9c571d7 2198 puppet-module-openstacklib_29.0.0-1.dsc 5c776ddc67f285662f816c7fcfbfddedf96e8884a309c7bfc425da38ecdf0fea 51340 puppet-module-openstacklib_29.0.0.orig.tar.xz dff4df0a72b8ac798c2ceb1e0bd642e6bb574d67b9df14c1fe82f67a678acfbe 3520 puppet-module-openstacklib_29.0.0-1.debian.tar.xz"
+  ],
+  "Directory": [
+    "pool/main/p/puppet-module-openstacklib"
+  ],
+  "Files": [
+    "2653ed39c15e8a5d079dbe043e43edc3 2198 puppet-module-openstacklib_29.0.0-1.dsc 07abd5198d8384cd27472f75622adbe9 51340 puppet-module-openstacklib_29.0.0.orig.tar.xz 9062673d1870688c864a689580284218 3520 puppet-module-openstacklib_29.0.0-1.debian.tar.xz"
+  ],
+  "Format": [
+    "3.0 (quilt)"
+  ],
+  "Homepage": [
+    "https://github.com/openstack/puppet-openstacklib"
+  ],
+  "Maintainer": [
+    "Debian OpenStack \u003cteam+openstack@tracker.debian.org\u003e"
+  ],
+  "Package": [
+    "puppet-module-openstacklib"
+  ],
+  "Package-List": [
+    "puppet-module-openstacklib deb admin optional arch=all"
+  ],
+  "Priority": [
+    "optional"
+  ],
+  "Section": [
+    "misc"
+  ],
+  "Standards-Version": [
+    "4.5.0"
+  ],
+  "Uploaders": [
+    "Thomas Goirand \u003czigo@debian.org\u003e"
+  ],
+  "Vcs-Browser": [
+    "https://salsa.debian.org/openstack-team/puppet/puppet-module-openstacklib"
+  ],
+  "Vcs-Git": [
+    "https://salsa.debian.org/openstack-team/puppet/puppet-module-openstacklib.git"
+  ],
+  "Version": [
+    "29.0.0-1"
+  ]
+}

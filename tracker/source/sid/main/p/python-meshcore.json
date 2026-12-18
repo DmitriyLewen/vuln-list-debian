@@ -6,16 +6,16 @@
     "python3-meshcore"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-sequence-python3, python3-setuptools, python3-all, pybuild-plugin-pyproject, python3-hatchling, python3-pycryptodome, python3-pycayennelpp, python3-pyserial-asyncio-fast, python3-pytest, python3-pytest-asyncio"
+    "debhelper-compat (= 14), dh-sequence-python3, dh-sequence-single-binary, pybuild-plugin-pyproject, python3-all, python3-bleak, python3-hatchling, python3-pycayennelpp, python3-pycryptodome, python3-pyserial-asyncio-fast, python3-pytest, python3-pytest-asyncio, python3-setuptools"
   ],
   "Checksums-Sha256": [
-    "6845b585483cdd8580df0fd662415949b2422edecd27492111ee184297be7f72 2283 python-meshcore_2.3.7-3.dsc d01a93f7c8c82f9436b86dcde139f8f030ca88d70f63e25e2623a057423a09e5 100603 python-meshcore_2.3.7.orig.tar.gz bb8009faf2ec5419ce07b8c3959977f40eb8208301590cc227f4f0ccb415b431 5512 python-meshcore_2.3.7-3.debian.tar.xz"
+    "946899102eab12a23fefdbed7b793cb3055c6f07d3efd8ff5d1ee080f7dd9a13 2398 python-meshcore_2.3.25-1.dsc e8fe0e7605a2f52482de207c2575d8245cc11be8e1f992441b6a7787ccf322d3 165562 python-meshcore_2.3.25.orig.tar.gz 800ca5c1dc80d028f05b5e881f483871232fbd2585518b9598efd00d3e517d40 5400 python-meshcore_2.3.25-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/p/python-meshcore"
   ],
   "Files": [
-    "dc16813cbf7c4ba16ea9a86e6a23872d 2283 python-meshcore_2.3.7-3.dsc bdae00c248e24347c61ccc4bfc2c21a9 100603 python-meshcore_2.3.7.orig.tar.gz 446b273e10999fa9d9663cc470cdcee9 5512 python-meshcore_2.3.7-3.debian.tar.xz"
+    "047bdd35072c906bbf241b16bf2f4743 2398 python-meshcore_2.3.25-1.dsc cb752de624f26a87d43011fc5f1dd22c 165562 python-meshcore_2.3.25.orig.tar.gz b7ffdf1556c01cff1334e2ade24b7984 5400 python-meshcore_2.3.25-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -45,18 +45,18 @@
     "autopkgtest"
   ],
   "Testsuite-Triggers": [
-    "python3-pytest"
+    "python3-pytest, python3-pytest-asyncio"
   ],
   "Uploaders": [
-    "Patrick Winnertz \u003cwinnie@debian.org\u003e"
+    "Patrick Winnertz \u003cwinnie@debian.org\u003e, Damian Daniel \u003cdamian@danielovci.net\u003e"
   ],
   "Vcs-Browser": [
-    "https://salsa.debian.org/debian/python-meshcore"
+    "https://salsa.debian.org/debian-hamradio-team/python-meshcore"
   ],
   "Vcs-Git": [
-    "https://salsa.debian.org/debian/python-meshcore.git"
+    "https://salsa.debian.org/debian-hamradio-team/python-meshcore.git"
   ],
   "Version": [
-    "2.3.7-3"
+    "2.3.25-1"
   ]
 }

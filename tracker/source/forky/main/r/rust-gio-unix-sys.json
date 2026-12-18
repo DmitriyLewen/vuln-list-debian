@@ -9,16 +9,16 @@
     "debhelper-compat (= 13), dh-sequence-cargo"
   ],
   "Build-Depends-Arch": [
-    "cargo:native \u003c!nocheck\u003e, rustc:native (\u003e= 1.92) \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-gio-sys-0.22+default-dev \u003c!nocheck\u003e, librust-glib-sys-0.22+default-dev \u003c!nocheck\u003e, librust-gobject-sys-0.22+default-dev \u003c!nocheck\u003e, librust-libc-0.2+default-dev \u003c!nocheck\u003e, librust-system-deps-7+default-dev \u003c!nocheck\u003e, libglib2.0-dev (\u003e= 2.87) \u003c!nocheck\u003e, gir-rust-code-generator (\u003e= 0.22), gir1.2-glib-2.0-dev (\u003e= 2.87.3), gobject-introspection (\u003e= 1.86.0-3~), xmlstarlet"
+    "cargo:native \u003c!nocheck\u003e, rustc:native (\u003e= 1.92) \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-gio-sys-0.22+default-dev \u003c!nocheck\u003e, librust-glib-sys-0.22+default-dev \u003c!nocheck\u003e, librust-gobject-sys-0.22+default-dev \u003c!nocheck\u003e, librust-libc-0.2+default-dev \u003c!nocheck\u003e, librust-system-deps-9+default-dev \u003c!nocheck\u003e, libglib2.0-dev (\u003e= 2.87) \u003c!nocheck\u003e, gir-rust-code-generator (\u003e= 0.22), gir1.2-glib-2.0-dev (\u003e= 2.87.3), gobject-introspection (\u003e= 1.86.0-3~), xmlstarlet"
   ],
   "Checksums-Sha256": [
-    "8427969c09141debf553a4891ed39f722fb27fab6d3d272f451756762dbb3276 2690 rust-gio-unix-sys_0.22.9-1.dsc 7c01dbb58f92f67548d85e2209e073acc7ee04e107c7e04ee69b49e38b4933b4 11865 rust-gio-unix-sys_0.22.9.orig.tar.gz 67dbab3752811c9a54b34ba57851a70f1199990f959772ce56b1a4223ec8c8cc 3648 rust-gio-unix-sys_0.22.9-1.debian.tar.xz"
+    "6949bfaa22adaa32bc05f592644d1bf3815d5615e6974038e57a0005734c17ea 2697 rust-gio-unix-sys_0.22.11-1.dsc d7ef12a1e976cf8bdb26263fcfd5776bfd820d6dc21ce788127733cda1f50c31 12002 rust-gio-unix-sys_0.22.11.orig.tar.gz 1f4a2ed775a5578196fa3c0c95968db45521cd054980d7a0f8268e862cf8f123 3868 rust-gio-unix-sys_0.22.11-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/rust-gio-unix-sys"
   ],
   "Files": [
-    "1c35124741be4741501851c3d9abc069 2690 rust-gio-unix-sys_0.22.9-1.dsc e184ad2ac9319e88eebdcf9f6ab1d5f0 11865 rust-gio-unix-sys_0.22.9.orig.tar.gz 48332d3430de12a0c4cb90245e582d20 3648 rust-gio-unix-sys_0.22.9-1.debian.tar.xz"
+    "ef3f1e0b24e73580d4f73a880e450ecc 2697 rust-gio-unix-sys_0.22.11-1.dsc f1a559c4a65ef0813acb4b63a81b3a51 12002 rust-gio-unix-sys_0.22.11.orig.tar.gz c4996c7eceaf6439707c8743779c4ceb 3868 rust-gio-unix-sys_0.22.11-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/rust-team/debcargo-conf.git [src/gio-unix-sys]"
   ],
   "Version": [
-    "0.22.9-1"
+    "0.22.11-1"
   ]
 }

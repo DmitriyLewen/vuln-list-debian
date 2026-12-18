@@ -6,16 +6,16 @@
     "libusbredirhost1t64, libusbredirhost-dev, libusbredirparser1t64, libusbredirparser-dev, usbredirect"
   ],
   "Build-Depends": [
-    "dpkg-dev (\u003e= 1.22.5), debhelper-compat (= 13), libusb-1.0-0-dev, pkgconf, meson, libglib2.0-dev"
+    "dpkg-dev (\u003e= 1.22.5), debhelper-compat (= 14), libusb-1.0-0-dev, pkgconf, meson, libglib2.0-dev"
   ],
   "Checksums-Sha256": [
-    "dc03f67381d723646bdc9af28b0896ee9c2feea16586c3f47286b5313bbdf50e 2193 usbredir_0.15.0-1.dsc 33117294505602e2709a1351bc86e130fe34ffe95281a3d522d3c9729193ff48 69920 usbredir_0.15.0.orig.tar.xz e36e41db583434bc39fc551cd14be8f53cdddbbc4b8593b253919de5c0c13222 12828 usbredir_0.15.0-1.debian.tar.xz"
+    "42dd7812d76d71716f124f4efea5c09395d246e61f4dfcb4ad03867585da6e66 2193 usbredir_0.15.0-3.dsc 33117294505602e2709a1351bc86e130fe34ffe95281a3d522d3c9729193ff48 69920 usbredir_0.15.0.orig.tar.xz 2f3ed99a4940971bee97f208dcd5700c6b23dfcb08756ca899354e7aa17e569e 13868 usbredir_0.15.0-3.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/u/usbredir"
   ],
   "Files": [
-    "a2fdf2a81ce4c33360e69e5216a434e7 2193 usbredir_0.15.0-1.dsc 4365544073e05d2844f52636c6093852 69920 usbredir_0.15.0.orig.tar.xz 53ebb4368ee5b3e90432c571f62576eb 12828 usbredir_0.15.0-1.debian.tar.xz"
+    "db026c6d5bbbc93ef0bb03f46799e3f2 2193 usbredir_0.15.0-3.dsc 4365544073e05d2844f52636c6093852 69920 usbredir_0.15.0.orig.tar.xz 8d15e7b2e2b79cd32e1d577785dcf183 13868 usbredir_0.15.0-3.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -39,7 +39,7 @@
     "libs"
   ],
   "Standards-Version": [
-    "4.7.0"
+    "4.7.4"
   ],
   "Vcs-Browser": [
     "https://salsa.debian.org/debian/usbredir"
@@ -48,6 +48,6 @@
     "https://salsa.debian.org/debian/usbredir.git"
   ],
   "Version": [
-    "0.15.0-1"
+    "0.15.0-3"
   ]
 }

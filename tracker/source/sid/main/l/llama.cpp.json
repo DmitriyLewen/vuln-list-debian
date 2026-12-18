@@ -3,22 +3,22 @@
     "any all"
   ],
   "Binary": [
-    "llama.cpp, libllama0, libllama-dev, llama.cpp-tools, llama.cpp-tools-extra, llama.cpp-services, llama.cpp-examples, llama.cpp-tests, python3-gguf"
+    "llama.cpp, libllama1, libllama-dev, llama.cpp-tools, llama.cpp-tools-extra, llama.cpp-tools-conversion, llama.cpp-services, llama.cpp-examples, llama.cpp-tests, python3-gguf"
   ],
   "Build-Depends": [
-    "dh-sequence-bash-completion, cmake, dh-python, dh-sequence-installsysusers, debhelper-compat (= 13), help2man, libssl-dev, libggml-dev (\u003e= 0.27.0), pkgconf, po-debconf"
+    "dh-sequence-bash-completion, cmake, dh-python, dh-sequence-installsysusers, debhelper-compat (= 13), help2man, libssl-dev, libggml-dev (\u003e= 1.2.0), pkgconf, po-debconf"
   ],
   "Build-Depends-Indep": [
     "dh-sequence-python3, python3-all, pybuild-plugin-pyproject, python3-poetry-core, python3-numpy, python3-tqdm, python3-yaml, python3-sentencepiece, python3-pytest"
   ],
   "Checksums-Sha256": [
-    "965558fea13ff597b002ad69f58c7e93ccf0651da53e9fa0bcc3ece4ad4734ef 3035 llama.cpp_0.7.0+dfsg-2.dsc 2a645530b9e18549f3e6559bb41830164ff7ceba71b2a468d75d957f562b063e 8517428 llama.cpp_0.7.0+dfsg.orig.tar.xz 1b92e867332cab438b976a46039ab7786c18f5b9bd42c1139beb2c4944e628e3 69428 llama.cpp_0.7.0+dfsg-2.debian.tar.xz"
+    "cb8ee4f816839eca432f1f8642672f596d3059e9764715ec6fe0b0a1efdf526f 3120 llama.cpp_1.1.1+dfsg-1.dsc 2e34d3411b0f928512f929253f22c7ded9b0914d4e900a4ed7abc7ec393ceb73 8921992 llama.cpp_1.1.1+dfsg.orig.tar.xz 7035448b7d45166d3b90dfc9c83c2a97c705135308b9fec8fdb8d50be7376c6b 73788 llama.cpp_1.1.1+dfsg-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/l/llama.cpp"
   ],
   "Files": [
-    "b84db6154cac9d1bdcff9b1be18ce718 3035 llama.cpp_0.7.0+dfsg-2.dsc 74bfe390d6c32b2c91cbac9f6abd171f 8517428 llama.cpp_0.7.0+dfsg.orig.tar.xz 018473124c265c1ec0a02f7b0f892d89 69428 llama.cpp_0.7.0+dfsg-2.debian.tar.xz"
+    "ff134ee95c7178bf61123d7aef08c5fa 3120 llama.cpp_1.1.1+dfsg-1.dsc 0085e57b38f0815bf7a7e4732c63ecd5 8921992 llama.cpp_1.1.1+dfsg.orig.tar.xz 4fc058d66571c922710b378caf1d6a78 73788 llama.cpp_1.1.1+dfsg-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -33,7 +33,7 @@
     "llama.cpp"
   ],
   "Package-List": [
-    "libllama-dev deb libdevel optional arch=any libllama0 deb libs optional arch=any llama.cpp deb science optional arch=all llama.cpp-examples deb science optional arch=any llama.cpp-services deb science optional arch=all llama.cpp-tests deb science optional arch=any llama.cpp-tools deb science optional arch=any llama.cpp-tools-extra deb science optional arch=any python3-gguf deb python optional arch=all"
+    "libllama-dev deb libdevel optional arch=any libllama1 deb libs optional arch=any llama.cpp deb science optional arch=all llama.cpp-examples deb science optional arch=any llama.cpp-services deb science optional arch=all llama.cpp-tests deb science optional arch=any llama.cpp-tools deb science optional arch=any llama.cpp-tools-conversion deb science optional arch=all llama.cpp-tools-extra deb science optional arch=any python3-gguf deb python optional arch=all"
   ],
   "Priority": [
     "optional"
@@ -48,7 +48,7 @@
     "autopkgtest"
   ],
   "Testsuite-Triggers": [
-    "ca-certificates, dpkg-dev, libggml0-backend-cuda, libggml0-backend-hip, libggml0-backend-vulkan, mesa-vulkan-drivers, nvidia-vulkan-icd, wget"
+    "ca-certificates, dpkg-dev, libggml1-backend-cuda, libggml1-backend-hip, libggml1-backend-vulkan, mesa-vulkan-drivers, nvidia-vulkan-icd, wget"
   ],
   "Uploaders": [
     "Christian Kastner \u003cckk@debian.org\u003e, Mathieu Baudier \u003cmbaudier@argeo.org\u003e,"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/deeplearning-team/llama.cpp.git"
   ],
   "Version": [
-    "1:0.7.0+dfsg-2"
+    "1:1.1.1+dfsg-1"
   ]
 }

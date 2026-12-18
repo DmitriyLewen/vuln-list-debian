@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), dh-sequence-single-binary, libcups2-dev"
   ],
   "Checksums-Sha256": [
-    "fb9a653e3e26be1dea4bc5a7a604f2048b1ccc934a50155d736b5f91502fa640 2046 cups-pdf_3.0.3-6.dsc 4a66e16976b30f3c6df5ed113ed9d6e13f7f34617eab349f70b0382fce54e08b 36473 cups-pdf_3.0.3.orig.tar.gz 940fec29e590d2bcb5c55cd4d8314adf123b94832af79a4fe6fffa385e60ccaf 17384 cups-pdf_3.0.3-6.debian.tar.xz"
+    "b26cb04240d09d5efe33d19099af28670c39b8e0e869e9b755c3c96a86f2142c 2046 cups-pdf_3.1.0-1.dsc b56b8ec9ca5aa412ce1a79cbbb8a87532b3610451026396b733edb5e2acaa9ba 33278 cups-pdf_3.1.0.orig.tar.gz db70451c52718896e0bafed32f5f6319c38bd1b4834be338d004bfa2e2310004 17500 cups-pdf_3.1.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/c/cups-pdf"
   ],
   "Files": [
-    "d94d34f351d63b90b82c2c8fb35ba424 2046 cups-pdf_3.0.3-6.dsc 3a9fdedbf5805e6e49cc4bb0f14620bf 36473 cups-pdf_3.0.3.orig.tar.gz 6e3d14ab0693a9d575a9eb7de16bfcf7 17384 cups-pdf_3.0.3-6.debian.tar.xz"
+    "3c7e19590dd4ec5f0f6ad96b4d56b9b7 2046 cups-pdf_3.1.0-1.dsc a80f06827064e570201d62ddd389d155 33278 cups-pdf_3.1.0.orig.tar.gz 88257c087d52e5bfafa85f6082d88047 17500 cups-pdf_3.1.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/printing-team/cups-pdf.git"
   ],
   "Version": [
-    "3.0.3-6"
+    "3.1.0-1"
   ]
 }

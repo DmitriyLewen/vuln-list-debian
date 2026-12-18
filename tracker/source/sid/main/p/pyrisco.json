@@ -12,19 +12,25 @@
     "python3-aiohttp \u003c!nocheck\u003e, python3-pytest \u003c!nocheck\u003e, python3-pytest-asyncio \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "53fdafc35dca54277629198338aae30794d75db9f42ab1667374417f24105282 2344 pyrisco_0.8.1-2.dsc f8761653d711ed867089bbf15f57a4221307ab0c168727071fb1bc18d8b8bf2d 20664 pyrisco_0.8.1.orig.tar.xz b6b9c3dcf6e4fc29d18ace6e3e31481e6fe48203bff1958bee5aaa16a5f5ca3e 2560 pyrisco_0.8.1-2.debian.tar.xz"
+    "ab91abba0b0e61c94a19905ca56c2ca2cc97ba778f363ec01671ffa02c264dca 2471 pyrisco_0.9.0-1.dsc efee9d323677e0ca051670d9958e6d985a7a1cf4265ab07372dcdd8705f65d2a 60988 pyrisco_0.9.0.orig.tar.xz 2f1874b41db65dd37cb729a35cf80d8a53dd571ef64eff636d3a260787d33b77 3296 pyrisco_0.9.0-1.debian.tar.xz"
   ],
   "Dgit": [
-    "204593c0ef226171f93437dae2d9553083f6b237 debian archive/debian/0.8.1-2 https://git.dgit.debian.org/pyrisco"
+    "b5c9a79bafe8d5bc8f08b2202a87d1fed5b7ad66 debian archive/debian/0.9.0-1 https://git.dgit.debian.org/pyrisco"
   ],
   "Directory": [
     "pool/main/p/pyrisco"
   ],
   "Files": [
-    "82589db29f0452028e88a20d9e948fcc 2344 pyrisco_0.8.1-2.dsc 1afb665c8162872a318e71957188a3e5 20664 pyrisco_0.8.1.orig.tar.xz f122516467daf8466087e1255eca3eaa 2560 pyrisco_0.8.1-2.debian.tar.xz"
+    "f089e70b59f5152cc2ac3f9aa8360981 2471 pyrisco_0.9.0-1.dsc 0475b2981a2c6314852cc5a5a0f97b4b 60988 pyrisco_0.9.0.orig.tar.xz d4d421be44f36551473a570f3c09ac11 3296 pyrisco_0.9.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
+  ],
+  "Git-Tag-Info": [
+    "tag=6d5934c0a8fa85ba830d935fbc25125da8af1f12 fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
+  ],
+  "Git-Tag-Tagger": [
+    "Edward Betts \u003cedward@4angle.com\u003e"
   ],
   "Homepage": [
     "https://github.com/OnFreund/PyRisco"
@@ -60,6 +66,6 @@
     "https://salsa.debian.org/homeassistant-team/deps/pyrisco.git"
   ],
   "Version": [
-    "0.8.1-2"
+    "0.9.0-1"
   ]
 }

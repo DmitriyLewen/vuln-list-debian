@@ -9,16 +9,16 @@
     "libeccodes-dev, libopenjpeg-dev"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 14), architecture-is-64-bit, dh-fortran, gfortran, flang-22 [!s390x], ecbuild, libeckit-dev (\u003e= 2.1.0-1~), libproj-dev, libjpeg-dev, libpng-dev, flex, bison, quilt, swig, doxygen, libboost-dev, libhdf5-dev, chrpath, libaec-dev, libnetcdf-dev, libopenjp2-7-dev"
+    "debhelper-compat (= 14), architecture-is-64-bit, dh-fortran, gfortran, libclang-rt-23-dev, llvm-23, flang-23, clang-23, ecbuild, libeckit-dev (\u003e= 2.1.0-1~), libproj-dev, libjpeg-dev, libpng-dev, flex, bison, quilt, swig, doxygen, libboost-dev, libhdf5-dev, chrpath, libaec-dev, libnetcdf-dev, libopenjp2-7-dev"
   ],
   "Checksums-Sha256": [
-    "ea572fb0485f41dd6b66da3662001dd90a70c8fa3cc9b5e60b04176d6b2318c2 2557 eccodes_2.50.0-1.dsc ecd30bfefa5e6d82c6bfdd414ae9b2dda8de02ce8b9961c832850cc68e8efb9f 14079239 eccodes_2.50.0.orig.tar.gz 3941604038fe92880310cfb2c0675e1696f5db2b837586aa12765101d3cffea2 13620 eccodes_2.50.0-1.debian.tar.xz"
+    "78cb48551879a0b548d7e58bf249c753cfa0ac1129cb5d86828f2b409e127722 2587 eccodes_2.50.2-4.dsc 1ebbdf1b89b0a8b08e7e23b779cc9333bf0f61eeba9bc4f9b3da612f65fb5a02 14087251 eccodes_2.50.2.orig.tar.gz 5f0df71d18452abbae6c1da4496a349a8fb9f1b0a98555c1d2a4347535ffb87a 14124 eccodes_2.50.2-4.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/e/eccodes"
   ],
   "Files": [
-    "af123986217c2936ac79d8ac1e0a4cc7 2557 eccodes_2.50.0-1.dsc 6ccc593c02e597e1078b9f1f5bea478b 14079239 eccodes_2.50.0.orig.tar.gz b2d219fbbc67a75f4b4f5167d3628427 13620 eccodes_2.50.0-1.debian.tar.xz"
+    "1b5b6b69fced133a493ebefdd8f026d2 2587 eccodes_2.50.2-4.dsc 52ec4547b38bf8730fe922a142db70b5 14087251 eccodes_2.50.2.orig.tar.gz 3c19984b2b18db9ff21bc7c5f97279a5 14124 eccodes_2.50.2-4.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/science-team/eccodes.git -b debian/latest"
   ],
   "Version": [
-    "2.50.0-1"
+    "2.50.2-4"
   ]
 }

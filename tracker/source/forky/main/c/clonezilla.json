@@ -9,13 +9,13 @@
     "debhelper-compat (= 13)"
   ],
   "Checksums-Sha256": [
-    "f4c045dbeafc42fdd20bac921adb83437786184c9270308d893e8e0a20aad5c7 1995 clonezilla_5.19.18-1.dsc 79157eea19707cb4cce7c32d311df7c2098184cceb2e1ed450fb69085e63f0e0 1029668 clonezilla_5.19.18.orig.tar.xz df70501010f704784733cb90867a286d8ec1e8b779d2d4bf76fe4c20df53b9a3 6880 clonezilla_5.19.18-1.debian.tar.xz"
+    "06028281fd6ab2ac2f77ceca9629279a43e1827af65550ad3f0383afbdf83b64 1995 clonezilla_5.20.20-1.dsc 0ba99a29929a042a53eb59936c170b35631ac0363454d292a6a0fda85e983728 1072960 clonezilla_5.20.20.orig.tar.xz b2fae48fa544d795c14919e517faa11b44f2fd13d31650de8f7f3765bc711dd4 6900 clonezilla_5.20.20-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/c/clonezilla"
   ],
   "Files": [
-    "d6b6434fafc0f5c19a8e41d4cf64c4e7 1995 clonezilla_5.19.18-1.dsc 013b8d381fae03c70dbfe345de4c487e 1029668 clonezilla_5.19.18.orig.tar.xz 43e752810b8924862ddc6a146f162c63 6880 clonezilla_5.19.18-1.debian.tar.xz"
+    "eb35812c9a88c200bfb4362e6e20a8b8 1995 clonezilla_5.20.20-1.dsc bc7f6e4fb0a5123d0f30ebebc903853c 1072960 clonezilla_5.20.20.orig.tar.xz 4c47b75c7988cfc1a7c81f4b4ee5d43f 6900 clonezilla_5.20.20-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/georgesk/clonezilla.git"
   ],
   "Version": [
-    "5.19.18-1"
+    "5.20.20-1"
   ]
 }

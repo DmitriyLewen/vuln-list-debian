@@ -9,16 +9,16 @@
     "debhelper-compat (= 13), dh-sequence-cargo"
   ],
   "Build-Depends-Arch": [
-    "cargo:native \u003c!nocheck\u003e, rustc:native (\u003e= 1.85) \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-indexmap-2+std-dev (\u003e= 2.13.0) \u003c!nocheck\u003e, librust-serde-core-1+alloc-dev (\u003e= 1.0.228) \u003c!nocheck\u003e, librust-serde-core-1+std-dev (\u003e= 1.0.228) \u003c!nocheck\u003e, librust-serde-spanned-1+alloc-dev (\u003e= 1.1.1) \u003c!nocheck\u003e, librust-serde-spanned-1+serde-dev (\u003e= 1.1.1) \u003c!nocheck\u003e, librust-serde-spanned-1+std-dev (\u003e= 1.1.1) \u003c!nocheck\u003e, librust-toml-datetime-1+alloc-dev (\u003e= 1.1.1) \u003c!nocheck\u003e, librust-toml-datetime-1+serde-dev (\u003e= 1.1.1) \u003c!nocheck\u003e, librust-toml-datetime-1+std-dev (\u003e= 1.1.1) \u003c!nocheck\u003e, librust-toml-parser-1+alloc-dev (\u003e= 1.1.3) \u003c!nocheck\u003e, librust-toml-parser-1+std-dev (\u003e= 1.1.3) \u003c!nocheck\u003e, librust-toml-writer-1+alloc-dev (\u003e= 1.1.2) \u003c!nocheck\u003e, librust-toml-writer-1+std-dev (\u003e= 1.1.2) \u003c!nocheck\u003e, librust-winnow-dev (\u003c\u003c 2) \u003c!nocheck\u003e, librust-winnow-dev (\u003e= 0.7.13) \u003c!nocheck\u003e"
+    "cargo:native \u003c!nocheck\u003e, rustc:native (\u003e= 1.85) \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-indexmap-2+std-dev (\u003e= 2.13.0) \u003c!nocheck\u003e, librust-serde-core-1+alloc-dev (\u003e= 1.0.228) \u003c!nocheck\u003e, librust-serde-core-1+std-dev (\u003e= 1.0.228) \u003c!nocheck\u003e, librust-serde-spanned-1+alloc-dev (\u003e= 1.1.3) \u003c!nocheck\u003e, librust-serde-spanned-1+serde-dev (\u003e= 1.1.3) \u003c!nocheck\u003e, librust-serde-spanned-1+std-dev (\u003e= 1.1.3) \u003c!nocheck\u003e, librust-toml-datetime-1+alloc-dev (\u003e= 1.1.1) \u003c!nocheck\u003e, librust-toml-datetime-1+serde-dev (\u003e= 1.1.1) \u003c!nocheck\u003e, librust-toml-datetime-1+std-dev (\u003e= 1.1.1) \u003c!nocheck\u003e, librust-toml-parser-1+alloc-dev (\u003e= 1.1.7) \u003c!nocheck\u003e, librust-toml-parser-1+std-dev (\u003e= 1.1.7) \u003c!nocheck\u003e, librust-toml-writer-1+alloc-dev (\u003e= 1.1.2) \u003c!nocheck\u003e, librust-toml-writer-1+std-dev (\u003e= 1.1.2) \u003c!nocheck\u003e, librust-winnow-1-dev \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "e4cabbdb83a6d44a52b9a06dff5efc702b0a002b4ac30e87fa8975e9e456e00f 3162 rust-toml_1.1.6-1.dsc 920602543f0911ab71da12c50d59701da54c196d1a2bf5cb4b75667f137a406a 55947 rust-toml_1.1.6.orig.tar.gz ac92cc0c3910a62a0f931226585dec3c2d8e38925c1614e67634bed14ea136d2 4908 rust-toml_1.1.6-1.debian.tar.xz"
+    "15636dc52875167960717f49f388cd8f1556c11183eed15f8ab2df8ac13a70fc 3109 rust-toml_1.2.3-1.dsc 26b1f26e9485c1fa43ee89fe76e9f3fb9e2e52bb227f8594b4d687496b83d073 57827 rust-toml_1.2.3.orig.tar.gz e3f929df0e62212eaea4f0223b6e3c83ee095a6de4c7babcd24bbb6872c1aef0 5096 rust-toml_1.2.3-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/rust-toml"
   ],
   "Files": [
-    "0911b35c3d5541a8498597219d9c1ee9 3162 rust-toml_1.1.6-1.dsc 8ba9fc198fa3223fc4b6b4d5e3941e01 55947 rust-toml_1.1.6.orig.tar.gz ea64552a4724198e5c711073723efd3e 4908 rust-toml_1.1.6-1.debian.tar.xz"
+    "065d14214374d492ee96ad146a7308e9 3109 rust-toml_1.2.3-1.dsc 74327bf8be9541e026beef9347486105 57827 rust-toml_1.2.3.orig.tar.gz db81aa1324f8d6e4604eef7455ceb35f 5096 rust-toml_1.2.3-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -48,7 +48,7 @@
     "autopkgtest"
   ],
   "Testsuite-Triggers": [
-    "dh-cargo, librust-itertools-0.14+default-dev, librust-serde-1+default-dev, librust-serde-1+derive-dev, librust-serde-json-1+default-dev, librust-serde-untagged-0.1+default-dev, librust-snapbox+default-dev, librust-walkdir-2+default-dev, rustc"
+    "dh-cargo, librust-itertools+default-dev, librust-serde-1+default-dev, librust-serde-1+derive-dev, librust-serde-json-1+default-dev, librust-serde-untagged-0.1+default-dev, librust-snapbox+default-dev, librust-walkdir-2+default-dev, rustc"
   ],
   "Uploaders": [
     "kpcyrd \u003cgit@rxv.cc\u003e"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/rust-team/debcargo-conf.git [src/toml]"
   ],
   "Version": [
-    "1.1.6-1"
+    "1.2.3-1"
   ]
 }

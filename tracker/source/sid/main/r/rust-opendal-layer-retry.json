@@ -1,0 +1,65 @@
+{
+  "Architecture": [
+    "any"
+  ],
+  "Binary": [
+    "librust-opendal-layer-retry-dev"
+  ],
+  "Build-Depends": [
+    "debhelper-compat (= 13), dh-sequence-cargo"
+  ],
+  "Build-Depends-Arch": [
+    "cargo:native \u003c!nocheck\u003e, rustc:native (\u003e= 1.91) \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-backon-1+default-dev (\u003e= 1.6) \u003c!nocheck\u003e, librust-backon-1+tokio-sleep-dev (\u003e= 1.6) \u003c!nocheck\u003e, librust-log-0.4+default-dev (\u003e= 0.4.32) \u003c!nocheck\u003e, librust-opendal-core-0.59-dev (\u003e= 0.59.5) \u003c!nocheck\u003e"
+  ],
+  "Checksums-Sha256": [
+    "b62765a43556d144a337df9808e36c28111f0bafc528d3193ed305f473528e6f 2703 rust-opendal-layer-retry_0.59.5-1.dsc 2a02c59479b047878f4a0f269f23c847f24d67d1ff19f2b20fdd5a3bceefd451 22043 rust-opendal-layer-retry_0.59.5.orig.tar.gz 41fb6d76f4e214339bd914cb60fa24c0ca4afa357069ea4425c702c248751638 3332 rust-opendal-layer-retry_0.59.5-1.debian.tar.xz"
+  ],
+  "Directory": [
+    "pool/main/r/rust-opendal-layer-retry"
+  ],
+  "Files": [
+    "c7c780e440b0c7a4bf79ac0d0bb85414 2703 rust-opendal-layer-retry_0.59.5-1.dsc 2bebe3c1d7cb5c80c0f3b2e2ad83a616 22043 rust-opendal-layer-retry_0.59.5.orig.tar.gz 98e83d8be6d5d9b3c43eff566b08abdf 3332 rust-opendal-layer-retry_0.59.5-1.debian.tar.xz"
+  ],
+  "Format": [
+    "3.0 (quilt)"
+  ],
+  "Homepage": [
+    "https://opendal.apache.org/"
+  ],
+  "Maintainer": [
+    "Debian Rust Maintainers \u003cpkg-rust-maintainers@alioth-lists.debian.net\u003e"
+  ],
+  "Package": [
+    "rust-opendal-layer-retry"
+  ],
+  "Package-List": [
+    "librust-opendal-layer-retry-dev deb rust optional arch=any"
+  ],
+  "Priority": [
+    "optional"
+  ],
+  "Section": [
+    "rust"
+  ],
+  "Standards-Version": [
+    "4.7.4"
+  ],
+  "Testsuite": [
+    "autopkgtest"
+  ],
+  "Testsuite-Triggers": [
+    "dh-cargo, librust-bytes-1+default-dev, librust-futures-0.3-dev, librust-opendal-layer-logging-0.59+default-dev, librust-tokio-1+macros-dev, librust-tokio-1+rt-multi-thread-dev, rustc"
+  ],
+  "Uploaders": [
+    "Sylvestre Ledru \u003csylvestre@debian.org\u003e"
+  ],
+  "Vcs-Browser": [
+    "https://salsa.debian.org/rust-team/debcargo-conf/tree/master/src/opendal-layer-retry"
+  ],
+  "Vcs-Git": [
+    "https://salsa.debian.org/rust-team/debcargo-conf.git [src/opendal-layer-retry]"
+  ],
+  "Version": [
+    "0.59.5-1"
+  ]
+}

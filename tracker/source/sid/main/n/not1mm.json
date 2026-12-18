@@ -9,13 +9,13 @@
     "debhelper-compat (= 14), dh-exec, dh-python, python3, python3-setuptools, pybuild-plugin-pyproject"
   ],
   "Checksums-Sha256": [
-    "f2c552919715a569edfc613c6276c79f4cf8dfd5010f5f1ff9b6538c9ae577e1 2059 not1mm_26.10.28-1.dsc b8d3a92dd4e418b613d5546405e1e87d802c0a347a8f066e35844f4aec24c829 3705645 not1mm_26.10.28.orig.tar.gz e5e13bf6146bd9fa8824eac0368e568d489969253a1e5f4195ddaacb141302e2 5896 not1mm_26.10.28-1.debian.tar.xz"
+    "63c2d1b4036ae6c3081b00fe67d1e21631cd56b6b477a533783c46b1f5ac6391 2059 not1mm_26.12.13-1.dsc b3a21ced6dc0e217e64ba4991cfd2e1f7b0dfeb24213308fc0e67f437db36ffa 3743607 not1mm_26.12.13.orig.tar.gz 728de7e5797c925be506f8a7e3994bf974ac8fcd2c139ab1034985d661e800d3 5976 not1mm_26.12.13-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/n/not1mm"
   ],
   "Files": [
-    "72fadbbf746386de1b72e6d2a5551205 2059 not1mm_26.10.28-1.dsc 64abd23a0371af8ce77446e0db329f1d 3705645 not1mm_26.10.28.orig.tar.gz 324338e9ef8c35190863ab289d656876 5896 not1mm_26.10.28-1.debian.tar.xz"
+    "080818d4e711499eafa57f22542ef18d 2059 not1mm_26.12.13-1.dsc 56535f6d96897ffbab4734d8761f41cd 3743607 not1mm_26.12.13.orig.tar.gz dd514f9656014bf9de4462254a8a51f0 5976 not1mm_26.12.13-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/debian-hamradio-team/not1mm.git"
   ],
   "Version": [
-    "26.10.28-1"
+    "26.12.13-1"
   ]
 }

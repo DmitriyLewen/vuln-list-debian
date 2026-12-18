@@ -12,22 +12,22 @@
     "python3-aiohttp \u003c!nocheck\u003e, python3-pytest \u003c!nocheck\u003e, python3-pytest-asyncio \u003c!nocheck\u003e, python3-pytest-cov \u003c!nocheck\u003e, python3-syrupy \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "0a9207c884a130028ba0cf63c7f0d57d091963e52c86069df3a652254b8ad124 2581 pypalazzetti_0.1.21-1.dsc 0fb82abaa1faf6d16b82dd14aeedbb323672ef0baeac0164baed594601be2b6b 16256 pypalazzetti_0.1.21.orig.tar.xz bb326b9be8fd8890f62c4e10cce447a5525d4caac1a6d6472c8e2cc3307500ab 2504 pypalazzetti_0.1.21-1.debian.tar.xz"
+    "74effddb313064d72a780c35c1e158e61e042b4a98f34f9cd18fc5772dff3d9d 2573 pypalazzetti_0.3.0-1.dsc cf9ce867e9603c201532a1b34769ca00fa6d5bb897067b4d01858202de54e3a1 28264 pypalazzetti_0.3.0.orig.tar.xz 0e8d50f06c2c73f91ec99ffd7462566fe0868c7a8dc8b7b0d98e2373f8ffb92d 2632 pypalazzetti_0.3.0-1.debian.tar.xz"
   ],
   "Dgit": [
-    "e3847a4b366cfa0a1cb92aaed6c19e52890eb4dc debian archive/debian/0.1.21-1 https://git.dgit.debian.org/pypalazzetti"
+    "b167dc9142c73afe59ddf75631579b22790b93f2 debian archive/debian/0.3.0-1 https://git.dgit.debian.org/pypalazzetti"
   ],
   "Directory": [
     "pool/main/p/pypalazzetti"
   ],
   "Files": [
-    "baa6e0d1b56f70aef2405a6535e5b3ee 2581 pypalazzetti_0.1.21-1.dsc 91b90ac26b31dd32b2dca0106bc36910 16256 pypalazzetti_0.1.21.orig.tar.xz acbd248bcb35c6a9090b355b91f70e27 2504 pypalazzetti_0.1.21-1.debian.tar.xz"
+    "1205790d844ec859fe13f68db88a335c 2573 pypalazzetti_0.3.0-1.dsc 84afeaae0ab08e53fa5f67010ad69142 28264 pypalazzetti_0.3.0.orig.tar.xz 5ef492082e8f6201a340e67a5a2324b8 2632 pypalazzetti_0.3.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Git-Tag-Info": [
-    "tag=3a55510d93cb22bd54d231b73fe7bbe69216463c fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
+    "tag=bb763c2302daea68aec833aca0cf941796eb3dd5 fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
   ],
   "Git-Tag-Tagger": [
     "Edward Betts \u003cedward@4angle.com\u003e"
@@ -66,6 +66,6 @@
     "https://salsa.debian.org/homeassistant-team/deps/pypalazzetti.git"
   ],
   "Version": [
-    "0.1.21-1"
+    "0.3.0-1"
   ]
 }

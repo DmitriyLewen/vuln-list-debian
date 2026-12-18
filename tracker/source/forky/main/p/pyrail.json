@@ -12,22 +12,22 @@
     "python3-aiohttp \u003c!nocheck\u003e, python3-mashumaro \u003c!nocheck\u003e, python3-pytest \u003c!nocheck\u003e, python3-pytest-asyncio \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "ccd0c2ec60f460f20354617b8384697a943a89a4f6679b04ab35eeed2ac5df3c 2521 pyrail_0.6.1-1.dsc 94da12cd3c9e699616857d488c79d854e1a77d363d96cd3c04d86da94d4358c9 126976 pyrail_0.6.1.orig.tar.xz 8a01a3c4602dd7cae21d0527facd44caf624ba9403a52e0d6a2495f1d92b7463 2684 pyrail_0.6.1-1.debian.tar.xz"
+    "1002e565b637640285493bdb9522a7c16cb9d9c1777475cc020758d8b002059f 2521 pyrail_0.7.0-1.dsc bab7719fcdef07666d36bd3e4ec7eca3a3d75073430ce1330902cc07a742e10e 130108 pyrail_0.7.0.orig.tar.xz ba65287e90e5326277d18c50fe7862d8ff4d1dbc8a495d9857bd50c29ae525e9 3536 pyrail_0.7.0-1.debian.tar.xz"
   ],
   "Dgit": [
-    "714a70fce9a1f1a88438430e75526ee930dcb230 debian archive/debian/0.6.1-1 https://git.dgit.debian.org/pyrail"
+    "b36fc64f54bdd9722164eb69ba2ed4fc53404253 debian archive/debian/0.7.0-1 https://git.dgit.debian.org/pyrail"
   ],
   "Directory": [
     "pool/main/p/pyrail"
   ],
   "Files": [
-    "3fa1bfb20c4918496db6d63ab870721c 2521 pyrail_0.6.1-1.dsc deadbabe3321e712e743019e5ce04642 126976 pyrail_0.6.1.orig.tar.xz 08500a0b0a3e5137d9cec2d4030dae32 2684 pyrail_0.6.1-1.debian.tar.xz"
+    "7259a4b7fa516cae94f1f24e2bfedc55 2521 pyrail_0.7.0-1.dsc 7f81ba8e38422be272e89b6b5933bae0 130108 pyrail_0.7.0.orig.tar.xz 0ac74c124534907d1c34bc53909bfc38 3536 pyrail_0.7.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Git-Tag-Info": [
-    "tag=bfaadde118182b9c1e69f99acc234f0886628a1b fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
+    "tag=99a7b03d4fcbb7f56f82f17f73728fee3f1344c2 fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
   ],
   "Git-Tag-Tagger": [
     "Edward Betts \u003cedward@4angle.com\u003e"
@@ -66,6 +66,6 @@
     "https://salsa.debian.org/homeassistant-team/deps/pyrail.git"
   ],
   "Version": [
-    "0.6.1-1"
+    "0.7.0-1"
   ]
 }

@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), libcmark-dev, libgumbo-dev, libqt5svg5-dev, libssl-dev, qt5-qmake, qtmultimedia5-dev, qttools5-dev-tools"
   ],
   "Checksums-Sha256": [
-    "f7ea6a24742335e298c2d033404f7208c3a6f8c1e338a2b83a7d6cc1990457d3 2014 kristall_0.4+dfsg-4.dsc f96f82cd866f8644aa95ef494235cdcaeb31cf8edc4ee29fc858dfbbc1f50514 16900944 kristall_0.4+dfsg.orig.tar.xz f97335c01533fe0050d4e7d2d4e5fa89ef5db0bcecd0667e920a02e849bb825e 5568 kristall_0.4+dfsg-4.debian.tar.xz"
+    "0667f2f11f2ec13447ec243e2770d8b537ba35b5d5902b354351588f65828c73 2014 kristall_0.4+dfsg-7.dsc f96f82cd866f8644aa95ef494235cdcaeb31cf8edc4ee29fc858dfbbc1f50514 16900944 kristall_0.4+dfsg.orig.tar.xz 1c6b3dba89b32bfd1a6839f78b36f34c30e9a489ff0f107c21e239ce72d7d4e1 6548 kristall_0.4+dfsg-7.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/k/kristall"
   ],
   "Files": [
-    "68eaf72cd2787599c9956559ceb9041f 2014 kristall_0.4+dfsg-4.dsc 0704798ea3378b7c4df94ea3f11657f4 16900944 kristall_0.4+dfsg.orig.tar.xz 2f096923e377224302d046a71139103c 5568 kristall_0.4+dfsg-4.debian.tar.xz"
+    "7a4eb166b3d7ca6eac997823e3e9ca4e 2014 kristall_0.4+dfsg-7.dsc 0704798ea3378b7c4df94ea3f11657f4 16900944 kristall_0.4+dfsg.orig.tar.xz 892413a928b9e7dd3b4f8619030bde5d 6548 kristall_0.4+dfsg-7.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -39,7 +39,7 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.7.0"
+    "4.7.2"
   ],
   "Vcs-Browser": [
     "https://salsa.debian.org/debian/kristall"
@@ -48,6 +48,6 @@
     "https://salsa.debian.org/debian/kristall.git"
   ],
   "Version": [
-    "0.4+dfsg-4"
+    "0.4+dfsg-7"
   ]
 }

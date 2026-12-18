@@ -9,13 +9,13 @@
     "debhelper-compat (= 14), dh-python, dh-sequence-single-binary, pybuild-plugin-pyproject, python3-all-dev, python3-setuptools (\u003e= 75.8.1)"
   ],
   "Checksums-Sha256": [
-    "5381547294bac913c5497225515615739f0064842aa89c4f44b16f1c00f76b2f 2158 pyqt5-sip_12.19.0-1.dsc 71cacf1879da2cd3e50cb239e21673cfe02d358af70ab6768817c960428868c3 105525 pyqt5-sip_12.19.0.orig.tar.gz 28cc9f48f53f163af256c4435d2e598f6defa069688407cd7aa36db45a19840a 3304 pyqt5-sip_12.19.0-1.debian.tar.xz"
+    "b10442c2b5639526d4d5182029486068757d913bd2075f4d64882488a8bd2ac3 2158 pyqt5-sip_12.20.1-1.dsc b94f0c7cf8f6335adb90aab1981756c94e1250854dbcc209271ba8c058c4ddbb 107025 pyqt5-sip_12.20.1.orig.tar.gz aaad9a3592198b28f053bd91d24ccd9313fbab18cb63a1303afb1e1b3a780cd2 3324 pyqt5-sip_12.20.1-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/p/pyqt5-sip"
   ],
   "Files": [
-    "01974f4ac0c5dcbc0db271fa2b21795b 2158 pyqt5-sip_12.19.0-1.dsc 30996db30ec078362cce4920dafdd08b 105525 pyqt5-sip_12.19.0.orig.tar.gz a0253485f8371ff94e1854db5a62e93e 3304 pyqt5-sip_12.19.0-1.debian.tar.xz"
+    "6b5be0e6e1b76aaf68b011e4b374999f 2158 pyqt5-sip_12.20.1-1.dsc a1e2d9419650a9b968a4b51724c17b01 107025 pyqt5-sip_12.20.1.orig.tar.gz 203d094f536c375dc5d8abf1a2529d47 3324 pyqt5-sip_12.20.1-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/python-team/packages/pyqt5-sip.git"
   ],
   "Version": [
-    "12.19.0-1"
+    "12.20.1-1"
   ]
 }

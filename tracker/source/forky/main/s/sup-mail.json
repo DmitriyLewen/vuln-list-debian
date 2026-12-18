@@ -9,13 +9,13 @@
     "debhelper-compat (= 14), gem2deb (\u003e= 1), rake, ruby, ruby-chronic, ruby-gpgme, ruby-highline, ruby-locale (\u003e= 2.0), ruby-lockfile, ruby-mime-types (\u003e\u003e 2.0), ruby-minitest, ruby-minitest-mock, ruby-ncurses (\u003e= 1.4.0), ruby-optimist, ruby-rr, ruby-rubymail (\u003c\u003c 2), ruby-rubymail (\u003e= 1.1.2), ruby-unicode (\u003e= 0.4.4), ruby-unicode-display-width, ruby-xapian"
   ],
   "Checksums-Sha256": [
-    "cdfeb0cb9f7d82a0e9c76546791ce73b5462950d827a8c6ab6f8b5af9203a73a 2295 sup-mail_1.4-2.dsc bc83e19471b8fabdc4bfac2b27acb37dfd406e7f8cc46b35e235eee6889d5e08 219149 sup-mail_1.4.orig.tar.gz 0db8000d8edfe15f62825737d3c8a544c5932a0888eb4b78900647745151219d 15304 sup-mail_1.4-2.debian.tar.xz"
+    "8188416c570ea55409444c819b4b2340fa036b02e356d182c58bb6ebc92b8098 2324 sup-mail_1.6-1.dsc 05c0c92ccab5d2070ecf5af0cdc18124bd37eb3dae75eff75271c5372e970d26 229553 sup-mail_1.6.orig.tar.gz f93b9d36c264592451cecee9459b25948318d2842c835a092cc01bd19292f365 15356 sup-mail_1.6-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/s/sup-mail"
   ],
   "Files": [
-    "23094c368dc97e04cb37e41f2230be35 2295 sup-mail_1.4-2.dsc 32f4cb687204de8f1a7dc59ee8228b45 219149 sup-mail_1.4.orig.tar.gz a12a134f75306a583b6f72661b0435e5 15304 sup-mail_1.4-2.debian.tar.xz"
+    "384ae9841337b2e6d9548ae928493e07 2324 sup-mail_1.6-1.dsc a2c222bb5febca57cf0c97124babaaa6 229553 sup-mail_1.6.orig.tar.gz 128c7263fe8013954aef37084ac45c43 15356 sup-mail_1.6-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/ruby-team/sup-mail.git"
   ],
   "Version": [
-    "1.4-2"
+    "1.6-1"
   ]
 }

@@ -6,25 +6,25 @@
     "graphdefang, mimedefang"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), bsd-mailx, libarchive-zip-perl, libhtml-parser-perl, libmail-spamassassin-perl, libmail-spf-perl, libmilter-dev, libmime-tools-perl, libperl-dev, libtest-class-perl, libtest-most-perl, po-debconf, tzdata"
+    "debhelper-compat (= 13), bsd-mailx, libarchive-zip-perl, libhtml-parser-perl, libmail-spamassassin-perl, libmail-spf-perl, libmilter-dev, libmime-tools-perl, libperl-dev, libtest-class-perl, libtest-most-perl, libunix-syslog-perl, po-debconf, tzdata"
   ],
   "Checksums-Sha256": [
-    "0590016c71c45cecfc6277aded7a5a9091ad28e905b4a48b17f08651ed67217a 2332 mimedefang_3.6-3.dsc 217252b09257b9964d5dfb84f1a097a3bb71be40e62cdffe658132902d9dcce3 415089 mimedefang_3.6.orig.tar.gz 502b65052245b1e345c4ca293db3b123b4fb675143b3edd521c63942cf43765a 37499 mimedefang_3.6-3.diff.gz"
+    "1dceeb79f24ca080aa9700b7f49b484b8e45462ec616e7516d8700eba851f62d 2514 mimedefang_3.7.3-1.dsc 87b873fe8bd86ade23315165989c8b225be88071c58fe39e4c8a1a4d2001e2fa 480987 mimedefang_3.7.3.orig.tar.gz ebd5321f1bed43b35933dc21469e6541ba3f4fdf2e0b1b2b5c147545a75bf0bf 38819 mimedefang_3.7.3-1.diff.gz"
   ],
   "Dgit": [
-    "f69cdc572aa2eed28c4d91f0be54d07e129ba799 debian archive/debian/3.6-3 https://git.dgit.debian.org/mimedefang"
+    "f2332fe7dab68ed67197652a2d7884592c6ad29e debian archive/debian/3.7.3-1 https://git.dgit.debian.org/mimedefang"
   ],
   "Directory": [
     "pool/main/m/mimedefang"
   ],
   "Files": [
-    "33e4dacc4613cdf768a8c8224e67918b 2332 mimedefang_3.6-3.dsc b0506f0b6cc94fb96fabb63139da32fe 415089 mimedefang_3.6.orig.tar.gz de69d5f5b8df7d2795b87c9f1c937e9b 37499 mimedefang_3.6-3.diff.gz"
+    "6c07a6014003a0c51a17969ea4e667d8 2514 mimedefang_3.7.3-1.dsc b1b5ebd49cccf0aea645e98c30e236e1 480987 mimedefang_3.7.3.orig.tar.gz 1b18a38c6dbbf867ae5bba306403df6a 38819 mimedefang_3.7.3-1.diff.gz"
   ],
   "Format": [
     "1.0"
   ],
   "Git-Tag-Info": [
-    "tag=2a92c9fd9b3d3577602798bd0793fb1078bece82 fp=ba96516a90741655eec754e39be1acf1adeb286b"
+    "tag=1a4d0aeb6ef1c5d28e176853708242e1ff83bb66 fp=ba96516a90741655eec754e39be1acf1adeb286b"
   ],
   "Git-Tag-Tagger": [
     "Christoph Martin \u003cmartin@uni-mainz.de\u003e"
@@ -50,6 +50,12 @@
   "Standards-Version": [
     "4.7.0"
   ],
+  "Testsuite": [
+    "autopkgtest"
+  ],
+  "Testsuite-Triggers": [
+    "libhtml-parser-perl, libmail-dkim-perl, libmail-spf-perl, libtest-class-perl, libtest-most-perl, perl"
+  ],
   "Vcs-Browser": [
     "https://salsa.debian.org/debian/mimedefang"
   ],
@@ -57,6 +63,6 @@
     "https://salsa.debian.org/debian/mimedefang.git"
   ],
   "Version": [
-    "3.6-3"
+    "3.7.3-1"
   ]
 }

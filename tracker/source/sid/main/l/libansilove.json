@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), cmake, dh-exec, libgd-dev"
   ],
   "Checksums-Sha256": [
-    "72baab2e0aff1741165b8634ef15a4c6331d3756262222951b1c7d2139731469 1831 libansilove_1.4.4-1.dsc 8401df209ec01f016f89a2e36603bd48477b2a274c38009581970f5e85c0ae71 63623 libansilove_1.4.4.orig.tar.gz ac196fba98bef2fc0e8cfd31be688a5f949360fb84fc67685a34d92b73cba784 3448 libansilove_1.4.4-1.debian.tar.xz"
+    "541b4b1899de7f0945155cc0e259da33bc4bf65f6f99719d0dc6c5f8a50dd019 1831 libansilove_1.4.7-1.dsc 083bd8f44a2759fa3af56f9ef984972ae0802f67f52a934c857b67f17babc7d5 67099 libansilove_1.4.7.orig.tar.gz 448ab7d6d5cd3c9ca4fd1515cd4998f42ff907469ca61a248ff0666b247f275c 3480 libansilove_1.4.7-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/liba/libansilove"
   ],
   "Files": [
-    "5ae65484579110835c5fd6589b353ad3 1831 libansilove_1.4.4-1.dsc 8a3402e32c96fb324bb7e0f837b15072 63623 libansilove_1.4.4.orig.tar.gz b9ea06ac9884f375351385f486f3152b 3448 libansilove_1.4.4-1.debian.tar.xz"
+    "c74517bbe7f94ad0297ac8e18523efdc 1831 libansilove_1.4.7-1.dsc d1b45818341249412cbfd07b9e160842 67099 libansilove_1.4.7.orig.tar.gz 3e53e1cb2620000e9d9891ffe7b08656 3480 libansilove_1.4.7-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -42,6 +42,6 @@
     "4.7.4"
   ],
   "Version": [
-    "1.4.4-1"
+    "1.4.7-1"
   ]
 }

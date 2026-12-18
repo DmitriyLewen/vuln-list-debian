@@ -6,16 +6,16 @@
     "python3-datacache"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-setuptools, python3-all, python3-requests, python3-pandas, python3-platformdirs, python3-filelock, python3-tqdm, python3-lxml \u003c!nocheck\u003e, python3-numpy \u003c!nocheck\u003e, python3-packaging \u003c!nocheck\u003e, python3-pytest \u003c!nocheck\u003e"
+    "debhelper-compat (= 14), dh-sequence-python3, dh-sequence-single-binary, pybuild-plugin-pyproject, python3-all, python3-filelock, python3-lxml \u003c!nocheck\u003e, python3-numpy \u003c!nocheck\u003e, python3-packaging \u003c!nocheck\u003e, python3-pandas, python3-platformdirs, python3-pytest \u003c!nocheck\u003e, python3-requests, python3-setuptools, python3-tqdm"
   ],
   "Checksums-Sha256": [
-    "32163d4c6bbcb78436d7d83f1750b774509ebcf89ebfb8134cbd170612a48cea 2461 python-datacache_1.27.1-1.dsc 1d17416caed8bdaaa7271ae9737b8cb8685de4b95a95c3defb98b0e81fb0604f 252915 python-datacache_1.27.1.orig.tar.gz 301889ae5decb5a089671f34723b994f658fb8a9fcd2436977bb262bbd349a5a 3612 python-datacache_1.27.1-1.debian.tar.xz"
+    "6d065a0fc1cc72ba673b6ce7d566936d302011b2e598fda0186272638ca8a3dd 2488 python-datacache_1.42.1-1.dsc 2bb70d059ac7906a460ced5875927b8c195d2a817dc73a416c9c75654ae3f477 306565 python-datacache_1.42.1.orig.tar.gz 20f2512ec211d4493274a5f7016d91c14cc95c727c2e09d5752ba56a5a4c09ad 4756 python-datacache_1.42.1-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/p/python-datacache"
   ],
   "Files": [
-    "a98cc7f1ebbf70eb2f24764e5858cc6a 2461 python-datacache_1.27.1-1.dsc 71104a7fa059d655a0ca0f3ddc7370c9 252915 python-datacache_1.27.1.orig.tar.gz e657f1f200d625723869e3c1225f0b22 3612 python-datacache_1.27.1-1.debian.tar.xz"
+    "9a5f90b55d34a54461971c8d81e5ae2e 2488 python-datacache_1.42.1-1.dsc d1ecaf2f12ec6350b25731e2453d4cd3 306565 python-datacache_1.42.1.orig.tar.gz f71340621160762b8d6577ec2d5a677e 4756 python-datacache_1.42.1-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/med-team/python-datacache.git"
   ],
   "Version": [
-    "1.27.1-1"
+    "1.42.1-1"
   ]
 }

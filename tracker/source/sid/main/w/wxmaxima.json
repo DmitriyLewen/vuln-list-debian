@@ -12,13 +12,13 @@
     "pandoc, imagemagick, texlive-latex-base, texlive-latex-extra, texlive-xetex, texlive-lang-all, lmodern, texlive-fonts-recommended, texlive-fonts-extra-links, fonts-noto-cjk"
   ],
   "Checksums-Sha256": [
-    "69fc7f1c4a2b8c7d4a621c3017ca728bc70573162d18b66977a3f84b9acbb73f 3323 wxmaxima_26.09.0+ds-1.dsc 503d354b0a830bdf7ec3ddd1659c123a5c8db2d76e08083e2880c6640a2f7b2f 9099896 wxmaxima_26.09.0+ds.orig.tar.xz ac93761ef2887e3420a2e3f93bab93593a7c715e7f3caabed55bbedf788129b7 2651764 wxmaxima_26.09.0+ds-1.debian.tar.xz"
+    "6fb7d418d450144cfbd9ef45922f95bd2c650baaf7cc0b993e2a1e73102021c6 3409 wxmaxima_26.12.0+ds-1.dsc ff23e0018210a0c929e8fc4779689b35730066f6955f480cbd284dd2e4437869 16307940 wxmaxima_26.12.0+ds.orig.tar.xz 0370985287177dc7f6eeaafead16d56401eb5dcb6dd74a6b48c43e8857a46da2 2653484 wxmaxima_26.12.0+ds-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/w/wxmaxima"
   ],
   "Files": [
-    "4704002ff3f218e1cd599204cf58be37 3323 wxmaxima_26.09.0+ds-1.dsc 63d77e881341349da679150140332672 9099896 wxmaxima_26.09.0+ds.orig.tar.xz 442daf40ad19e1ee49f7b8cb49a9cffa 2651764 wxmaxima_26.09.0+ds-1.debian.tar.xz"
+    "41cc8f0a15e8017d123bfe1e1dbaf49c 3409 wxmaxima_26.12.0+ds-1.dsc 814414b50ce4c18c8d8033da38757943 16307940 wxmaxima_26.12.0+ds.orig.tar.xz 0e5814db06123e95dbe211118aa207e2 2653484 wxmaxima_26.12.0+ds-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -48,7 +48,7 @@
     "autopkgtest"
   ],
   "Testsuite-Triggers": [
-    "at-spi2-core, gnuplot, xauth, xvfb"
+    "at-spi2-core, gnuplot, maxima, maxima-doc, maxima-sage, maxima-sage-doc, maxima-sage-share, maxima-share, xauth, xvfb"
   ],
   "Uploaders": [
     "Jerome Benoit \u003ccalculus@rezozer.net\u003e, Gunter Königsmann \u003cwxmaxima@physikbuch.de\u003e"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/science-team/wxmaxima.git"
   ],
   "Version": [
-    "26.09.0+ds-1"
+    "26.12.0+ds-1"
   ]
 }

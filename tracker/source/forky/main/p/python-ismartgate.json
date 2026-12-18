@@ -9,22 +9,28 @@
     "debhelper-compat (= 14), dh-doc-privacy, dh-sequence-python3, dh-sequence-single-binary, dh-sequence-sphinxdoc \u003c!nodoc\u003e, pybuild-plugin-pyproject, python3-all, python3-setuptools"
   ],
   "Build-Depends-Indep": [
-    "python3-dicttoxml \u003c!nocheck\u003e, python3-httpx, python3-m2r2 \u003c!nodoc\u003e, python3-pycryptodome, python3-pytest \u003c!nocheck\u003e, python3-pytest-asyncio \u003c!nocheck\u003e, python3-pytest-cov \u003c!nocheck\u003e, python3-respx \u003c!nocheck\u003e, python3-sphinx \u003c!nodoc\u003e, python3-sphinx-rtd-theme \u003c!nodoc\u003e"
+    "python3-defusedxml, python3-dicttoxml \u003c!nocheck\u003e, python3-httpx, python3-pycryptodome, python3-pytest \u003c!nocheck\u003e, python3-pytest-asyncio \u003c!nocheck\u003e, python3-pytest-cov \u003c!nocheck\u003e, python3-respx \u003c!nocheck\u003e, python3-sphinx \u003c!nodoc\u003e, python3-sphinx-rtd-theme \u003c!nodoc\u003e"
   ],
   "Checksums-Sha256": [
-    "bbfdcbd0b76f6608765e3285b75c1e2438a26460e81c43d69c52150b1004231e 2654 python-ismartgate_5.0.2-2.dsc 345d86929227d65b2e58bbea04f2d9db3e2254e37483934a31e9205801ce64c9 25804 python-ismartgate_5.0.2.orig.tar.xz f805403883bafa788b122daf7e9de91ecbf4ed6e7cfdc6861860921c7b900b53 2556 python-ismartgate_5.0.2-2.debian.tar.xz"
+    "15e084c22d8b67f380567aa27b60ac661a7a8501351083e599624f8a1656ac02 2778 python-ismartgate_5.0.2-4.dsc 345d86929227d65b2e58bbea04f2d9db3e2254e37483934a31e9205801ce64c9 25804 python-ismartgate_5.0.2.orig.tar.xz 3cb966d4f88794fb6328fab1d089f543d3bea5115e3ed482cafd7a95f46eb035 3424 python-ismartgate_5.0.2-4.debian.tar.xz"
   ],
   "Dgit": [
-    "8d9c91470580b7be6cd115636d36cc1be6088c3f debian archive/debian/5.0.2-2 https://git.dgit.debian.org/python-ismartgate"
+    "1aa50aa602d32c0aaad3801af3d056f6a48cbf53 debian archive/debian/5.0.2-4 https://git.dgit.debian.org/python-ismartgate"
   ],
   "Directory": [
     "pool/main/p/python-ismartgate"
   ],
   "Files": [
-    "4cd72de1c7627aa53e4fb9946abbea8c 2654 python-ismartgate_5.0.2-2.dsc d06f40ebd1ee8b3484ef50d0066e323e 25804 python-ismartgate_5.0.2.orig.tar.xz 257084f160dc0779ae01fa323abca62f 2556 python-ismartgate_5.0.2-2.debian.tar.xz"
+    "1d94e897222e940f8d88263bde72f24e 2778 python-ismartgate_5.0.2-4.dsc d06f40ebd1ee8b3484ef50d0066e323e 25804 python-ismartgate_5.0.2.orig.tar.xz 218a2604e741a832b09d36d11a0cfc76 3424 python-ismartgate_5.0.2-4.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
+  ],
+  "Git-Tag-Info": [
+    "tag=a38f3c728b768b72dc7508149c75a297d3228e7a fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
+  ],
+  "Git-Tag-Tagger": [
+    "Edward Betts \u003cedward@4angle.com\u003e"
   ],
   "Homepage": [
     "https://github.com/bdraco/ismartgate"
@@ -60,6 +66,6 @@
     "https://salsa.debian.org/homeassistant-team/deps/python-ismartgate.git"
   ],
   "Version": [
-    "5.0.2-2"
+    "5.0.2-4"
   ]
 }

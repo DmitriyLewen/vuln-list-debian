@@ -1,0 +1,43 @@
+{
+  "Header": {
+    "Original": "CVE-2026-XXXX [GHSA-4pv5-j49w-wfpp: Remote crash when using dynamic lookup with TLS-PSK]",
+    "ID": "TEMP-1154013-236AA2",
+    "Description": "[GHSA-4pv5-j49w-wfpp: Remote crash when using dynamic lookup with TLS-PSK]"
+  },
+  "Annotations": [
+    {
+      "Original": "- radsecproxy 1.11.5-1 (bug #1154013)",
+      "Type": "package",
+      "Package": "radsecproxy",
+      "Kind": "fixed",
+      "Version": "1.11.5-1",
+      "BugNo": 1154013
+    },
+    {
+      "Original": "[trixie] - radsecproxy 1.11.2-1+deb13u2",
+      "Type": "package",
+      "Release": "trixie",
+      "Package": "radsecproxy",
+      "Kind": "fixed",
+      "Version": "1.11.2-1+deb13u2"
+    },
+    {
+      "Original": "[bookworm] - radsecproxy \u003cnot-affected\u003e (Vulnerable code not present)",
+      "Type": "package",
+      "Release": "bookworm",
+      "Package": "radsecproxy",
+      "Kind": "not-affected",
+      "Description": "Vulnerable code not present"
+    },
+    {
+      "Original": "NOTE: https://github.com/radsecproxy/radsecproxy/security/advisories/GHSA-4pv5-j49w-wfpp",
+      "Type": "NOTE",
+      "Description": "https://github.com/radsecproxy/radsecproxy/security/advisories/GHSA-4pv5-j49w-wfpp"
+    },
+    {
+      "Original": "NOTE: Fixed by: https://github.com/radsecproxy/radsecproxy/commit/829231045b2f74926148baddf4e6ba97515559b5 (1.11.5)",
+      "Type": "NOTE",
+      "Description": "Fixed by: https://github.com/radsecproxy/radsecproxy/commit/829231045b2f74926148baddf4e6ba97515559b5 (1.11.5)"
+    }
+  ]
+}

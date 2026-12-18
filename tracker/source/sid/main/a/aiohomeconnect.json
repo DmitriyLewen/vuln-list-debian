@@ -12,22 +12,22 @@
     "furo \u003c!nodoc\u003e, python3-authlib \u003c!nocheck\u003e, python3-fastapi \u003c!nocheck\u003e, python3-httpx-sse \u003c!nocheck\u003e, python3-mashumaro \u003c!nocheck\u003e, python3-myst-parser \u003c!nodoc\u003e, python3-pytest \u003c!nocheck\u003e, python3-pytest-asyncio \u003c!nocheck\u003e, python3-pytest-cov \u003c!nocheck\u003e, python3-pytest-httpx \u003c!nocheck\u003e, python3-sphinx \u003c!nodoc\u003e, python3-typer \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "b45f5e94b657329fb1478d07220a914b1c624841efae9528e9be5219280549d8 2851 aiohomeconnect_0.41.0-1.dsc 40afc43c851313cbfc935cda705ba7a16a45f2aed6711cc9f68b4e617cdbe70b 119984 aiohomeconnect_0.41.0.orig.tar.xz d3f7e4aed9222c745dc5bfae47bc4bbf51b3fbb5ac4fe3274913419ff2ec9075 2692 aiohomeconnect_0.41.0-1.debian.tar.xz"
+    "da03dc7ddf96ca74df5d8325e0ed967dbc4b1f026b28551829360cfcc7970129 2851 aiohomeconnect_0.43.0-1.dsc 51a83b4308b2ca0a8646022e4df3b6bd777d9c3d6eccf4ac24520436bc16a9ca 120504 aiohomeconnect_0.43.0.orig.tar.xz 5753e65d9be926bff4275d983c7df46721ed4acb44f424b76ef77fb56b4853f8 2708 aiohomeconnect_0.43.0-1.debian.tar.xz"
   ],
   "Dgit": [
-    "29557e37981f054437d678db5a728866ac2c5dad debian archive/debian/0.41.0-1 https://git.dgit.debian.org/aiohomeconnect"
+    "694a374f7007bb251504a3a381bf077904cf5797 debian archive/debian/0.43.0-1 https://git.dgit.debian.org/aiohomeconnect"
   ],
   "Directory": [
     "pool/main/a/aiohomeconnect"
   ],
   "Files": [
-    "4f5ac73db8c1782169e32d0db2ce37f9 2851 aiohomeconnect_0.41.0-1.dsc 1bf21aedb87112c92a70560811c4b901 119984 aiohomeconnect_0.41.0.orig.tar.xz 20fc47c23b391500dcf25a6824f4134a 2692 aiohomeconnect_0.41.0-1.debian.tar.xz"
+    "4357cbfde1c2d8f160dad3bab16bf7e4 2851 aiohomeconnect_0.43.0-1.dsc 18f632f667c416a236d40c62a80b8738 120504 aiohomeconnect_0.43.0.orig.tar.xz a006a58821dc3967ef2149eeb376c415 2708 aiohomeconnect_0.43.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Git-Tag-Info": [
-    "tag=afab7e5dfd3ba96c544b2ebff8cf55c50e1ce600 fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
+    "tag=a6b566a5b70b00f6ad88e13a3cccaf6a1020def3 fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
   ],
   "Git-Tag-Tagger": [
     "Edward Betts \u003cedward@4angle.com\u003e"
@@ -66,6 +66,6 @@
     "https://salsa.debian.org/homeassistant-team/deps/aiohomeconnect.git"
   ],
   "Version": [
-    "0.41.0-1"
+    "0.43.0-1"
   ]
 }

@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), esbuild, gettext (\u003e= 0.21), nodejs"
   ],
   "Checksums-Sha256": [
-    "16a7fc071e8a7ffb349e860370c3ccb9eeb13810aa3d55058e5b7218c2dad725 2258 cockpit-files_46-1.dsc dc92ca7fabc61274e89dd74b66f2d0989e287cb41fa6bfc7ef56e8e900c6c99b 38561920 cockpit-files_46.orig-node.tar.xz aa86d7a191053c869f81dc6ed98c9e6c63e371b65d8c93af075768e5f93cecd7 815116 cockpit-files_46.orig.tar.xz 485d2698fe489c9f24fe6eac18377d7a071b46e3d9071e69759ad2341fa1b847 6996 cockpit-files_46-1.debian.tar.xz"
+    "de06eef70ba170765a38398a7b7911a0523435437b34687317236f9c267f1759 2258 cockpit-files_48-1.dsc da4ab4d5047219a2261deb25efdd7f19bb2c1fd9305157f8b887d628e4717cfb 36361424 cockpit-files_48.orig-node.tar.xz fbf8e556683563343d10aba25f537f654587a21b2bafd94c41d3796920fa08b0 831416 cockpit-files_48.orig.tar.xz 9a2c0e85f9a7bb1cb6de0274849576b0f6769b79c4dfe379c59ef0cd9c2b5b67 6640 cockpit-files_48-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/c/cockpit-files"
   ],
   "Files": [
-    "2cbe393cc6567863dfaca372fb9baa78 2258 cockpit-files_46-1.dsc 99dc469824348cf45e0190b6821866cc 38561920 cockpit-files_46.orig-node.tar.xz 5dee8d24391e137e6b037b4ca9531412 815116 cockpit-files_46.orig.tar.xz f63d99a2d47205f2dfd2832c36d698ba 6996 cockpit-files_46-1.debian.tar.xz"
+    "1ff64cc1b8a3cf05d2f983373801a68c 2258 cockpit-files_48-1.dsc 81c4a36bdbfb1832bab51bf4ae9b1773 36361424 cockpit-files_48.orig-node.tar.xz 4897baffa6c308fdef2edddd058551fd 831416 cockpit-files_48.orig.tar.xz 53ff226e95dc5aa281bc6d3d42577759 6640 cockpit-files_48-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/debian/cockpit-files.git"
   ],
   "Version": [
-    "46-1"
+    "48-1"
   ]
 }

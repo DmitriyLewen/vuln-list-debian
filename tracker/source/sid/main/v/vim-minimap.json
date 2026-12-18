@@ -6,16 +6,16 @@
     "vim-minimap"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-sequence-vim-addon"
+    "debhelper-compat (= 14), dh-sequence-vim-addon"
   ],
   "Checksums-Sha256": [
-    "89e57e085a1a1683bf3dad70627ca2da51423593e6a6081c766ed497365c2c5d 1444 vim-minimap_0.0+git20250126-1.dsc 7c5cb5defc2a23ff4a3d8656cf6d02938ed20f9c1fed0aad6b1a61db2089c111 21020 vim-minimap_0.0+git20250126.orig.tar.xz b7fc67a207ae57fa7554819cd54b5e9cc462ed171912ea768ade5676b4a9bef6 2256 vim-minimap_0.0+git20250126-1.debian.tar.xz"
+    "4a3aaa0da5078716159d695a238546a2cfe54080f9f3992abf8e015b8cccb17d 2031 vim-minimap_0.0+git20260325-2.dsc 84206c78adb78e49d60b5a8f0917b4116cfff650d1b9635744242dd5f1afbe62 21784 vim-minimap_0.0+git20260325.orig.tar.xz 0cddf61ece5d174c687cd4f78f6e2a1243ef04ebf01510182d3b3b2f4638f024 2492 vim-minimap_0.0+git20260325-2.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/v/vim-minimap"
   ],
   "Files": [
-    "4b23246036ba6e6d7b890fc3e107ec86 1444 vim-minimap_0.0+git20250126-1.dsc 4333c28e7ace4a6cdb5564ab7e676c4f 21020 vim-minimap_0.0+git20250126.orig.tar.xz e0f3c23e713fe12eb1462c87ffccce96 2256 vim-minimap_0.0+git20250126-1.debian.tar.xz"
+    "759bbd6dcd5642c79ba191e7ec309ad0 2031 vim-minimap_0.0+git20260325-2.dsc 31dd4b4e0461bfaa3afacd2161349097 21784 vim-minimap_0.0+git20260325.orig.tar.xz 9d446a733f5a4bee13409a01adbe6f00 2492 vim-minimap_0.0+git20260325-2.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -39,10 +39,10 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.7.0"
+    "4.7.4"
   ],
   "Uploaders": [
-    "Matthias Geiger \u003cwerdahias@debian.org\u003e"
+    "Lucas Adryell Ramalho \u003clucasadramalho@gmail.com\u003e"
   ],
   "Vcs-Browser": [
     "https://salsa.debian.org/vim-team/vim-minimap"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/vim-team/vim-minimap.git"
   ],
   "Version": [
-    "0.0+git20250126-1"
+    "0.0+git20260325-2"
   ]
 }

@@ -1,0 +1,62 @@
+{
+  "Architecture": [
+    "linux-any"
+  ],
+  "Binary": [
+    "0c-ime, 0c-ime-tools, fcitx5-0c, ibus-0c"
+  ],
+  "Build-Depends": [
+    "debhelper-compat (= 14), dh-go, dbus-daemon \u003c!nocheck\u003e, golang-any (\u003e= 2:1.26~), golang-dbus-dev, golang-github-clipperhouse-uax29-dev, golang-golang-x-sys-dev, libfcitx5config-dev, libfcitx5core-dev, libfcitx5utils-dev, libibus-1.0-dev, libssl-dev, nlohmann-json3-dev, pkgconf, python3"
+  ],
+  "Checksums-Sha256": [
+    "289fc828a02b45e6c06fe3f0f39a13a9fd178119c14ae20a49e9404ec2de4823 2359 0c-ime_0.9.1+ds-1.dsc ad77ef409b28c033e792220bae4f15d4beee5754a6ff8add388c97ef28897512 10214692 0c-ime_0.9.1+ds.orig.tar.xz cec82363dcf0657a31a2c84fcdc5aff25b26d010f6f2925f4439112a7fe1d779 29688 0c-ime_0.9.1+ds-1.debian.tar.xz"
+  ],
+  "Directory": [
+    "pool/main/0/0c-ime"
+  ],
+  "Files": [
+    "18d8b4713f227e9f989f26e484936072 2359 0c-ime_0.9.1+ds-1.dsc cc84c295db679b200fbda4cbf9e95678 10214692 0c-ime_0.9.1+ds.orig.tar.xz 324ee7a3cd55260ee2a19d64d6fe057b 29688 0c-ime_0.9.1+ds-1.debian.tar.xz"
+  ],
+  "Format": [
+    "3.0 (quilt)"
+  ],
+  "Go-Import-Path": [
+    "github.com/0c-biggo/0c-ime"
+  ],
+  "Homepage": [
+    "https://0c.biggo.com/"
+  ],
+  "Maintainer": [
+    "Kevin Watt \u003ck@funmula.com\u003e"
+  ],
+  "Package": [
+    "0c-ime"
+  ],
+  "Package-List": [
+    "0c-ime deb utils optional arch=linux-any 0c-ime-tools deb utils optional arch=linux-any fcitx5-0c deb utils optional arch=linux-any ibus-0c deb utils optional arch=linux-any"
+  ],
+  "Priority": [
+    "optional"
+  ],
+  "Section": [
+    "utils"
+  ],
+  "Standards-Version": [
+    "4.7.4"
+  ],
+  "Testsuite": [
+    "autopkgtest"
+  ],
+  "Testsuite-Triggers": [
+    "0c-ime-data"
+  ],
+  "Vcs-Browser": [
+    "https://salsa.debian.org/kevinwatt/0c-ime"
+  ],
+  "Vcs-Git": [
+    "https://salsa.debian.org/kevinwatt/0c-ime.git"
+  ],
+  "Version": [
+    "0.9.1+ds-1"
+  ]
+}

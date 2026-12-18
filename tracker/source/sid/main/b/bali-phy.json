@@ -9,13 +9,13 @@
     "debhelper-compat (= 14), cmake, libboost-chrono-dev, libboost-dev, libboost-filesystem-dev, libboost-json-dev, libboost-program-options-dev, libboost-random-dev, libcairo2-dev, libcereal-dev, libcli11-dev, libeigen3-dev, libfmt-dev, librange-v3-dev, libutf8proc-dev, libxxhash-dev, libzstd-dev, meson, nlohmann-json3-dev, pandoc"
   ],
   "Checksums-Sha256": [
-    "b5e387abdfa69f7b3fdf46f6c726479d38a3cc23037066cc6e66bd1cc4244e52 2335 bali-phy_4.3+dfsg-2.dsc c4986170a4cc4bb7d6fe2250b06b3ad8067ff7b676ea6ae57328792af81ccb1e 2553552 bali-phy_4.3+dfsg.orig.tar.xz 386c95a248ab014e895be065f757b6af2f13911bf187101a737b3fe2a5000042 7044 bali-phy_4.3+dfsg-2.debian.tar.xz"
+    "051006c2739d80b80b1fc33566f28e587ed56a3d1417d1468024f7cd6f215b03 2335 bali-phy_4.4+dfsg-1.dsc d5c17f6b1871fcbb89336ae4a503c151137994ad0c6a94273f7b744738e094fd 4223884 bali-phy_4.4+dfsg.orig.tar.xz d4d13582bdf49ac07ae39a43cccd6ee5a7f0a64ca668fe5e33e0bf3ebba58535 7164 bali-phy_4.4+dfsg-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/b/bali-phy"
   ],
   "Files": [
-    "f3851a4c4dfc7f0516b1bd24a77d067b 2335 bali-phy_4.3+dfsg-2.dsc 4efdb04586d6e85cc976c15ff1331640 2553552 bali-phy_4.3+dfsg.orig.tar.xz d94d3b40ba002e19ab0e2febe5f8694d 7044 bali-phy_4.3+dfsg-2.debian.tar.xz"
+    "daf5f8dbcf3d8bf16e80b0fdb502c2b1 2335 bali-phy_4.4+dfsg-1.dsc 2adc9643d7c35047d383c077127bf30f 4223884 bali-phy_4.4+dfsg.orig.tar.xz dd2f685abd377f2732a371cdde1aba55 7164 bali-phy_4.4+dfsg-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/med-team/bali-phy.git"
   ],
   "Version": [
-    "4.3+dfsg-2"
+    "4.4+dfsg-1"
   ]
 }

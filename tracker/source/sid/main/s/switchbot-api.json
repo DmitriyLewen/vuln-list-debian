@@ -12,22 +12,22 @@
     "python3-aioresponses \u003c!nocheck\u003e, python3-covdefaults \u003c!nocheck\u003e, python3-pycryptodome \u003c!nocheck\u003e, python3-pytest \u003c!nocheck\u003e, python3-pytest-asyncio \u003c!nocheck\u003e, python3-pytest-cov \u003c!nocheck\u003e, python3-pytest-freezer \u003c!nocheck\u003e, python3-syrupy \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "62cd41fef389f953d3844f9f57ad35cfa552826583b5355dbf71be77b7f1c654 2732 switchbot-api_2.13.1-1.dsc 9b0aa988efb487d382fd3b2aab1540c314f0333762023fdd077cafe2a49b2116 60940 switchbot-api_2.13.1.orig.tar.xz f05a9d12b353ada24d30d5043596542e62a626e2590f96fd7acf22cba017e786 3816 switchbot-api_2.13.1-1.debian.tar.xz"
+    "f0560105beadfa0253db7ddd89f32b788e79dce71a2118d4f7282bd492b65113 2727 switchbot-api_3.0.0-1.dsc 8d6719c8d5f2bc2557436c02217f7b97d0fb82455f444c26055efe31a4a106f2 105388 switchbot-api_3.0.0.orig.tar.xz 85584702bc5f0c1091201a5178a877458c1a1d3604e790d27cad2296582f16d0 3840 switchbot-api_3.0.0-1.debian.tar.xz"
   ],
   "Dgit": [
-    "9b5304b4e6781ac5155b8b52990a596e567ce71e debian archive/debian/2.13.1-1 https://git.dgit.debian.org/switchbot-api"
+    "1cb03cf2e51aa15ee6707b5bd299d44a60f83d8b debian archive/debian/3.0.0-1 https://git.dgit.debian.org/switchbot-api"
   ],
   "Directory": [
     "pool/main/s/switchbot-api"
   ],
   "Files": [
-    "8283a622e46cb57f2d1823a62ec477f0 2732 switchbot-api_2.13.1-1.dsc 18a09072487610ab0c77655838d7be00 60940 switchbot-api_2.13.1.orig.tar.xz 3e8d8734e46812160fa235fc92dde355 3816 switchbot-api_2.13.1-1.debian.tar.xz"
+    "b81be3f38268e3afa162c477e7db22fe 2727 switchbot-api_3.0.0-1.dsc 959df31eceb1b4ed02ef060ea96edb4c 105388 switchbot-api_3.0.0.orig.tar.xz 267c599a55fbc148ff3aa4274c0efcab 3840 switchbot-api_3.0.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Git-Tag-Info": [
-    "tag=6360a1c4a3d0550a5bb161202c5c870dc54f0095 fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
+    "tag=15a0a616a4998d98a6bb35e333fccf1e10d155a4 fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
   ],
   "Git-Tag-Tagger": [
     "Edward Betts \u003cedward@4angle.com\u003e"
@@ -66,6 +66,6 @@
     "https://salsa.debian.org/homeassistant-team/deps/switchbot-api.git"
   ],
   "Version": [
-    "2.13.1-1"
+    "3.0.0-1"
   ]
 }

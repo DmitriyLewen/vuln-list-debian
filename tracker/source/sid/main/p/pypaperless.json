@@ -12,16 +12,25 @@
     "python3-aiohttp \u003c!nocheck\u003e, python3-aioresponses \u003c!nocheck\u003e, python3-covdefaults \u003c!nocheck\u003e, python3-pydantic \u003c!nocheck\u003e, python3-pydantic-settings \u003c!nocheck\u003e, python3-pytest \u003c!nocheck\u003e, python3-pytest-asyncio \u003c!nocheck\u003e, python3-pytest-cov \u003c!nocheck\u003e, python3-pytest-httpx \u003c!nocheck\u003e, python3-yarl \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "f6b31073829750d3877872bf825fb33e005ba3ca7eda503a6037e4ba5542039e 2464 pypaperless_6.0.2-2.dsc 37ef301b0504aa1fd9509fbb7005b90d12a56f4a287cd1de2762549c244c868a 281133 pypaperless_6.0.2.orig.tar.gz 1be62531f8cc02ab3126013b5b64ba0f89bed444a7fac9fca5eaa5ba96f19b99 2936 pypaperless_6.0.2-2.debian.tar.xz"
+    "d3d14e1f4f208fa759a2f4865a138d2696b175d08e4b04ee011975487caf9f14 2708 pypaperless_6.0.4-1.dsc 3470e91debfd57630bc4948b47fc94cb18174af13b06674b25ce607744b9edae 301730 pypaperless_6.0.4.orig.tar.gz 97c7fd2684933d0b3dd5c9cc239a975be9bab6e2b4836bd94124595dcc0adb58 2956 pypaperless_6.0.4-1.debian.tar.xz"
+  ],
+  "Dgit": [
+    "d2007d9d4438a674b7074d3126257b5c50d3980a debian archive/debian/6.0.4-1 https://git.dgit.debian.org/pypaperless"
   ],
   "Directory": [
     "pool/main/p/pypaperless"
   ],
   "Files": [
-    "422667fb8c89c058ce76b31ae720a602 2464 pypaperless_6.0.2-2.dsc cdf19866cc0a80555f7bcd795a51bb5a 281133 pypaperless_6.0.2.orig.tar.gz 7e72d36080630d562f43fa52cdacf57a 2936 pypaperless_6.0.2-2.debian.tar.xz"
+    "c4f3d15e0af4c40d11f2fceb9e3a7c47 2708 pypaperless_6.0.4-1.dsc 49a935407a895ae664e28880cc55ddb6 301730 pypaperless_6.0.4.orig.tar.gz 1b0aee00d0f581073cce355811cb9902 2956 pypaperless_6.0.4-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
+  ],
+  "Git-Tag-Info": [
+    "tag=42520d73df643fdfffc1b149283a149b702b2a71 fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
+  ],
+  "Git-Tag-Tagger": [
+    "Edward Betts \u003cedward@4angle.com\u003e"
   ],
   "Homepage": [
     "https://github.com/tb1337/paperless-api"
@@ -57,6 +66,6 @@
     "https://salsa.debian.org/python-team/packages/pypaperless.git"
   ],
   "Version": [
-    "6.0.2-2"
+    "6.0.4-1"
   ]
 }

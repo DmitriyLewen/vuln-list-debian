@@ -9,7 +9,7 @@
     "debhelper-compat (= 13), dh-python, dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-hypothesis \u003c!nocheck\u003e, python3-pytest \u003c!nocheck\u003e, python3-pytest-benchmark \u003c!nocheck\u003e, python3-setuptools"
   ],
   "Checksums-Sha256": [
-    "5fdc86fe2993ffc778de9aca4a518f1b303aedeca51c0801040e377c5b1a2c93 3062 jsonpath-ng_1.15.0+ds-1.dsc 01197f3b34b4bb860fb5f8cc122530f5428ed25b91360d6df1f90488d5eec817 104532 jsonpath-ng_1.15.0+ds.orig.tar.xz aa4f9631f559a83a00ae4699f80e2f2db09710d48de5fecf02f59ef975678c94 5184 jsonpath-ng_1.15.0+ds-1.debian.tar.xz"
+    "7b5c11cc564a143f24cbaf99063bc5f69964ca285699a0e21e52729872f2b317 3062 jsonpath-ng_1.17.0+ds-1.dsc 46fe824d94f3eb74b5b06d66f30a6e2c69186a7fa9f005ae17ce9461001810af 112588 jsonpath-ng_1.17.0+ds.orig.tar.xz d4d59db29f6d8939bd468030f3a18a2035ed24727f55bb51752c7bac1f355c3d 5216 jsonpath-ng_1.17.0+ds-1.debian.tar.xz"
   ],
   "Description": [
     "Robust and extended implementation of JSONPath for Python The Python JSONPath Next-Generation library provides a robust and significantly extended implementation of JSONPath for Python. . It is a final implementation of JSONPath for Python that aims to be standard compliant, including arithmetic and binary comparison operators, as defined in the original `JSONPath proposal`. . This library differs from other JSONPath implementations in that it is a full *language* implementation, meaning the JSONPath expressions are first class objects, easy to analyze, transform, parse, print, and extend. . This package merges both `jsonpath-rw` and `jsonpath-rw-ext` and provides several AST API enhancements, such as the ability to update or removes nodes in the tree."
@@ -18,7 +18,7 @@
     "pool/main/j/jsonpath-ng"
   ],
   "Files": [
-    "45f8ec66adcdd22b37e45fee6b40d595 3062 jsonpath-ng_1.15.0+ds-1.dsc 193ca80cf96daf1ff66ba60577789b58 104532 jsonpath-ng_1.15.0+ds.orig.tar.xz f34a826eda1d38d4422efbff6404cea2 5184 jsonpath-ng_1.15.0+ds-1.debian.tar.xz"
+    "5cd44479ef62226e61f4bf4f493d944f 3062 jsonpath-ng_1.17.0+ds-1.dsc 839cfd7a75fadc10246c38fa5a3784d8 112588 jsonpath-ng_1.17.0+ds.orig.tar.xz 9e3912cf3be75d100b8946e56037c191 5216 jsonpath-ng_1.17.0+ds-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/debian-gis-team/jsonpath-ng.git"
   ],
   "Version": [
-    "1.15.0+ds-1"
+    "1.17.0+ds-1"
   ]
 }

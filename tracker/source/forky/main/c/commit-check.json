@@ -9,13 +9,13 @@
     "debhelper-compat (= 14), dh-sequence-python3, dh-sequence-single-binary, pybuild-plugin-pyproject, python3-all, python3-setuptools, python3-setuptools-scm"
   ],
   "Checksums-Sha256": [
-    "538070cdb76f6b1f8774514e76b63a4aa981e3341905ff97620b138469a7ad08 1402 commit-check_2.19.3-1.dsc b66d7ca7d826d74d0e33bffe41f984f011e9e600ed32c8cb358e38e5087c91a5 430388 commit-check_2.19.3.orig.tar.xz 5b0341d21413239e84433a743200e6bfb055e397e9d48a00bc739ab466d81b1b 2036 commit-check_2.19.3-1.debian.tar.xz"
+    "d0edaa29f1605ed7fb46e99b70dc2f4cfff0149f5b31ee6007b4e7b50c2f8a8c 1402 commit-check_2.26.2-1.dsc c64e1d3cf225dec4ce0476528ea4b09a155f57ca0bd767fb11164c812e587822 488332 commit-check_2.26.2.orig.tar.xz 6c9cf3bf1d94147f331ebb4ab9148e25d2565061430e497241ec6ed5e7e98258 2112 commit-check_2.26.2-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/c/commit-check"
   ],
   "Files": [
-    "9c3b0106a0ab0da0b70f2eb48b7fd033 1402 commit-check_2.19.3-1.dsc 6b949e4649fb955bdd008105a79d8efb 430388 commit-check_2.19.3.orig.tar.xz b2bda4931ef06554f51b2b5d45274fc9 2036 commit-check_2.19.3-1.debian.tar.xz"
+    "d7b117be4a0aaa5446036b2b5adfe03d 1402 commit-check_2.26.2-1.dsc e12202ac37478a7ef5758c8c89eb2371 488332 commit-check_2.26.2.orig.tar.xz dfbbe7f2e1d2e35aec5dd7150348ba07 2112 commit-check_2.26.2-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -48,6 +48,6 @@
     "https://forgejo.debian.net/git/commit-check"
   ],
   "Version": [
-    "2.19.3-1"
+    "2.26.2-1"
   ]
 }

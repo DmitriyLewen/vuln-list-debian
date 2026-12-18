@@ -9,22 +9,22 @@
     "debhelper-compat (= 14), dh-sequence-python3, dh-sequence-single-binary, pybuild-plugin-pyproject, python3-all, python3-arabic-reshaper \u003c!nocheck\u003e, python3-bidi \u003c!nocheck\u003e, python3-flit, python3-fonttools \u003c!nocheck\u003e, python3-pil \u003c!nocheck\u003e, python3-pycryptodome \u003c!nocheck\u003e, python3-pytest \u003c!nocheck\u003e, python3-pytest-cov \u003c!nocheck\u003e, python3-pytest-timeout \u003c!nocheck\u003e, python3-yaml \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "5f060acb704d8266925ba368afbc1caa2001d9e82bda64ba4022d9d9d56fed9f 2633 pypdf_6.21.4-1.dsc 4e6d6dc53f362b7954334218dbc8fac3a6f5f4c2e5b8e66d456a52507792d23e 8511664 pypdf_6.21.4.orig.tar.xz 4a3692049f6aa2d116bf5e483280d7672c180646fa1951e13662eec6d0b8f3c3 13264 pypdf_6.21.4-1.debian.tar.xz"
+    "e74928ad075092a0e2ba70cb7f7f4919bbd4406771038ddcf0b4026c9ae1bbb3 2625 pypdf_7.3.1-1.dsc 88460aff487515c35d6864162349bd78046d8b962deabd7cbf01a2d77800d8d3 8624256 pypdf_7.3.1.orig.tar.xz 622ad9258fc365bc9fe01407180c35f42acac7047f6435157652723aba12400d 12628 pypdf_7.3.1-1.debian.tar.xz"
   ],
   "Dgit": [
-    "a4b9b36a086ca94b2db096c1a631545d1330d206 debian archive/debian/6.21.4-1 https://git.dgit.debian.org/pypdf"
+    "71b2d5e2254ddd6cc230ac304384cd6b7efc45c4 debian archive/debian/7.3.1-1 https://git.dgit.debian.org/pypdf"
   ],
   "Directory": [
     "pool/main/p/pypdf"
   ],
   "Files": [
-    "c8c34093e2a606c0527f6299d618d1b8 2633 pypdf_6.21.4-1.dsc 50cde0ed3dfe3fc1c823d89788fcff71 8511664 pypdf_6.21.4.orig.tar.xz 0321d04d390dd4341774573fe3e7043d 13264 pypdf_6.21.4-1.debian.tar.xz"
+    "8c5cd3281896b913f4c1861bb9b93d2e 2625 pypdf_7.3.1-1.dsc 0f8d41e0414521d0e5bb0c72e94cf5ec 8624256 pypdf_7.3.1.orig.tar.xz aafdbd1bb5c276de6f55928b758090c6 12628 pypdf_7.3.1-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Git-Tag-Info": [
-    "tag=bd8050a42a11217850b115168e490cd1905ee80a fp=2b2e0e3fb52f5a53164cabca05b8f2b072a0e0eb"
+    "tag=479d9ad8e3abce0e03d2ef61218d0b9487d46a87 fp=2b2e0e3fb52f5a53164cabca05b8f2b072a0e0eb"
   ],
   "Git-Tag-Tagger": [
     "Pieter Lenaerts \u003cplenae@disroot.org\u003e"
@@ -63,6 +63,6 @@
     "https://salsa.debian.org/python-team/packages/pypdf.git"
   ],
   "Version": [
-    "6.21.4-1"
+    "7.3.1-1"
   ]
 }

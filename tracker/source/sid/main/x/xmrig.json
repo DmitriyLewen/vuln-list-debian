@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), cmake, libstdc++6, libfmt-dev, libhwloc-dev, libssl-dev, libuv1-dev, opencl-c-headers, rapidjson-dev, help2man"
   ],
   "Checksums-Sha256": [
-    "13fd7845f0049a76db93e1614a889f4b92bbe4dfc501fa11a074e83fb9afec19 2090 xmrig_6.26.0+dfsg-1.dsc 4cb44dfd57b92a520e70b407b484eda8021fc276b75a969dd6314c914b6495bc 1065524 xmrig_6.26.0+dfsg.orig.tar.xz 846298f79d3d803dd1ef518d89a1cb3b41beb7eaef20f76b5a489856646e9945 8584 xmrig_6.26.0+dfsg-1.debian.tar.xz"
+    "a3b47d582235743cb144bf70c4d37e146da3877d4cad9ecb17fec716f8fd7731 2090 xmrig_6.27.0+dfsg-1.dsc a837f3b7d939df998885ac11fe744e2f707a8e89403dfef8ff1c893d131c558b 1069356 xmrig_6.27.0+dfsg.orig.tar.xz 77afc88119179a9bc3cddcf19d1e959c00ef2e79e45277982371b939d1a5b6ad 8652 xmrig_6.27.0+dfsg-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/x/xmrig"
   ],
   "Files": [
-    "3eb94a62d288095df5c6e63709efd578 2090 xmrig_6.26.0+dfsg-1.dsc 74e843588fd1465e82fecd5f1729dcfd 1065524 xmrig_6.26.0+dfsg.orig.tar.xz 6d5d398248d903a51b997f8bcbe7e0d4 8584 xmrig_6.26.0+dfsg-1.debian.tar.xz"
+    "86a2fd22751e3d692525318d68a25798 2090 xmrig_6.27.0+dfsg-1.dsc be628b64486ad2d4c2d223a3185cde33 1069356 xmrig_6.27.0+dfsg.orig.tar.xz eb4b81d8056f70393d4acd90e7fa9020 8652 xmrig_6.27.0+dfsg-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/cryptocoin-team/xmrig.git"
   ],
   "Version": [
-    "6.26.0+dfsg-1"
+    "6.27.0+dfsg-1"
   ]
 }

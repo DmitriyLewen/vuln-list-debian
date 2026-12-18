@@ -3,19 +3,19 @@
     "any"
   ],
   "Binary": [
-    "postgresql-18-semver"
+    "postgresql-19-semver"
   ],
   "Build-Depends": [
     "debhelper-compat (= 13), architecture-is-64-bit \u003c!pkg.postgresql.32-bit\u003e, postgresql-all \u003c!nocheck\u003e, postgresql-server-dev-all"
   ],
   "Checksums-Sha256": [
-    "b8596b1eeba777591c80025772a8337922dccfbf3fc80ebcea71920bacb2dcb8 2205 postgresql-semver_0.42.0-1.dsc b03e3f24ceddb59f50c901163d16b3b70e8189b0d8731a9094107109eefae678 46744 postgresql-semver_0.42.0.orig.tar.gz f49c80e5cb8133a684580f8b3692d8f4232d5438f124f1caf4d63e18398ddff5 3740 postgresql-semver_0.42.0-1.debian.tar.xz"
+    "4813e32e3ebd7e053e383b8c131b21c94fd980815acf01cf186a6689307fedd7 2205 postgresql-semver_0.43.0-2.dsc de6876c7aec8820c3e5e0ca0314b63152b148eea8c5969fbcce7182237e7ccf4 47545 postgresql-semver_0.43.0.orig.tar.gz 61085e7c440cc5cc8c9f098d098cf07f86a60600f8157dbb97b4d49c1169ecd7 3788 postgresql-semver_0.43.0-2.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/p/postgresql-semver"
   ],
   "Files": [
-    "26a4c495b6787bde9189b94596625fd1 2205 postgresql-semver_0.42.0-1.dsc 8e7a44c2a498c18c078520d7085da272 46744 postgresql-semver_0.42.0.orig.tar.gz 0cae825db3ab7eba1b1f9b2570ee989a 3740 postgresql-semver_0.42.0-1.debian.tar.xz"
+    "eba603d900151f8a4f5af739a9de041d 2205 postgresql-semver_0.43.0-2.dsc 237b92bab0eba7a257cc90f8dd406676 47545 postgresql-semver_0.43.0.orig.tar.gz 7e92edd0bf1ec8e3a8c9cdb3f72f1246 3788 postgresql-semver_0.43.0-2.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -30,7 +30,7 @@
     "postgresql-semver"
   ],
   "Package-List": [
-    "postgresql-18-semver deb database optional arch=any"
+    "postgresql-19-semver deb database optional arch=any"
   ],
   "Priority": [
     "extra"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/debian/postgresql-semver.git"
   ],
   "Version": [
-    "0.42.0-1"
+    "0.43.0-2"
   ]
 }

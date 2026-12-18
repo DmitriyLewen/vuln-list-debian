@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-hatch-vcs, python3-hatchling, python3-jsonschema, python3-magicgui, python3-napari-plugin-engine, python3-numpy, python3-platformdirs, python3-psygnal, python3-pydantic, python3-pydantic-extra-types, python3-pytest, python3-pytest-pretty, python3-tomli-w, python3-typer, python3-yaml"
   ],
   "Checksums-Sha256": [
-    "ef47db0f7d01d4d0d8ea0bd544e60deb0e0cb012ffa324ac54e7ecc8bc9d82ef 2408 python-npe2_0.8.3-1.dsc abb1ce7f3ff2b5706822fd85d1ff2de253403ee0686cdb6b6873f3b575b334f7 127171 python-npe2_0.8.3.orig.tar.gz aee803cd347a9b6ce5ab5e757587c54447e90dd45aa85a726d3fec6ba3ec051c 3008 python-npe2_0.8.3-1.debian.tar.xz"
+    "92430a6be85174179e380886fe8c1a268cabf8ce8a817e68257ab5c0f96bfb96 2413 python-npe2_0.10.2-1.dsc 3ceb5a7d3345e783de44c9e48fa33c3218ea32cdf3199bf81ee5989b0c6dacf3 138962 python-npe2_0.10.2.orig.tar.gz 6f3a62787ae26114224681f7cf67a2301da41425e0842c435f5a128c63621dc2 3120 python-npe2_0.10.2-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/p/python-npe2"
   ],
   "Files": [
-    "c7c021bdc6816fd483aa72a016986b27 2408 python-npe2_0.8.3-1.dsc 8b1b4a5a9b8b6d9be455ed5f9bd5bcaa 127171 python-npe2_0.8.3.orig.tar.gz 39a5251bb7e94996b53802782af0b1cb 3008 python-npe2_0.8.3-1.debian.tar.xz"
+    "32b011f19115e8b99939f11d3dea36e4 2413 python-npe2_0.10.2-1.dsc d2d31b869fe8339b9402d28e7d4c0dd9 138962 python-npe2_0.10.2.orig.tar.gz f9182275f0e31faf65ff0f752b449b5e 3120 python-npe2_0.10.2-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -39,7 +39,7 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.6.2.0"
+    "4.7.4"
   ],
   "Testsuite": [
     "autopkgtest-pkg-pybuild"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/python-team/packages/python-npe2.git"
   ],
   "Version": [
-    "0.8.3-1"
+    "0.10.2-1"
   ]
 }

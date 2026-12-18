@@ -9,19 +9,19 @@
     "libgmp-dev (\u003c\u003c 2:6)"
   ],
   "Build-Depends": [
-    "dpkg-dev (\u003e= 1.22.5), autoconf, automake, debhelper-compat (= 13), debhelper (\u003e= 13.11.6), dh-strip-nondeterminism, libavahi-client-dev, libavahi-common-dev, libdbus-1-dev, libgnutls28-dev, libkrb5-dev, libpam0g-dev, libpaper-dev, libsystemd-dev [linux-any], libtool, libusb-1.0-0-dev [!hurd-any], patch, pkg-config, po-debconf, po4a, zlib1g-dev"
+    "dpkg-dev (\u003e= 1.22.5), debhelper-compat (= 13), dh-strip-nondeterminism, libavahi-client-dev, libavahi-common-dev, libdbus-1-dev, libgnutls28-dev, libkrb5-dev, libpam0g-dev, libpaper-dev, libsystemd-dev [linux-any], libtool, libusb-1.0-0-dev [!hurd-any], pkgconf, po4a, zlib1g-dev"
   ],
   "Build-Depends-Arch": [
-    "dpkg-dev (\u003e= 1.22.5), dh-apparmor"
+    "dh-apparmor"
   ],
   "Checksums-Sha256": [
-    "f08b1fa714f42f61499ed122d2dd6329094b21e1096fef295aa390a98bd9bc9a 3445 cups_2.4.18-1.dsc 8fe23bf4905f8889f4bd5ebf375e81916e84754bfc59eccc88cfd7b1e97a741b 8162114 cups_2.4.18.orig.tar.gz 7d46b4bf202421e898ad713134ac2d189adf64ceea074f04495d8e9657c20dd9 228 cups_2.4.18.orig.tar.gz.asc 3d8dd29c30e721fc449fff3058b4eab72599ae3d7a644e4996493351b9a35001 388160 cups_2.4.18-1.debian.tar.xz"
+    "43c53d04235f5ecf5d3095484cf543f231b56388fd597a43757827b2c9d3b0c3 3357 cups_2.4.21-1.dsc 7ec48cf2a818266a31f8c38cb4c986c689f7776605de83b352a55e7281bea70f 8173615 cups_2.4.21.orig.tar.gz 944bea759e225cc552bfa0900e1f55a1bcfd1ef9e7c778a9d957d19bba65e454 228 cups_2.4.21.orig.tar.gz.asc 4ed2f68e224458ec96b5e8db2ad4106e0d1923079345d10cf7ca3e72a23ccdef 388632 cups_2.4.21-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/c/cups"
   ],
   "Files": [
-    "b82f85c0bda5315318cf4722962a4b75 3445 cups_2.4.18-1.dsc 2ad2597faf85aa1de278615ae0ac054a 8162114 cups_2.4.18.orig.tar.gz 163c5a7dd344dc304fc548fefd11d688 228 cups_2.4.18.orig.tar.gz.asc 243c9a604fd4dfe972913b8705cebd08 388160 cups_2.4.18-1.debian.tar.xz"
+    "0369a8512fbe692f75e25e40acc0590c 3357 cups_2.4.21-1.dsc 251b40d666fafbbb5ba47b15760b8445 8173615 cups_2.4.21.orig.tar.gz db136abb1cbc46999dd774111c2f475a 228 cups_2.4.21.orig.tar.gz.asc 78fa7c1ec7a8f90ef1892a5bfb910887 388632 cups_2.4.21-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -45,7 +45,7 @@
     "net"
   ],
   "Standards-Version": [
-    "4.6.2"
+    "4.7.4"
   ],
   "Testsuite": [
     "autopkgtest"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/printing-team/cups.git"
   ],
   "Version": [
-    "2.4.18-1"
+    "2.4.21-1"
   ]
 }

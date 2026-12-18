@@ -9,13 +9,13 @@
     "debhelper-compat (= 14), dh-sequence-kf6, dh-sequence-single-binary, cmake (\u003e= 3.16~), extra-cmake-modules (\u003e= 6.0.0~), gettext, libkdegames6-dev (\u003e= 4:6.0.0~), libkf6config-dev (\u003e= 6.0.0~), libkf6configwidgets-dev (\u003e= 6.0.0~), libkf6coreaddons-dev (\u003e= 6.0.0~), libkf6crash-dev (\u003e= 6.0.0~), libkf6dbusaddons-dev (\u003e= 6.0.0~), libkf6doctools-dev (\u003e= 6.0.0~), libkf6i18n-dev (\u003e= 6.0.0~), libkf6xmlgui-dev (\u003e= 6.0.0~), qt6-base-dev (\u003e= 6.5.0~), qt6-svg-dev (\u003e= 6.5.0~)"
   ],
   "Checksums-Sha256": [
-    "673eac4fa3ed03b7e2ed902d8a005258a02f6f319714918fa16811e225fb1ea1 2654 kspaceduel_26.08.2-1.dsc 90dcd2aaa34bc66ff350ff958d60a4034e7ca7359bc83ede963edf472a4100de 637064 kspaceduel_26.08.2.orig.tar.xz 3498561b361e2adf248be273bef8bdfccf9c4345ffd730a7a40b144d1b9b74a6 833 kspaceduel_26.08.2.orig.tar.xz.asc 254a289cacf8a05f5b394cbaf32ed1a74b620056df091f881d0c7b54e636aafc 11636 kspaceduel_26.08.2-1.debian.tar.xz"
+    "ad46818faf89d42bec90d3b0d7af8982617b3535801c91e90d788ac541dbff87 2654 kspaceduel_26.12.0-1.dsc 43e5d85e3322035f194d6a66ba83eddcdad2adb0e6136bb8ccb5b2681922293c 641548 kspaceduel_26.12.0.orig.tar.xz 0475773edf13021a212d35ff8e386f0648344bfcf5c936ca9e758636c3e958fd 833 kspaceduel_26.12.0.orig.tar.xz.asc 2c25a8fb79b65561f75bed8133082c14d0ae32cd31cb94bddcbaff1d09fc514c 11592 kspaceduel_26.12.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/k/kspaceduel"
   ],
   "Files": [
-    "e32ac6d99237d0f30608f9c26a0b5ce9 2654 kspaceduel_26.08.2-1.dsc 393ec094ac72b4594dfd05ac4c060d8d 637064 kspaceduel_26.08.2.orig.tar.xz cc81d29fbd75e0b870fcb5ca9655ca23 833 kspaceduel_26.08.2.orig.tar.xz.asc acc2a43f7e83c13677f5207df986a6f3 11636 kspaceduel_26.08.2-1.debian.tar.xz"
+    "f2c77c20998503142a4f886230c2a266 2654 kspaceduel_26.12.0-1.dsc 51837bd318537e6d88cb10cc14ea8780 641548 kspaceduel_26.12.0.orig.tar.xz 5f0910c9b35756af3f60d4f3cc489669 833 kspaceduel_26.12.0.orig.tar.xz.asc 6d8171b60bd116029615f885414118d1 11592 kspaceduel_26.12.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/qt-kde-team/kde/kspaceduel.git"
   ],
   "Version": [
-    "4:26.08.2-1"
+    "4:26.12.0-1"
   ]
 }

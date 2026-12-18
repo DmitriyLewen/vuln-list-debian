@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), dh-exec, docbook-xsl, xsltproc"
   ],
   "Checksums-Sha256": [
-    "d58192ffc95ac4550a2f7bf96b0210ac85ef238ee17f211127cb01f8c09e58d4 1814 corindo-cli_0.0.3-1.dsc 5775c82edf8d49a1029d0887c9b7aa321a09efb07221435523ae2223430609c1 6229 corindo-cli_0.0.3.orig.tar.gz 6d8c0d6b9577ce9fc976ce77eb529dff3b03f93d84ad24393fc408b59cac7a43 4392 corindo-cli_0.0.3-1.debian.tar.xz"
+    "ffccec34f22fd179574bf22f60b92dc2824a547b63809e9e80675a39c77ab6dd 1840 corindo-cli_0.0.6-1.dsc 1dc54ea8c65a0210410be20ccbf64789c4b5792de0bf3e14cffcd6eee9f86fb4 42320 corindo-cli_0.0.6.orig.tar.gz 6b5e479e60a6ba78c5218a4ce5873870253037198999a9c54edf7b64c6780c33 4572 corindo-cli_0.0.6-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/c/corindo-cli"
   ],
   "Files": [
-    "c3a70306e0bde9933c00c21bdf0efcb6 1814 corindo-cli_0.0.3-1.dsc 1d01c75e8e58300f39271a31d03c2970 6229 corindo-cli_0.0.3.orig.tar.gz c71ce3a2954fa1be449e550249123b9d 4392 corindo-cli_0.0.3-1.debian.tar.xz"
+    "e84903bfd72230be7ef2e37d0743550e 1840 corindo-cli_0.0.6-1.dsc 9b4470982b0b08938298c71354ba8432 42320 corindo-cli_0.0.6.orig.tar.gz 00a808e609da7defdd5a610256683d8f 4572 corindo-cli_0.0.6-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -41,7 +41,10 @@
   "Standards-Version": [
     "4.7.4"
   ],
+  "Testsuite": [
+    "autopkgtest"
+  ],
   "Version": [
-    "0.0.3-1"
+    "0.0.6-1"
   ]
 }

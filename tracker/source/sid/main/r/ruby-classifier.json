@@ -6,16 +6,16 @@
     "ruby-classifier"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 14), gem2deb, rake, ruby-fast-stemmer"
+    "debhelper-compat (= 14), dh-sequence-single-binary, gem2deb, rake, ruby-fast-stemmer, ruby-minitest, ruby-rantly, ruby-simplecov, ruby-webmock"
   ],
   "Checksums-Sha256": [
-    "3edb275d8f850b99d208f3a92a1a277592cdba04558955d959d8b8ebab760ec5 2062 ruby-classifier_2.7.0-1.dsc 4961c729ec124197cfaff650918280280daef4a169f32bec43a304eb15c740ac 137591 ruby-classifier_2.7.0.orig.tar.gz dc30f85e7a4d992ec5fbdeab304915fc54196a2ae66e77872084e4c5c57dbc6e 4388 ruby-classifier_2.7.0-1.debian.tar.xz"
+    "592644d28abc45993d6cd6f1e97701d459ce9364f80b066d06c8dce91b64c9aa 2147 ruby-classifier_2.7.2-2.dsc 32bc15f06b7286032a22f873694c2687f366c23a4e79ccb6eea13e2491b4b5f4 143455 ruby-classifier_2.7.2.orig.tar.gz 2efb0a6917fc9ffdad80dec04bf9f6b2a9e4c5a547d1fcafa8ae8296e590c921 4592 ruby-classifier_2.7.2-2.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/ruby-classifier"
   ],
   "Files": [
-    "155475741ddecd90d75818cffaf8d33e 2062 ruby-classifier_2.7.0-1.dsc ec2083eee3e20eff352cfcc8893ab9d7 137591 ruby-classifier_2.7.0.orig.tar.gz e485c106e4b925dd95b8fad758450eab 4388 ruby-classifier_2.7.0-1.debian.tar.xz"
+    "2f254af431aca890505aeeabcce628cf 2147 ruby-classifier_2.7.2-2.dsc 414a5bb188a72a061ec15a8cacc46486 143455 ruby-classifier_2.7.2.orig.tar.gz 773d76e8a12ded612799ac715e4d18c2 4592 ruby-classifier_2.7.2-2.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/ruby-team/ruby-classifier.git"
   ],
   "Version": [
-    "2.7.0-1"
+    "2.7.2-2"
   ]
 }

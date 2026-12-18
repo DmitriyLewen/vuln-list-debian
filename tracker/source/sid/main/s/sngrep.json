@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), libgcrypt20-dev, libgnutls28-dev | gnutls-dev, libncurses-dev, libpcap-dev, libpcre2-dev"
   ],
   "Checksums-Sha256": [
-    "142a06e5f0c8b4b464ad197e5439d6042c663241c4e31e2513d762e330a700e0 1668 sngrep_1.9.0-1.dsc db1d45a27c5682a83ac9caedbca9a0af530c6da744b645d3f9b336d7ad2fc6a9 288949 sngrep_1.9.0.orig.tar.gz 4fdcf7dcc08f6125560baddc095dbfba550736e257748592b44a94f8af275676 488 sngrep_1.9.0.orig.tar.gz.asc 0a3beb23b2893d952401fc6d172951a813cf98ae66620a9eedaeab3a9818487e 5188 sngrep_1.9.0-1.debian.tar.xz"
+    "a99935942f12cb93f01ad3cd96e4074e19b2c7dcaa60fff843ba348215fbd34d 1678 sngrep_1.10.1-1.dsc ea7c0d19a9a9bc43f475483680142cd63696cc387130a3edbe47e725c112487f 323341 sngrep_1.10.1.orig.tar.gz 41ea59493cf6b01c801fb1e8e75c2ebd7f0374fe1bde88e0f874bb3e7cd61ce2 488 sngrep_1.10.1.orig.tar.gz.asc c57ba69d7156f2ec168bab537c7956b9ee4e3f40753ae13d5132bb2dbdfdd72f 5224 sngrep_1.10.1-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/s/sngrep"
   ],
   "Files": [
-    "8654942515473eef37002e67952f35f9 1668 sngrep_1.9.0-1.dsc a12d94deadb7fc10a176e3733320ae9c 288949 sngrep_1.9.0.orig.tar.gz 27978e5826c28712a2225d7a3ba2c382 488 sngrep_1.9.0.orig.tar.gz.asc 6ecaf2e5e10c28b521c3e05ae16711b8 5188 sngrep_1.9.0-1.debian.tar.xz"
+    "9bf3b4e14ed33fa799b8494e0d9555fd 1678 sngrep_1.10.1-1.dsc 755568a0b57654810b9ca6354b693cba 323341 sngrep_1.10.1.orig.tar.gz 97577657cdbd24de1aeb9bf196a1b4ee 488 sngrep_1.10.1.orig.tar.gz.asc 2df11e6cce231c5a04b9dddad82ff639 5224 sngrep_1.10.1-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/pkg-voip-team/sngrep.git"
   ],
   "Version": [
-    "1.9.0-1"
+    "1.10.1-1"
   ]
 }

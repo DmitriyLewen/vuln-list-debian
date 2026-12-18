@@ -9,7 +9,7 @@
     "cmake, debhelper-compat (= 14), libspdlog-dev, libsystemd-dev, pkgconf, qt6-base-private-dev (\u003e= 6.10)"
   ],
   "Checksums-Sha256": [
-    "ea2409706a30cd76d232107d0ebb64a1293d081bc53929703ea67f3018d39444 2280 dtk6log_6.7.46-1.dsc 2ffe8c9235ba3e98a931a4acf9c0c2ff9f1aaceeeaea26b00fae025e51913c0a 57285 dtk6log_6.7.46.orig.tar.gz 10504aa9bbb8a8a20e08ce62e8aebe49b193d44991391397e0424dde8133993c 2748 dtk6log_6.7.46-1.debian.tar.xz"
+    "b0a6e18f34b780b1da6ef41361a7cf8a74d7b7d3f5749fc956cd0d37a9d0f68f 2280 dtk6log_6.7.53-1.dsc ee9cb48e55e7ab31cf093c52e8f4f553ca45d689703f5f8c5a78bf45aa522711 57750 dtk6log_6.7.53.orig.tar.gz 3623f29463b297d2aec0396d7b22add0f5f0c9d33f5f6ecfbd9c058cffdf428f 5036 dtk6log_6.7.53-1.debian.tar.xz"
   ],
   "Description": [
     "Simple, convenient and thread-safe C++ Qt6 logger library Dtklog provides a simple, convenient and thread-safe logger for Qt6-based C++ applications."
@@ -18,7 +18,7 @@
     "pool/main/d/dtk6log"
   ],
   "Files": [
-    "39170a458fff28fc4900eda852c45052 2280 dtk6log_6.7.46-1.dsc 6bab167521ecbc9f3863268e0ca77806 57285 dtk6log_6.7.46.orig.tar.gz 3ca1943f37a14aeef8c67fe5910dd7ca 2748 dtk6log_6.7.46-1.debian.tar.xz"
+    "bf0587f7b6d11ca99c9fe0dc3b285fc1 2280 dtk6log_6.7.53-1.dsc 5f3cc5929eb3fd77b4ca7cfc513f2fdc 57750 dtk6log_6.7.53.orig.tar.gz d3aa6f29bda64b364c87d0c9889a1878 5036 dtk6log_6.7.53-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/pkg-deepin-team/dtk6log.git"
   ],
   "Version": [
-    "6.7.46-1"
+    "6.7.53-1"
   ]
 }

@@ -6,16 +6,16 @@
     "python3-pytest-codspeed"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-sequence-python3, libpython3-all-dev, pybuild-plugin-pyproject, python3-all, python3-filelock \u003c!nocheck\u003e, python3-pytest \u003c!nocheck\u003e, python3-pytest-benchmark \u003c!nocheck\u003e, python3-rich \u003c!nocheck\u003e, python3-setuptools, valgrind [amd64 arm64]"
+    "debhelper-compat (= 14), dh-sequence-python3, libpython3-all-dev, pybuild-plugin-pyproject, python3-all, python3-filelock \u003c!nocheck\u003e, python3-pytest \u003c!nocheck\u003e, python3-pytest-benchmark \u003c!nocheck\u003e, python3-rich \u003c!nocheck\u003e, python3-setuptools, valgrind [amd64 arm64]"
   ],
   "Checksums-Sha256": [
-    "1ed71e65c1dd3f974a30ce122c9ca50f79b4bfd203dabc91954ab1a83f634c32 2354 pytest-codspeed_5.0.3-3.dsc 918f33b1c12b24f36c4fb909a62e21e78bf3cf71042f2e747774cc8d111f88ec 60692 pytest-codspeed_5.0.3.orig.tar.gz 9c34582a06223fc1984d5ced2a9b4f57867296fdfd1485b529892041dfa76507 149740 pytest-codspeed_5.0.3-3.debian.tar.xz"
+    "02b9ef406bcd7af0e3eb33ec40dbab1c2c77b6db557dc1c0b6990d7f6fd60c36 2363 pytest-codspeed_5.1.0-1.dsc 28987f9625d7d1e3b2aec529b4e8ace83bf989d91434614d5fc3d0af1067ad40 103873 pytest-codspeed_5.1.0.orig.tar.gz 1f23672d2c13f855d8eac52a75061d0ac16404094d8b6229914e686ea9446746 149632 pytest-codspeed_5.1.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/p/pytest-codspeed"
   ],
   "Files": [
-    "03a7dd442b8d43d42549376407887412 2354 pytest-codspeed_5.0.3-3.dsc b48e07707082f69b666c4c1c5e39e57c 60692 pytest-codspeed_5.0.3.orig.tar.gz 7b96245655e134c95fd191c569efd222 149740 pytest-codspeed_5.0.3-3.debian.tar.xz"
+    "de9eb713bffc54d7c3b66af42ca564b9 2363 pytest-codspeed_5.1.0-1.dsc 73ccac0e9e3ed5a493b36049e444d644 103873 pytest-codspeed_5.1.0.orig.tar.gz 7349fb6d3a446f8596d2027780204e6a 149632 pytest-codspeed_5.1.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -45,7 +45,7 @@
     "autopkgtest, autopkgtest-pkg-pybuild"
   ],
   "Uploaders": [
-    "Kathara Sasikumar \u003ckatharasasikumar007@gmail.com\u003e,"
+    "Kathara Sasikumar \u003ckatharasasikumar007@gmail.com\u003e"
   ],
   "Vcs-Browser": [
     "https://salsa.debian.org/python-team/packages/pytest-codspeed"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/python-team/packages/pytest-codspeed.git"
   ],
   "Version": [
-    "5.0.3-3"
+    "5.1.0-1"
   ]
 }

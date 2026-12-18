@@ -9,19 +9,25 @@
     "debhelper-compat (= 13), libclass-accessor-lite-perl \u003c!nocheck\u003e, libhttp-body-perl \u003c!nocheck\u003e, libhttp-cookiejar-perl \u003c!nocheck\u003e, libhttp-daemon-perl \u003c!nocheck\u003e, libhttp-parser-xs-perl \u003c!nocheck\u003e, libhttp-proxy-perl \u003c!nocheck\u003e, libio-callback-perl \u003c!nocheck\u003e, libio-socket-ssl-perl \u003c!nocheck\u003e, libmodule-build-tiny-perl, libnet-idn-encode-perl \u003c!nocheck\u003e, libplack-middleware-deflater-perl \u003c!nocheck\u003e, libplack-perl \u003c!nocheck\u003e, libtest-fake-httpd-perl \u003c!nocheck\u003e, libtest-requires-perl \u003c!nocheck\u003e, libtest-sharedfork-perl \u003c!nocheck\u003e, libtest-tcp-perl \u003c!nocheck\u003e, liburi-perl \u003c!nocheck\u003e, starlet \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "4dc33caf02cdf62258d55f1188f27ee02b6c192931be1bae9a98d91cffc1a5b8 2829 libfurl-perl_3.15-1.dsc dc77c95559336b36bb8238dfc10d40dd811fc63c306f333b83f0179b0388ae31 69529 libfurl-perl_3.15.orig.tar.gz 6af998cc9c12c560aabf829299f3b7a68f561dfb525a83f1c9e4af5ccaaefd66 6580 libfurl-perl_3.15-1.debian.tar.xz"
+    "ea75285d9a52e6ce890393a670b414fc1dc8896226736fb7adb6993874c6a9de 2853 libfurl-perl_3.16-1.dsc 13234ffeae92e8ba9f80306cca8ac520aada5ef116e48679854bf2563110da17 72272 libfurl-perl_3.16.orig.tar.gz 0522a4c67a6f57fa8e47c4c5826ec5c87eb3064514941d26189cbd514d630021 6724 libfurl-perl_3.16-1.debian.tar.xz"
   ],
   "Dgit": [
-    "45119b529a3f33949d2df0b5590d3a297984eb8e debian archive/debian/3.15-1 https://git.dgit.debian.org/libfurl-perl"
+    "b7b394d1113c51fb20f18cc83e75cac8ba4c790e debian archive/debian/3.16-1 https://git.dgit.debian.org/libfurl-perl"
   ],
   "Directory": [
     "pool/main/libf/libfurl-perl"
   ],
   "Files": [
-    "e6340c402ce2e3af553558cc3917e212 2829 libfurl-perl_3.15-1.dsc 9e7ae8abdc7ba4497316d0d084536140 69529 libfurl-perl_3.15.orig.tar.gz 05a470bb83e6f26b999a5d3bd415c60a 6580 libfurl-perl_3.15-1.debian.tar.xz"
+    "f43c5edcc202db1accd16102c81cb83b 2853 libfurl-perl_3.16-1.dsc 621db23698f74ed3484cae09d0e64f8b 72272 libfurl-perl_3.16.orig.tar.gz 4ac72aff8539a4493a63666062ae4cc0 6724 libfurl-perl_3.16-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
+  ],
+  "Git-Tag-Info": [
+    "tag=2fc7cda230472e924268b897a9e5ffddbdd44be8 fp=d1e1316e93a760a8104d85fabb3a68018649aa06"
+  ],
+  "Git-Tag-Tagger": [
+    "gregor herrmann \u003cgregoa@debian.org\u003e"
   ],
   "Homepage": [
     "https://github.com/tokuhirom/Furl"
@@ -42,13 +48,13 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.7.2"
+    "4.7.4"
   ],
   "Testsuite": [
     "autopkgtest-pkg-perl"
   ],
   "Uploaders": [
-    "Jonas Smedegaard \u003cdr@jones.dk\u003e,"
+    "Jonas Smedegaard \u003cdr@jones.dk\u003e"
   ],
   "Vcs-Browser": [
     "https://salsa.debian.org/perl-team/modules/packages/libfurl-perl"
@@ -57,6 +63,6 @@
     "https://salsa.debian.org/perl-team/modules/packages/libfurl-perl.git"
   ],
   "Version": [
-    "3.15-1"
+    "3.16-1"
   ]
 }

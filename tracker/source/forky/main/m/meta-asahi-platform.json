@@ -9,13 +9,13 @@
     "debhelper-compat (= 13)"
   ],
   "Checksums-Sha256": [
-    "b4db9cb074a882efd78aca9e05a2519855b872bdc0e639a6597b1204acd1a064 1395 meta-asahi-platform_4.0.dsc 3cefd3b9899beb2497a849b86766312bad915e6fcc85f2012d0baa01a2ce4561 2564 meta-asahi-platform_4.0.tar.xz"
+    "546eaf1080e718d35c8c005a691628a68678aad211254b4c03c9b872bd3dbfab 1395 meta-asahi-platform_8.0.dsc 73241fc589175dd0a45c61709f676e951ed8199d26030b0519db9be980ca7c32 2688 meta-asahi-platform_8.0.tar.xz"
   ],
   "Directory": [
     "pool/main/m/meta-asahi-platform"
   ],
   "Files": [
-    "4c28029e542b7ff4aadce65d335b5c40 1395 meta-asahi-platform_4.0.dsc e46346b128778d550a8852f1e2e033e4 2564 meta-asahi-platform_4.0.tar.xz"
+    "d4f59a74d251902199acef6a6bf0d7c2 1395 meta-asahi-platform_8.0.dsc dd67db8d24ed8764a3c8c141d973ccd7 2688 meta-asahi-platform_8.0.tar.xz"
   ],
   "Format": [
     "3.0 (native)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/bananas-team/meta-asahi-platform.git"
   ],
   "Version": [
-    "4.0"
+    "8.0"
   ]
 }

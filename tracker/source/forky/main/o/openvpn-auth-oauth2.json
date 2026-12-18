@@ -6,16 +6,16 @@
     "openvpn-auth-oauth2"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-sequence-golang, golang-1.27, golang-cel-cel-go-dev, golang-github-stretchr-testify-dev, golang-github-zitadel-logging-dev, golang-github-zitadel-oidc-dev, golang-golang-x-net-dev, golang-golang-x-oauth2-google-dev, golang-golang-x-text-dev, golang-gopkg-yaml.v3-dev (\u003e= 3.0.4)"
+    "debhelper-compat (= 13), dh-sequence-golang, golang-1.27, golang-cel-cel-go-dev, golang-github-stretchr-testify-dev, golang-github-zitadel-oidc-dev, golang-golang-x-net-dev, golang-golang-x-oauth2-google-dev, golang-golang-x-text-dev, golang-go.yaml-yaml-v4-dev"
   ],
   "Checksums-Sha256": [
-    "6209285fb46fdeba73cd84643d729ccaf0e6970e384d554e59494da925a9e466 1720 openvpn-auth-oauth2_2.2.0-1.dsc fddb16aff84008c4134296fafa51f7af7849f96b60253e7bfe9bcf074eaec1fa 771780 openvpn-auth-oauth2_2.2.0.orig.tar.xz ab338433c6027287c61a3ba3b1cdb551f721943f96376bb0ea2c973175a72f77 5468 openvpn-auth-oauth2_2.2.0-1.debian.tar.xz"
+    "4935338a841715bea4b15a37a49fa61c0c2ec0b8d0e433faadd6525fe1644ff0 1676 openvpn-auth-oauth2_2.3.4-1.dsc 00591b29572fdf9f805ed2e68f835f1ff24ae9714c4301f585d4fd99633d5776 841928 openvpn-auth-oauth2_2.3.4.orig.tar.xz bf21ddc13ada07e10d7ef87bf1c6b73e34c8f8346fffe110a5a90137b5468519 5528 openvpn-auth-oauth2_2.3.4-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/o/openvpn-auth-oauth2"
   ],
   "Files": [
-    "0649cb65900c995506fb4ebbf1e7e114 1720 openvpn-auth-oauth2_2.2.0-1.dsc 711801386ad050124396b980e78dee19 771780 openvpn-auth-oauth2_2.2.0.orig.tar.xz 337ce4babff43eda9797d3cb11655988 5468 openvpn-auth-oauth2_2.2.0-1.debian.tar.xz"
+    "008e6e657d9bff87ce5f187e4897339a 1676 openvpn-auth-oauth2_2.3.4-1.dsc d2ace0b90234433aef1467300f88c9d0 841928 openvpn-auth-oauth2_2.3.4.orig.tar.xz 0e29f667ddf68a75a517dbe76fa42524 5528 openvpn-auth-oauth2_2.3.4-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -54,6 +54,6 @@
     "https://forgejo.debian.net/openvpn/openvpn-auth-oauth2"
   ],
   "Version": [
-    "2.2.0-1"
+    "2.3.4-1"
   ]
 }

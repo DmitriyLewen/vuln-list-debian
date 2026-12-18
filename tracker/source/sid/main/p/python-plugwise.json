@@ -12,22 +12,22 @@
     "python3-aiofiles \u003c!nocheck\u003e, python3-aiohttp \u003c!nocheck\u003e, python3-dateutil \u003c!nocheck\u003e, python3-defusedxml \u003c!nocheck\u003e, python3-freezegun \u003c!nocheck\u003e, python3-munch \u003c!nocheck\u003e, python3-pytest \u003c!nocheck\u003e, python3-pytest-asyncio \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "aead049fddb12f6a038b70f62be4a7aa10143818e5f7b596bc60a552c81fe89d 2701 python-plugwise_1.16.0-1.dsc 471fccfffc39e5084274807c97b2e79e5180e369e827e23bcb5a90279ba15fd8 298748 python-plugwise_1.16.0.orig.tar.xz af6445e19c227b7b207a088f93e25272bbc8a48b941c1030074b6dd7312369b8 3640 python-plugwise_1.16.0-1.debian.tar.xz"
+    "28789e0a322921eb1225f73bd3b507398a0e26c5d8a0e8d2950bd1ebb6d5ea86 2701 python-plugwise_1.18.0-1.dsc b5a4add59f5f5ba025c34961484568b6f10092d37d263ecff886bbf569c06a9b 313676 python-plugwise_1.18.0.orig.tar.xz 05e91a9814ccfa5ccf0c3a364e17750d1cc4b02bfb55e76295a18d1c5f472b27 3664 python-plugwise_1.18.0-1.debian.tar.xz"
   ],
   "Dgit": [
-    "43b4d9aa54c26b48a1fa3e6d9320c69d295657c5 debian archive/debian/1.16.0-1 https://git.dgit.debian.org/python-plugwise"
+    "1b12576ddd1e9b412eb03af3b753dd3567bc50e7 debian archive/debian/1.18.0-1 https://git.dgit.debian.org/python-plugwise"
   ],
   "Directory": [
     "pool/main/p/python-plugwise"
   ],
   "Files": [
-    "953c30dc6d2a60af11499eb2a058d36b 2701 python-plugwise_1.16.0-1.dsc 1fe9252c43232d80de911505e01986b2 298748 python-plugwise_1.16.0.orig.tar.xz 3e7c8e4aedb76b1a6cd7a990d6469d4d 3640 python-plugwise_1.16.0-1.debian.tar.xz"
+    "442458d77b3e24923f2d29509f0215f4 2701 python-plugwise_1.18.0-1.dsc 69e0e03bc5ae2271e94645aff53b9464 313676 python-plugwise_1.18.0.orig.tar.xz 158b134029e5cc8621134b3a1b15c2fb 3664 python-plugwise_1.18.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Git-Tag-Info": [
-    "tag=11b3dea3b4da50b1f3627420d58f5e0f06d4b248 fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
+    "tag=90eb649671c98da0735276052d1e1989cc762046 fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
   ],
   "Git-Tag-Tagger": [
     "Edward Betts \u003cedward@4angle.com\u003e"
@@ -66,6 +66,6 @@
     "https://salsa.debian.org/homeassistant-team/deps/python-plugwise.git"
   ],
   "Version": [
-    "1.16.0-1"
+    "1.18.0-1"
   ]
 }

@@ -9,7 +9,7 @@
     "cmake (\u003e= 3.25), debhelper-compat (= 14)"
   ],
   "Checksums-Sha256": [
-    "917da977b81cb4d62ce65e33b099efb199a08c0fdff190c7b44adc54b0d738a9 2220 treeland-protocols_0.8.0-1.dsc 43b098ddf91b272367548228f6d9c75032306d5386b9b54145725a6f6cb0fd3b 145462 treeland-protocols_0.8.0.orig.tar.gz 8616a041d2097dd69fa4ed66fa809d1ead8d9da3f923b5adfb238a2fd8be0efa 2868 treeland-protocols_0.8.0-1.debian.tar.xz"
+    "57bc2fa276c1af2062ab03696538b851fc8de6ca36f20f946fd2287e141b1142 2220 treeland-protocols_0.9.1-1.dsc 1598c639620b759c72d3fe7326dff92e0a4b9a452ae41163b1eecc41f445072e 155568 treeland-protocols_0.9.1.orig.tar.gz 3609a8e548a43eca3341687ff8a519808c551a106a312f7f90abd948c4a707f5 2900 treeland-protocols_0.9.1-1.debian.tar.xz"
   ],
   "Description": [
     "Wayland protocol extensions for treeland This package provides treeland wayland protocol extensions, used by Deepin software."
@@ -18,7 +18,7 @@
     "pool/main/t/treeland-protocols"
   ],
   "Files": [
-    "72d57be979935628953ff3a2514fac68 2220 treeland-protocols_0.8.0-1.dsc 845fa641eb01d75a106dc19cc4eedfc3 145462 treeland-protocols_0.8.0.orig.tar.gz ecfc0ae2dc2b9c364a925944e8733f19 2868 treeland-protocols_0.8.0-1.debian.tar.xz"
+    "35e4236932e5c2ee596aa073787805c4 2220 treeland-protocols_0.9.1-1.dsc 313ce935a5054be6660c5993e7654842 155568 treeland-protocols_0.9.1.orig.tar.gz 405d41433050b1c746de9f11b5556717 2900 treeland-protocols_0.9.1-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/debian/treeland-protocols.git"
   ],
   "Version": [
-    "0.8.0-1"
+    "0.9.1-1"
   ]
 }

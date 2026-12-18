@@ -12,13 +12,13 @@
     "furo, python3-sphinx, python3-sphinx-design"
   ],
   "Checksums-Sha256": [
-    "55e7e5d89e071e605fd4556812c89376d4fb09fa19c9a2cd758bf4101ed52eb4 2697 mongo-c-driver_2.5.7-1.dsc f503a4de60be78888c6282296f6f814c9711236a935e538fcb8cca00eb716720 7152465 mongo-c-driver_2.5.7.orig.tar.gz 10e12423f30f3b69b2050d42051f1fd1e0cc317f51d31a4cc9c986710d26f33c 10216 mongo-c-driver_2.5.7-1.debian.tar.xz"
+    "b1df0163f5b94c6ffe2b4074b3c4c8f65fc24d1a4812a4846199387c83e97170 2697 mongo-c-driver_2.5.9-1.dsc db1386f3161ce7cbec52a9d0b67c59e7c00fc8fe2e4b853f307ea63258b52d2f 7168677 mongo-c-driver_2.5.9.orig.tar.gz 347ad9b770dfa8afabe33cc1c512805a765648babcd4b38408f76b2f544a67c9 10228 mongo-c-driver_2.5.9-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/m/mongo-c-driver"
   ],
   "Files": [
-    "2fbca5102a53ac51ce8ccdf5f00ee1f7 2697 mongo-c-driver_2.5.7-1.dsc a6222664b4b7ea683bfc36fc839e47d3 7152465 mongo-c-driver_2.5.7.orig.tar.gz 3f66b8067bdb35a431979738c79c87ea 10216 mongo-c-driver_2.5.7-1.debian.tar.xz"
+    "a4e0a9f6d3a84cacd89c00012a0d771b 2697 mongo-c-driver_2.5.9-1.dsc bb76b4f775f67f5f76838261910e1ae4 7168677 mongo-c-driver_2.5.9.orig.tar.gz 866e1f466006e33fd447e49d2231174a 10228 mongo-c-driver_2.5.9-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -54,6 +54,6 @@
     "https://github.com/mongodb/mongo-c-driver.git"
   ],
   "Version": [
-    "2.5.7-1"
+    "2.5.9-1"
   ]
 }

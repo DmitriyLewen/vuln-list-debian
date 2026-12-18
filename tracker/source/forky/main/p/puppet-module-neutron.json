@@ -1,0 +1,56 @@
+{
+  "Architecture": [
+    "all"
+  ],
+  "Binary": [
+    "puppet-module-neutron"
+  ],
+  "Build-Depends": [
+    "debhelper-compat (= 11), openstack-pkg-tools, python3-all, python3-pbr, python3-setuptools"
+  ],
+  "Checksums-Sha256": [
+    "fed716c56a2ef5e6f490e877664a09f0c4cd132eef81e8565cf6756711925d0b 2141 puppet-module-neutron_29.0.0-1.dsc 0ccc37ad5387428408a13f909c6d6ed059940e1b3c6db5e02ed61b9fb9fb7084 133996 puppet-module-neutron_29.0.0.orig.tar.xz 711db95a2a5287d310844a6a0c5253a4ea631286c6050db7e0d0ed71290df028 4488 puppet-module-neutron_29.0.0-1.debian.tar.xz"
+  ],
+  "Directory": [
+    "pool/main/p/puppet-module-neutron"
+  ],
+  "Files": [
+    "b795715e4d42567225a5efb827d37cec 2141 puppet-module-neutron_29.0.0-1.dsc be4142294a6c510dfbdc12a0077df787 133996 puppet-module-neutron_29.0.0.orig.tar.xz 3382073704cb75b3378b2867860b470c 4488 puppet-module-neutron_29.0.0-1.debian.tar.xz"
+  ],
+  "Format": [
+    "3.0 (quilt)"
+  ],
+  "Homepage": [
+    "https://github.com/openstack/puppet-neutron"
+  ],
+  "Maintainer": [
+    "Debian OpenStack \u003cteam+openstack@tracker.debian.org\u003e"
+  ],
+  "Package": [
+    "puppet-module-neutron"
+  ],
+  "Package-List": [
+    "puppet-module-neutron deb admin optional arch=all"
+  ],
+  "Priority": [
+    "optional"
+  ],
+  "Section": [
+    "misc"
+  ],
+  "Standards-Version": [
+    "4.5.0"
+  ],
+  "Uploaders": [
+    "Thomas Goirand \u003czigo@debian.org\u003e"
+  ],
+  "Vcs-Browser": [
+    "https://salsa.debian.org/openstack-team/puppet/puppet-module-neutron"
+  ],
+  "Vcs-Git": [
+    "https://salsa.debian.org/openstack-team/puppet/puppet-module-neutron.git"
+  ],
+  "Version": [
+    "29.0.0-1"
+  ]
+}

@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), dh-python, cmake (\u003e= 3.16~), extra-cmake-modules (\u003e= 6.0.0~), gettext, libkf6config-dev (\u003e= 6.0.0~), libkf6doctools-dev (\u003e= 6.0.0~), libkf6i18n-dev (\u003e= 6.0.0~), libkmahjongg-dev, pkg-kde-tools, pkgconf, python3 (\u003e= 3.8.0~), python3-twisted (\u003e= 16.6.0~), qt6-base-dev (\u003e= 6.5.0~), qt6-svg-dev (\u003e= 6.5.0~)"
   ],
   "Checksums-Sha256": [
-    "fd90d55dafbcd9600fc35674458e20f133729aa5d2b0e959b144bd03d6753a00 2572 kajongg_26.08.2-1.dsc 81493ec304ff19c189fc811b1fecd88e749784c1c902e6158565037c9f8ccfed 4653204 kajongg_26.08.2.orig.tar.xz a2a2e434384ed0fb5f856fe67376ecefb4868989600a896a34eef6dd02db6815 833 kajongg_26.08.2.orig.tar.xz.asc 7dca0f42a73c7c2fce2c089e59b25e04c34f7aa76ddf899833550d569da13b01 14656 kajongg_26.08.2-1.debian.tar.xz"
+    "8598925f4aaa15a8d3dd636e87dc1fc18fd0c787fa14bf960091ac80513cae60 2547 kajongg_26.12.0-1.dsc 8cb80338fe332d01b50f2aa268904a5b3e87e65ed3ef3b901d54c536e46434a4 4667124 kajongg_26.12.0.orig.tar.xz 138b32f59dc54102c2b911a22a4c9ad990ba7da36037f07a71ac2213599b9f29 833 kajongg_26.12.0.orig.tar.xz.asc 6ffd200bc4c7b8bbac094bcb35c652902f78adcae4063a6b24e505b848601655 14656 kajongg_26.12.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/k/kajongg"
   ],
   "Files": [
-    "5af0382b9850d542a57b5b176d071d8e 2572 kajongg_26.08.2-1.dsc b30f22ed849153552717a70e497dc636 4653204 kajongg_26.08.2.orig.tar.xz 18028522fc1acb8ea02bc3ac7f971abb 833 kajongg_26.08.2.orig.tar.xz.asc 204c0e5971c3c83b309dece55e38adfd 14656 kajongg_26.08.2-1.debian.tar.xz"
+    "65b7c632497fc656b1593c9dede6cb8b 2547 kajongg_26.12.0-1.dsc e55093806848d39a5f0ffedb8140cd09 4667124 kajongg_26.12.0.orig.tar.xz e6af35bba1c1d3994b02b382649d2b5f 833 kajongg_26.12.0.orig.tar.xz.asc aca36973671ee627b3d7c7723a8c7b58 14656 kajongg_26.12.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/qt-kde-team/kde/kajongg.git"
   ],
   "Version": [
-    "4:26.08.2-1"
+    "4:26.12.0-1"
   ]
 }

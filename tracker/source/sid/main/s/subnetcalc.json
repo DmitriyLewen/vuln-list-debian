@@ -6,16 +6,16 @@
     "subnetcalc"
   ],
   "Build-Depends": [
-    "cmake, debhelper-compat (= 13), gettext, libmaxminddb-dev"
+    "cmake, debhelper-compat (= 13), gettext, libmaxminddb-dev, locales-all"
   ],
   "Checksums-Sha256": [
-    "b5c9e18c1efd9af2a33d00314d90090903c6411fcbda1dea5189c880adfeb46f 2192 subnetcalc_2.7.6-1.dsc dcdca4fe1f402c69c4dee1adc6ae1b0c133de8726f509560a1072d54d9ae2c72 157424 subnetcalc_2.7.6.orig.tar.xz 529cf1e6b7d3ab796ce30f9d321e4a172d0ead461ea3f2260dce0fa787787e2c 2913 subnetcalc_2.7.6.orig.tar.xz.asc 341da65e36be8c163fd3b6485ba5f76a2a1035e30097d39860d6ef481fec8a1c 76464 subnetcalc_2.7.6-1.debian.tar.xz"
+    "b4275fdc17a1e50931d7c99b81c9597d2ea7d0aa604c6957e018c8b67d340b83 2176 subnetcalc_3.0.2-1.dsc de088ef9a6550a4c658d3d580324d184ffba87c3f20feccb33939a5d1d7e32f2 249544 subnetcalc_3.0.2.orig.tar.xz 00da988879b7f90babc67bac695fc49bfc3f4404b60200d5597cbe2c7e95581e 2913 subnetcalc_3.0.2.orig.tar.xz.asc 6869bbf064246e6ce63932f83b13fdf55dac09be34fceae1edc83a49b2ca253b 76700 subnetcalc_3.0.2-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/s/subnetcalc"
   ],
   "Files": [
-    "c32981212dd430964be104f7994ad443 2192 subnetcalc_2.7.6-1.dsc af5d7c6cd8e60a6c4d578b0178d19c92 157424 subnetcalc_2.7.6.orig.tar.xz 7b58a7b26c1f2634fb466b6f1b5e3043 2913 subnetcalc_2.7.6.orig.tar.xz.asc beac920d950947f7c184c4dfe99488a0 76464 subnetcalc_2.7.6-1.debian.tar.xz"
+    "4ab3496dc7b9cf7cbed0772831685c66 2176 subnetcalc_3.0.2-1.dsc 5bfcf60285ede013531b439209c3f17f 249544 subnetcalc_3.0.2.orig.tar.xz ca92471a1497fe1d3de54c074234b294 2913 subnetcalc_3.0.2.orig.tar.xz.asc b6809018986fa09267bac0816d20d580 76700 subnetcalc_3.0.2-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://github.com/dreibh/subnetcalc.git"
   ],
   "Version": [
-    "2.7.6-1"
+    "3.0.2-1"
   ]
 }

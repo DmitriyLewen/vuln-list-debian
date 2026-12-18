@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), dh-python, passwd, pybuild-plugin-pyproject, python3-all, python3-anymarkup-core, python3-cerberus, python3-lxml, python3-poetry, python3-pytest, python3-progressbar, python3-requests, python3-setuptools, python3-simplejson, python3-sphinx, python3-sphinx-rtd-theme, python3-toml, python3-typer, python3-xmltodict, python3-yaml"
   ],
   "Checksums-Sha256": [
-    "47c89c4322044ce087a2ae2b10589a02f6988fdf0dfd4e7e6c654899e1ba4845 3218 kiwi_11.1.6-1.dsc 9898e3ba141d10ab9ad0e9881fbe096110dd54d758808a3f78de52d53abae5d7 1276270 kiwi_11.1.6.orig.tar.gz a73b3fafacd483f1ef2f70aadfdfe895ee5a07732b28d776289a72ce11dae432 5468 kiwi_11.1.6-1.debian.tar.xz"
+    "92bfe44ee39a2b608cb28be4fb7deedb14069502a0d4006dc4539b92c8fe3701 3225 kiwi_11.1.31-1.dsc 20c71e5e955f7ed6e45c9ef05fe27b74986eef0d9feb9d60b468bec3cb177215 1395774 kiwi_11.1.31.orig.tar.gz 924a51ce4c9d3ee2152487f9eb0198840a96c57df8b5c8cc4653d7407b6b9145 5548 kiwi_11.1.31-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/k/kiwi"
   ],
   "Files": [
-    "68d7070322ecf36b07e2bc92f95a3625 3218 kiwi_11.1.6-1.dsc ef5c2dcda40d8dd9c98b69e7e331fc64 1276270 kiwi_11.1.6.orig.tar.gz 50f68bb7df7be8a8ac33091bcb909e65 5468 kiwi_11.1.6-1.debian.tar.xz"
+    "32ff643696f5a9193b663e1bc0da5694 3225 kiwi_11.1.31-1.dsc e2ab5048b1601496ea06e39e84d0c20e 1395774 kiwi_11.1.31.orig.tar.gz 87aae1e8de0c602b581320afccf12bea 5548 kiwi_11.1.31-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/debian/kiwi.git"
   ],
   "Version": [
-    "11.1.6-1"
+    "11.1.31-1"
   ]
 }

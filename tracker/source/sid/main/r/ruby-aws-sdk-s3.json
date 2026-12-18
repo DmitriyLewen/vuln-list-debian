@@ -6,16 +6,16 @@
     "ruby-aws-sdk-s3"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 14), gem2deb (\u003e= 2.1~), ruby-aws-sdk-core (\u003e= 3.256), ruby-aws-sdk-kms, ruby-aws-sigv4 (\u003e= 1.5~)"
+    "debhelper-compat (= 14), dh-sequence-single-binary, gem2deb (\u003e= 2.1~), ruby-aws-sdk-core (\u003e= 3.274.0), ruby-aws-sdk-kms, ruby-aws-sigv4 (\u003e= 1.5~)"
   ],
   "Checksums-Sha256": [
-    "75f85d0ef8ed13a18a0a6c1d031873895abafaa0220109d400559f651ec5350b 2135 ruby-aws-sdk-s3_1.233.1-1.dsc c5c5503566f08f4b2a5cc78d42a34d3bd5fcd532e744239d185dd7ba17f28b9a 631849 ruby-aws-sdk-s3_1.233.1.orig.tar.gz 58823ed7a57b0e193f764c6e0e7cfede4da5a5697923a42943052295f5bbfa4d 3192 ruby-aws-sdk-s3_1.233.1-1.debian.tar.xz"
+    "03a5b1adb1585d4607d8e56e74dc836e775c7ef23f064bac24cc5a2a472ff83e 2164 ruby-aws-sdk-s3_1.247.0-1.dsc dde4e03ca5e0ec3706e38354d9c3dd4443634bbacaf9bd873165e67edbab8125 645474 ruby-aws-sdk-s3_1.247.0.orig.tar.gz aebf9154361c54db5109aac9847f55323298f9411bbbd5b7d2eb1a90dafea227 3504 ruby-aws-sdk-s3_1.247.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/ruby-aws-sdk-s3"
   ],
   "Files": [
-    "fd809e42cc1d5a533d7090ec46d706e3 2135 ruby-aws-sdk-s3_1.233.1-1.dsc 0f90c218f5849d5b52293f89a20c20aa 631849 ruby-aws-sdk-s3_1.233.1.orig.tar.gz 5220e19b6a1d9f718ab2d92f12cfdaf8 3192 ruby-aws-sdk-s3_1.233.1-1.debian.tar.xz"
+    "ff1eed84eda96d8cccc0a89a15c7bdb6 2164 ruby-aws-sdk-s3_1.247.0-1.dsc f27e92e196b87b21da89374e7ae96667 645474 ruby-aws-sdk-s3_1.247.0.orig.tar.gz ab15f39169053d1b3c60b591467c493d 3504 ruby-aws-sdk-s3_1.247.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/ruby-team/ruby-aws-sdk-s3.git"
   ],
   "Version": [
-    "1.233.1-1"
+    "1.247.0-1"
   ]
 }

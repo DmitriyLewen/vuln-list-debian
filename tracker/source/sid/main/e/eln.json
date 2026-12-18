@@ -6,28 +6,19 @@
     "notedeln"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 14), cmake, qt6-base-dev, qt6-tools-dev, qt6-webengine-dev, qt6-multimedia-dev, qt6-svg-dev, qt6-pdf-dev, qt6-declarative-dev, qml6-module-qtdatavisualization, qml6-module-qt-labs-lottieqt, qml6-module-qtcharts, qml6-module-qtwebengine-controlsdelegates, qml6-module-qtwebengine, qml6-module-qtquick3d-spatialaudio, sphinx, asciidoc"
+    "debhelper-compat (= 14), cmake, python3-sphinx \u003c!nodoc\u003e, qml6-module-qt-labs-lottieqt, qml6-module-qtcharts, qml6-module-qtdatavisualization, qml6-module-qtquick3d-spatialaudio, qml6-module-qtwebengine, qml6-module-qtwebengine-controlsdelegates, qt6-base-dev, qt6-declarative-dev, qt6-multimedia-dev, qt6-pdf-dev, qt6-svg-dev, qt6-tools-dev, qt6-webengine-dev"
   ],
   "Checksums-Sha256": [
-    "c1d4a7448bb142dbde0d051b2890e9bb54b7d8047050e1b86da59e15847d2544 2568 eln_1.5.8-2.dsc e5760fcdadff6a3c212d38b84aa23a8eeef46310c003cefafcda2a1cca39ec3e 4126636 eln_1.5.8.orig.tar.xz c52088c362e0e6c99630bb41d5c2cf9527019242b3d54e16811d73e863f487ee 5576 eln_1.5.8-2.debian.tar.xz"
-  ],
-  "Dgit": [
-    "f07cd05fbed614fbe4a03f65eb353250cf1e1d3e debian archive/debian/1.5.8-2 https://git.dgit.debian.org/eln"
+    "df052b3687d591c670e9dd1a891d78086767fdb1cdff6e96e53af0e5652c09ee 2347 eln_1.5.8+ds-2.dsc 8f4a8491ae1a419cf6c24d9ebedb3ca207298125d13033b6024c780f1e483430 3455464 eln_1.5.8+ds.orig.tar.xz 27da5b058a9b8808d0510884636c8461652d5b865cb94b5594cb8ccc84912e11 50052 eln_1.5.8+ds-2.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/e/eln"
   ],
   "Files": [
-    "773306606006103edec3ecfa58cad9a3 2568 eln_1.5.8-2.dsc 4629f103501c70ffc6bf4884be213c57 4126636 eln_1.5.8.orig.tar.xz 5d1d0f018176baec77bc2eb27920a556 5576 eln_1.5.8-2.debian.tar.xz"
+    "c00b4ee6550a330d25a6740c8671e95c 2347 eln_1.5.8+ds-2.dsc fd4625209eb44718eb2305830845dbc9 3455464 eln_1.5.8+ds.orig.tar.xz 3cc965e43fc2dacfa75a4ebb11a399f0 50052 eln_1.5.8+ds-2.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
-  ],
-  "Git-Tag-Info": [
-    "tag=8b772a10bfa045809352c410020a53baabf9373d fp=2de4bf05421076c47ad20367c6af2490d3ca72b9"
-  ],
-  "Git-Tag-Tagger": [
-    "Barak A. Pearlmutter \u003cbarak+git@pearlmutter.net\u003e"
   ],
   "Homepage": [
     "https://www.danielwagenaar.net/eln"
@@ -60,6 +51,6 @@
     "https://salsa.debian.org/science-team/eln.git"
   ],
   "Version": [
-    "1.5.8-2"
+    "1.5.8+ds-2"
   ]
 }

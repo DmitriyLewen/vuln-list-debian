@@ -12,19 +12,25 @@
     "python3-covdefaults \u003c!nocheck\u003e, python3-hypothesis \u003c!nocheck\u003e, python3-jsonschema \u003c!nocheck\u003e, python3-openapi-schema-validator \u003c!nocheck\u003e, python3-pytest \u003c!nocheck\u003e, python3-pytest-cov \u003c!nocheck\u003e, python3-syrupy \u003c!nocheck\u003e, python3-voluptuous (\u003e= 0.16.0) \u003c!nocheck\u003e, python3-voluptuous-openapi \u003c!nocheck\u003e, python3-voluptuous-serialize \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "b752646d60d1c7128a92f7e131eff684eff49412d3cce6c171184d68ee61ade8 2643 python-probatio_0.13.0-1.dsc 1e7923e3b77b6081146df4f37116ca022d8ae0255f068bd8409d290655bdf0af 698840 python-probatio_0.13.0.orig.tar.xz 1d2b71b4ca14dd2d712c5c0c66c1f7b245ebf2b78c58598aa8b9c70230fb9600 2656 python-probatio_0.13.0-1.debian.tar.xz"
+    "16d7d7c6440b2a3489f3db33e89625a0259c4ebc16c5ac48f58a7560c545f5b3 2795 python-probatio_0.13.0-3.dsc 1e7923e3b77b6081146df4f37116ca022d8ae0255f068bd8409d290655bdf0af 698840 python-probatio_0.13.0.orig.tar.xz a1525c0b5a589b449718787fa03549c3505227e6788a4a5361817428367ac6e3 5768 python-probatio_0.13.0-3.debian.tar.xz"
   ],
   "Dgit": [
-    "e7e917c8ecc467cbc2db658fbee73a4f2e21093c debian archive/debian/0.13.0-1 https://git.dgit.debian.org/python-probatio"
+    "bdc4cc15ce2af9093ba8173125165aef2d6ce82d debian archive/debian/0.13.0-3 https://git.dgit.debian.org/python-probatio"
   ],
   "Directory": [
     "pool/main/p/python-probatio"
   ],
   "Files": [
-    "e549099e815ceca95f12b15abc202d04 2643 python-probatio_0.13.0-1.dsc 489e4b7cd1d98c1adfe3dc81054bf87e 698840 python-probatio_0.13.0.orig.tar.xz c8815382f9be41ec11c7f838c4a56d13 2656 python-probatio_0.13.0-1.debian.tar.xz"
+    "6ac8653468798077b6118aad658da85b 2795 python-probatio_0.13.0-3.dsc 489e4b7cd1d98c1adfe3dc81054bf87e 698840 python-probatio_0.13.0.orig.tar.xz 06fe116ee1e7831eff985c4adcb4a8ab 5768 python-probatio_0.13.0-3.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
+  ],
+  "Git-Tag-Info": [
+    "tag=76d5113fe8e1e49003bd8b81a2d15a8ca3bcd994 fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
+  ],
+  "Git-Tag-Tagger": [
+    "Edward Betts \u003cedward@4angle.com\u003e"
   ],
   "Homepage": [
     "https://github.com/frenck/probatio"
@@ -60,6 +66,6 @@
     "https://salsa.debian.org/homeassistant-team/deps/python-probatio.git"
   ],
   "Version": [
-    "0.13.0-1"
+    "0.13.0-3"
   ]
 }

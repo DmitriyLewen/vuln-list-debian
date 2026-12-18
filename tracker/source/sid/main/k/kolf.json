@@ -9,13 +9,13 @@
     "debhelper-compat (= 14), dh-sequence-kf6, dh-sequence-single-binary, cmake (\u003e= 3.16~), extra-cmake-modules (\u003e= 6.0.0~), gettext, libkdegames6-dev (\u003e= 4:6.0.0~), libkf6completion-dev (\u003e= 6.0.0~), libkf6config-dev (\u003e= 6.0.0~), libkf6configwidgets-dev (\u003e= 6.0.0~), libkf6coreaddons-dev (\u003e= 6.0.0~), libkf6crash-dev (\u003e= 6.0.0~), libkf6dbusaddons-dev (\u003e= 6.0.0~), libkf6doctools-dev (\u003e= 6.0.0~), libkf6i18n-dev (\u003e= 6.0.0~), libkf6iconthemes-dev (\u003e= 6.0.0~), libkf6kio-dev (\u003e= 6.0.0~), libkf6textwidgets-dev (\u003e= 6.0.0~), libkf6widgetsaddons-dev (\u003e= 6.0.0~), libkf6xmlgui-dev (\u003e= 6.0.0~), qt6-base-dev (\u003e= 6.5.0~)"
   ],
   "Checksums-Sha256": [
-    "7ae643bcb9a299c6cf150d61be53bdf4fe6500744f9d0e4c1a9d20f8d6fac447 2709 kolf_26.08.2-1.dsc 96d34c3e481be32536535fe01da3c4e14536a29a5ab6d3c4552a17c597a51dc8 1082488 kolf_26.08.2.orig.tar.xz 13264308dc9430d7243519f7f7d5b76a0f3fc9651267dabafcbe58acfaba925f 833 kolf_26.08.2.orig.tar.xz.asc f647dc30a64bb36c391a3490541a15ed767d4288ac8fda5a602b974263e4f54d 13388 kolf_26.08.2-1.debian.tar.xz"
+    "c81b04191ed54955a8256c6c1b0a8654b1272fba80b47be840daa41b1e7f8f11 2709 kolf_26.12.0-1.dsc 5889ecededa7931beabcc2d0a3e839b8675b0e08c8372c35c1f4d58c039aafc1 1091532 kolf_26.12.0.orig.tar.xz e1bb94dd6a39930a8a1c1a6ead1413fac72f13eb1f6f1681bf05e78c662181a8 833 kolf_26.12.0.orig.tar.xz.asc c293ff01a58d6a2fbf3d77c5737fc4214f9c534ece883364515769a76ce52380 13364 kolf_26.12.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/k/kolf"
   ],
   "Files": [
-    "b1cac0998c98960bfb43822ecd226830 2709 kolf_26.08.2-1.dsc 6c00df1391d6d714bff7d27a055f2bba 1082488 kolf_26.08.2.orig.tar.xz ca609bbacacf1a7f2a8bf8e894e3a6b6 833 kolf_26.08.2.orig.tar.xz.asc f42a81ed335924318f40a94e6dc80c5f 13388 kolf_26.08.2-1.debian.tar.xz"
+    "fc177319c917fb1156b6c21717eca8f2 2709 kolf_26.12.0-1.dsc a145ced065d436b17219986e0d3543db 1091532 kolf_26.12.0.orig.tar.xz 813c0bf910d0d2b467554650388b5d3f 833 kolf_26.12.0.orig.tar.xz.asc ad64ec679a9be34e3792f2b9f67cc8f2 13364 kolf_26.12.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/qt-kde-team/kde/kolf.git"
   ],
   "Version": [
-    "4:26.08.2-1"
+    "4:26.12.0-1"
   ]
 }

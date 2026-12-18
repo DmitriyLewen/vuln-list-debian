@@ -12,13 +12,13 @@
     "upower \u003c!nocheck\u003e, python3-dbus, python3-gi \u003c!nocheck\u003e, python3-pytest \u003c!nocheck\u003e, gir1.2-glib-2.0 \u003c!nocheck\u003e, dbus-daemon \u003c!nocheck\u003e, libnotify-bin \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "2081b864bc168959efc72ced9a48eef298fb6d295a73b2cdfd20fb53de505faa 2435 python-dbusmock_0.38.1-1.dsc 221b65e1c2e48de9fd11bf7e8c165adaf91648f49a11f390d086a498386f2984 108144 python-dbusmock_0.38.1.orig.tar.gz e20433b2e446a75a7f009798bf220ea0bffe8b18d335a4ad9f70d3515c78c311 9492 python-dbusmock_0.38.1-1.debian.tar.xz"
+    "e08fb3565c76ebd1ce1b08f5b0ac9aacaa8d115b559803c0671c64a692d40d62 2435 python-dbusmock_0.39.0-1.dsc ca5483c0d3dc33d0208c680f8696b47a80a6e971b19ec240cefc2c252f44e03e 112316 python-dbusmock_0.39.0.orig.tar.gz 81e00650f3853914394872ee6d5faf286b9b3190f37e7cd02edd5d994d4afe2d 9764 python-dbusmock_0.39.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/p/python-dbusmock"
   ],
   "Files": [
-    "6d66ecbdf6d6eb07729472af04a4da87 2435 python-dbusmock_0.38.1-1.dsc e90b10618f5a0c7f5dcc4d4a56c6ce07 108144 python-dbusmock_0.38.1.orig.tar.gz ff88dfc9de9d6c4c8b198561530bbbd5 9492 python-dbusmock_0.38.1-1.debian.tar.xz"
+    "7c447ec397f053a05b09223f45e9e046 2435 python-dbusmock_0.39.0-1.dsc c225e69daee5b6d4fb04385fbb97809a 112316 python-dbusmock_0.39.0.orig.tar.gz 87fb3cade23ca6032ff45e48ba926c18 9764 python-dbusmock_0.39.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -42,7 +42,7 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.7.3"
+    "4.7.4"
   ],
   "Testsuite": [
     "autopkgtest"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/python-team/packages/python-dbusmock.git"
   ],
   "Version": [
-    "0.38.1-1"
+    "0.39.0-1"
   ]
 }

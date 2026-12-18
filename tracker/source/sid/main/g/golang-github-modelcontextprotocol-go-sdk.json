@@ -1,0 +1,62 @@
+{
+  "Architecture": [
+    "all"
+  ],
+  "Binary": [
+    "golang-github-modelcontextprotocol-go-sdk-dev"
+  ],
+  "Build-Depends": [
+    "debhelper-compat (= 14), dh-sequence-golang, dpkg-build-api (= 1), golang-any, golang-github-golang-jwt-jwt-v5-dev, golang-github-google-go-cmp-dev, golang-github-google-jsonschema-go-dev, golang-github-segmentio-encoding-dev, golang-github-yosida95-uritemplate-dev, golang-golang-x-oauth2-dev, golang-golang-x-sync-dev, golang-golang-x-time-dev, golang-golang-x-tools-dev"
+  ],
+  "Checksums-Sha256": [
+    "70de409d5a8410b7f7a5a7ab0747fc6fe98123ca31ec468909e5e7b087d609d6 2729 golang-github-modelcontextprotocol-go-sdk_1.9.1-1.dsc fb4443ac3dd56a9477697b3f13edad923536627cdb731c951cf3e1a1582ee103 660870 golang-github-modelcontextprotocol-go-sdk_1.9.1.orig.tar.gz ace2722b4b42bd03fa4360cf7d9d39847f8c17e3a274c3aba968a5f93de525f0 4408 golang-github-modelcontextprotocol-go-sdk_1.9.1-1.debian.tar.xz"
+  ],
+  "Directory": [
+    "pool/main/g/golang-github-modelcontextprotocol-go-sdk"
+  ],
+  "Files": [
+    "0e972c641d64ed0f57e2cbde698e04a1 2729 golang-github-modelcontextprotocol-go-sdk_1.9.1-1.dsc 917a169c1ea31dcba02e7d8c1ae71da1 660870 golang-github-modelcontextprotocol-go-sdk_1.9.1.orig.tar.gz d4b1c8dbf3c22de3fc530ef274b6b715 4408 golang-github-modelcontextprotocol-go-sdk_1.9.1-1.debian.tar.xz"
+  ],
+  "Format": [
+    "3.0 (quilt)"
+  ],
+  "Go-Import-Path": [
+    "github.com/modelcontextprotocol/go-sdk"
+  ],
+  "Homepage": [
+    "https://github.com/modelcontextprotocol/go-sdk"
+  ],
+  "Maintainer": [
+    "Debian Go Packaging Team \u003cteam+pkg-go@tracker.debian.org\u003e"
+  ],
+  "Package": [
+    "golang-github-modelcontextprotocol-go-sdk"
+  ],
+  "Package-List": [
+    "golang-github-modelcontextprotocol-go-sdk-dev deb golang optional arch=all"
+  ],
+  "Priority": [
+    "optional"
+  ],
+  "Section": [
+    "golang"
+  ],
+  "Standards-Version": [
+    "4.7.4"
+  ],
+  "Testsuite": [
+    "autopkgtest-pkg-go"
+  ],
+  "Uploaders": [
+    "Stephen Kitt \u003cskitt@debian.org\u003e,"
+  ],
+  "Vcs-Browser": [
+    "https://salsa.debian.org/go-team/packages/golang-github-modelcontextprotocol-go-sdk"
+  ],
+  "Vcs-Git": [
+    "https://salsa.debian.org/go-team/packages/golang-github-modelcontextprotocol-go-sdk.git"
+  ],
+  "Version": [
+    "1.9.1-1"
+  ]
+}

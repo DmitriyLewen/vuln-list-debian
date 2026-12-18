@@ -3,13 +3,13 @@
     "any"
   ],
   "Binary": [
-    "libhyprgraphics-dev, libhyprgraphics4"
+    "libhyprgraphics-dev, libhyprgraphics6"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), cmake, pkgconf, libpixman-1-dev, libcairo2-dev, libdrm-dev, libpango1.0-dev, libhyprutils-dev (\u003e= 0.2.2), libjpeg-dev, libwebp-dev, libmagic-dev, libspng-dev, librsvg2-dev, libjxl-dev, libheif-dev, libgles-dev"
+    "debhelper-compat (= 14), cmake, libcairo2-dev, libdav1d-dev, libdrm-dev, libgles-dev, libheif-dev, libhyprutils-dev (\u003e= 0.2.2), libjpeg-dev, libjxl-dev, libmagic-dev, libpango1.0-dev, libpixman-1-dev, librsvg2-dev, libpng-dev, libwebp-dev, pkgconf"
   ],
   "Checksums-Sha256": [
-    "b9d7d66c50eb6eb1e27622f6ee41a1a674546889884aef477e6598872cd1b652 2565 hyprgraphics_0.5.1-2.dsc 57268fb39108c161ff83a0d8cab7e5222764794b99f071b28efd809ba85f9ad9 460002 hyprgraphics_0.5.1.orig.tar.gz 0cb2c4a0fb4053518e7b2646d1a8f6b5c4902ce9f9b2ca1b34598f5358de82f4 4040 hyprgraphics_0.5.1-2.debian.tar.xz"
+    "c5e98a0421a0017e9c018fca6b6524e47d3731e739068f29de05f85c814b0fb3 2606 hyprgraphics_0.7.0-2.dsc 957cab30ff533f62e26dc48982ca398e9833353fef3ae9eeec98ee6764ef83fd 462422 hyprgraphics_0.7.0.orig.tar.gz 00ff6547e5175dc74fb97bdc4d62fc36e778d922e91fe3cc9c6ca1d6520d9686 4216 hyprgraphics_0.7.0-2.debian.tar.xz"
   ],
   "Description": [
     "C++ graphics utility library for Hyprland Hyprgraphics is a small C++ library with graphics / resource related utilities used across the hypr* ecosystem."
@@ -18,7 +18,7 @@
     "pool/main/h/hyprgraphics"
   ],
   "Files": [
-    "449a47032c10841bfd966b165ddfad90 2565 hyprgraphics_0.5.1-2.dsc 414c130b40743d2de28709c477df80a4 460002 hyprgraphics_0.5.1.orig.tar.gz b5d71f9eb0ef26c45a177515f122efe6 4040 hyprgraphics_0.5.1-2.debian.tar.xz"
+    "61fd69bec32d49bdbe6a6742d40110c3 2606 hyprgraphics_0.7.0-2.dsc ba5e40329bde187dcaf015f2c82be410 462422 hyprgraphics_0.7.0.orig.tar.gz 879c975bfb99f8411a4350e647f974cd 4216 hyprgraphics_0.7.0-2.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -33,7 +33,7 @@
     "hyprgraphics"
   ],
   "Package-List": [
-    "libhyprgraphics-dev deb libdevel optional arch=any libhyprgraphics4 deb libs optional arch=any"
+    "libhyprgraphics-dev deb libdevel optional arch=any libhyprgraphics6 deb libs optional arch=any"
   ],
   "Priority": [
     "optional"
@@ -51,7 +51,7 @@
     "@builddeps@"
   ],
   "Uploaders": [
-    "Carl Keinath \u003ccarl.keinath@gmail.com\u003e, Chow Loong Jin \u003chyperair@debian.org\u003e, Alan M Varghese (NyxTrail) \u003calan@digistorm.in\u003e,"
+    "Carl Keinath \u003ccarl.keinath@gmail.com\u003e, Chow Loong Jin \u003chyperair@debian.org\u003e, Alan M Varghese (NyxTrail) \u003calan@digistorm.in\u003e, Alex Myczko \u003ctar@debian.org\u003e"
   ],
   "Vcs-Browser": [
     "https://salsa.debian.org/hyprland-team/hyprgraphics"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/hyprland-team/hyprgraphics.git"
   ],
   "Version": [
-    "0.5.1-2"
+    "0.7.0-2"
   ]
 }

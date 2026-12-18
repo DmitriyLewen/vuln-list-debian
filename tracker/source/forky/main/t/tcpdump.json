@@ -6,16 +6,16 @@
     "tcpdump"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-sequence-installsysusers, dh-apparmor, dpkg-dev (\u003e= 1.16.1~), libpcap0.8-dev, libssl-dev"
+    "debhelper-compat (= 14), dh-sequence-installsysusers, dh-apparmor, dpkg-dev (\u003e= 1.16.1~), libpcap0.8-dev, libssl-dev"
   ],
   "Checksums-Sha256": [
-    "fac36052660684939ba25952d10847a0a83dec17fdb7ea89253adc9ad3771449 2202 tcpdump_4.99.6-2.dsc 40a8cefd45f0d2a06827e6658efb830d484868c449ad80f7efb33516af44f3da 1425400 tcpdump_4.99.6.orig.tar.xz 153059a6f9cfadc0b26c73a66e7d55b82d680e121a30ed87180f47e8a2d2e383 667 tcpdump_4.99.6.orig.tar.xz.asc 9a2ad8519da797d6252dd33416dea5444e6cb86150cd7600650c7eab13769ebd 18904 tcpdump_4.99.6-2.debian.tar.xz"
+    "f68270c178e071d2a4ae2d69263cd4157a48868c8e3b1fd921d6b354a4b80bb1 2281 tcpdump_4.99.7-2.dsc 39675dfa06fb0e99be8da5d4a1784acbaab58ae0870231d956ff7870cb99eec1 1428440 tcpdump_4.99.7.orig.tar.xz 117bff4c841c349a6669e5009970d1d6921f30ffc43d76ba02c49befc774ee89 667 tcpdump_4.99.7.orig.tar.xz.asc b523532db7b6dcb8caa9aede8b55759a1c5c74fc96036d36c7aff6c7850a871d 23484 tcpdump_4.99.7-2.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/t/tcpdump"
   ],
   "Files": [
-    "59201a2020870ac6f573330b6f73f013 2202 tcpdump_4.99.6-2.dsc bcfee8eeefef9852e83f4e7c87e6509a 1425400 tcpdump_4.99.6.orig.tar.xz 6a0d17ebeb41de24987804adc5785f9b 667 tcpdump_4.99.6.orig.tar.xz.asc 8fabc2f5f10512071f320c0dbc95ec93 18904 tcpdump_4.99.6-2.debian.tar.xz"
+    "a57ecb1e30b0cb8d2855b563e73ad67a 2281 tcpdump_4.99.7-2.dsc 981a52f4023605ead06f1259e5f10c6b 1428440 tcpdump_4.99.7.orig.tar.xz e52a617afdaf86fee5966a69f54f5b22 667 tcpdump_4.99.7.orig.tar.xz.asc 19aee2ed20878fa808a00830ceceeb61 23484 tcpdump_4.99.7-2.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -39,10 +39,13 @@
     "net"
   ],
   "Standards-Version": [
-    "4.7.3"
+    "4.7.4"
   ],
   "Testsuite": [
     "autopkgtest"
+  ],
+  "Uploaders": [
+    "Fukui Daichi \u003ca.dog.will.talk@akane.waseda.jp\u003e"
   ],
   "Vcs-Browser": [
     "https://salsa.debian.org/debian/tcpdump"
@@ -51,6 +54,6 @@
     "https://salsa.debian.org/debian/tcpdump.git"
   ],
   "Version": [
-    "4.99.6-2"
+    "4.99.7-2"
   ]
 }

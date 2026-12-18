@@ -6,16 +6,16 @@
     "python3-rq"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-click, python3-hatchling, python3-redis"
+    "debhelper-compat (= 14), dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-click, python3-hatchling, python3-redis"
   ],
   "Checksums-Sha256": [
-    "6aaafe6b8be2cf6f38a84ecbf1a9b33b59526cb423a9626799b1d4cf0e4e8885 2164 python-rq_2.12-1.dsc 5a478ae0bb08b1bdd09d29a16c6589d144fcef221ec01faae5245f340d265bdb 716975 python-rq_2.12.orig.tar.gz 6b8f1bdfeed36e7c66fa10cd36eceb1ddf5b1577ae2670d11326a71d8cd495b3 7248 python-rq_2.12-1.debian.tar.xz"
+    "337e5b8381ceedca68bbdd57de75a548896ee03f4474e24e3248420b2f7e9d0b 2190 python-rq_3.1-1.dsc 49603d275922022fe77f644fc5ca60d842dc8cf92764a879fdc24284c4dc16aa 762369 python-rq_3.1.orig.tar.gz a427ba3d02476bd7d0a4155fecfa403a4941e79f7f2a4967a509f85634a5aa94 7524 python-rq_3.1-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/p/python-rq"
   ],
   "Files": [
-    "65dab73b04dcc6659c7f54903a94c9aa 2164 python-rq_2.12-1.dsc ecfe99e6d4ac54f18860fd4e7c60aee6 716975 python-rq_2.12.orig.tar.gz 6382012f788170e83966b8e1111e1886 7248 python-rq_2.12-1.debian.tar.xz"
+    "c26ca539f959bb253bc026eb966752f1 2190 python-rq_3.1-1.dsc 558665039e03d2e5de441b91fefe6bac 762369 python-rq_3.1.orig.tar.gz fb61b9eaa23c1c42290fe6e7e5d56c99 7524 python-rq_3.1-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/python-team/packages/python-rq.git"
   ],
   "Version": [
-    "2.12-1"
+    "3.1-1"
   ]
 }

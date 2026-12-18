@@ -12,13 +12,13 @@
     "cargo:native \u003c!nocheck\u003e, librust-pest-2+default-dev (\u003e= 2.7.15) \u003c!nocheck\u003e, librust-pest-derive-2+default-dev (\u003e= 2.7.15) \u003c!nocheck\u003e, librust-regex-1+default-dev \u003c!nocheck\u003e, librust-serde-json-1+default-dev \u003c!nocheck\u003e, librust-thiserror-2+default-dev (\u003e= 2.0.9) \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, rustc:native \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "f9e7395b22bdaea972e9228142a8253d39c44bbed67175f10443c0a1e9fb6e6d 1831 rust-jsonpath-rust_1.0.11-1.dsc 51d00ceca44b4ae43ce88b56524ca31cd041f682c213046bfd60e2a54b9dae76 37312 rust-jsonpath-rust_1.0.11.orig.tar.xz 03b9eaece4020a5fa25f0ef419ce748c0bb0972a3432e7bdfbf4a1ab66733603 2528 rust-jsonpath-rust_1.0.11-1.debian.tar.xz"
+    "ddb98c5df7a46687cb01f9d2987bb95d7a026d7f9bb37ad4ca9375198a816b44 1831 rust-jsonpath-rust_1.0.13-1.dsc e7784bd3d48ca07ee399967644a37da32e24a7d618c6704c86957e619702cdf5 40564 rust-jsonpath-rust_1.0.13.orig.tar.xz 94136a16e2675b4eef2df07ac1cda77ff6f9b1929e2079dc7ad9fbb3c0afb02f 2544 rust-jsonpath-rust_1.0.13-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/rust-jsonpath-rust"
   ],
   "Files": [
-    "06d09dc68db100f243fa67530b1cf896 1831 rust-jsonpath-rust_1.0.11-1.dsc 3a14ccdf7410ff05ecd7bf5fc8834719 37312 rust-jsonpath-rust_1.0.11.orig.tar.xz 70117880491b54508651d9da1a59a237 2528 rust-jsonpath-rust_1.0.11-1.debian.tar.xz"
+    "c93b4f750bd2a74027207d5d53ee6f5c 1831 rust-jsonpath-rust_1.0.13-1.dsc b0167850389794aa8289f5a7458f43c1 40564 rust-jsonpath-rust_1.0.13.orig.tar.xz 167fc90ce3f781e83052fe9b882233dd 2544 rust-jsonpath-rust_1.0.13-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -57,6 +57,6 @@
     "https://forgejo.debian.net/rust/rust-jsonpath-rust"
   ],
   "Version": [
-    "1.0.11-1"
+    "1.0.13-1"
   ]
 }

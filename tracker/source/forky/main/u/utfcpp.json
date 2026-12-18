@@ -9,13 +9,13 @@
     "cmake (\u003e= 3.14), debhelper-compat (= 14)"
   ],
   "Checksums-Sha256": [
-    "8074033a75d233f48ca934c7a88fbf957a32067cb64a167582bd7b19f596a523 1952 utfcpp_4.2.1-1.dsc c9c2dbc368bbbc1b7aa38fcd63eb7110dea53e082f6b5858537e77d0928858e4 39789 utfcpp_4.2.1.orig.tar.gz 0f282ba8c3a5fd2e47aa7f3549fbbf287a6c8b8a08897ec13823f79a6c063b53 5600 utfcpp_4.2.1-1.debian.tar.xz"
+    "ee25c5a24a1ddcfc8f5c07a4f73d6739d953aa64a1db16326c5c290bbeffda84 1952 utfcpp_5.0.1-1.dsc 88580ac24e3a589572cb6b2ba90d81334498e7582ee832bd7e418437ecf1bf9f 44453 utfcpp_5.0.1.orig.tar.gz 3e7489b86c3b76cba4ccbf98edbfbc82305e9722ec2d017a3173e1819224b37a 5592 utfcpp_5.0.1-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/u/utfcpp"
   ],
   "Files": [
-    "8c857b94166f63cfea2fa5468e822ae4 1952 utfcpp_4.2.1-1.dsc f537c5f5055ca3d22bd08d6e594a7f88 39789 utfcpp_4.2.1.orig.tar.gz e4e969b8b6db4fcf422ad646ab46109e 5600 utfcpp_4.2.1-1.debian.tar.xz"
+    "1720e404905237abb4002d143a51fe6e 1952 utfcpp_5.0.1-1.dsc d9d55b39d4e0e00b8563c3b26159efb6 44453 utfcpp_5.0.1.orig.tar.gz b55c34f734a6c6c7f5abea19ffc0915d 5592 utfcpp_5.0.1-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/debian/utfcpp.git"
   ],
   "Version": [
-    "4.2.1-1"
+    "5.0.1-1"
   ]
 }

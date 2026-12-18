@@ -6,16 +6,16 @@
     "miller"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-golang, golang-any (\u003e= 2:1.24~), golang-github-facette-natsort-dev, golang-github-goccmack-gocc-dev, golang-github-johnkerl-lumin-dev, golang-github-johnkerl-pgpg-dev, golang-github-kballard-go-shellquote-dev, golang-github-klauspost-compress-dev, golang-github-kshedden-dstream-dev, golang-github-kshedden-statmodel-dev, golang-github-lestrrat-go-strftime-dev, golang-github-mattn-go-isatty-dev, golang-github-pkg-profile-dev, golang-golang-x-term-dev, golang-golang-x-text-dev, golang-gopkg-yaml.v3-dev, golang-pault-go-debian-dev, tzdata"
+    "debhelper-compat (= 14), dh-golang, golang-any (\u003e= 2:1.26~), golang-github-facette-natsort-dev, golang-github-goccmack-gocc-dev, golang-github-johnkerl-lumin-dev, golang-github-johnkerl-pgpg-dev, golang-github-kballard-go-shellquote-dev, golang-github-klauspost-compress-dev, golang-github-kshedden-statmodel-dev, golang-github-lestrrat-go-strftime-dev, golang-github-mattn-go-isatty-dev, golang-github-modelcontextprotocol-go-sdk-dev, golang-github-pkg-profile-dev, golang-github-rivo-uniseg-dev, golang-golang-x-term-dev, golang-golang-x-text-dev, golang-gopkg-yaml.v3-dev, golang-pault-go-debian-dev, tzdata"
   ],
   "Checksums-Sha256": [
-    "1c7dd089491680be68f67b33f4592dd92124ef5a9d5b3532b8e4ccabe873f57b 2422 miller_6.18.1-1.dsc 589575a118a4a4591014b42433496230668ce76efac382c224da00547cf32b68 3305752 miller_6.18.1.orig.tar.gz 0bb5970f43824f830fdd210d7d9db924fc1883a81e1693765760f7dc358f305e 4940 miller_6.18.1-1.debian.tar.xz"
+    "d706948432ff6b1c062a5a9a73cd29e59f613b640f877966e4e58f2525a19a94 2464 miller_6.24.0-1.dsc 708dccaf6f4772f497888e2a1646fa337231aeaf0f922e6a5d7faf78bd504b60 3533961 miller_6.24.0.orig.tar.gz 22071ae7ea3a2dc3c8a55ca72855b8b956e03734364e14270568895e013fadcc 5148 miller_6.24.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/m/miller"
   ],
   "Files": [
-    "d4db0484c6bad6041f664b979984c5c4 2422 miller_6.18.1-1.dsc bb98550d3b25a369d90b5113cc3ab706 3305752 miller_6.18.1.orig.tar.gz 6583e15e44423c4251857ce21140390e 4940 miller_6.18.1-1.debian.tar.xz"
+    "0739b64635ff81760ebcf50bfd47287b 2464 miller_6.24.0-1.dsc 7a04a601eeb0800ca23cf736497dd555 3533961 miller_6.24.0.orig.tar.gz a60d15acb015a2943f4ccff4757a2150 5148 miller_6.24.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/debian/miller.git"
   ],
   "Version": [
-    "6.18.1-1"
+    "6.24.0-1"
   ]
 }

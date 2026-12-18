@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), dh-sequence-qmldeps, appstream, cmake (\u003e= 3.16~), extra-cmake-modules (\u003e= 6.12.0~), kirigami-addons-dev (\u003e= 0.6~), libkf6colorscheme-dev (\u003e= 6.12.0~), libkf6config-dev (\u003e= 6.12.0~), libkf6coreaddons-dev (\u003e= 6.12.0~), libkf6crash-dev (\u003e= 6.12.0~), libkf6i18n-dev (\u003e= 6.12.0~), libkf6syndication-dev (\u003e= 6.12.0~), libkirigami-dev (\u003e= 6.12.0~), libqqc2breezestyle-dev, libssl-dev, pkg-kde-tools, qt6-base-dev (\u003e= 6.5.0~), qt6-declarative-dev (\u003e= 6.5.0~), qt6-svg-dev (\u003e= 6.5.0~)"
   ],
   "Checksums-Sha256": [
-    "ffbcf39592b1cc19c7a60fe7df7af3e4fa2f02e0774168a35710956c4e0475e0 2703 alligator_26.08.2-1.dsc f40097bcc6d8ab388c0a9287c40c886214a4ec648daf783e955d079f3abc7b53 253712 alligator_26.08.2.orig.tar.xz 3b47b4bdd4e492cf032641bf52a278d641c8c382710e751215b53cf3027fe8ec 833 alligator_26.08.2.orig.tar.xz.asc 40b0db5c14e2ef992d7e90b03d5d900cb21f127bbffa628132db62ad658203c9 14944 alligator_26.08.2-1.debian.tar.xz"
+    "27ca72fbbd011d43381347650dd1cb6260de2cedee3afa8320f7c5a46f9b5e1c 2678 alligator_26.12.0-1.dsc 627bff2abcd31c36ae90cdf65f45ebcf0bac648d37d878025a2c1a086446dbc0 258436 alligator_26.12.0.orig.tar.xz 07b67cae161e6107043ce17b49add6ee367312a6514aaf3a397f7e5544dbbf53 833 alligator_26.12.0.orig.tar.xz.asc 014472e3cfce416266b599e093f44fc8dff118680fe7af8961b1c51fdc2fcc7c 12884 alligator_26.12.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/a/alligator"
   ],
   "Files": [
-    "226ee53d65539b36964f11ac707ba907 2703 alligator_26.08.2-1.dsc 2e6b19e7332ef2d0b4a152ae061765ec 253712 alligator_26.08.2.orig.tar.xz ca806697c3c12b743256982ef7f67e5c 833 alligator_26.08.2.orig.tar.xz.asc 4f4b576f9d7d99feb6a277ff312d33e7 14944 alligator_26.08.2-1.debian.tar.xz"
+    "5d1d72dba573d7b30e117bc40056ab1e 2678 alligator_26.12.0-1.dsc 0fda68d988bf736a94193090501d377d 258436 alligator_26.12.0.orig.tar.xz c8df98f75ce6ae4a7e5a03039a67808b 833 alligator_26.12.0.orig.tar.xz.asc 170c3b3d5740b7bacf601fb660d79d6e 12884 alligator_26.12.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/qt-kde-team/kde/alligator.git"
   ],
   "Version": [
-    "26.08.2-1"
+    "26.12.0-1"
   ]
 }

@@ -1,0 +1,22 @@
+{
+  "Header": {
+    "Original": "CVE-2026-XXXX [manila: RCE: blind remote command execution via SSH-based volume drivers Edit]",
+    "ID": "TEMP-1155115-7B0901",
+    "Description": "[manila: RCE: blind remote command execution via SSH-based volume drivers Edit]"
+  },
+  "Annotations": [
+    {
+      "Original": "- manila 1:23.0.0-5 (bug #1155115)",
+      "Type": "package",
+      "Package": "manila",
+      "Kind": "fixed",
+      "Version": "1:23.0.0-5",
+      "BugNo": 1155115
+    },
+    {
+      "Original": "NOTE: https://bugs.launchpad.net/cinder/+bug/2163356",
+      "Type": "NOTE",
+      "Description": "https://bugs.launchpad.net/cinder/+bug/2163356"
+    }
+  ]
+}

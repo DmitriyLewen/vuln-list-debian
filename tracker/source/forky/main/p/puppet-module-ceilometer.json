@@ -1,0 +1,56 @@
+{
+  "Architecture": [
+    "all"
+  ],
+  "Binary": [
+    "puppet-module-ceilometer"
+  ],
+  "Build-Depends": [
+    "debhelper-compat (= 11), openstack-pkg-tools, python3-all, python3-pbr, python3-setuptools"
+  ],
+  "Checksums-Sha256": [
+    "18f1063a0d75a39f46fc0b4d0cce12c4acffca6c1e07f4a6c0c45fe32b1cfd71 2174 puppet-module-ceilometer_29.0.0-1.dsc eaedd5e25018fe0398a3a888deffb015ca37369375b5ba8888be969a29e86cdf 46332 puppet-module-ceilometer_29.0.0.orig.tar.xz e58b8527e9396d8e1f769a5aebb380738ba86548ab358f5a82bf2f8870f78d1b 3664 puppet-module-ceilometer_29.0.0-1.debian.tar.xz"
+  ],
+  "Directory": [
+    "pool/main/p/puppet-module-ceilometer"
+  ],
+  "Files": [
+    "52e02410183ec6f5b46d05833c12e88b 2174 puppet-module-ceilometer_29.0.0-1.dsc 0fcb3a983cc7001aa204df53eb0f8152 46332 puppet-module-ceilometer_29.0.0.orig.tar.xz bb7c9ef8074bece8331f1cf52f2e03d0 3664 puppet-module-ceilometer_29.0.0-1.debian.tar.xz"
+  ],
+  "Format": [
+    "3.0 (quilt)"
+  ],
+  "Homepage": [
+    "https://github.com/openstack/puppet-ceilometer"
+  ],
+  "Maintainer": [
+    "Debian OpenStack \u003cteam+openstack@tracker.debian.org\u003e"
+  ],
+  "Package": [
+    "puppet-module-ceilometer"
+  ],
+  "Package-List": [
+    "puppet-module-ceilometer deb admin optional arch=all"
+  ],
+  "Priority": [
+    "optional"
+  ],
+  "Section": [
+    "misc"
+  ],
+  "Standards-Version": [
+    "4.5.0"
+  ],
+  "Uploaders": [
+    "Thomas Goirand \u003czigo@debian.org\u003e"
+  ],
+  "Vcs-Browser": [
+    "https://salsa.debian.org/openstack-team/puppet/puppet-module-ceilometer"
+  ],
+  "Vcs-Git": [
+    "https://salsa.debian.org/openstack-team/puppet/puppet-module-ceilometer.git"
+  ],
+  "Version": [
+    "29.0.0-1"
+  ]
+}

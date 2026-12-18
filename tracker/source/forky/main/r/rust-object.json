@@ -9,16 +9,16 @@
     "debhelper-compat (= 13), dh-sequence-cargo"
   ],
   "Build-Depends-Arch": [
-    "cargo:native \u003c!nocheck\u003e, rustc:native (\u003e= 1.65) \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-flate2-1+default-dev (\u003e= 1.0.13) \u003c!nocheck\u003e, librust-memchr-2+std-dev (\u003e= 2.4.1) \u003c!nocheck\u003e, librust-memchr-2-dev (\u003e= 2.4.1) \u003c!nocheck\u003e, librust-ruzstd-0.8+default-dev (\u003e= 0.8.1) \u003c!nocheck\u003e"
+    "cargo:native \u003c!nocheck\u003e, rustc:native (\u003e= 1.85) \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-flate2-1+default-dev \u003c!nocheck\u003e, librust-memchr-2+std-dev (\u003e= 2.4.1) \u003c!nocheck\u003e, librust-memchr-2-dev (\u003e= 2.4.1) \u003c!nocheck\u003e, librust-ruzstd-0.9+default-dev \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "2fcf42345f5673d0430aafd6fd6cf85a1d228c534b2334e668197e48a0edcc53 2432 rust-object_0.37.3-2.dsc ff76201f031d8863c38aa7f905eca4f53abbfa15f609db4277d44cd8938f33fe 344032 rust-object_0.37.3.orig.tar.gz 2369c3b249c9132e2c3288621278ea9f8e4fdffbcb7b068ac6d458269972539a 5940 rust-object_0.37.3-2.debian.tar.xz"
+    "6e5233d74157da5e50be7353f6aa7640c799bfeea52fba934bc5d7ee8915c583 2409 rust-object_0.41.1-1.dsc 61d294bc254b94d6535104c15fed6c315463ff2fd097f2c8ee4786c70431001b 504229 rust-object_0.41.1.orig.tar.gz b0a098d86d08da811c5570140d801357bf0d9bd9df96ebf30dff53d738da69fd 6680 rust-object_0.41.1-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/rust-object"
   ],
   "Files": [
-    "f28c3535ad8b8bdc388229ea0fd45540 2432 rust-object_0.37.3-2.dsc 5c16a07e83766851ccb68168ebab6e65 344032 rust-object_0.37.3.orig.tar.gz c3cc8cd1c1bb008bb0f9cf5525f6f71b 5940 rust-object_0.37.3-2.debian.tar.xz"
+    "29b1b7bbca53008da0e917258e9330d1 2409 rust-object_0.41.1-1.dsc 2370d3bc456bdb195a7a99614eef408f 504229 rust-object_0.41.1.orig.tar.gz 8ef50b0d2554bd89fb9fbec4e51ba7c7 6680 rust-object_0.41.1-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/rust-team/debcargo-conf.git [src/object]"
   ],
   "Version": [
-    "0.37.3-2"
+    "0.41.1-1"
   ]
 }

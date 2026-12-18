@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), po-debconf"
   ],
   "Checksums-Sha256": [
-    "ac0ac5abb7b409d3e97434be1683bba73eaefe59dff387a0775036f3cfb1ed1d 2594 igtf-policy-bundle_1.146-1.dsc fe4c001fd0912d8818f555a85399060266e8e3e53c967aaeac632ef6e3cc0aa5 153638 igtf-policy-bundle_1.146.orig.tar.gz d46d3dc9139f20fce2ca6d51df31708e39752877405c3af2a928f146163c05f8 488 igtf-policy-bundle_1.146.orig.tar.gz.asc 6a78d17445a0d4bdef802a8e129ab5a93201c28a2145386bfc95b2b4175972ea 36604 igtf-policy-bundle_1.146-1.debian.tar.xz"
+    "601fdea7ca6dc075ad55a6a391404caafa1a4255e29a5845f6f1675f6ec70904 2594 igtf-policy-bundle_1.149-1.dsc 4f3faee68347f0ca260b7d7841808757aee71efb2d1dc0f463f380e33c0947b1 137231 igtf-policy-bundle_1.149.orig.tar.gz 753b9a14c643d39bd48b26ed0cee012beca3adfba77e3621609653919ed40179 488 igtf-policy-bundle_1.149.orig.tar.gz.asc 389ec224621095a58a96413825141b2ba6833de3b80c4f72f7a14a3eefceb110 36936 igtf-policy-bundle_1.149-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/i/igtf-policy-bundle"
   ],
   "Files": [
-    "3131e4229d2e0a74e70acfc5becbf0b3 2594 igtf-policy-bundle_1.146-1.dsc f880493b3ff8cc162cfa1d6e19dc6283 153638 igtf-policy-bundle_1.146.orig.tar.gz b569e9355b3add04459aa95a91e0ce6a 488 igtf-policy-bundle_1.146.orig.tar.gz.asc 45b5b71232c89b52055feb985ac3fe5b 36604 igtf-policy-bundle_1.146-1.debian.tar.xz"
+    "8a8cc5407c2599d2c015844be36dfa77 2594 igtf-policy-bundle_1.149-1.dsc 116c5e5dd6d7e2cb3f5f0f6c603ceead 137231 igtf-policy-bundle_1.149.orig.tar.gz 8604f846dafa8c83d64ad61909d11041 488 igtf-policy-bundle_1.149.orig.tar.gz.asc 47398200f28b52e2018651f34d9a4863 36936 igtf-policy-bundle_1.149-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -48,6 +48,6 @@
     "https://salsa.debian.org/dennisvd/igtf-policy-bundle.git"
   ],
   "Version": [
-    "1.146-1"
+    "1.149-1"
   ]
 }

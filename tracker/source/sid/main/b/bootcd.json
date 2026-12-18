@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), python3-docutils, shellia (\u003e= 5.9), gawk"
   ],
   "Checksums-Sha256": [
-    "01e32a315d09e20963fdddc3c141c61cfbc608147630b0ff2085f7468de8999b 1559 bootcd_6.11.2.dsc b7d12b5fd011fc3b28ad215c891aa2629494cbf09852f02e9106c77c0e20e2c2 85456 bootcd_6.11.2.tar.xz"
+    "99f7f965b01abb1d40c2d55767da60e523b08c66139486be5fc7ecab03b5d7c0 1559 bootcd_6.11.4.dsc 6ac36833244400cadd287c5c8151d6d8fbceb6aedb8fa3815e7eaab1206fad19 85888 bootcd_6.11.4.tar.xz"
   ],
   "Directory": [
     "pool/main/b/bootcd"
   ],
   "Files": [
-    "1671080f69df0213bcfeff8b649a3ae8 1559 bootcd_6.11.2.dsc 3f879f866aaa45345ead233a845d70a0 85456 bootcd_6.11.2.tar.xz"
+    "d7197a73426afcd9008c4b583e1f2c5c 1559 bootcd_6.11.4.dsc 15f4f1139dbb1c43dbce15d4c0a1626f 85888 bootcd_6.11.4.tar.xz"
   ],
   "Format": [
     "3.0 (native)"
@@ -45,6 +45,6 @@
     "https://salsa.debian.org/debian/bootcd.git"
   ],
   "Version": [
-    "6.11.2"
+    "6.11.4"
   ]
 }

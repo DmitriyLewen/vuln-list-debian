@@ -6,16 +6,16 @@
     "python3-sigima"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-python, dh-sequence-python3, dbus, pybuild-plugin-pyproject, python3-all, python3-guidata \u003c!nocheck\u003e, python3-makefun \u003c!nocheck\u003e, python3-pandas \u003c!nocheck\u003e, python3-plotpy \u003c!nocheck\u003e, python3-pytest \u003c!nocheck\u003e, python3-pywt \u003c!nocheck\u003e, python3-setuptools, python3-skimage \u003c!nocheck\u003e"
+    "debhelper-compat (= 13), dh-python, dh-sequence-python3, dbus, pybuild-plugin-pyproject, python3-all, python3-guidata \u003c!nocheck\u003e, python3-imagecodecs \u003c!nocheck\u003e, python3-makefun \u003c!nocheck\u003e, python3-pandas \u003c!nocheck\u003e, python3-plotpy \u003c!nocheck\u003e, python3-pytest \u003c!nocheck\u003e, python3-pywt \u003c!nocheck\u003e, python3-setuptools, python3-skimage \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "95570c28ca83b5e1746bc071ac2d0b4a03191217fe9d9339a684944fff2bafb6 2369 python-sigima_1.1.1-1.dsc a28d640198faeaa5e36348fa39bf06c68ca80931feaabf6de8e7e90070470538 11346032 python-sigima_1.1.1.orig.tar.gz d5464ceae67f330487d935e3c9039e0f3fc63df0070fc42611b0fda94a88b30a 3152 python-sigima_1.1.1-1.debian.tar.xz"
+    "5765a61c8b041e7d5639c5da189dae0169b9c441416d34e7570fd86bd82f7d44 2401 python-sigima_1.3.0-1.dsc f6e7f9176eecd319f0549139e9155fb0a82e99f12d673c8fac4f6a3362da0e53 11701760 python-sigima_1.3.0.orig.tar.gz f83100b40d4a0303f78abf19f4aecefed58dbaa7ab66d1bafb7d31b6ceb88d93 3128 python-sigima_1.3.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/p/python-sigima"
   ],
   "Files": [
-    "45daba83e1fd73ad05618c676cb0fb13 2369 python-sigima_1.1.1-1.dsc b9ba65caaf3258ea8abd604b9a20f78e 11346032 python-sigima_1.1.1.orig.tar.gz d5aac0c7d941b9022407c8a8991ed99a 3152 python-sigima_1.1.1-1.debian.tar.xz"
+    "08184a4eb8081c71438b2a898650dfa6 2401 python-sigima_1.3.0-1.dsc 832319272a335e62b35a8406ab05287a 11701760 python-sigima_1.3.0.orig.tar.gz 81735f0e7d0b1f078eb3e93cddb70604 3128 python-sigima_1.3.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/python-team/packages/python-sigima.git"
   ],
   "Version": [
-    "1.1.1-1"
+    "1.3.0-1"
   ]
 }

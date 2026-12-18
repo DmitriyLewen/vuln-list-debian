@@ -1,0 +1,62 @@
+{
+  "Architecture": [
+    "all"
+  ],
+  "Binary": [
+    "rachis"
+  ],
+  "Build-Depends": [
+    "debhelper-compat (= 14), dh-sequence-python3, dh-sequence-single-binary, pybuild-plugin-pyproject, python3-all, python3-bibtexparser \u003c!nocheck\u003e, python3-dill \u003c!nocheck\u003e, python3-flufl.lock \u003c!nocheck\u003e, python3-lxml \u003c!nocheck\u003e, python3-networkx \u003c!nocheck\u003e, python3-pandas \u003c!nocheck\u003e, python3-parsl \u003c!nocheck\u003e, python3-platformdirs \u003c!nocheck\u003e, python3-pytest \u003c!nocheck\u003e, python3-setuptools, python3-tomlkit \u003c!nocheck\u003e, python3-tzlocal \u003c!nocheck\u003e, python3-yaml \u003c!nocheck\u003e"
+  ],
+  "Checksums-Sha256": [
+    "948f2622a00197efaef9d41fe259f6fa40bcdc2dad5e8bae454b0219876c0fc2 2553 rachis_2026.10.1-1.dsc ac5124cdb89f129900920b3d19347ee686f608cbb9d94a91acb59ff90ea11db9 502623 rachis_2026.10.1.orig.tar.gz 2996609f922eff28ece624fa66194fb178812459ffdcd4e3ab43df0c7c23b148 15500 rachis_2026.10.1-1.debian.tar.xz"
+  ],
+  "Directory": [
+    "pool/main/r/rachis"
+  ],
+  "Files": [
+    "62bf190cca2d51c59eb232e7f8d9bb4d 2553 rachis_2026.10.1-1.dsc 84ae5eac1e0f2835bbe2c044e3f6c5db 502623 rachis_2026.10.1.orig.tar.gz 492918c319dee1de998ff7e01ace7c6e 15500 rachis_2026.10.1-1.debian.tar.xz"
+  ],
+  "Format": [
+    "3.0 (quilt)"
+  ],
+  "Homepage": [
+    "https://qiime2.org"
+  ],
+  "Maintainer": [
+    "Debian Med Packaging Team \u003cdebian-med-packaging@lists.alioth.debian.org\u003e"
+  ],
+  "Package": [
+    "rachis"
+  ],
+  "Package-List": [
+    "rachis deb science optional arch=all"
+  ],
+  "Priority": [
+    "optional"
+  ],
+  "Section": [
+    "science"
+  ],
+  "Standards-Version": [
+    "4.7.4"
+  ],
+  "Testsuite": [
+    "autopkgtest"
+  ],
+  "Testsuite-Triggers": [
+    "python3-pytest"
+  ],
+  "Uploaders": [
+    "Steffen Moeller \u003cmoeller@debian.org\u003e, Liubov Chuprikova \u003cchuprikovalv@gmail.com\u003e, Andreas Tille \u003ctille@debian.org\u003e, Étienne Mollier \u003cemollier@debian.org\u003e"
+  ],
+  "Vcs-Browser": [
+    "https://salsa.debian.org/med-team/rachis"
+  ],
+  "Vcs-Git": [
+    "https://salsa.debian.org/med-team/rachis.git"
+  ],
+  "Version": [
+    "2026.10.1-1"
+  ]
+}

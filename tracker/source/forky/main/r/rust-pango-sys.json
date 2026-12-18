@@ -9,16 +9,16 @@
     "debhelper-compat (= 13), dh-sequence-cargo"
   ],
   "Build-Depends-Arch": [
-    "cargo:native \u003c!nocheck\u003e, rustc:native (\u003e= 1.92) \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-glib-sys-0.22+default-dev \u003c!nocheck\u003e, librust-gobject-sys-0.22+default-dev \u003c!nocheck\u003e, librust-libc-0.2+default-dev \u003c!nocheck\u003e, librust-system-deps-7+default-dev \u003c!nocheck\u003e, libpango1.0-dev \u003c!nocheck\u003e, gir-rust-code-generator (\u003e= 0.21), gir1.2-pango-1.0-dev, gobject-introspection (\u003e= 1.86.0-3~), xmlstarlet"
+    "cargo:native \u003c!nocheck\u003e, rustc:native (\u003e= 1.92) \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-glib-sys-0.22+default-dev \u003c!nocheck\u003e, librust-gobject-sys-0.22+default-dev \u003c!nocheck\u003e, librust-libc-0.2+default-dev \u003c!nocheck\u003e, librust-system-deps-9+default-dev \u003c!nocheck\u003e, libpango1.0-dev (\u003e= 1.58) \u003c!nocheck\u003e, gir-rust-code-generator (\u003e= 0.21), gir1.2-pango-1.0-dev (\u003e= 1.58), gobject-introspection (\u003e= 1.86.0-3~), xmlstarlet"
   ],
   "Checksums-Sha256": [
-    "3b443f0f135f8c98f735ff6f48b07d7574150644286f8ee8c47be020c15aaeb6 2592 rust-pango-sys_0.22.9-1.dsc ca02d64761b74d56cdd4b437db6d73dc95e6c0d40f27e1c707952c0f09052948 28857 rust-pango-sys_0.22.9.orig.tar.gz 946dc41fcb043c9b09bfdb4f392960b5a533c4b1bc4d416c4124f85b73a5445d 5312 rust-pango-sys_0.22.9-1.debian.tar.xz"
+    "b589f9f5e5fbcd7cfecd096c9ecb31fee3376aa9d2931de1b709c4c810fde741 2619 rust-pango-sys_0.22.11-1.dsc dd6be7bdb6cde4c49703315c1818a14382ce500dce57179a8d05f1c5efe4955f 28889 rust-pango-sys_0.22.11.orig.tar.gz eba254ade5c92580a6a3b59754a7364c8488bb34840a4183f13cfceace2df95c 5228 rust-pango-sys_0.22.11-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/rust-pango-sys"
   ],
   "Files": [
-    "1354f2e5170fe6bfc6ad6bd8e1c7a111 2592 rust-pango-sys_0.22.9-1.dsc de554cd49e64fe354367480a1b8d6f5e 28857 rust-pango-sys_0.22.9.orig.tar.gz 689ce996e45ba3c570147a35be197c2c 5312 rust-pango-sys_0.22.9-1.debian.tar.xz"
+    "bd7b3cb4e95aefab0e9af13394e68424 2619 rust-pango-sys_0.22.11-1.dsc 7a693e1fbd4a6e219ab0cfa2c06e156a 28889 rust-pango-sys_0.22.11.orig.tar.gz 93fbc38124493ecf48fe75fe0a13d599 5228 rust-pango-sys_0.22.11-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/rust-team/debcargo-conf.git [src/pango-sys]"
   ],
   "Version": [
-    "0.22.9-1"
+    "0.22.11-1"
   ]
 }

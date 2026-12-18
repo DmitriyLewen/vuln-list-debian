@@ -12,13 +12,13 @@
     "python3"
   ],
   "Checksums-Sha256": [
-    "f6271a778db5ae10c422445007995451e88e300cf45f7d50441bba332ef16294 2057 yt-dlp_2026.10.26-1.dsc f3d336de8eb5bf0c22467c37cd5df167edeaff9342bedf6daf91f19ade34f49d 3084464 yt-dlp_2026.10.26.orig.tar.gz 0565d5af8751a27426097d08a5674d70abac5b93d25d82f27518609809e902f5 7804 yt-dlp_2026.10.26-1.debian.tar.xz"
+    "442f6d026e672fdabf6f76cb870522d7d093850b255499cc981b7c4595704b58 2057 yt-dlp_2026.12.12-1.dsc ad1250a7c73522251db3396cb92f243120e0f66fbee983b8e445147ce1cb9909 3111795 yt-dlp_2026.12.12.orig.tar.gz 2c87397ca43a59450f3195fbd7fa74359409101ba94994f852d74bb4a041f36f 7848 yt-dlp_2026.12.12-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/y/yt-dlp"
   ],
   "Files": [
-    "e9ca25175a7f3e55a465bb749ed83a38 2057 yt-dlp_2026.10.26-1.dsc 6aede9d034c896e4b3756aa169070820 3084464 yt-dlp_2026.10.26.orig.tar.gz b935b31276d4d5e66cb1c0b6ce8a4e66 7804 yt-dlp_2026.10.26-1.debian.tar.xz"
+    "d730110823949048c9d7a3fc089d2f6b 2057 yt-dlp_2026.12.12-1.dsc e9d5b7fcf54535b470b9691bfb50d24e 3111795 yt-dlp_2026.12.12.orig.tar.gz dcfb9642c44c847a388e0592a2c582b2 7848 yt-dlp_2026.12.12-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -57,6 +57,6 @@
     "https://codeberg.org/Unit193/yt-dlp.git"
   ],
   "Version": [
-    "2026.10.26-1"
+    "2026.12.12-1"
   ]
 }

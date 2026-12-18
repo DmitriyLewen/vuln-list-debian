@@ -1,0 +1,68 @@
+{
+  "Architecture": [
+    "all"
+  ],
+  "Binary": [
+    "node-bidi-js"
+  ],
+  "Build-Depends": [
+    "debhelper-compat (= 14), dh-nodejs, dh-sequence-nodejs-no-lerna, dh-sequence-single-binary, node-rollup-plugin-buble, node-rollup-plugin-terser, rollup"
+  ],
+  "Checksums-Sha256": [
+    "cb4580767b74da32014f17e737cd9e90c96d4d21788c4606810310523f5446c9 2402 node-bidi-js_1.1.0-1.dsc 0c4e5ff17cbd58aa747cc040ff4fe1ad64dff69efc1b89dec006d3c498be4f41 634448 node-bidi-js_1.1.0.orig.tar.xz df2d69c5fada74a052ba8f39626fd72836dc4999cd0c683b0bfdac47d74e52ca 3780 node-bidi-js_1.1.0-1.debian.tar.xz"
+  ],
+  "Dgit": [
+    "159d9ee9e945951d6b3a89e1d51386fe6084dc6d debian archive/debian/1.1.0-1 https://git.dgit.debian.org/node-bidi-js"
+  ],
+  "Directory": [
+    "pool/main/n/node-bidi-js"
+  ],
+  "Files": [
+    "895d951d60d9bf0fb28633561e2a997e 2402 node-bidi-js_1.1.0-1.dsc 7542a7b035d8c841c72f4ac472a26f69 634448 node-bidi-js_1.1.0.orig.tar.xz 7bdb1d682f2fe0cf501d5e25dfd70814 3780 node-bidi-js_1.1.0-1.debian.tar.xz"
+  ],
+  "Format": [
+    "3.0 (quilt)"
+  ],
+  "Git-Tag-Info": [
+    "tag=4cbfda8758c61ee5add8662dd44a8feff4df1157 fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
+  ],
+  "Git-Tag-Tagger": [
+    "Edward Betts \u003cedward@4angle.com\u003e"
+  ],
+  "Homepage": [
+    "https://github.com/lojjic/bidi-js"
+  ],
+  "Maintainer": [
+    "Home Assistant Team \u003cteam+homeassistant@tracker.debian.org\u003e"
+  ],
+  "Package": [
+    "node-bidi-js"
+  ],
+  "Package-List": [
+    "node-bidi-js deb javascript optional arch=all"
+  ],
+  "Priority": [
+    "optional"
+  ],
+  "Section": [
+    "javascript"
+  ],
+  "Standards-Version": [
+    "4.7.4"
+  ],
+  "Testsuite": [
+    "autopkgtest-pkg-nodejs"
+  ],
+  "Uploaders": [
+    "Edward Betts \u003cedward@4angle.com\u003e"
+  ],
+  "Vcs-Browser": [
+    "https://salsa.debian.org/homeassistant-team/js/node-bidi-js"
+  ],
+  "Vcs-Git": [
+    "https://salsa.debian.org/homeassistant-team/js/node-bidi-js.git"
+  ],
+  "Version": [
+    "1.1.0-1"
+  ]
+}

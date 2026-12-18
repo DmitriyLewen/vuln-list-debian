@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), dh-golang, golang-any, golang-github-opentracing-opentracing-go-dev, golang-opentelemetry-otel-dev"
   ],
   "Checksums-Sha256": [
-    "63c8a86e440c002d816106c90b08a5ed353886d2d0757402e26ac01a7999de2c 2462 golang-github-graph-gophers-graphql-go_1.10.3-1.dsc 564bd75e5ede49d898a235ffb428ff4f8ff8a6c8e756e91b9c8e1fb45312481e 287704 golang-github-graph-gophers-graphql-go_1.10.3.orig.tar.gz 91453a7fb901f7cf6f40e61f4d5ab617859648d118717c828e401ee320caa6b9 3204 golang-github-graph-gophers-graphql-go_1.10.3-1.debian.tar.xz"
+    "450ebfdc5ded6d9d8b3ffa038b8d6154f29f9a29dc539e8d95aabec670bbf9b6 2462 golang-github-graph-gophers-graphql-go_1.11.2-1.dsc c93b64e673972c9e13cd19c3ac4d5eab27aa47a6a5d0e506fe7e521fd5628a52 316431 golang-github-graph-gophers-graphql-go_1.11.2.orig.tar.gz f7ee6f3b398d5d5218b20ad16236f4427b8a92c885521676f0373794ee1dd697 3192 golang-github-graph-gophers-graphql-go_1.11.2-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/g/golang-github-graph-gophers-graphql-go"
   ],
   "Files": [
-    "365fc8bc8abb1b995ad3462c0b983b0d 2462 golang-github-graph-gophers-graphql-go_1.10.3-1.dsc f0491b4ba2d710baf0fd11252e9bb618 287704 golang-github-graph-gophers-graphql-go_1.10.3.orig.tar.gz 347451902292e3826947a5681199f346 3204 golang-github-graph-gophers-graphql-go_1.10.3-1.debian.tar.xz"
+    "b1b1940a59be1c2836f8f9e7462f6994 2462 golang-github-graph-gophers-graphql-go_1.11.2-1.dsc 8b95ed84fd35e6eb1df742603c060309 316431 golang-github-graph-gophers-graphql-go_1.11.2.orig.tar.gz 55fa8e5c7a5de7bdd09b4f458a3cecb6 3192 golang-github-graph-gophers-graphql-go_1.11.2-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/go-team/packages/golang-github-graph-gophers-graphql-go.git"
   ],
   "Version": [
-    "1.10.3-1"
+    "1.11.2-1"
   ]
 }

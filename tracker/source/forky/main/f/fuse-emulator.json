@@ -6,16 +6,16 @@
     "fuse-emulator-common, fuse-emulator-gtk, fuse-emulator-sdl"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), desktop-file-utils, flex, bison, libpng-dev, libxml2-dev, libsdl2-dev, libgtk-3-dev, zlib1g-dev, libspectrum-dev (\u003e= 1.7.0)"
+    "debhelper-compat (= 13), desktop-file-utils, flex, bison, libpng-dev, libxml2-dev, libsdl2-dev, libgtk-3-dev, zlib1g-dev, libspectrum-dev (\u003e= 1.9.0)"
   ],
   "Checksums-Sha256": [
-    "c7f9eb8240911ce647ae144771ec8ae39126bcf43ae9f47f90d29a023a0e9d14 2213 fuse-emulator_1.10.0+dfsg-1.dsc 90d906734fb4c86e57b1b787e8bbccf805bcde0e3c53c8c7b0fe914fa049018c 1194264 fuse-emulator_1.10.0+dfsg.orig.tar.xz 00d38cd74e80fd3e03d7549bc07f568f875be7eb0b6c50c89cc5135f44b0cc30 10732 fuse-emulator_1.10.0+dfsg-1.debian.tar.xz"
+    "3233daf42648bda684681f35baf4a7dc4f9b9a7e12080043cca375a3a2c5f739 2213 fuse-emulator_1.10.2+dfsg-1.dsc e08b0e4467de5c61c45ad2ebc278d0a00f02391f363fe05b34ad8c78252cefa2 1544340 fuse-emulator_1.10.2+dfsg.orig.tar.xz 80a44b8afcc6f561da70ccd7fd85d735bbfabd892f38a87ab143f3409a727526 10576 fuse-emulator_1.10.2+dfsg-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/f/fuse-emulator"
   ],
   "Files": [
-    "3226211a0b1464aa7dc86359cd4dd4c1 2213 fuse-emulator_1.10.0+dfsg-1.dsc d58d393db4e1d7ce280ec13f1e241f07 1194264 fuse-emulator_1.10.0+dfsg.orig.tar.xz 55038265e4f511750312406e42b32058 10732 fuse-emulator_1.10.0+dfsg-1.debian.tar.xz"
+    "fb49e712b6a963bcbc90ffac4dcb1991 2213 fuse-emulator_1.10.2+dfsg-1.dsc 2666c5e49fa55b46f16a71fab0d475d3 1544340 fuse-emulator_1.10.2+dfsg.orig.tar.xz a74f87def6bc037bc8d3af6b8fc5654a 10576 fuse-emulator_1.10.2+dfsg-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -48,6 +48,6 @@
     "https://salsa.debian.org/berto/fuse-emulator.git"
   ],
   "Version": [
-    "1.10.0+dfsg-1"
+    "1.10.2+dfsg-1"
   ]
 }

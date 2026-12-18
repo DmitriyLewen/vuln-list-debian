@@ -3,28 +3,28 @@
     "any"
   ],
   "Binary": [
-    "libntirpc-dev, libntirpc15.2"
+    "libntirpc-dev, libntirpc15.11"
   ],
   "Build-Depends": [
     "debhelper-compat (= 13), dh-sequence-pkgkde-symbolshelper, dpkg-dev (\u003e= 1.22.5), cmake, libkrb5-dev, libnsl-dev, libssl-dev, liburcu-dev, prometheus-cpp-lite"
   ],
   "Checksums-Sha256": [
-    "94e6420c04d8b0eae259a4f08311a9063253475ad3ac900e75b170336d3847ec 2024 ntirpc_15.2-3.dsc 8a7ee3058d6fa5dc4e660f668a7674b7b38abc50e82ae05e3cfbdd9161ea0a0f 499854 ntirpc_15.2-3.tar.gz"
+    "48ee83def5d3350a84e0108ffde022722564f4389375248442fb24d9b81da574 2031 ntirpc_15.11-3.dsc 2970d825cf1de6b99705185f1451e9b794e7719720114fdc15915cb0614901d0 519098 ntirpc_15.11-3.tar.gz"
   ],
   "Dgit": [
-    "c4d91d26b0859cc58c12f67ac2354646810a61ce debian archive/debian/15.2-3 https://git.dgit.debian.org/ntirpc"
+    "769af47fb141f4f704fb69cd375e52f996b2c1e6 debian archive/debian/15.11-3 https://git.dgit.debian.org/ntirpc"
   ],
   "Directory": [
     "pool/main/n/ntirpc"
   ],
   "Files": [
-    "c4bb4e164af4d078809e6d0a5af05ba4 2024 ntirpc_15.2-3.dsc 60f90f2f22fa1a65ff3caa414d80c8d0 499854 ntirpc_15.2-3.tar.gz"
+    "dee8503eb4e8fa00616e2ac2f6af0954 2031 ntirpc_15.11-3.dsc 5af8cc4b8c23af07338a13e9caf6c91e 519098 ntirpc_15.11-3.tar.gz"
   ],
   "Format": [
     "1.0"
   ],
   "Git-Tag-Info": [
-    "tag=4b51c7b35216b4e52d563acf175d7185dc56f8fc fp=6dd15e6e7b139c2632e32d3691c3146e5d8669b4"
+    "tag=73bebe4adac02afa003d62e8495f4d38f295dda7 fp=ba96516a90741655eec754e39be1acf1adeb286b"
   ],
   "Git-Tag-Tagger": [
     "Christoph Martin \u003cmartin@uni-mainz.de\u003e"
@@ -39,7 +39,7 @@
     "ntirpc"
   ],
   "Package-List": [
-    "libntirpc-dev deb libdevel optional arch=any libntirpc15.2 deb libs optional arch=any"
+    "libntirpc-dev deb libdevel optional arch=any libntirpc15.11 deb libs optional arch=any"
   ],
   "Priority": [
     "optional"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/debian/libntirpc.git"
   ],
   "Version": [
-    "15.2-3"
+    "15.11-3"
   ]
 }

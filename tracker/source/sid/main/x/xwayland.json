@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), meson, pkgconf, libdecor-0-dev, libdrm-dev (\u003e= 2.4.116), libei-dev, libepoxy-dev, libgcrypt-dev, libgbm-dev, libnvidia-egl-wayland-dev, liboeffis-dev, libpixman-1-dev, libtirpc-dev, libxcvt-dev, libxfont-dev, libxkbfile-dev, libxshmfence-dev, libxv-dev, libwayland-dev, libwayland-dev:native, mesa-common-dev, x11proto-dev (\u003e= 2024.1), xfonts-utils, xtrans-dev, wayland-protocols"
   ],
   "Checksums-Sha256": [
-    "b035b5f8b6b6e6c123832ccf1e19310ec140fa148bed14a96a8d339884e77ecb 2557 xwayland_24.1.14-1.dsc 4eb6b98d678299a4b96138d886345b294130695760345ef84596225a8224078a 1307896 xwayland_24.1.14.orig.tar.xz b6e7ffb9a1e767eefca60352a0edb8cd2503bb725e194942dbec64fcee66a46c 195 xwayland_24.1.14.orig.tar.xz.asc 136bff293a35772db0497bc8b2720605a323aefcda3dfb48fb19512b04b6e481 36004 xwayland_24.1.14-1.debian.tar.xz"
+    "d5d1f4231c05dfce8271c56a914bbc89fd9eb5c8964acae016e54548743954e4 2547 xwayland_26.1.0-1.dsc 3ae08c201dd7fcdb6bb4f34a9dda502431b3b4159fa5f7ddc5dd78af43445850 1391712 xwayland_26.1.0.orig.tar.xz f87fab336f67ad9e22bce56326312b4f987c4b0a50931ea01a49cf822e780797 195 xwayland_26.1.0.orig.tar.xz.asc 4a81fcb69de07606df02351ef866786396373b29ce1dbc0295bc183a677c7a03 36224 xwayland_26.1.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/x/xwayland"
   ],
   "Files": [
-    "e5d0712cebc07e60b418d203271f0cb6 2557 xwayland_24.1.14-1.dsc a57a9590c84e5b5d9dd5dedd733a3367 1307896 xwayland_24.1.14.orig.tar.xz 584ceaecfed89b46b7c38b8e24031826 195 xwayland_24.1.14.orig.tar.xz.asc 26e4dd0d758df033fca589121120b65f 36004 xwayland_24.1.14-1.debian.tar.xz"
+    "ef0c00032d9410a8950a4fee9625bec4 2547 xwayland_26.1.0-1.dsc 80a2e79f05ed0ea016c20016b884f6f8 1391712 xwayland_26.1.0.orig.tar.xz c1cbd3089b2b7e418495c8aac306e36f 195 xwayland_26.1.0.orig.tar.xz.asc dab4ed80cdcff1fcbd73a6922ac24c56 36224 xwayland_26.1.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/xorg-team/wayland/xwayland.git"
   ],
   "Version": [
-    "2:24.1.14-1"
+    "2:26.1.0-1"
   ]
 }

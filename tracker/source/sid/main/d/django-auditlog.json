@@ -6,19 +6,19 @@
     "python3-django-auditlog"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-sequence-python3, dh-sequence-sphinxdoc \u003c!nodoc\u003e, pybuild-plugin-pyproject, python3-all, python3-setuptools"
+    "debhelper-compat (= 14), dh-sequence-python3, dh-sequence-single-binary, dh-sequence-sphinxdoc \u003c!nodoc\u003e, pybuild-plugin-pyproject, python3-all, python3-setuptools"
   ],
   "Build-Depends-Indep": [
-    "postgresql, python3-dateutil \u003c!nodoc\u003e, python3-django \u003c!nodoc\u003e, python3-freezegun \u003c!nocheck\u003e, python3-psycopg2, python3-sphinx \u003c!nodoc\u003e, python3-sphinx-rtd-theme \u003c!nodoc\u003e, tzdata \u003c!nocheck\u003e, tzdata-legacy \u003c!nocheck\u003e"
+    "postgresql, python3-dateutil \u003c!nodoc\u003e, python3-django, python3-freezegun \u003c!nocheck\u003e, python3-psycopg2, python3-sphinx \u003c!nodoc\u003e, python3-sphinx-rtd-theme \u003c!nodoc\u003e, tzdata \u003c!nocheck\u003e, tzdata-legacy \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "822a2efafae5322b2e08ed70a2b89c38b3f7b59611a4e4efdc4365f5c6179f37 2490 django-auditlog_3.4.1-1.dsc 21c1b3fa8a6f231af228e3fe7211bacde9aab295c7b5c17df09f545d1030161f 86671 django-auditlog_3.4.1.orig.tar.gz e7176c5190b98dbacf50c51508f5299d893097c6a06604367fbca438717c2abf 5264 django-auditlog_3.4.1-1.debian.tar.xz"
+    "bab75d5d49f97097804c07f908b878a33b7bf10295ef5ca39b4569580b8759fc 2531 django-auditlog_3.4.3-1.dsc e1396e6fd94a581a7e79faf355541efc44b4067a8d907dce793b656564f4c531 88080 django-auditlog_3.4.3.orig.tar.gz 676fdf220f2c18022a5f8b08e732224bab40ee18dc43bce0843d28ee0781fce9 5544 django-auditlog_3.4.3-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/d/django-auditlog"
   ],
   "Files": [
-    "653deabf3482523c4c23b9a2de893cc1 2490 django-auditlog_3.4.1-1.dsc 4e608a33fa9d5214ca01e44441c88c20 86671 django-auditlog_3.4.1.orig.tar.gz 55d938582e550648c0732ca9ab6750c1 5264 django-auditlog_3.4.1-1.debian.tar.xz"
+    "2fa7ebb6d1205fd5df2ea2f8077a4a9a 2531 django-auditlog_3.4.3-1.dsc 2942158f8bf425cdbaa581e1661ca4a3 88080 django-auditlog_3.4.3.orig.tar.gz 2c19f94bdc22a927c933ba6dabf3c330 5544 django-auditlog_3.4.3-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -42,7 +42,7 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.7.2"
+    "4.7.4"
   ],
   "Testsuite": [
     "autopkgtest"
@@ -51,7 +51,7 @@
     "postgresql, python3-all, python3-freezegun, python3-psycopg2, tzdata, tzdata-legacy"
   ],
   "Uploaders": [
-    "Edward Betts \u003cedward@4angle.com\u003e,"
+    "Edward Betts \u003cedward@4angle.com\u003e"
   ],
   "Vcs-Browser": [
     "https://salsa.debian.org/python-team/packages/django-auditlog"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/python-team/packages/django-auditlog.git"
   ],
   "Version": [
-    "3.4.1-1"
+    "3.4.3-1"
   ]
 }

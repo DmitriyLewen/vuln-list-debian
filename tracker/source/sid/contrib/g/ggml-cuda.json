@@ -3,19 +3,19 @@
     "amd64 arm64"
   ],
   "Binary": [
-    "libggml0-backend-cuda"
+    "libggml1-backend-cuda"
   ],
   "Build-Depends": [
-    "cmake, debhelper-compat (= 13), libggml-dev (\u003e= 0.28.0-1~), libggml-dev (\u003c\u003c 0.28.0-1.1~), pkgconf, nvidia-cuda-toolkit-gcc"
+    "cmake, debhelper-compat (= 13), libggml-dev (\u003e= 1.3.0-1~), libggml-dev (\u003c\u003c 1.3.0-1.1~), pkgconf, nvidia-cuda-toolkit-gcc"
   ],
   "Checksums-Sha256": [
-    "26fef1339c9e5f56648123f602ff4f5bd15ef2390b88492c47fe901853957c5e 2159 ggml-cuda_0.28.0-1.dsc 2e58de7be377876f43ae43fb1608895d969eb8143285803b22b5717bd0ac3fd1 4416927 ggml-cuda_0.28.0.orig.tar.gz 33351fd720fec193163c768bffb4725e8ad17e0355bafadff52bc51ad9967d90 31500 ggml-cuda_0.28.0-1.debian.tar.xz"
+    "7754741ba071827d13e6679a71e0c36481a4c136a23ce1e234f3ff5731c4e01b 2160 ggml-cuda_1.3.0-1.dsc 90563b6879ea2de2ade84c7d7864c79be9f855709a9931913a7c7543ae8fe1f8 5600549 ggml-cuda_1.3.0.orig.tar.gz 829a5c9979b150ed784371cf3d24e453940daa86697c3cb27d1e424f0aefb43e 35440 ggml-cuda_1.3.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/contrib/g/ggml-cuda"
   ],
   "Files": [
-    "560ab396e1c544db222b48134c2fee58 2159 ggml-cuda_0.28.0-1.dsc 58ab61bcf574240ffbdc56a631811776 4416927 ggml-cuda_0.28.0.orig.tar.gz 40057fdf9cecfd68f5eb7e882643aee8 31500 ggml-cuda_0.28.0-1.debian.tar.xz"
+    "c970f391fc915acaa4ec5d3dea7b9021 2160 ggml-cuda_1.3.0-1.dsc aff7cd2c67e2f2b2c93b8d6a47843349 5600549 ggml-cuda_1.3.0.orig.tar.gz 8d8756c2829e99445abe8de857afcd4e 35440 ggml-cuda_1.3.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -30,7 +30,7 @@
     "ggml-cuda"
   ],
   "Package-List": [
-    "libggml0-backend-cuda deb contrib/libs optional arch=amd64,arm64"
+    "libggml1-backend-cuda deb contrib/libs optional arch=amd64,arm64"
   ],
   "Priority": [
     "optional"
@@ -45,7 +45,7 @@
     "autopkgtest"
   ],
   "Testsuite-Triggers": [
-    "libggml0"
+    "dpkg-dev, libggml1"
   ],
   "Uploaders": [
     "Christian Kastner \u003cckk@debian.org\u003e, Mathieu Baudier \u003cmbaudier@argeo.org\u003e"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/deeplearning-team/ggml.git"
   ],
   "Version": [
-    "0.28.0-1"
+    "1.3.0-1"
   ]
 }

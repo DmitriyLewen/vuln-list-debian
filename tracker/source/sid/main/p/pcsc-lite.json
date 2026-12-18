@@ -9,13 +9,13 @@
     "debhelper-compat (= 14), dh-exec, dh-sequence-runit, flex, libpolkit-gobject-1-dev, libsystemd-dev [linux-any], libudev-dev [linux-any], libusb-1.0-0-dev [!linux-any], meson, pkgconf, systemd-dev"
   ],
   "Checksums-Sha256": [
-    "16059db86118ba4a9bc7c6787fab8ac4a7fae9aba4c6dd40057c81ea2d0f9f70 2394 pcsc-lite_2.5.3-1.dsc fe2bb733ecf95e52768907eb00da9f9f3daf180960283e514a05dcc090afa3bd 207544 pcsc-lite_2.5.3.orig.tar.xz a25c434651c4a5dc6ae71cefff8294cdbbf0ba6182666e315a6fe00d1930a187 833 pcsc-lite_2.5.3.orig.tar.xz.asc 7b96f2be1bf75d0506df71a1f77d4fee3e23b4cdc954ffe2efe8ce55040fb647 20156 pcsc-lite_2.5.3-1.debian.tar.xz"
+    "20aa0cd57cd12c4f86c3840ae17b84c5e1ff7bcb7a649bfe68bf8a7bd3801fd2 2394 pcsc-lite_2.5.5-1.dsc 388142b5908763afacbe8fff25f50f025c30a45697e1314e0a113f2e7e6eee4d 207488 pcsc-lite_2.5.5.orig.tar.xz 1c772cda5dd7d322b5b3094a3143fe007095f7d8e395f101b89222aaad434eaa 833 pcsc-lite_2.5.5.orig.tar.xz.asc da2c78fdbca65a4689f2c62dc3ff82c6a2684c829ab3b59476829968c3e2df80 20200 pcsc-lite_2.5.5-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/p/pcsc-lite"
   ],
   "Files": [
-    "6673bcfbcf5f742535c7ef32ac9b424c 2394 pcsc-lite_2.5.3-1.dsc b9b3beeb53f6415b958107b74f49d04c 207544 pcsc-lite_2.5.3.orig.tar.xz 70674bf4ce1df72873f032bb2c53f006 833 pcsc-lite_2.5.3.orig.tar.xz.asc 9b28328509a076f94356fa975e4a3199 20156 pcsc-lite_2.5.3-1.debian.tar.xz"
+    "00f16043ac1ba0834595fc3499715a6f 2394 pcsc-lite_2.5.5-1.dsc 0f4b5316d1b45d5067bf02e38fff9237 207488 pcsc-lite_2.5.5.orig.tar.xz 2a1fd9f07759836aa2d9594f1015bd84 833 pcsc-lite_2.5.5.orig.tar.xz.asc 44fcf02b869f54c59a42e369e96776a1 20200 pcsc-lite_2.5.5-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -48,6 +48,6 @@
     "https://salsa.debian.org/debian/pcsc-lite.git"
   ],
   "Version": [
-    "2.5.3-1"
+    "2.5.5-1"
   ]
 }

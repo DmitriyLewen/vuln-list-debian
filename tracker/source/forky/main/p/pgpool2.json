@@ -3,19 +3,19 @@
     "linux-any"
   ],
   "Binary": [
-    "pgpool2, libpgpoolpcp3, libpgpool-dev, postgresql-18-pgpool2"
+    "pgpool2, libpgpoolpcp3, libpgpool-dev, postgresql-19-pgpool2"
   ],
   "Build-Depends": [
     "debhelper-compat (= 13), architecture-is-64-bit \u003c!pkg.postgresql.32-bit\u003e, bison, chrpath, docbook, docbook-dsssl, docbook-xml, docbook-xsl, flex, libcrypt-dev, libldap-dev, libmemcached-dev, libpam0g-dev, libpq-dev, libssl-dev, libxml2-utils, openjade, opensp, postgresql-server-dev-all, xsltproc"
   ],
   "Checksums-Sha256": [
-    "787562ba1f7b5ab05d7f491b89d884505e29b6abc8f6c3b8c05796f68e0000bc 2645 pgpool2_4.7.3-1.dsc 4bf9df3e13feb8e64bee486b4ea54c9076296c2d9406165b0b68d32086fce250 5850112 pgpool2_4.7.3.orig.tar.gz 219e85b431e4f1bf9e8d9d581facc400e611ea2a3737b82deb36b258895ab4f4 15008 pgpool2_4.7.3-1.debian.tar.xz"
+    "71f5280efa9e65707d35550a5f7f4f8412957c078ccc2d298ae89e9ba58d7aa6 2645 pgpool2_4.7.4-1.dsc 72de1c034332c70de29a10c43100031798864c418f5a33160919cb65e2695d9e 5914859 pgpool2_4.7.4.orig.tar.gz eded0bba28f0fc56d5bfad2ba99dba8821b8cf94c92e330bb104e6fc8577578c 16400 pgpool2_4.7.4-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/p/pgpool2"
   ],
   "Files": [
-    "b09e925887152d1d70abee7451ab8397 2645 pgpool2_4.7.3-1.dsc 782c956c3d998b9017133cc2fe3b8240 5850112 pgpool2_4.7.3.orig.tar.gz 59d578aa782ce5314d33ca37b04e4f91 15008 pgpool2_4.7.3-1.debian.tar.xz"
+    "f2e804129e753847da6defdcb0cfeb5f 2645 pgpool2_4.7.4-1.dsc 7921234e88c8a592b2119f819b220b48 5914859 pgpool2_4.7.4.orig.tar.gz b3bda737994c52a4fd2f500781a8c4f2 16400 pgpool2_4.7.4-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -30,7 +30,7 @@
     "pgpool2"
   ],
   "Package-List": [
-    "libpgpool-dev deb libdevel optional arch=linux-any libpgpoolpcp3 deb libs optional arch=linux-any pgpool2 deb database optional arch=linux-any postgresql-18-pgpool2 deb database optional arch=linux-any"
+    "libpgpool-dev deb libdevel optional arch=linux-any libpgpoolpcp3 deb libs optional arch=linux-any pgpool2 deb database optional arch=linux-any postgresql-19-pgpool2 deb database optional arch=linux-any"
   ],
   "Priority": [
     "optional"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/postgresql/pgpool2.git"
   ],
   "Version": [
-    "4.7.3-1"
+    "4.7.4-1"
   ]
 }

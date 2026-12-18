@@ -6,16 +6,16 @@
     "r-cran-nlme"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), r-base-dev (\u003e= 4.6.1), dh-r, r-cran-lattice (\u003e= 0.12-11.1)"
+    "debhelper-compat (= 13), r-base-dev (\u003e= 4.6.2), dh-r, r-cran-lattice (\u003e= 0.12-11.1)"
   ],
   "Checksums-Sha256": [
-    "ebc4b18cbbe12df6d936014d8dcaa027f131d55b3262c13855d612c7f6dd38c7 1840 nlme_3.1.171-1.dsc 481dc8277dd0e0f2717ffb36edfb08141621470de173894fb1153464383ba0d3 854224 nlme_3.1.171.orig.tar.gz 7e8d20d6ec05b514844d0c49681f7abf58cf72f618b2af895a350c61558d5a69 7444 nlme_3.1.171-1.debian.tar.xz"
+    "aba80da0bd8688ec8e667d8f4211653020b97876633e09139c322ef5080cd680 1840 nlme_3.1.173-1.dsc e3f1c40f28c5344c21238360ceb5fdd006253c6e95e59d1a02a244f0fd0c7827 866023 nlme_3.1.173.orig.tar.gz 03d9c204a295cc2b7ce3902ebd5d361362b96501cee7850a104843dc45490e59 7472 nlme_3.1.173-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/n/nlme"
   ],
   "Files": [
-    "14bbfbe7d1a592ecd67183bfa9ed97c1 1840 nlme_3.1.171-1.dsc f68635ab19fe0acbd0035c5b12e3a6d4 854224 nlme_3.1.171.orig.tar.gz 3a31db3d5daca35e4ac5c8f1eb987d06 7444 nlme_3.1.171-1.debian.tar.xz"
+    "785309a148b88a0eb1dcb87416b68ed9 1840 nlme_3.1.173-1.dsc d5886eb7ebfade003ef6f37970af0775 866023 nlme_3.1.173.orig.tar.gz 583a253ce49dc91d2bd0ae22e434d6ef 7472 nlme_3.1.173-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -48,6 +48,6 @@
     "https://salsa.debian.org/edd/r-cran-nlme.git"
   ],
   "Version": [
-    "3.1.171-1"
+    "3.1.173-1"
   ]
 }

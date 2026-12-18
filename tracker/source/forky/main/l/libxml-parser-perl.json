@@ -6,19 +6,28 @@
     "libxml-parser-perl"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), libdevel-checklib-perl (\u003e= 1.16), libexpat1-dev, liburi-perl \u003c!nocheck\u003e, libwww-perl \u003c!nocheck\u003e, perl-xs-dev, perl:native"
+    "debhelper-compat (= 13), libdevel-checklib-perl, libexpat1-dev, libfile-sharedir-perl \u003c!nocheck\u003e, libfile-sharedir-install-perl, liburi-perl \u003c!nocheck\u003e, libwww-perl \u003c!nocheck\u003e, perl-xs-dev, perl:native"
   ],
   "Checksums-Sha256": [
-    "639ba59de9cc7ced282859e29a2ce55b06b7694e00e2dc2632499be56cca50f2 2360 libxml-parser-perl_2.47-2.dsc ad4aae643ec784f489b956abe952432871a622d4e2b5c619e8855accbfc4d1d8 279029 libxml-parser-perl_2.47.orig.tar.gz 5dab3a3ac4f29e5d9a811c0f44aec2853f6746cc466de0601c3a06b3a810f7f6 61112 libxml-parser-perl_2.47-2.debian.tar.xz"
+    "6ad6cd1a385f981f30b20a58dab9454859973ee3807be3441499d6c4bc9f2428 2538 libxml-parser-perl_2.61-1.dsc d9ff14ec95b1437c28e98767a5999d294f5e37f07447b72c0932d30ab1e74311 484123 libxml-parser-perl_2.61.orig.tar.gz 61f55900a4527e05dc2909d8bd2ca2c7dcf2a7a34b7683e6d67225e23ddf743a 59184 libxml-parser-perl_2.61-1.debian.tar.xz"
+  ],
+  "Dgit": [
+    "ebb43a4ac1bac50b7fa13f7cf917cb3178dbe81a debian archive/debian/2.61-1 https://git.dgit.debian.org/libxml-parser-perl"
   ],
   "Directory": [
     "pool/main/libx/libxml-parser-perl"
   ],
   "Files": [
-    "e31cac64fd714be9231d3284e42fc052 2360 libxml-parser-perl_2.47-2.dsc 89a8e82cfd2ad948b349c0a69c494463 279029 libxml-parser-perl_2.47.orig.tar.gz 0ed718efe672d55558cdc036741aa377 61112 libxml-parser-perl_2.47-2.debian.tar.xz"
+    "1a19dbb1b0045cfda6770f8f144ddf04 2538 libxml-parser-perl_2.61-1.dsc c346cb76d4bccdb22a1d759b6a6d6868 484123 libxml-parser-perl_2.61.orig.tar.gz e76ece0f6f015dae80d65575e519963c 59184 libxml-parser-perl_2.61-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
+  ],
+  "Git-Tag-Info": [
+    "tag=a816ba5f68165b20a43665711ff3115aa2c29153 fp=d1e1316e93a760a8104d85fabb3a68018649aa06"
+  ],
+  "Git-Tag-Tagger": [
+    "gregor herrmann \u003cgregoa@debian.org\u003e"
   ],
   "Homepage": [
     "https://metacpan.org/release/XML-Parser"
@@ -39,7 +48,7 @@
     "perl"
   ],
   "Standards-Version": [
-    "4.6.2"
+    "4.7.4"
   ],
   "Testsuite": [
     "autopkgtest-pkg-perl"
@@ -54,6 +63,6 @@
     "https://salsa.debian.org/perl-team/modules/packages/libxml-parser-perl.git"
   ],
   "Version": [
-    "2.47-2"
+    "2.61-1"
   ]
 }

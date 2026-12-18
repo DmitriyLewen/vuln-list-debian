@@ -12,22 +12,22 @@
     "python3-aiohttp \u003c!nocheck\u003e, python3-aiohttp-sse-client2 \u003c!nocheck\u003e, python3-aresponses \u003c!nocheck\u003e, python3-awesomeversion \u003c!nocheck\u003e, python3-mashumaro \u003c!nocheck\u003e, python3-pytest \u003c!nocheck\u003e, python3-pytest-asyncio \u003c!nocheck\u003e, python3-pytest-cov \u003c!nocheck\u003e, python3-pytest-timeout \u003c!nocheck\u003e, python3-syrupy \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "8bab4bf4b41a2c93c145d87def3f73ec16b29d91f6afab53e3ab464103664fd9 2799 python-pysmlight_0.6.0-1.dsc 6bb94f5e09e04a3cbf9792e78bd1ea0087fa42fdf6281ff184b2a9109fa37600 94432 python-pysmlight_0.6.0.orig.tar.xz 07032552dac56a8cd668b21a52c02a08cbb0ceba30baad1228a15325213265a0 2200 python-pysmlight_0.6.0-1.debian.tar.xz"
+    "a5749f1827304f6598f37095f2c098d7d4b90789fc2e77c1145c2c70dd02d4cf 2802 python-pysmlight_0.6.3-1.dsc b578fe52c398bbc96db13579c24e31141a6d3c08fb0104ea914a25735a5bfd95 106676 python-pysmlight_0.6.3.orig.tar.xz 138c549cb5ddf58085d2ffcd5fb9682a3a915c4d28e9e9321f9ec820171885ef 2232 python-pysmlight_0.6.3-1.debian.tar.xz"
   ],
   "Dgit": [
-    "db28df0b537cb1d0eabdbcb7dc1a4aa959f1a7d1 debian archive/debian/0.6.0-1 https://git.dgit.debian.org/python-pysmlight"
+    "01979142aeafa7a64d260143d57207d152ddcb88 debian archive/debian/0.6.3-1 https://git.dgit.debian.org/python-pysmlight"
   ],
   "Directory": [
     "pool/main/p/python-pysmlight"
   ],
   "Files": [
-    "c587241b0b182b9157ec52ed1ef16612 2799 python-pysmlight_0.6.0-1.dsc 3862e055543d10ccde9d64b055320546 94432 python-pysmlight_0.6.0.orig.tar.xz 0be9b2b3fb49e51e863859fdb5b285e1 2200 python-pysmlight_0.6.0-1.debian.tar.xz"
+    "0bf6eda1746335dae49b1b66ad146733 2802 python-pysmlight_0.6.3-1.dsc 382e1a420f7323994b07750abafe4338 106676 python-pysmlight_0.6.3.orig.tar.xz 5d81e0eb63d4d1f27fb70fb956cead6d 2232 python-pysmlight_0.6.3-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Git-Tag-Info": [
-    "tag=6c6cf1256f18c27073993a2bf603e7bda62630d0 fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
+    "tag=0aeba028ec721cb5c89b3cbc5389699f426b80f1 fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
   ],
   "Git-Tag-Tagger": [
     "Edward Betts \u003cedward@4angle.com\u003e"
@@ -66,6 +66,6 @@
     "https://salsa.debian.org/homeassistant-team/deps/python-pysmlight.git"
   ],
   "Version": [
-    "0.6.0-1"
+    "0.6.3-1"
   ]
 }

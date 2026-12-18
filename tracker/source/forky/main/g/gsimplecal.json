@@ -6,25 +6,34 @@
     "gsimplecal"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), libgtk-3-dev, pkgconf"
+    "debhelper-compat (= 14), libgtk-3-dev, pkgconf"
   ],
   "Checksums-Sha256": [
-    "6198dcd0c491fb2c2eee280adf045602f78a43afd2c61b38916ab12f44df59a1 1882 gsimplecal_2.5.2-1.dsc abf6f2a20e97111eb757be8eff552f0a082ed30c1e37db32b64599d2c1a52235 15201 gsimplecal_2.5.2.orig.tar.gz cfa31df503b730ade69326b8417a5f43517daf421b29e8c3723e154a35339a06 4668 gsimplecal_2.5.2-1.debian.tar.xz"
+    "eccd345eaf233a1c9f91b009c32b64405b1d869873e550506ab0f8e656904522 2201 gsimplecal_2.5.4-1.dsc b6258ee655c8ac7e270109bcca35ed50021765142e4fc05ef82f68f1c51ecf5e 15925 gsimplecal_2.5.4.orig.tar.gz 585d4c25b44a8f66fade782b4f12093d9d1af164c87eb5605625048ec397b387 4924 gsimplecal_2.5.4-1.debian.tar.xz"
+  ],
+  "Dgit": [
+    "fc41561aca8dbd58777c3e2cdebdb74603696a2e debian archive/debian/2.5.4-1 https://git.dgit.debian.org/gsimplecal"
   ],
   "Directory": [
     "pool/main/g/gsimplecal"
   ],
   "Files": [
-    "333f953b8c9884b111fe2e4d2bf2f17e 1882 gsimplecal_2.5.2-1.dsc b54762664bef855fc0978e356a206b5f 15201 gsimplecal_2.5.2.orig.tar.gz 26082cee96bb342033c7979d775e7c16 4668 gsimplecal_2.5.2-1.debian.tar.xz"
+    "b5ad90a73523f992d86583df88a74f0d 2201 gsimplecal_2.5.4-1.dsc d09b544dc18c5f7e856c42560919d2ad 15925 gsimplecal_2.5.4.orig.tar.gz f6add383871d7e2fb3e06ab107db21ab 4924 gsimplecal_2.5.4-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
+  "Git-Tag-Info": [
+    "tag=96b8059b31546abd612f4c1152a3784d040d4c71 fp=b5e8f92eba51fce3ec00953fce73723df02b7a23"
+  ],
+  "Git-Tag-Tagger": [
+    "Nicolas Schodet \u003cnschodet@debian.org\u003e"
+  ],
   "Homepage": [
-    "https://dmedvinsky.github.io/gsimplecal"
+    "https://github.com/dmedvinsky/gsimplecal"
   ],
   "Maintainer": [
-    "Hugo Torres de Lima \u003chugotorres@protonmail.com\u003e"
+    "Nicolas Schodet \u003cnschodet@debian.org\u003e"
   ],
   "Package": [
     "gsimplecal"
@@ -39,7 +48,13 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.7.2"
+    "4.7.4"
+  ],
+  "Testsuite": [
+    "autopkgtest"
+  ],
+  "Testsuite-Triggers": [
+    "xauth, xvfb"
   ],
   "Vcs-Browser": [
     "https://salsa.debian.org/debian/gsimplecal"
@@ -48,6 +63,6 @@
     "https://salsa.debian.org/debian/gsimplecal.git"
   ],
   "Version": [
-    "2.5.2-1"
+    "2.5.4-1"
   ]
 }

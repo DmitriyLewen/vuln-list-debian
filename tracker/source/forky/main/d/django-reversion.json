@@ -9,13 +9,13 @@
     "debhelper-compat (= 14), dh-sequence-python3, dh-sequence-sphinxdoc, pybuild-plugin-pyproject, python3-all, python3-babel, python3-django, python3-pytest, python3-pytest-django, python3-setuptools, python3-sphinx, python3-sphinx-rtd-theme"
   ],
   "Checksums-Sha256": [
-    "8a01fc3763bf82cf543fd0a96a8ab442ea8f16b5503a1f8a59fbd9e9efeb9b67 2116 django-reversion_6.3.0-1.dsc b8d22ce3e7aaed6bb9ded706ac1952d95f4f357c0704f3d802493a4647bea5ce 76266 django-reversion_6.3.0.orig.tar.gz 72d7b79a327a3aa333b8e3d5c4f0c25a1640527a047e6cfc0f537341f8d6fe74 10196 django-reversion_6.3.0-1.debian.tar.xz"
+    "212afa87e82d2ea36c7e5b211c7405a43541800942e92f17793d34478e4911bb 2116 django-reversion_6.5.2-1.dsc 5740107b939c9a4604c76050a29fa9eaf30024d9dea7c025304d335e26381edc 79036 django-reversion_6.5.2.orig.tar.gz 217b5366c78d43f3f9412821df9ccaf8cc4e3eac1a08b1c578160937715d6232 10260 django-reversion_6.5.2-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/d/django-reversion"
   ],
   "Files": [
-    "dfc6f7e77e3d547774c6283e67a76020 2116 django-reversion_6.3.0-1.dsc 4127a9b6c717955b665928a1e433af1a 76266 django-reversion_6.3.0.orig.tar.gz 48beb067a33605d5982bff3c40ef14a9 10196 django-reversion_6.3.0-1.debian.tar.xz"
+    "39927263f05b67d9b942ef058641531e 2116 django-reversion_6.5.2-1.dsc f1ca44621edd1a4e88f22900d45b0374 79036 django-reversion_6.5.2.orig.tar.gz 80e0b501580c9170bdce4af2f765ffb5 10260 django-reversion_6.5.2-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/python-team/packages/django-reversion.git"
   ],
   "Version": [
-    "6.3.0-1"
+    "6.5.2-1"
   ]
 }

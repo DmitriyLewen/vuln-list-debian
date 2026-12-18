@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), dh-sequence-gir, meson (\u003e= 1.4.0), pkgconf, libglib2.0-dev (\u003e= 2.62), libgstreamer1.0-dev (\u003e= 1.28.0), libgstreamer-plugins-base1.0-dev (\u003e= 1.28.0), libgstreamer-plugins-bad1.0-dev (\u003e= 1.28.0), gobject-introspection (\u003e= 1.80), gir1.2-gstreamer-1.0 (\u003e= 1.28.0), gir1.2-gst-plugins-base-1.0 (\u003e= 1.28.0), gstreamer1.0-plugins-base (\u003e= 1.28.0), gstreamer1.0-plugins-good (\u003e= 1.28.0), gstreamer1.0-plugins-bad (\u003e= 1.28.0)"
   ],
   "Checksums-Sha256": [
-    "537b182a2c4cc4ab8518a46c440b5fc6c45aadc3fd44df5a38b6e6e6e2a82c5f 3061 gst-rtsp-server1.0_1.28.8-1.dsc 59181ed21a5bc0533fb4f77cb7bc6005d89365e834b0c1294afb9ab5f7d96fe0 306632 gst-rtsp-server1.0_1.28.8.orig.tar.xz 536e551ac9ea8378e8ddf79418b83faf3a980823b54529e789ace6c6791209e2 833 gst-rtsp-server1.0_1.28.8.orig.tar.xz.asc c27fecf2195b3d109f6455820a7caaddfdba895b0fa343578619ebbed5ac8a84 13428 gst-rtsp-server1.0_1.28.8-1.debian.tar.xz"
+    "53716964ff9510c0398731a946f217208c7b42a2c1af92a31b69daed5943e6a8 3071 gst-rtsp-server1.0_1.28.10-1.dsc ca9704ab8a7806e30bb1d090855958f14a812e4f40af38327e7562940d9d0105 314908 gst-rtsp-server1.0_1.28.10.orig.tar.xz 4bb8ba605278a7b7dc5473277a5d09e9a8b4d3620739d0ea4a779b13d53c8f8f 833 gst-rtsp-server1.0_1.28.10.orig.tar.xz.asc 80b572dab1f896a6f395b4ec7123253365f823d1c6e72c260df2637f7ab6dbd1 13444 gst-rtsp-server1.0_1.28.10-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/g/gst-rtsp-server1.0"
   ],
   "Files": [
-    "64c3b1c221a41cb011399cf411894d57 3061 gst-rtsp-server1.0_1.28.8-1.dsc 8f18da7a9f5099f4b4fa99098c53bcc7 306632 gst-rtsp-server1.0_1.28.8.orig.tar.xz 4e0275ddce74f14cef85e87e65267ba0 833 gst-rtsp-server1.0_1.28.8.orig.tar.xz.asc f3553be33a8823d4df11c57b57c5372c 13428 gst-rtsp-server1.0_1.28.8-1.debian.tar.xz"
+    "5fb78a946dbd14d48f46b0898b60ccd8 3071 gst-rtsp-server1.0_1.28.10-1.dsc 687c6e0724190da3dfa2c030e92d5850 314908 gst-rtsp-server1.0_1.28.10.orig.tar.xz d3e3c38bfc5cd948672bd29a5e807488 833 gst-rtsp-server1.0_1.28.10.orig.tar.xz.asc f9b23bef0348088b8ca924b19170c0e5 13444 gst-rtsp-server1.0_1.28.10-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/gstreamer-team/gst-rtsp-server1.0.git"
   ],
   "Version": [
-    "1.28.8-1"
+    "1.28.10-1"
   ]
 }

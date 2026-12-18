@@ -9,22 +9,22 @@
     "debhelper-compat (= 14), dh-doc-privacy, dh-sequence-python3, dh-sequence-single-binary, dh-sequence-sphinxdoc \u003c!nodoc\u003e, furo \u003c!nodoc\u003e, pybuild-plugin-pyproject, python3-all, python3-loguru \u003c!nocheck\u003e, python3-myst-parser \u003c!nodoc\u003e, python3-pytest \u003c!nocheck\u003e, python3-pytest-asyncio \u003c!nocheck\u003e, python3-pytest-cov \u003c!nocheck\u003e, python3-sphinx \u003c!nodoc\u003e, python3-typing-extensions \u003c!nocheck\u003e, python3-uv-build"
   ],
   "Checksums-Sha256": [
-    "b3cf8570a53cad637bc5190c55eb617f082a1f8315b5d8b2c01ca6c65b6d01c5 2692 python-utils_4.1.2-1.dsc abc9eda34c1200aec6dbd05029406966f82f31822e09673f50258cec94b59dc0 88442 python-utils_4.1.2.orig.tar.gz fbdbe9b15efed4a462d3096c41d0684203484c7f0d87b7db7cd1face66601266 4736 python-utils_4.1.2-1.debian.tar.xz"
+    "ad7f30b5f2da32c764d8c75d3646fda65d4d90b82dc3391d8102088a318b4f59 2695 python-utils_5.0.0-1.dsc 7e73cbae8d32f2ba02ed03d808041be7ab1e19cb413de000242e99d979b25267 679402 python-utils_5.0.0.orig.tar.gz d1db562a1370d6d92b1170f920c4d1fbff37a7f6c299fe8148d47f94994a4d0f 4864 python-utils_5.0.0-1.debian.tar.xz"
   ],
   "Dgit": [
-    "015462934e44b30450e5bbabca6fb6a9318faff5 debian archive/debian/4.1.2-1 https://git.dgit.debian.org/python-utils"
+    "f7ea4a9a3e17abd31c3f3033bd543d316c7029b4 debian archive/debian/5.0.0-1 https://git.dgit.debian.org/python-utils"
   ],
   "Directory": [
     "pool/main/p/python-utils"
   ],
   "Files": [
-    "e9096296f90f460fc58f3d59368d87b8 2692 python-utils_4.1.2-1.dsc 86ada5d69529d62cadcd2dc1d930bbfe 88442 python-utils_4.1.2.orig.tar.gz 79ea1fd8bd615443561084ffa8879798 4736 python-utils_4.1.2-1.debian.tar.xz"
+    "cae0b5c48cc3f6e32656f1e3d3e5ec49 2695 python-utils_5.0.0-1.dsc 0663ff9461675d96226f90199ab8fa55 679402 python-utils_5.0.0.orig.tar.gz 0ae1dd6e2e219b506ed637dee7ad5156 4864 python-utils_5.0.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Git-Tag-Info": [
-    "tag=e702e21bfb02b63623fdb71049c31dab60bdb7bd fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
+    "tag=81d46ed08539635fc403ef6616ecfd195f8e176e fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
   ],
   "Git-Tag-Tagger": [
     "Edward Betts \u003cedward@4angle.com\u003e"
@@ -63,6 +63,6 @@
     "https://salsa.debian.org/python-team/packages/python-utils.git"
   ],
   "Version": [
-    "4.1.2-1"
+    "5.0.0-1"
   ]
 }

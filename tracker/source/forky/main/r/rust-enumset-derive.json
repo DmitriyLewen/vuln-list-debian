@@ -9,16 +9,16 @@
     "debhelper-compat (= 13), dh-sequence-cargo"
   ],
   "Build-Depends-Arch": [
-    "cargo:native \u003c!nocheck\u003e, rustc:native (\u003e= 1.71) \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-darling-dev (\u003c\u003c 0.24) \u003c!nocheck\u003e, librust-darling-dev (\u003e= 0.21.3) \u003c!nocheck\u003e, librust-proc-macro2-1+default-dev \u003c!nocheck\u003e, librust-quote-1+default-dev \u003c!nocheck\u003e, librust-syn-2+default-dev \u003c!nocheck\u003e"
+    "cargo:native \u003c!nocheck\u003e, rustc:native (\u003e= 1.71) \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-darling-0.24-dev \u003c!nocheck\u003e, librust-proc-macro2-1+default-dev \u003c!nocheck\u003e, librust-quote-1+default-dev \u003c!nocheck\u003e, librust-syn-3+default-dev \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "be59f5af2e33d0f3ce2bbd9f1a5237115373fd9f6785ed19bd13c7c06660c7b6 2492 rust-enumset-derive_0.15.0-1.dsc 4bd536557b58c682b217b8fb199afdff47cd3eff260623f19e77074eb073d63a 17951 rust-enumset-derive_0.15.0.orig.tar.gz 2683d1f80ad173133a5481647b7d43d7b0014bec914c9c30b3976b0c7e69e9f0 3428 rust-enumset-derive_0.15.0-1.debian.tar.xz"
+    "07a1d77f84a3ede42b6aa7ea8bd7c1c8de570a018a8ad270f40596e0b4e90058 2443 rust-enumset-derive_0.15.1-1.dsc f60587c2044cabd91c4d4c73e3912e9f1ea7d76905f31c7eec51869305dae044 18028 rust-enumset-derive_0.15.1.orig.tar.gz 426da96b6ff0f93e8180a2443cddcae9258ba3d3650be8d2ee62920ef8d430cf 3416 rust-enumset-derive_0.15.1-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/rust-enumset-derive"
   ],
   "Files": [
-    "b6fedc6ba669eeb569a0124d87b1813a 2492 rust-enumset-derive_0.15.0-1.dsc 87665f231b75874545fdbddc386ce2c3 17951 rust-enumset-derive_0.15.0.orig.tar.gz 0005c805738fe440f7906f96b0ba1574 3428 rust-enumset-derive_0.15.0-1.debian.tar.xz"
+    "2b67db99987971cd91aaf3e169d358a5 2443 rust-enumset-derive_0.15.1-1.dsc c80becc7ca56f4f6eaa4e8effef08ebe 18028 rust-enumset-derive_0.15.1.orig.tar.gz e8e885d15919e736cb2ddf49f3abe195 3416 rust-enumset-derive_0.15.1-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/rust-team/debcargo-conf.git [src/enumset-derive]"
   ],
   "Version": [
-    "0.15.0-1"
+    "0.15.1-1"
   ]
 }

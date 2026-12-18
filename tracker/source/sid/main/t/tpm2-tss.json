@@ -9,13 +9,13 @@
     "acl, autoconf, autoconf-archive, debhelper-compat (= 13), dh-doc-privacy, dh-sequence-installsysusers, docbook-xml, docbook-xsl, doxygen, dpkg-dev (\u003e= 1.22.5), libcmocka-dev (\u003e= 1.0), libcurl4-openssl-dev | libcurl-dev, libftdi1-dev, libini-config-dev, libjson-c-dev, libltdl-dev, libssl-dev, libtool, libtpms-dev, libusb-1.0-0-dev, pkgconf, systemd | systemd-standalone-tmpfiles | systemd-tmpfiles, systemd | systemd-standalone-sysusers | systemd-sysusers, uthash-dev, uuid-dev, xsltproc"
   ],
   "Checksums-Sha256": [
-    "3870ce01857d02c27e2e9a89d56c4d6e821efe5ba5801748150cc52feed4cc4e 4175 tpm2-tss_4.2.0-2.dsc 5f5907d3a3ca1e37c2d6d4027b4ccda5bbad61873751fb78ebecaca5744218a5 1364614 tpm2-tss_4.2.0.orig.tar.gz 386e239483d0c90e57729952a35caa9cdfc6c3c11e5f7d79cc193effc47cdeee 25120 tpm2-tss_4.2.0-2.debian.tar.xz"
+    "ffa374c0dcd00c889f3a4c63976cee45430d753a3f253c3669b661f53f0eb36b 4175 tpm2-tss_4.2.3-1.dsc 8772c30bcf2ac21ae3e5e09b29449dd4b0b14b83ec0c2eec2ab55f47a925d113 1367957 tpm2-tss_4.2.3.orig.tar.gz 20cfc2c3ebb80146fe66f590103a66c768451e9d67b15eed6ea6e3ca62d16e87 25168 tpm2-tss_4.2.3-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/t/tpm2-tss"
   ],
   "Files": [
-    "5b3d553ff6895b9893eaf47bcfb6593d 4175 tpm2-tss_4.2.0-2.dsc bf374fdbe80d9cbd4261f23d140342f9 1364614 tpm2-tss_4.2.0.orig.tar.gz 1a280aaee11596d9f3fbaa2006b1ec80 25120 tpm2-tss_4.2.0-2.debian.tar.xz"
+    "764ea252f1f90c66214457c7da99bb90 4175 tpm2-tss_4.2.3-1.dsc 69b31e51990640d90e6d4ecde74ef752 1367957 tpm2-tss_4.2.3.orig.tar.gz 53302d7c0d749f8460dd9b2865794729 25168 tpm2-tss_4.2.3-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/debian/tpm2-tss.git"
   ],
   "Version": [
-    "4.2.0-2"
+    "4.2.3-1"
   ]
 }

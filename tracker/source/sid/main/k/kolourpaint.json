@@ -9,13 +9,13 @@
     "debhelper-compat (= 14), dh-sequence-kf6, cmake (\u003e= 3.16.0~), extra-cmake-modules (\u003e= 6.5.0~), gettext, libkf6crash-dev (\u003e= 6.5.0~), libkf6doctools-dev (\u003e= 6.5.0~), libkf6guiaddons-dev (\u003e= 6.5.0~), libkf6i18n-dev (\u003e= 6.5.0~), libkf6jobwidgets-dev (\u003e= 6.5.0~), libkf6kio-dev (\u003e= 6.5.0~), libkf6textwidgets-dev (\u003e= 6.5.0~), libkf6widgetsaddons-dev (\u003e= 6.5.0~), libkf6xmlgui-dev (\u003e= 6.5.0~), libksane-dev (\u003e= 24.02~), pkgconf, qt6-base-dev (\u003e= 6.6.0~)"
   ],
   "Checksums-Sha256": [
-    "e3acba75f674f4da91279ca3ba7a4365574bd870eb4047a7811106bef9b20455 2723 kolourpaint_26.08.2-1.dsc 1cde60ce0d7f4c3962b6e0755f0835d0d1a2ff275e48110be70cdfccda5ab372 5320200 kolourpaint_26.08.2.orig.tar.xz 16bd1b8e0167ab94037ca9b7b04dea7e86d31920bab087a2395a56585c20cf37 833 kolourpaint_26.08.2.orig.tar.xz.asc 5e15a0f84fe97dd558c454700bdc38698b74e744b99c8fca5ed537737982b423 15972 kolourpaint_26.08.2-1.debian.tar.xz"
+    "8a8756a87142185b5044e85f46f340425ec00551c710b4400398b21cc58bfb8f 2748 kolourpaint_26.12.0-1.dsc bcc112d6cfbb1aa815aa1c263f245ef0c2e49388ee8ff5c453afeae3c908077d 5327336 kolourpaint_26.12.0.orig.tar.xz 592b81481d4d9ca0d55373b76786ac2badaf7d6b8cc218f73421490f399091e7 833 kolourpaint_26.12.0.orig.tar.xz.asc 674cc2930774dcc3665047fb4e9e68d248a553f659ab26a4e2665b3b7e008d11 15940 kolourpaint_26.12.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/k/kolourpaint"
   ],
   "Files": [
-    "be1fbeff0ba6ae96cdb5b2daf6f78f17 2723 kolourpaint_26.08.2-1.dsc 36cda5b4b8f3354ca316a674522b120e 5320200 kolourpaint_26.08.2.orig.tar.xz 7e980fd7009679dd7391a7b14301886b 833 kolourpaint_26.08.2.orig.tar.xz.asc af9234d47cf7c9a358412fdd5c4450b8 15972 kolourpaint_26.08.2-1.debian.tar.xz"
+    "8bbcfd07a93f011f1439538a815913ea 2748 kolourpaint_26.12.0-1.dsc b9d2152a9a8e8bce318e72c6173f52ab 5327336 kolourpaint_26.12.0.orig.tar.xz 1acecb73441c91b253c1d268d0dea5c6 833 kolourpaint_26.12.0.orig.tar.xz.asc feeee61bc354335016ae8886c4413939 15940 kolourpaint_26.12.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/qt-kde-team/kde/kolourpaint.git"
   ],
   "Version": [
-    "4:26.08.2-1"
+    "4:26.12.0-1"
   ]
 }

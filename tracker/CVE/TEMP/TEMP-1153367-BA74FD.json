@@ -1,0 +1,17 @@
+{
+  "Header": {
+    "Original": "CVE-2026-XXXX [root-run logrotate postrotate follows symlinks, allows _gvm to chown arbitrary files]",
+    "ID": "TEMP-1153367-BA74FD",
+    "Description": "[root-run logrotate postrotate follows symlinks, allows _gvm to chown arbitrary files]"
+  },
+  "Annotations": [
+    {
+      "Original": "- openvas-scanner 23.45.1-3 (bug #1153367)",
+      "Type": "package",
+      "Package": "openvas-scanner",
+      "Kind": "fixed",
+      "Version": "23.45.1-3",
+      "BugNo": 1153367
+    }
+  ]
+}

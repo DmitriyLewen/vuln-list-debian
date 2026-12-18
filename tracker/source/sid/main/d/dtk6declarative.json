@@ -9,7 +9,7 @@
     "debhelper-compat (= 13), cmake, doxygen, doxyqml \u003c!nodoc\u003e, libdtk6core-dev (\u003e= 6.7.43), libdtk6log-dev (\u003e= 6.7.43), libdtk6gui-dev (\u003e= 6.7.43), libdtkcommon-dev (\u003e= 6.7.43), libgtest-dev, libqt6quickcontrols2-6, pkg-kde-tools, qt6-base-dev, qt6-base-dev-tools, qt6-base-private-dev, qt6-declarative-dev, qt6-declarative-private-dev, qt6-shadertools-dev, qt6-tools-dev, qt6-tools-dev-tools"
   ],
   "Checksums-Sha256": [
-    "9e51e283c2063ea4c9932e6a09b8bd6cfbad0d9c1278c22b9a44be3195c049da 2924 dtk6declarative_6.7.46-1.dsc 3a061d7f07ff8ce152e42cb4d96ad6b506d0c635ea40eefb43b54c14676ff9f5 19707428 dtk6declarative_6.7.46.orig.tar.gz ee70c8a5f821ee05179b9384d5ecf13a60907a182ca4fe9e398844700d099d34 6964 dtk6declarative_6.7.46-1.debian.tar.xz"
+    "74957f1df7f3afb11108d7b2586e72f6818da26e0e09e76d4088b3636d4dc0cc 2924 dtk6declarative_6.7.53-1.dsc 3c72f5dac9e0efce913e0d2e7851502ea22f9bedfbafde62c6a06b78af0a0819 19719555 dtk6declarative_6.7.53.orig.tar.gz e63f07e5b9b2a1f19c16138ca8c7475965d175d0946a5bb3d8a3600b96f74fe2 9984 dtk6declarative_6.7.53-1.debian.tar.xz"
   ],
   "Description": [
     "Deepin DTK6 QtQuick/QtQml widget library Dtk6declarative is the base library of Deepin Qt/QtQuick applications."
@@ -18,7 +18,7 @@
     "pool/main/d/dtk6declarative"
   ],
   "Files": [
-    "7fa5933b2ab36d46ec0c08ffc2541b56 2924 dtk6declarative_6.7.46-1.dsc 603c7e384e46ad23e05cc4d798cc64ee 19707428 dtk6declarative_6.7.46.orig.tar.gz ca5a47433df0a90ce754097eed69b3a0 6964 dtk6declarative_6.7.46-1.debian.tar.xz"
+    "edfdffa439d1675f75a864326adb5acc 2924 dtk6declarative_6.7.53-1.dsc 62ca3ef0ce95fbfceadf5a37eccb9bb5 19719555 dtk6declarative_6.7.53.orig.tar.gz 64b52ba31960985b9ad9f67dba260fcb 9984 dtk6declarative_6.7.53-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/pkg-deepin-team/dtkdeclarative.git"
   ],
   "Version": [
-    "6.7.46-1"
+    "6.7.53-1"
   ]
 }

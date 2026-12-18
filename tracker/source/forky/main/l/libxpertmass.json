@@ -6,16 +6,16 @@
     "libxpertmasscore1, libxpertmasscore-dev, libxpertmassgui1, libxpertmassgui-dev, libxpertmass-doc"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), cmake, dh-exec, d-shlibs, libxkbcommon-x11-dev, qt6-base-dev, qt6-declarative-dev, qt6-5compat-dev, libqcustomplot-dev (\u003e= 2.1.0), libqscintilla2-qt6-dev, qt6-svg-dev, qt6-documentation-tools, qt6-base-doc-html, qt6-svg-doc-html, libeigen3-dev, libisospec++-dev (\u003e= 2.3.2), libsqlite3-dev, libzstd-dev, liblzf-dev, zlib1g-dev, libquazip1-qt6-dev, libpwizlite-dev (\u003e= 3.0.14), libodsstream-dev (\u003e= 0.9.18), libpappsomspp-gui-dev (\u003e= 0.11.27), libboost-dev, libboost-chrono-dev, libboost-container-dev, libboost-filesystem-dev, libboost-thread-dev, libboost-iostreams-dev, libboost-random-dev, catch2"
+    "debhelper-compat (= 13), cmake, dh-exec, d-shlibs, libxkbcommon-x11-dev, qt6-base-dev, qt6-declarative-dev, qt6-5compat-dev, libqcustomplot-dev (\u003e= 2.1.0), libqscintilla2-qt6-dev, qt6-svg-dev, qt6-documentation-tools, qt6-base-doc-html, qt6-svg-doc-html, libeigen3-dev, libisospec++-dev (\u003e= 2.3.2), libsqlite3-dev, libzstd-dev, liblzf-dev, zlib1g-dev, libquazip1-qt6-dev, libpwizlite-dev (\u003e= 3.0.15), libodsstream-dev (\u003e= 0.9.18), libpappsomspp-gui-dev (\u003e= 0.11.31), libboost-dev, libboost-chrono-dev, libboost-container-dev, libboost-filesystem-dev, libboost-thread-dev, libboost-iostreams-dev, libboost-random-dev, catch2"
   ],
   "Checksums-Sha256": [
-    "3cbb813d723522abb1d47214c3d42570f4b00bddda0e071e77b9865190b51149 2851 libxpertmass_1.17.4-1.dsc bb0349eb33733351895a9bb9e79c1c8807c16a2955074ce48bc1d60e61a1d566 925643 libxpertmass_1.17.4.orig.tar.gz 7a490089395655e6ff6296061f013b619afc32be751170ffac8c1c97de11ffad 7964 libxpertmass_1.17.4-1.debian.tar.xz"
+    "816dcbed519dd5c9b3ccfb561f97502039b5837398c92dc1a9bbb1a1e0667884 2851 libxpertmass_1.18.1-1.dsc b30e5b8647a92a0ea3fd5e171240bdf381d06c161d151f3e39f6121bbac4e530 937303 libxpertmass_1.18.1.orig.tar.gz c238e033ff3511e8ff5c69b4c1034d7f6fa3f574b0174ffed3e7696250fa4d9e 8020 libxpertmass_1.18.1-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/libx/libxpertmass"
   ],
   "Files": [
-    "aad110c8e9dc72506d89d0eb7c312b2c 2851 libxpertmass_1.17.4-1.dsc 963c1f54b4745869ca93cb0416d8a20e 925643 libxpertmass_1.17.4.orig.tar.gz 7820634973d7e1fd69fc09a329546728 7964 libxpertmass_1.17.4-1.debian.tar.xz"
+    "cb6b2a8e5e3f2c92e32acb2b6c595457 2851 libxpertmass_1.18.1-1.dsc f7ea15d995bcf51c99f841a1782bd376 937303 libxpertmass_1.18.1.orig.tar.gz 45bc6686fcf685d24e46d69ca605446e 8020 libxpertmass_1.18.1-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/debichem-team/libxpertmass.git"
   ],
   "Version": [
-    "1.17.4-1"
+    "1.18.1-1"
   ]
 }

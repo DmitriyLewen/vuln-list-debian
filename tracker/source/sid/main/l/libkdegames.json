@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), dh-sequence-kf6, dh-sequence-pkgkde-symbolshelper, dh-sequence-qmldeps, cmake (\u003e= 3.16.0~), extra-cmake-modules (\u003e= 6.0.0~), gettext, libkf6archive-dev (\u003e= 6.0.0~), libkf6colorscheme-dev (\u003e= 6.0.0~), libkf6completion-dev (\u003e= 6.0.0~), libkf6config-dev (\u003e= 6.0.0~), libkf6configwidgets-dev (\u003e= 6.0.0~), libkf6dnssd-dev (\u003e= 6.0.0~), libkf6guiaddons-dev (\u003e= 6.0.0~), libkf6i18n-dev (\u003e= 6.0.0~), libkf6iconthemes-dev (\u003e= 6.0.0~), libkf6newstuff-dev (\u003e= 6.0.0~), libkf6xmlgui-dev (\u003e= 6.0.0~), libopenal-dev, libsndfile1-dev, pkg-kde-tools (\u003e= 0.14), qt6-base-dev (\u003e= 6.5.0+dfsg~), qt6-declarative-dev (\u003e= 6.5.0+dfsg~), qt6-svg-dev (\u003e= 6.5.0~), xauth \u003c!nocheck\u003e, xvfb \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "a57ca62568b4a54528c3c68c3e06cf3977cd290b7e1ca7162dc69cc9e9bec988 3344 libkdegames_26.08.2-1.dsc 64f5c1a0c79833057ff23fa246a93873ad65730c825c2ba46296741bc079d3ae 5974784 libkdegames_26.08.2.orig.tar.xz ec7d31fdd6aea3e09180b3ed7b32db296c8ac96e351f61f7ed72ff9ec9c2b0e0 833 libkdegames_26.08.2.orig.tar.xz.asc 2220c3f39a5f1c1bf9dea02366fa2a98ac0dcc227b5aa098737ca659a012f744 27268 libkdegames_26.08.2-1.debian.tar.xz"
+    "0c8476eb18e8d06ce6eb078ccb9daeed1234e9931212784f17268d7a89e2e0bf 3319 libkdegames_26.12.0-1.dsc 2fefe7ff28c42e7fe0a68053c3a997d659e89c668e086e928a0cec6db8f707a6 5977516 libkdegames_26.12.0.orig.tar.xz ea0f516132a13aafdc50f35cc3afe945e0ea44814717b55a77af06c93e6bb5bf 833 libkdegames_26.12.0.orig.tar.xz.asc efc83e95bba0b50a265ce83eb462bcf6ad34bb66b5a5bd3e6329f331aa198fd6 27280 libkdegames_26.12.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/libk/libkdegames"
   ],
   "Files": [
-    "004161cff376c35a7f7fb149fe2f7828 3344 libkdegames_26.08.2-1.dsc 533879653f7265c801fe4f0b0d93281f 5974784 libkdegames_26.08.2.orig.tar.xz 057ac289b5d1e099d383a9bdb254738d 833 libkdegames_26.08.2.orig.tar.xz.asc 529cf1e5cd4bd00c3374110701a19c62 27268 libkdegames_26.08.2-1.debian.tar.xz"
+    "6ae6dd82f8c1b41410da9506f2d1bc05 3319 libkdegames_26.12.0-1.dsc fbb7bf102486ec99f6b64a3709006c5f 5977516 libkdegames_26.12.0.orig.tar.xz 2b5405e380fe3410fa2bb25f2fdad293 833 libkdegames_26.12.0.orig.tar.xz.asc 234f00c88dd82c6458e78f8610aea9fe 27280 libkdegames_26.12.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/qt-kde-team/kde/libkdegames.git"
   ],
   "Version": [
-    "4:26.08.2-1"
+    "4:26.12.0-1"
   ]
 }

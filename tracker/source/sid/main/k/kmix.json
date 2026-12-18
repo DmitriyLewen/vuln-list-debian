@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), dh-sequence-kf6, cmake (\u003e= 3.16~), extra-cmake-modules (\u003e= 6.1.0~), gettext, libasound2-dev [linux-any], libcanberra-dev, libkf6config-dev (\u003e= 6.1.0~), libkf6configwidgets-dev (\u003e= 6.1.0~), libkf6coreaddons-dev (\u003e= 6.1.0~), libkf6crash-dev (\u003e= 6.1.0~), libkf6dbusaddons-dev (\u003e= 6.1.0~), libkf6doctools-dev (\u003e= 6.1.0~), libkf6globalaccel-dev (\u003e= 6.1.0~), libkf6i18n-dev (\u003e= 6.1.0~), libkf6notifications-dev (\u003e= 6.1.0~), libkf6solid-dev (\u003e= 6.1.0~), libkf6statusnotifieritem-dev (\u003e= 6.1.0~), libkf6widgetsaddons-dev (\u003e= 6.1.0~), libkf6windowsystem-dev (\u003e= 6.1.0~), libkf6xmlgui-dev (\u003e= 6.1.0~), libpulse-dev (\u003e= 0.9.16), pkg-kde-tools (\u003e= 0.15.16), pkgconf, qt6-base-dev (\u003e= 6.3.0~)"
   ],
   "Checksums-Sha256": [
-    "a87e302f5c39584b5e35582be5640eab8e5a623c96b8f59080b6636a8d933818 2832 kmix_26.08.2-1.dsc 25e52a2f513afdec3b6c742bd5a279f227bcfe174555dcb288b6c61e088091a2 1174308 kmix_26.08.2.orig.tar.xz ff5afd611afd57d9c91b3ef4b843552b62b3abe437141a891f40c9525db01a82 833 kmix_26.08.2.orig.tar.xz.asc 06c73ea853090e0bf4ca62c937985b9753e65878ad01d2e94a3b54b28d547b01 19732 kmix_26.08.2-1.debian.tar.xz"
+    "7488605e8cdf10b5ebc64279d5f729f76daa4fdc0edbd79239c9017a2ba8dd58 2807 kmix_26.12.0-1.dsc b93058173d8d90982a274e8b3303b4e17454fda79b9a689a7fb5ef826d438625 1175040 kmix_26.12.0.orig.tar.xz de5aff4f037ccdecd3c5f69903c84d34ddb3bf78fba2e637d63e35b0548e2fde 833 kmix_26.12.0.orig.tar.xz.asc 412aaf07b77c056a716f6e6bf264a6600b7c6cf13034164d576ee6d4237673c1 19756 kmix_26.12.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/k/kmix"
   ],
   "Files": [
-    "136e64ae3c09982476c23a62f5ae61b1 2832 kmix_26.08.2-1.dsc 9cee3e744a9b2ebf1a43c1176beb69b6 1174308 kmix_26.08.2.orig.tar.xz 4069173d2e958d1dcaffd2a02e9dc71f 833 kmix_26.08.2.orig.tar.xz.asc 1266c94f3b636b1d91854dd261d7f106 19732 kmix_26.08.2-1.debian.tar.xz"
+    "c4fba4ae12e8f5cdfa84d93927661f6c 2807 kmix_26.12.0-1.dsc d2a796a60e9213bfab2516ad4895b031 1175040 kmix_26.12.0.orig.tar.xz 3164998e4e1aab40c77d794d54f70fcf 833 kmix_26.12.0.orig.tar.xz.asc 95bee042424a1088086256ac9c26f554 19756 kmix_26.12.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/qt-kde-team/kde/kmix.git"
   ],
   "Version": [
-    "4:26.08.2-1"
+    "4:26.12.0-1"
   ]
 }

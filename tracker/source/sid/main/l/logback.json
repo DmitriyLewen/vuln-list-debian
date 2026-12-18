@@ -6,16 +6,16 @@
     "liblogback-java"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 14), default-jdk-headless, javahelper, libjackson2-databind-java, libjakarta-mail-java, libjansi-java, libjetty12-java, libmaven-antrun-plugin-java, libmaven-bundle-plugin-java, libreload4j-java, libslf4j2-java, maven-debian-helper"
+    "debhelper-compat (= 14), default-jdk-headless, javahelper, libjackson2-databind-java, libjakarta-mail-java (\u003e= 2.1), libjansi-java, libjetty12-java, libmaven-antrun-plugin-java, libmaven-bundle-plugin-java, libreload4j-java, libslf4j2-java, maven-debian-helper"
   ],
   "Checksums-Sha256": [
-    "d36d538cc454e5f756ffd0843ee2bfc4ad41e754bea98ccc315a1641d743163f 2136 logback_1.6.3-3.dsc 9c971ebb0dd62936a671677868dc1845cd4a1596f360fcf08732886941eec1db 581848 logback_1.6.3.orig.tar.xz 7d44b9ec29d488937c37d11d12d726571fa3dc6d9474ede7034f9930567a3b54 11960 logback_1.6.3-3.debian.tar.xz"
+    "b4db0429467f0bceef2e43916de44e01b9029c0176a698e44122631c9ff897e7 2170 logback_1.6.8-1.dsc cf6a06a7d4676a978580f745c0b44057925582a555a505aa5a4112b6e0d1dcb0 663548 logback_1.6.8.orig.tar.xz 984ff9cbce2d0df53226beff3ccd63e93c279e7916036655307ae7e5b2a81134 12084 logback_1.6.8-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/l/logback"
   ],
   "Files": [
-    "36f7b0b40d074fa76a43ffe3507b6b57 2136 logback_1.6.3-3.dsc 945ffe907d4a89388ddf02875c54ca68 581848 logback_1.6.3.orig.tar.xz cab9c15bdc5c5b35686f2ee3c9f1cdf1 11960 logback_1.6.3-3.debian.tar.xz"
+    "1ff3b11f3c8b972d0aca26c43c72e2b5 2170 logback_1.6.8-1.dsc eca18f77292aed273dab3345919150a4 663548 logback_1.6.8.orig.tar.xz d254e03658e81796490b6faa6f38236c 12084 logback_1.6.8-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/java-team/logback.git"
   ],
   "Version": [
-    "1:1.6.3-3"
+    "1:1.6.8-1"
   ]
 }

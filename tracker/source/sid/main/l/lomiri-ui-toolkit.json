@@ -6,19 +6,19 @@
     "qml-module-lomiri-components, qml-module-lomiri-components-labs, qml-module-lomiri-layouts, qml-module-lomiri-test, qml-module-lomiri-performancemetrics, qml-module-lomiri-metrics, liblomirigestures5t64, liblomirigestures-dev, liblomirigestures5-private-dev, liblomirimetrics5t64, liblomirimetrics-dev, liblomirimetrics5-private-dev, liblomiritoolkit5t64, liblomiritoolkit-dev, liblomiritoolkit5-private-dev, lomiri-ui-toolkit-common, lomiri-ui-toolkit-theme, lomiri-ui-toolkit-doc, lomiri-ui-toolkit-examples, lomiri-app-launch-profiler, lomiri-ui-toolkit-tools, qml6-module-lomiri-components, qml6-module-lomiri-components-labs, qml6-module-lomiri-layouts, qml6-module-lomiri-test, qml6-module-lomiri-performancemetrics, qml6-module-lomiri-metrics, qml6-module-lomiri-systeminfo, liblomirigestures-qt6-1, liblomirigestures-qt6-dev, liblomirigestures-qt6-1-private-dev, liblomirimetrics-qt6-1, liblomirimetrics-qt6-dev, liblomirimetrics-qt6-1-private-dev, liblomiritoolkit-qt6-1, liblomiritoolkit-qt6-dev, liblomiritoolkit-qt6-1-private-dev, lomiri-ui-toolkit-theme-qt6, liblomirisysteminfo-qt6-1, liblomirisysteminfo-qt6-dev, liblomirisysteminfo-qt6-1-private-dev, lomiri-app-launch-profiler-qt6, lomiri-ui-toolkit-tools-qt6"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-sequence-python3, dh-sequence-user-session-migration, accountsservice \u003c!nocheck\u003e, cmake, dbus-daemon \u003c!nocheck\u003e, dbus-test-runner \u003c!nocheck\u003e, devscripts, extra-cmake-modules (\u003e= 6.13.0), fonts-noto-core, fonts-noto-mono, gdb, libbluetooth-dev, libdbus-1-dev, libevdev-dev, libfontconfig-dev, libfreetype-dev, libgl1-mesa-dri, libgles2-mesa-dev, libglib2.0-dev, libinput-dev, liblttng-ust-dev, libmtdev-dev, libqt5sql5-sqlite, libqt5svg5-dev, libudev-dev, libx11-dev, libxcb1-dev, libxi-dev, libxkbcommon-dev, libxrender-dev, licensecheck \u003c!nocheck\u003e, lomiri-schemas \u003c!nocheck\u003e, python3-all:any, qml-module-qt-labs-settings, qml-module-qtfeedback, qml-module-qtgraphicaleffects, qml-module-qtqml-models2, qml-module-qtquick-layouts, qml-module-qtquick-localstorage, qml-module-qtquick-window2, qml-module-qtquick2, qml-module-qttest, qml6-module-ktactilefeedback, qml6-module-qt-labs-settings, qml6-module-qt5compat-graphicaleffects, qml6-module-qtqml-models, qml6-module-qtqml-workerscript, qml6-module-qtquick, qml6-module-qtquick-layouts, qml6-module-qtquick-localstorage, qml6-module-qtquick-window, qml6-module-qttest, qt6-5compat-dev, qt6-base-dev, qt6-base-private-dev, qt6-declarative-dev, qt6-declarative-private-dev, qt6-shadertools-dev, qt6-svg-dev, qt6-svg-plugins, qt6-tools-dev, qtbase5-dev, qtbase5-private-dev, qtdeclarative5-dev, qtdeclarative5-dev-tools, qtdeclarative5-private-dev, qtpim5-dev, qtsystems5-dev, qtsystems5-private-dev, qttools5-dev-tools, spirv-tools, suru-icon-theme, uuid-runtime, xauth \u003c!nocheck\u003e, xvfb \u003c!nocheck\u003e"
+    "debhelper-compat (= 13), dh-sequence-python3, dh-sequence-qmldeps, dh-sequence-user-session-migration, accountsservice \u003c!nocheck\u003e, cmake, dbus-daemon \u003c!nocheck\u003e, dbus-test-runner \u003c!nocheck\u003e, devscripts, extra-cmake-modules (\u003e= 6.13.0), fonts-noto-core, fonts-noto-mono, gdb, libbluetooth-dev, libdbus-1-dev, libevdev-dev, libfontconfig-dev, libfreetype-dev, libgl1-mesa-dri, libgles2-mesa-dev, libglib2.0-dev, libinput-dev, liblttng-ust-dev, libmtdev-dev, libqt5sql5-sqlite, libqt5svg5-dev, libudev-dev, libx11-dev, libxcb1-dev, libxi-dev, libxkbcommon-dev, libxrender-dev, licensecheck \u003c!nocheck\u003e, lomiri-schemas \u003c!nocheck\u003e, python3-all:any, qml-module-qt-labs-folderlistmodel, qml-module-qt-labs-settings, qml-module-qtfeedback, qml-module-qtgraphicaleffects, qml-module-qtmultimedia, qml-module-qtqml, qml-module-qtqml-models2, qml-module-qtqml-workerscript2, qml-module-qtquick-layouts, qml-module-qtquick-localstorage, qml-module-qtquick-window2, qml-module-qtquick2, qml-module-qttest, qml6-module-ktactilefeedback, qml6-module-qt-labs-settings, qml6-module-qt5compat-graphicaleffects, qml6-module-qtqml-models, qml6-module-qtqml-workerscript, qml6-module-qtquick, qml6-module-qtquick-layouts, qml6-module-qtquick-localstorage, qml6-module-qtquick-window, qml6-module-qttest, qt6-5compat-dev, qt6-base-dev, qt6-base-private-dev, qt6-declarative-dev, qt6-declarative-private-dev, qt6-shadertools-dev, qt6-svg-dev, qt6-svg-plugins, qt6-tools-dev, qtbase5-dev, qtbase5-private-dev, qtdeclarative5-dev, qtdeclarative5-dev-tools, qtdeclarative5-private-dev, qtpim5-dev, qtsystems5-dev, qtsystems5-private-dev, qttools5-dev-tools, spirv-tools, suru-icon-theme, uuid-runtime, xauth \u003c!nocheck\u003e, xvfb \u003c!nocheck\u003e"
   ],
   "Build-Depends-Indep": [
     "pycodestyle \u003c!cross\u003e \u003c!nodoc\u003e, python3-debian \u003c!cross\u003e \u003c!nodoc\u003e, python3-setuptools \u003c!cross\u003e \u003c!nodoc\u003e, python3-sphinx \u003c!cross\u003e \u003c!nodoc\u003e, qtdeclarative5-doc-html \u003c!cross\u003e \u003c!nodoc\u003e, qtmultimedia5-doc-html \u003c!cross\u003e \u003c!nodoc\u003e, qtscript5-doc-html \u003c!cross\u003e \u003c!nodoc\u003e, qtsvg5-doc-html \u003c!cross\u003e \u003c!nodoc\u003e"
   ],
   "Checksums-Sha256": [
-    "cab17ba098da964e63d95bb881d7f13ad6de1933fc6fe42236562b6c9a05ee7b 7834 lomiri-ui-toolkit_1.3.6000~really1.3.5909-3.dsc 6486f8d8f03b19eae8f71d04834d6231e14e77d4ae871f44ca4a549f3947c223 5651548 lomiri-ui-toolkit_1.3.6000~really1.3.5909.orig.tar.bz2 b03d532b581bbddef360695d325cfdc1261c0bea5d9a04b89555ecdf1d86cff3 36544 lomiri-ui-toolkit_1.3.6000~really1.3.5909-3.debian.tar.xz"
+    "b2d68c54c59d0fdf448dbd67b7d2a6333dc01de24ee48381220e0ed8134f0e72 7976 lomiri-ui-toolkit_1.3.6000~really1.3.5909-6.dsc 6486f8d8f03b19eae8f71d04834d6231e14e77d4ae871f44ca4a549f3947c223 5651548 lomiri-ui-toolkit_1.3.6000~really1.3.5909.orig.tar.bz2 3bedb361fa36644757d283cc244eaee966ccd0c274900a8fc06245af9bba621b 36692 lomiri-ui-toolkit_1.3.6000~really1.3.5909-6.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/l/lomiri-ui-toolkit"
   ],
   "Files": [
-    "c11b4e6319a6adbf3d49be226defa192 7834 lomiri-ui-toolkit_1.3.6000~really1.3.5909-3.dsc d671092e041631b34384b802120c2192 5651548 lomiri-ui-toolkit_1.3.6000~really1.3.5909.orig.tar.bz2 7deb1d324c8d662729a43ac8c0905d7c 36544 lomiri-ui-toolkit_1.3.6000~really1.3.5909-3.debian.tar.xz"
+    "2f68d62bc4e79d841ca28863817e3fe8 7976 lomiri-ui-toolkit_1.3.6000~really1.3.5909-6.dsc d671092e041631b34384b802120c2192 5651548 lomiri-ui-toolkit_1.3.6000~really1.3.5909.orig.tar.bz2 ebb20601abb07e5a3060de97e45c1bfd 36692 lomiri-ui-toolkit_1.3.6000~really1.3.5909-6.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -48,7 +48,7 @@
     "autopkgtest"
   ],
   "Testsuite-Triggers": [
-    "qml-module-qttest, qtdeclarative5-dev-tools, xauth, xvfb"
+    "dpkg-dev, qml-module-qttest, qtdeclarative5-dev-tools, xauth, xvfb"
   ],
   "Uploaders": [
     "Mike Gabriel \u003csunweaver@debian.org\u003e, Marius Gripsgard \u003cmarius@ubports.com\u003e"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/ubports-team/lomiri-ui-toolkit.git"
   ],
   "Version": [
-    "1.3.6000~really1.3.5909-3"
+    "1.3.6000~really1.3.5909-6"
   ]
 }

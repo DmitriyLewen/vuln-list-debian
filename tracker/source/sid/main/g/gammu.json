@@ -12,13 +12,13 @@
     "doxygen, python3-breathe (\u003e= 4.1.0), python3-sphinx (\u003e= 1.3), python3-sphinx-rtd-theme"
   ],
   "Checksums-Sha256": [
-    "ae60f5f43b0b9aa80e4c24ad4bf47877034c0d4c8402210982c65a148a0f1863 2572 gammu_1.45.0-2.dsc f6ff599c79e800cb49831cb015389c453c4382263bb7a1e0b5f417acc4b75d30 3251158 gammu_1.45.0.orig.tar.gz 5b7eb2d45297f97a1d584d2d8d543dc14c294503dcd4f180125a5f4816274bfc 25028 gammu_1.45.0-2.debian.tar.xz"
+    "46fd6829fdb5f5b7a2c27c198df6270126546d1e14e08527911f0882446bd6ff 2572 gammu_1.45.3-1.dsc b5c3122ee0384e4a53d7e0a569a8010737ade3b0815fd6b19a34c514ca693e1b 3253098 gammu_1.45.3.orig.tar.gz 95c9e6063896534e5cb2b590462154c931b69166dfe0e4e405bf844fa9f262f6 25056 gammu_1.45.3-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/g/gammu"
   ],
   "Files": [
-    "75b5bcd079b01f1baaf96900ef928bdf 2572 gammu_1.45.0-2.dsc 118a9d09054ede3b0ab80df3282afd18 3251158 gammu_1.45.0.orig.tar.gz 3d9a777e9a69a2894772841236f8ad07 25028 gammu_1.45.0-2.debian.tar.xz"
+    "b79dc463bc48107245f42adfc6cd208b 2572 gammu_1.45.3-1.dsc bf9d824df857970e5c8013851b02b92e 3253098 gammu_1.45.3.orig.tar.gz c51734452e6192f15684b7da3bb20699 25056 gammu_1.45.3-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/debian/gammu.git"
   ],
   "Version": [
-    "1.45.0-2"
+    "1.45.3-1"
   ]
 }

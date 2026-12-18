@@ -1,0 +1,62 @@
+{
+  "Architecture": [
+    "all"
+  ],
+  "Binary": [
+    "libmunit-scala2.13-java, libmunit-scala3-java, libmunit-junit-interface-java"
+  ],
+  "Build-Depends": [
+    "debhelper-compat (= 14), default-jdk-headless, dh-sequence-scala, junit4, libsbt-test-interface-java, scala-2.13, scala-library-2.13, scala3"
+  ],
+  "Checksums-Sha256": [
+    "09c284f080dac364fc1ffe5da3024db0f40d176caf0c739950f91adf64afd74e 2305 munit_1.3.6+ds-2.dsc fc2a96a6af2d0f78bf3450b54ff5667bdd6f83fec2e27a2342670b3983290b84 85384 munit_1.3.6+ds.orig.tar.xz c368514cfe12ed0cebc19329c53781878c25c830ed3bcef0eb76dfdcf7670faf 8740 munit_1.3.6+ds-2.debian.tar.xz"
+  ],
+  "Directory": [
+    "pool/main/m/munit"
+  ],
+  "Files": [
+    "f54bc87b4063348248cbc75c7ea00ae0 2305 munit_1.3.6+ds-2.dsc 889ffb72bc614e6be05fb041fdd4ef2a 85384 munit_1.3.6+ds.orig.tar.xz bac048d8beb00f210b475e6de8103264 8740 munit_1.3.6+ds-2.debian.tar.xz"
+  ],
+  "Format": [
+    "3.0 (quilt)"
+  ],
+  "Homepage": [
+    "https://github.com/scalameta/munit"
+  ],
+  "Maintainer": [
+    "Debian Java Maintainers \u003cpkg-java-maintainers@lists.alioth.debian.org\u003e"
+  ],
+  "Package": [
+    "munit"
+  ],
+  "Package-List": [
+    "libmunit-junit-interface-java deb java optional arch=all libmunit-scala2.13-java deb java optional arch=all libmunit-scala3-java deb java optional arch=all"
+  ],
+  "Priority": [
+    "optional"
+  ],
+  "Section": [
+    "java"
+  ],
+  "Standards-Version": [
+    "4.7.4"
+  ],
+  "Testsuite": [
+    "autopkgtest"
+  ],
+  "Testsuite-Triggers": [
+    "scala-2.13, scala-debian-helper, scala3"
+  ],
+  "Uploaders": [
+    "Juan Manuel Méndez Rey \u003cjuan.mendezr@proton.me\u003e"
+  ],
+  "Vcs-Browser": [
+    "https://salsa.debian.org/java-team/munit"
+  ],
+  "Vcs-Git": [
+    "https://salsa.debian.org/java-team/munit.git"
+  ],
+  "Version": [
+    "1.3.6+ds-2"
+  ]
+}

@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), dh-golang, golang-al-essio-pkg-shellescape-dev, golang-any, golang-github-docker-go-units-dev, golang-github-klauspost-compress-dev, golang-github-stretchr-testify-dev, golang-github-surma-gocpio-dev, golang-github-ulikunitz-xz-dev, golang-go-flags-dev, golang-golang-x-sys-dev, pandoc \u003c!nodoc\u003e"
   ],
   "Checksums-Sha256": [
-    "5a43ae9c467f44b2d2eaa76ff62c4d1a9ba1dc48dbc09efff256c4929606fc50 2842 golang-github-go-debos-fakemachine_0.0.13-1.dsc 5f66d59551f3555f28f3f46a682c3a3c238d12446a5a54edd2df5b180d4b8802 51494 golang-github-go-debos-fakemachine_0.0.13.orig.tar.gz fd4baaf015027892de3c16e01d85cbedd10b68b2eb802657e0471b1be8646953 10720 golang-github-go-debos-fakemachine_0.0.13-1.debian.tar.xz"
+    "c713cdb281bf55ad0b4e00d9599de8f19ab67f4fe5dd2473b2b56592b2e357cd 2825 golang-github-go-debos-fakemachine_0.0.13-4.dsc 5f66d59551f3555f28f3f46a682c3a3c238d12446a5a54edd2df5b180d4b8802 51494 golang-github-go-debos-fakemachine_0.0.13.orig.tar.gz b6038fd403f1451321f0e75b59f6fbe08df3a96efad50760c4ce1cfe7eed690f 11184 golang-github-go-debos-fakemachine_0.0.13-4.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/g/golang-github-go-debos-fakemachine"
   ],
   "Files": [
-    "71344c5c3668d3948a0f9ccb7c66d981 2842 golang-github-go-debos-fakemachine_0.0.13-1.dsc af1445d02b6aaccd22ddf6fd0f5317f3 51494 golang-github-go-debos-fakemachine_0.0.13.orig.tar.gz 1c2a79b9d4cb8865da4570aa80da132c 10720 golang-github-go-debos-fakemachine_0.0.13-1.debian.tar.xz"
+    "f3c50d3a78e2fafb4a4b7f703fd30146 2825 golang-github-go-debos-fakemachine_0.0.13-4.dsc af1445d02b6aaccd22ddf6fd0f5317f3 51494 golang-github-go-debos-fakemachine_0.0.13.orig.tar.gz 8d9fda7aa3f19f391425f60a91a4b522 11184 golang-github-go-debos-fakemachine_0.0.13-4.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -48,7 +48,7 @@
     "autopkgtest, autopkgtest-pkg-go"
   ],
   "Testsuite-Triggers": [
-    "hello, linux-image-amd64, linux-image-arm64"
+    "hello, linux-image-generic"
   ],
   "Uploaders": [
     "Andrej Shadura \u003candrewsh@debian.org\u003e, Christopher Obbard \u003cchris.obbard@oss.qualcomm.com\u003e, Héctor Orón Martínez \u003czumbi@debian.org\u003e"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/go-team/packages/golang-github-go-debos-fakemachine.git"
   ],
   "Version": [
-    "0.0.13-1"
+    "0.0.13-4"
   ]
 }

@@ -12,22 +12,22 @@
     "libdata-dumper-concise-perl \u003c!nocheck\u003e, libdevel-cycle-perl \u003c!nocheck\u003e, libhttp-body-perl \u003c!nocheck\u003e, libhttp-request-ascgi-perl \u003c!nocheck\u003e, libio-stringy-perl \u003c!nocheck\u003e, libmoo-perl \u003c!nocheck\u003e, libpadwalker-perl \u003c!nocheck\u003e, libplack-perl \u003c!nocheck\u003e, libstrictures-perl \u003c!nocheck\u003e, libsyntax-keyword-gather-perl \u003c!nocheck\u003e, libtest-needs-perl \u003c!nocheck\u003e, libwarnings-illegalproto-perl \u003c!nocheck\u003e, perl"
   ],
   "Checksums-Sha256": [
-    "dd41df5f28adaa88d254ec56d671634a45827124144b00bbe8390157cfd26571 2786 libweb-simple-perl_0.035-1.dsc 9b7cea77a2cb09e88a78f450a4f21458a62e71e4696e7bdf2a1181694fbea21c 61286 libweb-simple-perl_0.035.orig.tar.gz 29316eb28c05dd000ba06854e8f048dd756af9c6e7970417c7b6588927a45a92 4056 libweb-simple-perl_0.035-1.debian.tar.xz"
+    "f28a323fb32dee9ea9d737920e01d4022ddb023705c6fad357d3a76a01d5cd94 2786 libweb-simple-perl_0.037-1.dsc 16ece25a3cbccef6c21f6f27a62aaeb3c70483b4a7e5778cae17447b194c3ab0 61518 libweb-simple-perl_0.037.orig.tar.gz 705e578636756ffcf87b1975996899a97449085ef6dfc090b7811b2a0daeae6d 4132 libweb-simple-perl_0.037-1.debian.tar.xz"
   ],
   "Dgit": [
-    "b11f885b424ac47967d46c6fa5600b75f05d7614 debian archive/debian/0.035-1 https://git.dgit.debian.org/libweb-simple-perl"
+    "d87f04b028846d70feedcdc5ece9c60ec793bf5c debian archive/debian/0.037-1 https://git.dgit.debian.org/libweb-simple-perl"
   ],
   "Directory": [
     "pool/main/libw/libweb-simple-perl"
   ],
   "Files": [
-    "d2fa30267bda933d1d2ea66f9181eb13 2786 libweb-simple-perl_0.035-1.dsc 9716ee8792ee2cbc48be653df2ae7784 61286 libweb-simple-perl_0.035.orig.tar.gz 80dbb5680933c4a597a8f1e6f3a4bf60 4056 libweb-simple-perl_0.035-1.debian.tar.xz"
+    "41c3dfca00a8191d5eb5e8305618c4a6 2786 libweb-simple-perl_0.037-1.dsc 7411a8c31758407f1d2c32662bb4b595 61518 libweb-simple-perl_0.037.orig.tar.gz 237e449bf6b53d4b1b990cbdd26902c1 4132 libweb-simple-perl_0.037-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Git-Tag-Info": [
-    "tag=99e74bb21143f671e18e0062176c23b55353246f fp=d1e1316e93a760a8104d85fabb3a68018649aa06"
+    "tag=c611725766f9f2801159eadf529f45c64d97c5b8 fp=d1e1316e93a760a8104d85fabb3a68018649aa06"
   ],
   "Git-Tag-Tagger": [
     "gregor herrmann \u003cgregoa@debian.org\u003e"
@@ -66,6 +66,6 @@
     "https://salsa.debian.org/perl-team/modules/packages/libweb-simple-perl.git"
   ],
   "Version": [
-    "0.035-1"
+    "0.037-1"
   ]
 }

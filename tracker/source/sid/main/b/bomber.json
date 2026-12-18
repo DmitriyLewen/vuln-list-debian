@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), dh-sequence-kf6, cmake (\u003e= 3.16~), extra-cmake-modules (\u003e= 6.0.0~), gettext, libkdegames6-dev (\u003e= 4:6.0.0~), libkf6config-dev (\u003e= 6.0.0~), libkf6coreaddons-dev (\u003e= 6.0.0~), libkf6crash-dev (\u003e= 6.0.0~), libkf6dbusaddons-dev (\u003e= 6.0.0~), libkf6doctools-dev (\u003e= 6.0.0~), libkf6i18n-dev (\u003e= 6.0.0~), libkf6iconthemes-dev (\u003e= 6.0.0~), libkf6widgetsaddons-dev (\u003e= 6.0.0~), libkf6xmlgui-dev (\u003e= 6.0.0~), pkg-kde-tools, qt6-base-dev (\u003e= 6.5.0~)"
   ],
   "Checksums-Sha256": [
-    "67dd2fcb6751460956ce65097e4de416f90152f41ea2208c5f4444e41e60f72b 2687 bomber_26.08.2-1.dsc d902525fcae153c261a34b8846e0a7b15fc589d8a6a3c8787660930da4ff7cfe 841728 bomber_26.08.2.orig.tar.xz 89159291cabae678908e45b8ac73037ef58048b38b4296d6d9e54c0ec6789368 833 bomber_26.08.2.orig.tar.xz.asc ac1f50ee82a2ef02060e55354faebec51701f8fedb6323bdece7d52600bdecaa 14536 bomber_26.08.2-1.debian.tar.xz"
+    "ef0372da4167aca53ed87118fc64094818b06a0e4289684691bc0d0a277fbf98 2687 bomber_26.12.0-1.dsc 26e41d9a701dfe68ba72cae7d47f771890624c7ce71dc33712150a89103adac9 842616 bomber_26.12.0.orig.tar.xz fa2f1a583449bc6fbff9e1491eafb7da2a85d3cfd06f395d90e03e3672aae557 833 bomber_26.12.0.orig.tar.xz.asc 445164dbb8df83a1319fd917ff9d4b2ff99133b05a1275aca4dea5a9cbef0729 14548 bomber_26.12.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/b/bomber"
   ],
   "Files": [
-    "ba565b4bc6aa9e8263c86803c7b56ad3 2687 bomber_26.08.2-1.dsc 93ebbbe4f03216d177fd23cb05cacb48 841728 bomber_26.08.2.orig.tar.xz 7e82029ccf9a6b15d912102e293fb45b 833 bomber_26.08.2.orig.tar.xz.asc 187e7b71d90637bdce2c8d2db27ef958 14536 bomber_26.08.2-1.debian.tar.xz"
+    "df39a75309134879905fc700d174d1bf 2687 bomber_26.12.0-1.dsc 7dc668a48524e011833c0d2f6d27de5a 842616 bomber_26.12.0.orig.tar.xz 63462bdf867303ab4bb30ed704ac14a8 833 bomber_26.12.0.orig.tar.xz.asc 4868bb717fe3e4ef1b61ad7167af902d 14548 bomber_26.12.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/qt-kde-team/kde/bomber.git"
   ],
   "Version": [
-    "4:26.08.2-1"
+    "4:26.12.0-1"
   ]
 }

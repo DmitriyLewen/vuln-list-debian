@@ -12,22 +12,22 @@
     "python3-aiohttp \u003c!nocheck\u003e, python3-aioresponses (\u003e= 0.7.6-4) \u003c!nocheck\u003e, python3-jwt \u003c!nocheck\u003e, python3-pytest \u003c!nocheck\u003e, python3-pytest-asyncio \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "ed587408737efc3962fbf45c9fbe5eeb6a7c5d2e7bf2df5a7916fc64eed1a2aa 2537 aioghost_0.4.35-1.dsc 2ed18d288d9cf4ff25f6a1e0151a2b5ee6943f99c55f85e6712a93922e015e82 96712 aioghost_0.4.35.orig.tar.xz 1801c43185ffe5378539a3d726ea79c71258357279e19069b013040a378c0e96 2612 aioghost_0.4.35-1.debian.tar.xz"
+    "11f1b1f424edb63913e046043df7f46ade147e56fe1b7b454929dc21c644db60 2537 aioghost_0.4.41-1.dsc 6f180500ec4b9c976863943801710d30c83ce937e1103aeb7214ccd06a0a7635 96660 aioghost_0.4.41.orig.tar.xz 804cbb3ca9877ad4d55afa027dd182c166b5b1e1daf81bb6de8988eaee402f15 2664 aioghost_0.4.41-1.debian.tar.xz"
   ],
   "Dgit": [
-    "76fd8c08df848e30ca5db766724600ed67978004 debian archive/debian/0.4.35-1 https://git.dgit.debian.org/aioghost"
+    "fb54fe661f24831f3f4e234900797bc247982b30 debian archive/debian/0.4.41-1 https://git.dgit.debian.org/aioghost"
   ],
   "Directory": [
     "pool/main/a/aioghost"
   ],
   "Files": [
-    "1d7ff8f2550cb49243db169e55449658 2537 aioghost_0.4.35-1.dsc 33a72ac859a4fd615f78c38da9dd13cd 96712 aioghost_0.4.35.orig.tar.xz 4ab190e265fb4db4a46c39b051c3ca4a 2612 aioghost_0.4.35-1.debian.tar.xz"
+    "0fbdbc82e77c1c8e15ae89281635ee7a 2537 aioghost_0.4.41-1.dsc 7ea76a0a9559805b7d9d89a69ef5fe11 96660 aioghost_0.4.41.orig.tar.xz 5fc8d00df319a1812829cb486e39f060 2664 aioghost_0.4.41-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Git-Tag-Info": [
-    "tag=c1c4f3f102ec40df4fd4016a2ea1ff6d690db5b5 fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
+    "tag=977e357a0aed125656e0363bef44224e827906e0 fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
   ],
   "Git-Tag-Tagger": [
     "Edward Betts \u003cedward@4angle.com\u003e"
@@ -66,6 +66,6 @@
     "https://salsa.debian.org/homeassistant-team/deps/aioghost.git"
   ],
   "Version": [
-    "0.4.35-1"
+    "0.4.41-1"
   ]
 }

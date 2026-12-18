@@ -9,13 +9,13 @@
     "debhelper-compat (= 14), dh-sequence-phpcomposer, php-bcmath, php-constant-time, php-gmp \u003c!nocheck\u003e, phpab, phpunit \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "5fa134a8d659d3ec29027e4edbe3c315ce4d32af7dedff5bbc1dea7f07d39f84 1823 php-phpseclib4_4.0.2-1.dsc 79bdbd744f10e8a46b33ce431476e47b3ddbef9f9cdaaf349d81eba022d3dbcd 675160 php-phpseclib4_4.0.2.orig.tar.xz 0bda794a7afb25390d184b084b4acce3da00c1ae34be2334857ca2994368d2c9 15472 php-phpseclib4_4.0.2-1.debian.tar.xz"
+    "45ef746aacb645cabcf220ace214fcfa4cf2ea17a9c460d48e1537c533c57f4d 1823 php-phpseclib4_4.0.4-1.dsc e5fd2b974fc2934fc0d822b06d4c37080f85b8d8f34d0f9fc3854ddadd391c98 699012 php-phpseclib4_4.0.4.orig.tar.xz c0e7b347d2f18f62d1a8d3e368829904b06248524e927cc19a292e656ec45c3a 16112 php-phpseclib4_4.0.4-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/p/php-phpseclib4"
   ],
   "Files": [
-    "bf3bcd30ca42305cd3da3d7b04faaa36 1823 php-phpseclib4_4.0.2-1.dsc 6255317922fe593630b03123a8f368ee 675160 php-phpseclib4_4.0.2.orig.tar.xz d73c65360dd832c791dac7b1cca1fa3a 15472 php-phpseclib4_4.0.2-1.debian.tar.xz"
+    "720a358d75de1b64423de1586f44679a 1823 php-phpseclib4_4.0.4-1.dsc 3aa1eedc15a7e12ea1bf200f1428a930 699012 php-phpseclib4_4.0.4.orig.tar.xz 49410c78b78cadc2abc8254b616e87c9 16112 php-phpseclib4_4.0.4-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/php-team/pear/phpseclib.git"
   ],
   "Version": [
-    "4.0.2-1"
+    "4.0.4-1"
   ]
 }

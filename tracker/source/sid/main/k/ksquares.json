@@ -9,13 +9,13 @@
     "debhelper-compat (= 14), dh-sequence-kf6, dh-sequence-single-binary, cmake (\u003e= 3.16~), extra-cmake-modules (\u003e= 6.0.0~), gettext, libkdegames6-dev (\u003e= 4:6.0.0~), libkf6config-dev (\u003e= 6.0.0~), libkf6configwidgets-dev (\u003e= 6.0.0~), libkf6coreaddons-dev (\u003e= 6.0.0~), libkf6crash-dev (\u003e= 6.0.0~), libkf6dbusaddons-dev (\u003e= 6.0.0~), libkf6doctools-dev (\u003e= 6.0.0~), libkf6i18n-dev (\u003e= 6.0.0~), libkf6widgetsaddons-dev (\u003e= 6.0.0~), libkf6xmlgui-dev (\u003e= 6.0.0~), qt6-base-dev (\u003e= 6.5.0~)"
   ],
   "Checksums-Sha256": [
-    "68ff79159a38e62dfe667c776c6a9039f454a63abf90d3ae2fcca7ca72a21e26 2636 ksquares_26.08.2-1.dsc cc9bd384f0225b8c2fbba21b3b9d19d8aa03244dbca66b91b669586570fd3e5f 326508 ksquares_26.08.2.orig.tar.xz faf8cc2f59c4f4983f1d1b0faac40461d621bd00f922f8210f76233bd47edeb5 833 ksquares_26.08.2.orig.tar.xz.asc 9a45efbe75f59e80bd67497d316255ab615d41568242bc93c8b91059fefc34fc 12336 ksquares_26.08.2-1.debian.tar.xz"
+    "57ff326491ff7e07e7ddda57ca0e71d475e7a9aefad7606d662825518e555291 2636 ksquares_26.12.0-1.dsc be4d9dc34ed9eb5f2f173d4609f8dea9dea0c4f3ea91f7bbc175a6cc3b149729 329580 ksquares_26.12.0.orig.tar.xz 47b538dd7903c0aac110b151a073861b785265ff198aa079d1d73bbaf0727ebb 833 ksquares_26.12.0.orig.tar.xz.asc 4cde59ad5f90bc4a387263bb378bbb2ae92284adc677c579f5510fd73e54defc 12308 ksquares_26.12.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/k/ksquares"
   ],
   "Files": [
-    "4800f85fbb464256346d10da3a84ecc6 2636 ksquares_26.08.2-1.dsc dc073cd89309a898bac9a399c99ce31e 326508 ksquares_26.08.2.orig.tar.xz 316f44b1df19a2131a0b27d8c666fe44 833 ksquares_26.08.2.orig.tar.xz.asc 0a4a6c0a9718728ac5e572edea6ecd00 12336 ksquares_26.08.2-1.debian.tar.xz"
+    "22b861e8a26bf6c172840ab56ebf7db1 2636 ksquares_26.12.0-1.dsc fba04490ba525ba5aedb8a73be2778d2 329580 ksquares_26.12.0.orig.tar.xz 9923c754968bb4fcb3d886e44f620602 833 ksquares_26.12.0.orig.tar.xz.asc 5bb4347b5fcc628ab128ee7a1c5989d2 12308 ksquares_26.12.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/qt-kde-team/kde/ksquares.git"
   ],
   "Version": [
-    "4:26.08.2-1"
+    "4:26.12.0-1"
   ]
 }

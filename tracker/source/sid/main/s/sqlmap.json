@@ -9,22 +9,22 @@
     "debhelper-compat (= 13), dh-python, python3-all"
   ],
   "Checksums-Sha256": [
-    "a83a3e239cc5f91d52b18285f0880df0e93579ce64ac8f828f1325ba7547a9a2 2241 sqlmap_1.10.10-1.dsc 7dd690c62fb1ae58bd8555b91012896863c47fc245dc6d39ba300362a3368d17 8373244 sqlmap_1.10.10.orig.tar.gz fc11e186c54b92a3a17bbc56077ed10a1c7ca6eec5cae896b568e72af815a2fb 19768 sqlmap_1.10.10-1.debian.tar.xz"
+    "ba43d61b51c633178361274f770ac4f7cdefd2acc84a3c283e8cc9ea6181e00a 2241 sqlmap_1.10.12-1.dsc 7a05c99470b7cef521250d7b84b47e52155464555363d3b8cd2986420dbf04fb 8426708 sqlmap_1.10.12.orig.tar.gz 94da13be931d8c1bef99deefba1de75e2e192d7f09c529fdef1d29a80577f1c9 19944 sqlmap_1.10.12-1.debian.tar.xz"
   ],
   "Dgit": [
-    "fed038aa5ec7afe3efdfaa046c92d4a7d399d802 debian archive/debian/1.10.10-1 https://git.dgit.debian.org/sqlmap"
+    "0ba0bd83cb87ecb069589f6db1d0a4d0f0a6d999 debian archive/debian/1.10.12-1 https://git.dgit.debian.org/sqlmap"
   ],
   "Directory": [
     "pool/main/s/sqlmap"
   ],
   "Files": [
-    "8a8091e278d05def9f85dcfa482c2ca9 2241 sqlmap_1.10.10-1.dsc 648fc4743bcd82f54194c2b9cd75d598 8373244 sqlmap_1.10.10.orig.tar.gz 229f760ff976e762f53cac9285ca2232 19768 sqlmap_1.10.10-1.debian.tar.xz"
+    "b2572b5d5e0b4bd49a0982352da35a01 2241 sqlmap_1.10.12-1.dsc 528d7136229f93825fbe6e5c0df94bab 8426708 sqlmap_1.10.12.orig.tar.gz ae1430dd582225081a64218bc3c2c532 19944 sqlmap_1.10.12-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Git-Tag-Info": [
-    "tag=aaac155dd694b6711b4e12c21c6f5dc8fc38a946 fp=92978a6e195e4921825f7ff0f34f09744e9f5dd9"
+    "tag=f8c8ad83005d932028c37b4dc315b33cfc37c606 fp=92978a6e195e4921825f7ff0f34f09744e9f5dd9"
   ],
   "Git-Tag-Tagger": [
     "Gianfranco Costamagna \u003clocutusofborg@debian.org\u003e"
@@ -48,7 +48,7 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.7.3"
+    "4.7.4"
   ],
   "Testsuite": [
     "autopkgtest"
@@ -63,6 +63,6 @@
     "https://salsa.debian.org/pkg-security-team/sqlmap.git"
   ],
   "Version": [
-    "1.10.10-1"
+    "1.10.12-1"
   ]
 }

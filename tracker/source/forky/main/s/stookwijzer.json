@@ -6,19 +6,31 @@
     "python3-stookwijzer"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-sequence-python3, python3-all, python3-setuptools"
+    "debhelper-compat (= 14), dh-sequence-python3, dh-sequence-single-binary, pybuild-plugin-pyproject, python3-all, python3-setuptools"
+  ],
+  "Build-Depends-Indep": [
+    "python3-pytest \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "4df8533684e2d44c7b6f2cdffb983119266793648e4a686f8e4880373fc62f8d 2034 stookwijzer_1.6.1-1.dsc 690f2b011b2a7771b08086e746b5982065631b72dda2aeaeb3038b8f7a0687ea 5299 stookwijzer_1.6.1.orig.tar.gz 9b12e5791f37eaf27e14dde558639c6d06aa801217d5bad671a2f13ae1d5d9d4 2232 stookwijzer_1.6.1-1.debian.tar.xz"
+    "1552e9c6f4d189ebc231a62d9fb66ccd0fa0900ab189c9684351e8c9e30d2e3d 2439 stookwijzer_1.7.1-1.dsc bb536bfa3161458ee886d1b1b0a67daedbf0ef9430d9091715f5dbd543ceca25 12224 stookwijzer_1.7.1.orig.tar.xz 392fe4aedafdc9bda1b111b00fc74485e9e41496cc385f7de039a4327bfded0a 2464 stookwijzer_1.7.1-1.debian.tar.xz"
+  ],
+  "Dgit": [
+    "edc454e3a387d7ec00f97035b02bb3b45c7796a4 debian archive/debian/1.7.1-1 https://git.dgit.debian.org/stookwijzer"
   ],
   "Directory": [
     "pool/main/s/stookwijzer"
   ],
   "Files": [
-    "d2f8ff799f269f7790bbf7f718686b4f 2034 stookwijzer_1.6.1-1.dsc 8660c20ae66bb9162755d539b8a2dbd4 5299 stookwijzer_1.6.1.orig.tar.gz 343eb4de5b8e0c65cb23f9dc4af8b69a 2232 stookwijzer_1.6.1-1.debian.tar.xz"
+    "89f174f54ba8790b3cebf7e540a79949 2439 stookwijzer_1.7.1-1.dsc e069180d32d615aabb363bba7bd05cb7 12224 stookwijzer_1.7.1.orig.tar.xz bd954dbe03d707a492e918abe2df8ed9 2464 stookwijzer_1.7.1-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
+  ],
+  "Git-Tag-Info": [
+    "tag=abd35d3d7189a14d331de906479564ca30a1cb1c fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
+  ],
+  "Git-Tag-Tagger": [
+    "Edward Betts \u003cedward@4angle.com\u003e"
   ],
   "Homepage": [
     "https://github.com/fwestenberg/stookwijzer"
@@ -39,10 +51,13 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.7.2"
+    "4.7.4"
+  ],
+  "Testsuite": [
+    "autopkgtest-pkg-pybuild"
   ],
   "Uploaders": [
-    "Edward Betts \u003cedward@4angle.com\u003e,"
+    "Edward Betts \u003cedward@4angle.com\u003e"
   ],
   "Vcs-Browser": [
     "https://salsa.debian.org/homeassistant-team/deps/stookwijzer"
@@ -51,6 +66,6 @@
     "https://salsa.debian.org/homeassistant-team/deps/stookwijzer.git"
   ],
   "Version": [
-    "1.6.1-1"
+    "1.7.1-1"
   ]
 }

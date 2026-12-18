@@ -1,0 +1,65 @@
+{
+  "Architecture": [
+    "any"
+  ],
+  "Binary": [
+    "librust-sev-dev"
+  ],
+  "Build-Depends": [
+    "debhelper-compat (= 13), dh-sequence-cargo"
+  ],
+  "Build-Depends-Arch": [
+    "cargo:native \u003c!nocheck\u003e, rustc:native (\u003e= 1.85.0) \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-base64+default-dev (\u003c\u003c 0.24) \u003c!nocheck\u003e, librust-base64+default-dev (\u003e= 0.22) \u003c!nocheck\u003e, librust-bitfield-0.20+default-dev \u003c!nocheck\u003e, librust-bitflags-2+default-dev (\u003e= 2.10) \u003c!nocheck\u003e, librust-byteorder-1+default-dev (\u003e= 1.4) \u003c!nocheck\u003e, librust-dirs-6+default-dev \u003c!nocheck\u003e, librust-getrandom-0.4+default-dev \u003c!nocheck\u003e, librust-hex-0.4+default-dev \u003c!nocheck\u003e, librust-iocuddle-0.4+default-dev \u003c!nocheck\u003e, librust-lazy-static-1+default-dev (\u003e= 1.4) \u003c!nocheck\u003e, librust-libc-0.2+default-dev \u003c!nocheck\u003e, librust-static-assertions-1+default-dev (\u003e= 1.1) \u003c!nocheck\u003e, librust-uuid-1+default-dev (\u003e= 1.18) \u003c!nocheck\u003e, librust-uuid-1+serde-dev (\u003e= 1.18) \u003c!nocheck\u003e, librust-zerocopy-0.8+default-dev \u003c!nocheck\u003e, librust-zerocopy-0.8+derive-dev \u003c!nocheck\u003e"
+  ],
+  "Checksums-Sha256": [
+    "acfd56ccc5a7c11a8d51540f29557c0ba772ccb117a1ed00b9901c29a063b0eb 3015 rust-sev_8.0.0-5.dsc 5031e00ad6d00d24f6b9990a181fdc8dc6e6222ba9ef657f2d8cf29e4c36b948 270074 rust-sev_8.0.0.orig.tar.gz 4994c77d844d8cb4320eff0f01eef6ef28009084d9c0bd7726f8e625cd94e5fd 9096 rust-sev_8.0.0-5.debian.tar.xz"
+  ],
+  "Directory": [
+    "pool/main/r/rust-sev"
+  ],
+  "Files": [
+    "2053dcc27a587d0acec4a135f45d4cbd 3015 rust-sev_8.0.0-5.dsc ae64bde45e473c2c8c0c7ba2ab8ed1d6 270074 rust-sev_8.0.0.orig.tar.gz 61cb992aede03b9627c9020da2786408 9096 rust-sev_8.0.0-5.debian.tar.xz"
+  ],
+  "Format": [
+    "3.0 (quilt)"
+  ],
+  "Homepage": [
+    "https://github.com/virtee/sev"
+  ],
+  "Maintainer": [
+    "Debian Rust Maintainers \u003cpkg-rust-maintainers@alioth-lists.debian.net\u003e"
+  ],
+  "Package": [
+    "rust-sev"
+  ],
+  "Package-List": [
+    "librust-sev-dev deb rust optional arch=any"
+  ],
+  "Priority": [
+    "optional"
+  ],
+  "Section": [
+    "rust"
+  ],
+  "Standards-Version": [
+    "4.7.4"
+  ],
+  "Testsuite": [
+    "autopkgtest"
+  ],
+  "Testsuite-Triggers": [
+    "dh-cargo, librust-kvm-bindings-0.14+default-dev, librust-kvm-ioctls+default-dev, librust-serial-test-4+default-dev, rustc"
+  ],
+  "Uploaders": [
+    "Simon Quigley \u003ctsimonq2@debian.org\u003e"
+  ],
+  "Vcs-Browser": [
+    "https://salsa.debian.org/rust-team/debcargo-conf/tree/master/src/sev"
+  ],
+  "Vcs-Git": [
+    "https://salsa.debian.org/rust-team/debcargo-conf.git [src/sev]"
+  ],
+  "Version": [
+    "8.0.0-5"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "Architecture": [
+    "all"
+  ],
+  "Binary": [
+    "puppet-module-manila"
+  ],
+  "Build-Depends": [
+    "debhelper-compat (= 11), openstack-pkg-tools, python3-all, python3-pbr, python3-setuptools"
+  ],
+  "Checksums-Sha256": [
+    "fc33b5e66a1bd73c07c581d3d02e3358e60f09e84ed0b77d05f492dc36299917 2126 puppet-module-manila_29.0.0-1.dsc f270a65ff3f9c5e969537209a2a741288c6e7615199d220d6ac72918ac22a32a 74624 puppet-module-manila_29.0.0.orig.tar.xz f11ff2523d5b3857164816cfd95b056d97ace508fdf0feee616b828e413145b7 3372 puppet-module-manila_29.0.0-1.debian.tar.xz"
+  ],
+  "Directory": [
+    "pool/main/p/puppet-module-manila"
+  ],
+  "Files": [
+    "6c22bdc2da812ae6674a46109650e8df 2126 puppet-module-manila_29.0.0-1.dsc 487aaf8e152ea79371326997ec02398c 74624 puppet-module-manila_29.0.0.orig.tar.xz d3bf39f77192dd8793d6dc5b55caa20e 3372 puppet-module-manila_29.0.0-1.debian.tar.xz"
+  ],
+  "Format": [
+    "3.0 (quilt)"
+  ],
+  "Homepage": [
+    "https://github.com/openstack/puppet-manila"
+  ],
+  "Maintainer": [
+    "Debian OpenStack \u003cteam+openstack@tracker.debian.org\u003e"
+  ],
+  "Package": [
+    "puppet-module-manila"
+  ],
+  "Package-List": [
+    "puppet-module-manila deb admin optional arch=all"
+  ],
+  "Priority": [
+    "optional"
+  ],
+  "Section": [
+    "misc"
+  ],
+  "Standards-Version": [
+    "4.5.1"
+  ],
+  "Uploaders": [
+    "Thomas Goirand \u003czigo@debian.org\u003e"
+  ],
+  "Vcs-Browser": [
+    "https://salsa.debian.org/openstack-team/puppet/puppet-module-manila"
+  ],
+  "Vcs-Git": [
+    "https://salsa.debian.org/openstack-team/puppet/puppet-module-manila.git"
+  ],
+  "Version": [
+    "29.0.0-1"
+  ]
+}

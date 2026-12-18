@@ -9,16 +9,16 @@
     "debhelper-compat (= 13), dh-sequence-cargo"
   ],
   "Build-Depends-Arch": [
-    "cargo:native \u003c!nocheck\u003e, rustc:native (\u003e= 1.87) \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-futures-0.3+default-dev \u003c!nocheck\u003e, librust-libc-0.2+default-dev \u003c!nocheck\u003e, librust-libspa-0.10+default-dev \u003c!nocheck\u003e, librust-libspa-0.10+v0-3-62-dev \u003c!nocheck\u003e, librust-libspa-0.10+v0-3-65-dev \u003c!nocheck\u003e, librust-libspa-sys-0.10+default-dev \u003c!nocheck\u003e, librust-nix+default-dev (\u003c\u003c 0.32) \u003c!nocheck\u003e, librust-nix+default-dev (\u003e= 0.30) \u003c!nocheck\u003e, librust-nix+mman-dev (\u003c\u003c 0.32) \u003c!nocheck\u003e, librust-nix+mman-dev (\u003e= 0.30) \u003c!nocheck\u003e, librust-parking-lot-0.12+default-dev \u003c!nocheck\u003e, librust-pipewire-0.10+default-dev \u003c!nocheck\u003e, librust-pipewire-0.10+v0-3-33-dev \u003c!nocheck\u003e, librust-pipewire-0.10+v0-3-57-dev \u003c!nocheck\u003e, librust-thiserror-2+default-dev \u003c!nocheck\u003e, librust-tokio-1+default-dev \u003c!nocheck\u003e, librust-tokio-1+rt-dev \u003c!nocheck\u003e, librust-tokio-1+sync-dev \u003c!nocheck\u003e, librust-tokio-1+time-dev \u003c!nocheck\u003e, librust-tracing-0.1+default-dev \u003c!nocheck\u003e"
+    "cargo:native \u003c!nocheck\u003e, rustc:native (\u003e= 1.95) \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-futures-0.3+default-dev \u003c!nocheck\u003e, librust-lamco-frame-orientation-0.1+default-dev \u003c!nocheck\u003e, librust-libc-0.2+default-dev \u003c!nocheck\u003e, librust-libspa-0.10+default-dev \u003c!nocheck\u003e, librust-libspa-0.10+v0-3-62-dev \u003c!nocheck\u003e, librust-libspa-0.10+v0-3-65-dev \u003c!nocheck\u003e, librust-libspa-sys-0.10+default-dev \u003c!nocheck\u003e, librust-nix+default-dev (\u003c\u003c 0.33) \u003c!nocheck\u003e, librust-nix+default-dev (\u003e= 0.30) \u003c!nocheck\u003e, librust-nix+mman-dev (\u003c\u003c 0.33) \u003c!nocheck\u003e, librust-nix+mman-dev (\u003e= 0.30) \u003c!nocheck\u003e, librust-nix+time-dev (\u003c\u003c 0.33) \u003c!nocheck\u003e, librust-nix+time-dev (\u003e= 0.30) \u003c!nocheck\u003e, librust-parking-lot+default-dev (\u003c\u003c 0.14) \u003c!nocheck\u003e, librust-parking-lot+default-dev (\u003e= 0.12.5) \u003c!nocheck\u003e, librust-pipewire-0.10+default-dev \u003c!nocheck\u003e, librust-pipewire-0.10+v0-3-33-dev \u003c!nocheck\u003e, librust-pipewire-0.10+v0-3-57-dev \u003c!nocheck\u003e, librust-thiserror-2+default-dev \u003c!nocheck\u003e, librust-tokio-1+default-dev \u003c!nocheck\u003e, librust-tokio-1+rt-dev \u003c!nocheck\u003e, librust-tokio-1+sync-dev \u003c!nocheck\u003e, librust-tokio-1+time-dev \u003c!nocheck\u003e, librust-tracing-0.1+default-dev \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "3631c4831d5dbe9397850ff8aa21b0a140ca44724b04dc30c6c447e3d53b6ff7 3365 rust-lamco-pipewire_0.8.1-1.dsc 8bd2dbd00805bb4c9e8c964e9f958c60fb24f9a209d5b93f7d913be0c5a2f340 132061 rust-lamco-pipewire_0.8.1.orig.tar.gz 32da6f71e791e0e4081c655630d27c23f05d821f67fc97b8532aa6cc8d65db37 3296 rust-lamco-pipewire_0.8.1-1.debian.tar.xz"
+    "a81d2288d9bf43f35fa5621a5b118b8e864f44d8dd8a689f85e8b16cfc804928 3579 rust-lamco-pipewire_0.13.0-1.dsc 13ad21af8d647759860f41da65ae13f4874232309e840b017810da90908066cb 169427 rust-lamco-pipewire_0.13.0.orig.tar.gz 0478415a6809931022d17963565ecbfd75722171112d1cca24fa157a6c4c7536 3828 rust-lamco-pipewire_0.13.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/rust-lamco-pipewire"
   ],
   "Files": [
-    "c3aeede4b125fd50cccabece8d63edb4 3365 rust-lamco-pipewire_0.8.1-1.dsc 21a78ffa97223cace0981d7299675a34 132061 rust-lamco-pipewire_0.8.1.orig.tar.gz aad9ae2fb652d91518f278f6bc4c7b41 3296 rust-lamco-pipewire_0.8.1-1.debian.tar.xz"
+    "50aa6bd83719fbad4a0441a249909e5e 3579 rust-lamco-pipewire_0.13.0-1.dsc f7bcdd417aded7988685666bf3b97d61 169427 rust-lamco-pipewire_0.13.0.orig.tar.gz fe3d69660146255068140efef72bb5f7 3828 rust-lamco-pipewire_0.13.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/rust-team/debcargo-conf.git [src/lamco-pipewire]"
   ],
   "Version": [
-    "0.8.1-1"
+    "0.13.0-1"
   ]
 }

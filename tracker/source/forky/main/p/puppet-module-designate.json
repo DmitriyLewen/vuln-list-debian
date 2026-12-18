@@ -1,0 +1,56 @@
+{
+  "Architecture": [
+    "all"
+  ],
+  "Binary": [
+    "puppet-module-designate"
+  ],
+  "Build-Depends": [
+    "debhelper-compat (= 11), openstack-pkg-tools, python3-all, python3-pbr, python3-setuptools"
+  ],
+  "Checksums-Sha256": [
+    "74c545522962d337fe3cb04c5eb069ab56fe850262f1db067923638782d7a10d 2162 puppet-module-designate_29.0.0-1.dsc bc50a6ea9511826f6b7737778d5f68a85ec30a6723f9b5b022d39de4c78e98a8 55100 puppet-module-designate_29.0.0.orig.tar.xz 97ed74c92d6da4251d9786d2f80bba47fe424f785432d5a334e6864cbfb6c2d2 6692 puppet-module-designate_29.0.0-1.debian.tar.xz"
+  ],
+  "Directory": [
+    "pool/main/p/puppet-module-designate"
+  ],
+  "Files": [
+    "e6ddd5a3cf7c45ec6ad3d9616fa6fb32 2162 puppet-module-designate_29.0.0-1.dsc 9068b7a8cbbbe24125739be39ffe5d56 55100 puppet-module-designate_29.0.0.orig.tar.xz c9b7c98d564e07983627967d929d0432 6692 puppet-module-designate_29.0.0-1.debian.tar.xz"
+  ],
+  "Format": [
+    "3.0 (quilt)"
+  ],
+  "Homepage": [
+    "https://github.com/openstack/puppet-designate"
+  ],
+  "Maintainer": [
+    "Debian OpenStack \u003cteam+openstack@tracker.debian.org\u003e"
+  ],
+  "Package": [
+    "puppet-module-designate"
+  ],
+  "Package-List": [
+    "puppet-module-designate deb admin optional arch=all"
+  ],
+  "Priority": [
+    "extra"
+  ],
+  "Section": [
+    "misc"
+  ],
+  "Standards-Version": [
+    "4.4.1"
+  ],
+  "Uploaders": [
+    "Thomas Goirand \u003czigo@debian.org\u003e"
+  ],
+  "Vcs-Browser": [
+    "https://salsa.debian.org/openstack-team/puppet/puppet-module-designate"
+  ],
+  "Vcs-Git": [
+    "https://salsa.debian.org/openstack-team/puppet/puppet-module-designate.git"
+  ],
+  "Version": [
+    "29.0.0-1"
+  ]
+}

@@ -6,16 +6,16 @@
     "buildbox"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 14), bubblewrap, cmake, help2man, libabsl-dev, libcurl4-openssl-dev, libfuse3-dev, libgrpc++-dev, libgrpc-dev, libprotobuf-dev, libssl-dev, libtomlplusplus-dev, nlohmann-json3-dev, pkgconf, protobuf-compiler-grpc, uuid-dev"
+    "debhelper-compat (= 14), dh-sequence-single-binary, bubblewrap, cmake, help2man, libabsl-dev, libcurl4-openssl-dev, libfuse3-dev, libgrpc++-dev, libgrpc-dev, libprotobuf-dev, libssl-dev, libtomlplusplus-dev, nlohmann-json3-dev, pkgconf, protobuf-compiler-grpc, uuid-dev"
   ],
   "Checksums-Sha256": [
-    "abf5702e480ac9d43cd509f813093a64461e766cd39a8ce42326c2be267f3af7 2195 buildbox_1.4.30+dfsg-1.dsc 3010d958a1f5801ce1967d49cfff71eaef4cf26b743ea8327c0641396e996245 23475019 buildbox_1.4.30+dfsg.orig.tar.gz 757305171ffc07b7189fde4f304b906594029c2d60a14cb2691f0e4b2ed05dfe 4200 buildbox_1.4.30+dfsg-1.debian.tar.xz"
+    "2fd3849871754a3590d6d74cf1321d2d2b1d4997509e55bcbfa4bba7038f1c22 2222 buildbox_1.4.35+dfsg-1.dsc b7565469b5c5cdf22d8cd027bf415d1e2cf3082ea6f173592878ade4a9517b8c 23512184 buildbox_1.4.35+dfsg.orig.tar.gz fe82ccdd4b957202ea2a8814ab1a5757765a4218de7d5f0ecfb918ed4be78706 4296 buildbox_1.4.35+dfsg-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/b/buildbox"
   ],
   "Files": [
-    "ec4cae2df4a8fe400241dc5e8f2c009f 2195 buildbox_1.4.30+dfsg-1.dsc 48a7dbd68bbfe1e7a6f55e455addd264 23475019 buildbox_1.4.30+dfsg.orig.tar.gz d282d552a8a82c3e388eab19c42deea5 4200 buildbox_1.4.30+dfsg-1.debian.tar.xz"
+    "6d55e43078b296c22ffdb2480ef7453b 2222 buildbox_1.4.35+dfsg-1.dsc 603a674106ac0c1330fc1fa09375292c 23512184 buildbox_1.4.35+dfsg.orig.tar.gz 7caa414c45402321ced5678ab7a27a58 4296 buildbox_1.4.35+dfsg-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -48,6 +48,6 @@
     "https://salsa.debian.org/tti0/buildbox.git"
   ],
   "Version": [
-    "1.4.30+dfsg-1"
+    "1.4.35+dfsg-1"
   ]
 }

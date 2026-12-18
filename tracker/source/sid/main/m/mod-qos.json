@@ -6,16 +6,16 @@
     "libapache2-mod-qos"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-apache2, apache2-dev (\u003e= 2.4.53-1~), libapr1-dev, libaprutil1-dev, libpcre2-dev, libpng-dev, libssl-dev (\u003e= 0.9.8g)"
+    "debhelper-compat (= 14), dh-apache2, dh-sequence-single-binary, apache2-dev (\u003e= 2.4.53-1~), libapr1-dev, libaprutil1-dev, libpcre2-dev, libpng-dev, libssl-dev (\u003e= 0.9.8g)"
   ],
   "Checksums-Sha256": [
-    "cf611dfe58089318b338d30b5c038a84cc19969c780dea3e3e32ff67d2309edb 1347 mod-qos_11.79-1.dsc 6dd9553e172c21e2b3a8f553040dcfc3dce3c97aab942380825c58f4a841f46d 1154964 mod-qos_11.79.orig.tar.xz 249fa4270de5757a3e4c96463bccceb1d864c7ca90f8c23d203c045e509c3c6f 6004 mod-qos_11.79-1.debian.tar.xz"
+    "34794be53d4632113e220c58fc4fd28e95fed5f9a38b0ea43c7e6f5921f4e0f0 1374 mod-qos_11.81-1.dsc 8963f10354daa1102d0ab711fa0a3fd1a8c76b1a20638b082f487dfc809644b7 1155248 mod-qos_11.81.orig.tar.xz 7d41b58ad0a74fee0b38719b604b9d871c48a8e9ad66492e1fb7e9817195e95b 6688 mod-qos_11.81-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/m/mod-qos"
   ],
   "Files": [
-    "c37f28081b22ea0d0edf2141c73ba407 1347 mod-qos_11.79-1.dsc 33ff37392d6b9d81bd3e5ef89ccd7518 1154964 mod-qos_11.79.orig.tar.xz 1af6d4fd0acd35f2c52f96fd36e6c28e 6004 mod-qos_11.79-1.debian.tar.xz"
+    "39334e63e83a530bc63279864894e67f 1374 mod-qos_11.81-1.dsc 61d71da7c22e37752deb5d5c14551df7 1155248 mod-qos_11.81.orig.tar.xz 4b7d20777eff1cbbe1c6200737e7adae 6688 mod-qos_11.81-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -48,6 +48,6 @@
     "https://forgejo.debian.net/httpd/mod-qos"
   ],
   "Version": [
-    "11.79-1"
+    "11.81-1"
   ]
 }

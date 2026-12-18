@@ -9,13 +9,13 @@
     "chrpath, dbus-daemon \u003c!nocheck\u003e, debhelper-compat (= 14), libimmer-dev, libqt6opengl6-dev, libxerces-c-dev, pkgconf, poppler-utils \u003c!nocheck\u003e, qbs, qt6-base-dev, qt6-svg-dev, qt6-tools-dev-tools"
   ],
   "Checksums-Sha256": [
-    "f196573993a85910f28302c4ae730d7e04c7b06756d8052a4e92955182622f75 2197 valentina_1.1.1+dfsg-1.dsc 1d131f288f63be9982d5898f034dd72b809c6daaf2a07917a6ad16e61d5088e1 35681880 valentina_1.1.1+dfsg.orig.tar.xz 6f9ba7f9a2f4af1538d73338b484b71af56643aaec4ebe0ac5159c750f48951c 19388 valentina_1.1.1+dfsg-1.debian.tar.xz"
+    "25e1fc02216066fe6547fb3a8f4588e1f5d69d9894ecc8964adbd9c5d15c6c91 2200 valentina_1.1.1+dfsg-4.dsc 1d131f288f63be9982d5898f034dd72b809c6daaf2a07917a6ad16e61d5088e1 35681880 valentina_1.1.1+dfsg.orig.tar.xz 2b159b3167f70b52ac04b5ab865b88d0d06ca92d8be93e22c258ffdff2b4f511 225188 valentina_1.1.1+dfsg-4.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/v/valentina"
   ],
   "Files": [
-    "68aaf930979136f372b5712c7943fc43 2197 valentina_1.1.1+dfsg-1.dsc a239afba479dd3561f9a467628792461 35681880 valentina_1.1.1+dfsg.orig.tar.xz 725ed90749b888cca2ab1b1e3580971f 19388 valentina_1.1.1+dfsg-1.debian.tar.xz"
+    "1d1608f2110c6cd190861c6f617295d7 2200 valentina_1.1.1+dfsg-4.dsc a239afba479dd3561f9a467628792461 35681880 valentina_1.1.1+dfsg.orig.tar.xz 1f8ab844c136e37b79ef06d83bb042bb 225188 valentina_1.1.1+dfsg-4.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/debian/valentina.git"
   ],
   "Version": [
-    "1.1.1+dfsg-1"
+    "1.1.1+dfsg-4"
   ]
 }

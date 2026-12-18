@@ -6,16 +6,16 @@
     "r-cran-matrix"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-r, r-base-dev (\u003e= 4.6.1), r-cran-lattice (\u003e= 0.12-11.1)"
+    "debhelper-compat (= 13), dh-r, r-base-dev (\u003e= 4.6.2), r-cran-lattice (\u003e= 0.12-11.1)"
   ],
   "Checksums-Sha256": [
-    "2841c8d83f5f5bca0e798ee37a721efc2e963b9dee56fc38b5ce252dafdabff0 1860 rmatrix_1.7-6-1.dsc 694239dbe47e659d6d39a49af95157f46bd94977c283df00c4e8a016601cf143 2527103 rmatrix_1.7-6.orig.tar.gz 956dfa1370c0d05344b539dde58ce10723262b12086a24ce05faea247a962b02 6164 rmatrix_1.7-6-1.debian.tar.xz"
+    "700e6493a12d2de45a5e59a5c647d2f457c34ba44f146de38df76581b309124a 1860 rmatrix_1.7-8-1.dsc 82a17061f396b2bb624ac068a486567292ca9fc4a04b860f0ac319028e6fc8c4 2544206 rmatrix_1.7-8.orig.tar.gz 8be23bfdd48815753c23a393f21fdeda7dccdbf32edea3d0d0d2a115c4f09376 6192 rmatrix_1.7-8-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/rmatrix"
   ],
   "Files": [
-    "1103ed1fefc04123f1ce7ec6bbd43f56 1860 rmatrix_1.7-6-1.dsc 92502b5e17bc36390d9e52c0f2c2e0f0 2527103 rmatrix_1.7-6.orig.tar.gz 96541d366dd5788c26631b3412a9bdf2 6164 rmatrix_1.7-6-1.debian.tar.xz"
+    "5cb3346d201f939cc61de4ca4196cbe3 1860 rmatrix_1.7-8-1.dsc 2fc01231ffbb7a6c23a560b0a806fad2 2544206 rmatrix_1.7-8.orig.tar.gz db92dd6dc3e54270d17cc67a9691e49c 6192 rmatrix_1.7-8-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -48,6 +48,6 @@
     "https://salsa.debian.org/edd/r-cran-matrix.git"
   ],
   "Version": [
-    "1.7-6-1"
+    "1.7-8-1"
   ]
 }

@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), chrpath, gfortran | fortran-compiler, libaec-dev, libgctp-dev, libhdf5-dev | libhdf5-mpi-dev, libjpeg-dev, libtool, zlib1g-dev"
   ],
   "Checksums-Sha256": [
-    "44e5b0f4dc67abce81661edd798648cf2a1dbc5880604b146c1c01390917b088 2156 hdf-eos5_2.0-5.dsc 95e1f7bfe576dc7929143fb85d7d19223b1f49ee15166bcdad46517bbf13e16e 1218767 hdf-eos5_2.0.orig.tar.gz 12f2ecb10709016f5a75510465506bcaf41fc4da7ac266a2a7a8094bcae3d34d 11068 hdf-eos5_2.0-5.debian.tar.xz"
+    "207a7744e592d290ad07515f08c5030d58998812282e3e499bab4ff3fd519192 2154 hdf-eos5_2.0-7.dsc 95e1f7bfe576dc7929143fb85d7d19223b1f49ee15166bcdad46517bbf13e16e 1218767 hdf-eos5_2.0.orig.tar.gz 54a66717fc1d6b61b69be53d429de40bc4471f0d6e72b6d9e7c363713cf33eff 16028 hdf-eos5_2.0-7.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/h/hdf-eos5"
   ],
   "Files": [
-    "6c4f62059ac55dd75f2f47f9bbfe4e74 2156 hdf-eos5_2.0-5.dsc 1444efbf67cba5318b564963b92a746b 1218767 hdf-eos5_2.0.orig.tar.gz 8462c126a3794c0e176a3676266b2be2 11068 hdf-eos5_2.0-5.debian.tar.xz"
+    "4a6c945ec09da54a9802213bb52b6395 2154 hdf-eos5_2.0-7.dsc 1444efbf67cba5318b564963b92a746b 1218767 hdf-eos5_2.0.orig.tar.gz 5269be4e4739c32aaca49967e52317c6 16028 hdf-eos5_2.0-7.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -39,10 +39,10 @@
     "libs"
   ],
   "Standards-Version": [
-    "4.7.2"
+    "4.7.4"
   ],
   "Uploaders": [
-    "Alastair McKinstry \u003cmckinstry@debian.org\u003e,"
+    "Alastair McKinstry \u003cmckinstry@debian.org\u003e"
   ],
   "Vcs-Browser": [
     "https://salsa.debian.org/science-team/hdf-eos5"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/science-team/hdf-eos5.git"
   ],
   "Version": [
-    "2:2.0-5"
+    "2:2.0-7"
   ]
 }

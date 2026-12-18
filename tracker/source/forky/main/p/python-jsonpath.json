@@ -12,22 +12,22 @@
     "python3-pytest \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "4aaedc27a758a4e26b8de4ee5eeb756e01f8d898653190420884b8d07abbd6e9 2470 python-jsonpath_2.2.2-1.dsc 619e609b53cda4681c063900dbc7b4f1ed2d906f38856f2a530aa4c78c1c17e3 94220 python-jsonpath_2.2.2.orig.tar.xz 6292a599fc75987493db0963c7bd003dc02a5344b0d23c20c9cb95979b49c346 3752 python-jsonpath_2.2.2-1.debian.tar.xz"
+    "d077f10e3e85ba7148331660060d0a125bf7110b0cbd13766d6d33ce85beae1f 2473 python-jsonpath_2.4.0-1.dsc 141ba85a222eb80385598cd6b54dcec5f7231f8622b1464af6f4c89db77a5b1a 101524 python-jsonpath_2.4.0.orig.tar.xz 38d591dfefdf8f5fa675387d2dad655e71c40a890cf64882b166310756b6c4d0 3144 python-jsonpath_2.4.0-1.debian.tar.xz"
   ],
   "Dgit": [
-    "57d262d4aaa2d659c65d40b36edd36862bee399c debian archive/debian/2.2.2-1 https://git.dgit.debian.org/python-jsonpath"
+    "fefcea4b4c678b58d3449cd398c86daea6d96368 debian archive/debian/2.4.0-1 https://git.dgit.debian.org/python-jsonpath"
   ],
   "Directory": [
     "pool/main/p/python-jsonpath"
   ],
   "Files": [
-    "4108c5927db0900a39ed2a04009f9a8d 2470 python-jsonpath_2.2.2-1.dsc 82c06108faedce6f39759c0b777fd693 94220 python-jsonpath_2.2.2.orig.tar.xz c81cec856686df46e170b4d40ee838f1 3752 python-jsonpath_2.2.2-1.debian.tar.xz"
+    "f30af0885a1efd0f5fcef351249834e1 2473 python-jsonpath_2.4.0-1.dsc 8377d57c14443ac67d590fc499356052 101524 python-jsonpath_2.4.0.orig.tar.xz b73440fedc02f47e95460e269667affe 3144 python-jsonpath_2.4.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Git-Tag-Info": [
-    "tag=a949b9eedadbaa23505a4f01dba94941d22c6eb3 fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
+    "tag=36b263b6701c60fc5f2521ccd87f73a87a9575d6 fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
   ],
   "Git-Tag-Tagger": [
     "Edward Betts \u003cedward@4angle.com\u003e"
@@ -66,6 +66,6 @@
     "https://salsa.debian.org/homeassistant-team/deps/python-jsonpath.git"
   ],
   "Version": [
-    "2.2.2-1"
+    "2.4.0-1"
   ]
 }

@@ -6,16 +6,16 @@
     "libdbusmenu-lxqt0, libdbusmenu-lxqt-dev"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), lxqt-build-tools (\u003e= 2.4.0~), qt6-base-dev (\u003e= 6.7.2), pkgconf"
+    "debhelper-compat (= 14), lxqt-build-tools (\u003e= 2.5.0~), pkgconf, qt6-base-dev (\u003e= 6.10.0)"
   ],
   "Checksums-Sha256": [
-    "f209833cfaf9722eaed90138b6f03b8cfacdfd28247f4f05e845686951741ee2 2519 libdbusmenu-lxqt_0.4.0-1.dsc b7f94d653559f021932aada76291e933535431a337c39c1a146d0461dd27a103 40380 libdbusmenu-lxqt_0.4.0.orig.tar.xz 4565d4ce8ba1411c14d11f5f90d65943b7840dcabd1fd9518ec8eb65a0bd2b5b 659 libdbusmenu-lxqt_0.4.0.orig.tar.xz.asc d68b8adadacc7bf058a32645321300174dd0ed571d985659fb19ece515f087d0 7468 libdbusmenu-lxqt_0.4.0-1.debian.tar.xz"
+    "2967abf138ae8343622882907e4e919ff1f2d5b0744a728e752b20ce78c1500e 2520 libdbusmenu-lxqt_0.5.0-2.dsc 9595d28173e109eb10ed6a6232d61d3cc5be91550e0a6a70a6793f5dd45ea70d 36772 libdbusmenu-lxqt_0.5.0.orig.tar.xz 272c1d41117b43a2c715614c6e49ea4553ccfa5efefefeaf389c719b9886338d 862 libdbusmenu-lxqt_0.5.0.orig.tar.xz.asc bc13c910135b7f30fb43f07bf86293a60ae4f2611b0f84717321cfbe05b95b92 7784 libdbusmenu-lxqt_0.5.0-2.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/libd/libdbusmenu-lxqt"
   ],
   "Files": [
-    "859ff990e6b43d78d78d13cc25eacf50 2519 libdbusmenu-lxqt_0.4.0-1.dsc f2aef1535a2ed37da8e5983d001ec194 40380 libdbusmenu-lxqt_0.4.0.orig.tar.xz ceba312ad456c180807ccad581c621c1 659 libdbusmenu-lxqt_0.4.0.orig.tar.xz.asc e0f8e127eb2f519c05aaec48de9e1839 7468 libdbusmenu-lxqt_0.4.0-1.debian.tar.xz"
+    "63de35de9e607732bd49182181a41a17 2520 libdbusmenu-lxqt_0.5.0-2.dsc 2f60d5ac1168a3a72eb91e05d6e8efba 36772 libdbusmenu-lxqt_0.5.0.orig.tar.xz 03f8f5f143bee81a6a61e1f2b37e6060 862 libdbusmenu-lxqt_0.5.0.orig.tar.xz.asc 2bbe9a7305651288d74df01ce78cba3e 7784 libdbusmenu-lxqt_0.5.0-2.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/lxqt-team/libdbusmenu-lxqt.git"
   ],
   "Version": [
-    "0.4.0-1"
+    "0.5.0-2"
   ]
 }

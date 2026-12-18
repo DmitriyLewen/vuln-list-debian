@@ -6,16 +6,16 @@
     "php-guzzlehttp-psr7"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 14), dh-sequence-phpcomposer, php-curl \u003c!nocheck\u003e, php-http-interop-http-factory-tests \u003c!nocheck\u003e, php-http-psr7-integration-tests \u003c!nocheck\u003e, php-psr-http-factory, php-psr-http-message, phpab, phpunit \u003c!nocheck\u003e, psmisc \u003c!nocheck\u003e"
+    "debhelper-compat (= 14), dh-sequence-phpcomposer, dh-sequence-single-binary, php-curl \u003c!nocheck\u003e, php-http-interop-http-factory-tests \u003c!nocheck\u003e, php-http-psr7-integration-tests \u003c!nocheck\u003e, php-intl \u003c!nocheck\u003e, php-psr-http-factory, php-psr-http-message, php-symfony-deprecation-contracts, phpab, phpunit \u003c!nocheck\u003e, psmisc \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "38c43e34b11024c9981ce835be6873ee526ad51afd4d677a15e3d62111daffe4 2092 php-guzzlehttp-psr7_3.2.0-2.dsc fab5acc922938bce709af61057b595da85bc611dade4446d73ac9b9a2f766b0e 158796 php-guzzlehttp-psr7_3.2.0.orig.tar.xz d2db51398c4c94c45e254957508dfa31af71fdc8cf2c013bd67ccfff12aacf70 17532 php-guzzlehttp-psr7_3.2.0-2.debian.tar.xz"
+    "d2996170e85e79ce010b6cbfe321f7e3405648440d889a81945a0b6325e71a9e 2185 php-guzzlehttp-psr7_3.7.0-1.dsc 1f311167776d8834a5b35a153490565c336fe74d8e22446693688a08172d7a0f 169252 php-guzzlehttp-psr7_3.7.0.orig.tar.xz ec1efc2480b903142bfa4937368fe4a5fa22919c674164ea83ebca6099ad451d 19388 php-guzzlehttp-psr7_3.7.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/p/php-guzzlehttp-psr7"
   ],
   "Files": [
-    "0e5eb076769678fbf47d786ac691d909 2092 php-guzzlehttp-psr7_3.2.0-2.dsc 619f5ecfb90c81730ab1df0621c3ecc0 158796 php-guzzlehttp-psr7_3.2.0.orig.tar.xz da544eeee93a803e0fe03b8899358489 17532 php-guzzlehttp-psr7_3.2.0-2.debian.tar.xz"
+    "30b75e55ea6479974d7b63abc8ed25b7 2185 php-guzzlehttp-psr7_3.7.0-1.dsc 22df411909824f7c9e90314c6f97610f 169252 php-guzzlehttp-psr7_3.7.0.orig.tar.xz bba33d565138cefcb92e14492da73bb0 19388 php-guzzlehttp-psr7_3.7.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -45,7 +45,7 @@
     "autopkgtest"
   ],
   "Testsuite-Triggers": [
-    "php-curl, php-http-interop-http-factory-tests, php-http-psr7-integration-tests, phpab, phpunit, pkg-php-tools"
+    "php-curl, php-http-interop-http-factory-tests, php-http-psr7-integration-tests, php-intl, phpab, phpunit, pkg-php-tools"
   ],
   "Uploaders": [
     "David Prévot \u003ctaffit@debian.org\u003e"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/php-team/pear/php-guzzlehttp-psr7.git"
   ],
   "Version": [
-    "3.2.0-2"
+    "3.7.0-1"
   ]
 }

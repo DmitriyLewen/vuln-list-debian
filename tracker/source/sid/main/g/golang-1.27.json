@@ -9,22 +9,22 @@
     "debhelper-compat (= 13), binutils-gold [arm64], golang-1.27-go:native | golang-1.26-go:native | golang-1.25-go:native | golang-1.24-go:native, netbase"
   ],
   "Checksums-Sha256": [
-    "5bd60465084cac7b106ea8512cfecb2b9dfac9c009800170e7c3b3ef072fabe1 2915 golang-1.27_1.27.3-1.dsc 2fd4e536d37308b04faef4b7191e2dded27d94f3e4ef903ab34cf96c3cc78ce8 25035824 golang-1.27_1.27.3.orig.tar.xz ae46c789ac3f52ddae722253a10df1b2ec01087ad87c21888f7fca276b06408c 48832 golang-1.27_1.27.3-1.debian.tar.xz"
+    "fedb7ddf5036f9d61e1839b63f388e8c9d5e3df054a8f2c4ed69e50d97d53f27 2915 golang-1.27_1.27.5-1.dsc 36caf098361243720b8b418bb80bbbbf4957c4534f698fe81b1312fdf6755aae 25085492 golang-1.27_1.27.5.orig.tar.xz bfd209062d2198450c17bf2d2971a506f32fb30fbc1b6536cbb1d59e4a77198a 49304 golang-1.27_1.27.5-1.debian.tar.xz"
   ],
   "Dgit": [
-    "61fadb8726da32fba6b7cc9c79593067dc6011dd debian archive/debian/1.27.3-1 https://git.dgit.debian.org/golang-1.27"
+    "e9bd8fef7967ace868e3c92c2795902fc801b529 debian archive/debian/1.27.5-1 https://git.dgit.debian.org/golang-1.27"
   ],
   "Directory": [
     "pool/main/g/golang-1.27"
   ],
   "Files": [
-    "50e5c3028c6ee9d0e9eba5d9d1121987 2915 golang-1.27_1.27.3-1.dsc 25c6a52aa1dbf110eff55f0d5b04605c 25035824 golang-1.27_1.27.3.orig.tar.xz 55bd1a7e7512ea8337449198305b8a9f 48832 golang-1.27_1.27.3-1.debian.tar.xz"
+    "15a486c355361881b9bb106388e66a98 2915 golang-1.27_1.27.5-1.dsc 8c5655831821edc393a9b6ccd605a201 25085492 golang-1.27_1.27.5.orig.tar.xz a58586d2b6e76f2b6a34e93c19f96582 49304 golang-1.27_1.27.5-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Git-Tag-Info": [
-    "tag=0f79a2dd6063be393416a676f56a309ccad33f83 fp=d1cb8f39bc5ded24c5d2c78c1302f1f036ebeb19"
+    "tag=6f589c7c068773e25b6a4e0bdd3d3e900b4bc8a3 fp=d1cb8f39bc5ded24c5d2c78c1302f1f036ebeb19"
   ],
   "Git-Tag-Tagger": [
     "Dr. Tobias Quathamer \u003ctoddy@debian.org\u003e"
@@ -66,6 +66,6 @@
     "https://salsa.debian.org/go-team/compiler/golang.git -b golang-1.27"
   ],
   "Version": [
-    "1.27.3-1"
+    "1.27.5-1"
   ]
 }

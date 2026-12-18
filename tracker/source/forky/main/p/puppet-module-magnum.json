@@ -1,0 +1,56 @@
+{
+  "Architecture": [
+    "all"
+  ],
+  "Binary": [
+    "puppet-module-magnum"
+  ],
+  "Build-Depends": [
+    "debhelper-compat (= 11), openstack-pkg-tools, python3-all, python3-pbr, python3-setuptools"
+  ],
+  "Checksums-Sha256": [
+    "09e7c6b064fe51c20db90bd57fe0774a828d5cb4b137716a87629e5f679d2a4e 2126 puppet-module-magnum_29.0.0-1.dsc 5da7bdfce7910771ccea23f38068718c00d6c7aa662c0fd7526db85e132b6760 46464 puppet-module-magnum_29.0.0.orig.tar.xz a7a8762ef103cf9d6bf2d3fe7afbab221ea80f93862b25385c0c1fd318fef5b0 3452 puppet-module-magnum_29.0.0-1.debian.tar.xz"
+  ],
+  "Directory": [
+    "pool/main/p/puppet-module-magnum"
+  ],
+  "Files": [
+    "f6a12e793ca8fa54966b833bdb035cd1 2126 puppet-module-magnum_29.0.0-1.dsc 99af1993a2f486e3c685398e63b3d7a7 46464 puppet-module-magnum_29.0.0.orig.tar.xz cdb4c13683cde0adf0ff1f309c8c4e1a 3452 puppet-module-magnum_29.0.0-1.debian.tar.xz"
+  ],
+  "Format": [
+    "3.0 (quilt)"
+  ],
+  "Homepage": [
+    "https://github.com/openstack/puppet-magnum"
+  ],
+  "Maintainer": [
+    "Debian OpenStack \u003cteam+openstack@tracker.debian.org\u003e"
+  ],
+  "Package": [
+    "puppet-module-magnum"
+  ],
+  "Package-List": [
+    "puppet-module-magnum deb admin optional arch=all"
+  ],
+  "Priority": [
+    "extra"
+  ],
+  "Section": [
+    "misc"
+  ],
+  "Standards-Version": [
+    "4.5.1"
+  ],
+  "Uploaders": [
+    "Thomas Goirand \u003czigo@debian.org\u003e"
+  ],
+  "Vcs-Browser": [
+    "https://salsa.debian.org/openstack-team/puppet/puppet-module-magnum"
+  ],
+  "Vcs-Git": [
+    "https://salsa.debian.org/openstack-team/puppet/puppet-module-magnum.git"
+  ],
+  "Version": [
+    "29.0.0-1"
+  ]
+}

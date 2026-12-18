@@ -3,19 +3,19 @@
     "any"
   ],
   "Binary": [
-    "kokkos, libkokkos5.2, libkokkos-dev"
+    "kokkos, libkokkos5.3, libkokkos-dev"
   ],
   "Build-Depends": [
     "debhelper-compat (= 13), cmake, python3"
   ],
   "Checksums-Sha256": [
-    "7a8247b50f9f994d810fae19a37ce4929e9738676e21f4db50343a2725ad88bf 2035 kokkos_5.2.2-2.dsc 491fe02cb127559dd3c996f6693686f1eab00a53fd5c184e18e663896884175e 1818136 kokkos_5.2.2.orig.tar.gz 5c9156dd5f68b07542177d603accf4506ce656c1d83c422022da9b05afa03581 4368 kokkos_5.2.2-2.debian.tar.xz"
+    "bea0c95012234f4f131d4f2f6585b8494126cf362f5232188b9f98a6c10f8ea4 2014 kokkos_5.3.1-2.dsc bbe39fae28179d7f3e2df2c61726e3be82f8a9e94df1e602f5b5d7000ee52b3d 1998110 kokkos_5.3.1.orig.tar.gz 69f56043f9094704a0cc889a1b42f704d1bdb330def2d3806ae17017807bcd89 4472 kokkos_5.3.1-2.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/k/kokkos"
   ],
   "Files": [
-    "5486a146b5f29ccc645f3aa9a8ceed95 2035 kokkos_5.2.2-2.dsc b6f04d2f68bd34ce592996edd037dc98 1818136 kokkos_5.2.2.orig.tar.gz 41ffe9c731eff1e376d9d3f2c4777ab9 4368 kokkos_5.2.2-2.debian.tar.xz"
+    "10a79e6e09afe23ec30f6a42120d72e6 2014 kokkos_5.3.1-2.dsc bf148c36a138b3095ee0f3c54862eeaf 1998110 kokkos_5.3.1.orig.tar.gz 7fef8142e854ab87d411c573942f4534 4472 kokkos_5.3.1-2.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -30,7 +30,7 @@
     "kokkos"
   ],
   "Package-List": [
-    "kokkos deb science optional arch=any libkokkos-dev deb libdevel optional arch=any libkokkos5.2 deb libs optional arch=any"
+    "kokkos deb science optional arch=any libkokkos-dev deb libdevel optional arch=any libkokkos5.3 deb libs optional arch=any"
   ],
   "Priority": [
     "optional"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/debian/kokkos.git"
   ],
   "Version": [
-    "5.2.2-2"
+    "5.3.1-2"
   ]
 }

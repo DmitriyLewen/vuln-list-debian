@@ -9,22 +9,22 @@
     "debhelper-compat (= 14), dh-sequence-installsysusers, dh-python, cmake, pkgconf, libkrb5-dev, libcurl4-openssl-dev, libtinyxml-dev, libxml2-dev, libzip-dev, ncurses-dev, libssl-dev, libreadline-dev, zlib1g-dev, libsystemd-dev [linux-any], pybuild-plugin-pyproject, python3-dev, python3-pip, python3-setuptools, python3-wheel, libjson-c-dev, libmacaroons-dev, nlohmann-json3-dev, uuid-dev, voms-dev, libscitokens-dev, libcrypt-dev, librados-dev [amd64 arm64 loong64 mips64el ppc64el riscv64 s390x], libradospp-dev [amd64 arm64 loong64 mips64el ppc64el riscv64 s390x], libradosstriper-dev [amd64 arm64 loong64 mips64el ppc64el riscv64 s390x], libisal-dev [amd64 arm64 mips64el ppc64el riscv64 s390x alpha hurd-amd64 loong64 ppc64 sparc64], attr \u003c!nocheck\u003e, curl \u003c!nocheck\u003e, jq \u003c!nocheck\u003e, krb5-admin-server \u003c!nocheck\u003e, krb5-kdc \u003c!nocheck\u003e, krb5-pkinit \u003c!nocheck\u003e, krb5-user \u003c!nocheck\u003e, libgtest-dev \u003c!nocheck\u003e, libgmock-dev \u003c!nocheck\u003e, openssl \u003c!nocheck\u003e, procps \u003c!nocheck\u003e, python3-pytest \u003c!nocheck\u003e, uuid-runtime \u003c!nocheck\u003e, sqlite3 \u003c!nocheck\u003e"
   ],
   "Build-Depends-Indep": [
-    "dh-sequence-sphinxdoc, doxygen, graphviz, python3-sphinx"
+    "dh-sequence-doxygen, dh-sequence-sphinxdoc, doxygen, graphviz, python3-sphinx"
   ],
   "Checksums-Sha256": [
-    "bea0fb8153ddae247a905b35f9ae695992018902f2911f02853544f09d974f38 4768 xrootd_6.2.0-2.dsc cf41ba9f56b3baceb4860dfafad50e2f4724062650e125a59b9dbc5ebd6861e0 7921406 xrootd_6.2.0.orig.tar.gz 9aeae50d65d59450520d6d4eef8bca0726d4f51a884ffd0db088065699ddb769 23176 xrootd_6.2.0-2.debian.tar.xz"
+    "3556de24a41990f296559faae243b999611e39265d6af76521c8bf602f7e2a70 4780 xrootd_6.2.2-1.dsc 8dfee49a75d7a30b7597c69d2f72c35c91be730a68b33e8a544e64d707aca207 8105986 xrootd_6.2.2.orig.tar.gz 4314ce871b4ad7ce304a84da3b7afcb81814f92677078ebd0adc0401eb2e8915 20752 xrootd_6.2.2-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/x/xrootd"
   ],
   "Files": [
-    "cbb2f2291b7d7e33a78e00cfef791fa4 4768 xrootd_6.2.0-2.dsc a0a38b13652035a365f72cf9269bcd4d 7921406 xrootd_6.2.0.orig.tar.gz 79f95e1c78014148ec2d6b26aa569938 23176 xrootd_6.2.0-2.debian.tar.xz"
+    "091a77fe169608b82830e67e1df487d9 4780 xrootd_6.2.2-1.dsc 3b594d986907207196dad159c67acd70 8105986 xrootd_6.2.2.orig.tar.gz 2a712b3eccc036bf7d14ed09b4657f0e 20752 xrootd_6.2.2-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Homepage": [
-    "https://xrootd.web.cern.ch/"
+    "https://xrootd.org"
   ],
   "Maintainer": [
     "Mattias Ellert \u003cmattias.ellert@physics.uu.se\u003e"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/ellert/xrootd.git"
   ],
   "Version": [
-    "6.2.0-2"
+    "6.2.2-1"
   ]
 }

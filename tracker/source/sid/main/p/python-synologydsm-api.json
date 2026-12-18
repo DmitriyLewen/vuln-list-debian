@@ -12,22 +12,22 @@
     "python3-aiofiles \u003c!nocheck\u003e, python3-aiohttp \u003c!nocheck\u003e, python3-awesomeversion \u003c!nocheck\u003e, python3-pytest \u003c!nocheck\u003e, python3-pytest-asyncio \u003c!nocheck\u003e, python3-syrupy \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "16b2331a533c1eb754150cbd288c20d69b5f3cad1f8f183bdef7fb024e6297f3 2722 python-synologydsm-api_2.11.0-1.dsc 12956012ee6c8a02009da729fc7d05a4c04f01648d8134469fb2a5f121c8b6de 75020 python-synologydsm-api_2.11.0.orig.tar.xz eddb925e40f6e40725fb8ead7b6daaa399b56b7c82662b73f86177382b5768e4 2724 python-synologydsm-api_2.11.0-1.debian.tar.xz"
+    "79cc2d9d53662ffdd2f96c8f4ee1de6ab7f542ed723d3de203fd7cc7c2ac9f69 2725 python-synologydsm-api_2.12.2-1.dsc 40b7229d0b48712f04b7bc225951f13e4eba509c8450939a66311cd238d94100 179208 python-synologydsm-api_2.12.2.orig.tar.xz 20f6b1b287bb5ba0e9d87ff3831294c410e0ca60c5add8915393a977e53eb6e8 2756 python-synologydsm-api_2.12.2-1.debian.tar.xz"
   ],
   "Dgit": [
-    "2324059166e7a99cd7ccb38eb848d214980bd20f debian archive/debian/2.11.0-1 https://git.dgit.debian.org/python-synologydsm-api"
+    "f15dadb5191e8edc6545978846a9d10d84e5d7c4 debian archive/debian/2.12.2-1 https://git.dgit.debian.org/python-synologydsm-api"
   ],
   "Directory": [
     "pool/main/p/python-synologydsm-api"
   ],
   "Files": [
-    "9b5ff30ecd79343a40598534cac15767 2722 python-synologydsm-api_2.11.0-1.dsc 7372b5988f39a3f3277c3d375afac061 75020 python-synologydsm-api_2.11.0.orig.tar.xz 91a651e7d299da5f3accc9bc279b2ee5 2724 python-synologydsm-api_2.11.0-1.debian.tar.xz"
+    "30c8e70735965395a729af9691e60681 2725 python-synologydsm-api_2.12.2-1.dsc 792204e308c6ca0f10b1d028106aac70 179208 python-synologydsm-api_2.12.2.orig.tar.xz f7c26738a1bbc0b1a3a3494e69f08262 2756 python-synologydsm-api_2.12.2-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Git-Tag-Info": [
-    "tag=9d2bc6bf67851b92d178c5fea71d282f7378d9f0 fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
+    "tag=771ee45e0a13ba04c3afe6ebdf81e92826813398 fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
   ],
   "Git-Tag-Tagger": [
     "Edward Betts \u003cedward@4angle.com\u003e"
@@ -66,6 +66,6 @@
     "https://salsa.debian.org/homeassistant-team/deps/python-synologydsm-api.git"
   ],
   "Version": [
-    "2.11.0-1"
+    "2.12.2-1"
   ]
 }

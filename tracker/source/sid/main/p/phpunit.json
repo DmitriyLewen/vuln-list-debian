@@ -9,13 +9,13 @@
     "debhelper-compat (= 14), dh-sequence-phpcomposer, help2man, php-codecoverage (\u003e\u003e 14.3.5), php-deepcopy, php-file-iterator, php-invoker, php-mbstring \u003c!nocheck\u003e, php-pcov \u003c!nocheck\u003e, php-phar-io-manifest, php-staabm-side-effects-detector, php-text-template (\u003e\u003e 6.0.1), php-timer, phpab, phpunit-cli-parser, phpunit-comparator (\u003e\u003e 8.4), phpunit-diff, phpunit-environment, phpunit-file-filter, phpunit-global-state, phpunit-object-enumerator, phpunit-recursion-context, phpunit-type"
   ],
   "Checksums-Sha256": [
-    "4ebef176eb269507943280c0b28df90b32bdb1f106cea9e38aaad7094cecdab6 2160 phpunit_13.4.6+ds-1.dsc 907a4cdfbf9d8e71ed529cc88aeb31e6da95a11f93af42c8567556de80390c86 796808 phpunit_13.4.6+ds.orig.tar.xz 7ac3578401b3b8721505598aa0e3318522963f2578a2a9cf2bcd8ce99b6e88f8 76600 phpunit_13.4.6+ds-1.debian.tar.xz"
+    "6a9ef81f3880b54c02bfab4c34dba39c91889cb13fc52c6734da48c5c768df58 2160 phpunit_13.4.8+ds-1.dsc ee35f571f362b54d7b1629ad25b57fb2fd88edf88a189b7a9937519c950b789f 800860 phpunit_13.4.8+ds.orig.tar.xz 1f0a33e0595eac91147e5b7a2159ffd3e96ffa15d38c5ca9dd5627ef122179da 77212 phpunit_13.4.8+ds-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/p/phpunit"
   ],
   "Files": [
-    "9dde5e22f012fa06ee79e8aa88680b95 2160 phpunit_13.4.6+ds-1.dsc d021e9cf14617869ba2aed8d78cf0b7b 796808 phpunit_13.4.6+ds.orig.tar.xz 79046adfa90dbd235f57a2b82d58ce28 76600 phpunit_13.4.6+ds-1.debian.tar.xz"
+    "8d696af368416e619c3f3b93dfda6061 2160 phpunit_13.4.8+ds-1.dsc d17cfe5677fa31bbe6a306e143e20e0e 800860 phpunit_13.4.8+ds.orig.tar.xz bb79707d72d3c94224fa2ee50a496313 77212 phpunit_13.4.8+ds-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/php-team/pear/phpunit.git"
   ],
   "Version": [
-    "13.4.6+ds-1"
+    "13.4.8+ds-1"
   ]
 }

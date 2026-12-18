@@ -9,13 +9,13 @@
     "debhelper-compat (= 14), dh-python, libpcsclite-dev, pybuild-plugin-pyproject, python3-all-dev, python3-setuptools, swig"
   ],
   "Checksums-Sha256": [
-    "b568d5e19cd05fc1bb6bd4db9700ec67de02767390f44af392fc6dbb1791948b 2146 pyscard_2.3.2-2.dsc 5f5435e32aede88e6668fe1348d85fb7bea3d319e798ceb8c1eb0100cab53fb4 162771 pyscard_2.3.2.orig.tar.gz 9ff923abe882f0b3ffa8d4a7a5d8effb19b6a358707e477b93d86e2ea7f94e9e 8844 pyscard_2.3.2-2.debian.tar.xz"
+    "e8a4c78b7fb4d9d03b6e5877ce21d14e401cb60c1678882c0cdf00bc1d1bbce0 2146 pyscard_2.3.2-4.dsc 5f5435e32aede88e6668fe1348d85fb7bea3d319e798ceb8c1eb0100cab53fb4 162771 pyscard_2.3.2.orig.tar.gz 8f0889c67aba2fa2c11fe00dffc018fba2cc5e3a03620bdee338c1f92338c72b 8916 pyscard_2.3.2-4.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/p/pyscard"
   ],
   "Files": [
-    "cce87177dbef48b49fbc9badc72d0e9a 2146 pyscard_2.3.2-2.dsc 3c84084217d5a6f013a1448fa50cd91e 162771 pyscard_2.3.2.orig.tar.gz 48f8a52228bdc5b5ac11bfdf6fbcd845 8844 pyscard_2.3.2-2.debian.tar.xz"
+    "90b179f39f104581956a1eda4ef86d67 2146 pyscard_2.3.2-4.dsc 3c84084217d5a6f013a1448fa50cd91e 162771 pyscard_2.3.2.orig.tar.gz 3171a132355daccf0e7fbc617c5960b5 8916 pyscard_2.3.2-4.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/python-team/packages/pyscard.git"
   ],
   "Version": [
-    "2.3.2-2"
+    "2.3.2-4"
   ]
 }

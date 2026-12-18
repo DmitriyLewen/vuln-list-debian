@@ -6,16 +6,16 @@
     "php-google-recaptcha"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-sequence-phpcomposer, php-curl, phpab, phpunit"
+    "debhelper-compat (= 13), dh-sequence-phpcomposer, php-curl, phpab, phpunit (\u003e= 13)"
   ],
   "Checksums-Sha256": [
-    "5a29c8f447369c222afb1015e959b66e277578d5e052a5ff8b8754a852ead78e 1535 google-recaptcha_1.4.2-1.dsc 4dbe254467da55ddc2a81ba7972bd8e2892694054082f9b39d58751f086918ba 33100 google-recaptcha_1.4.2.orig.tar.xz 40eeb5a8e435cd33220af4efe185f95ea9162784e239eab80c2259a3bda16f10 5308 google-recaptcha_1.4.2-1.debian.tar.xz"
+    "efb05e22e31f149343a4191ba8e7d6d0441f87f6a4363e2aa6ab046e8a281a7f 1543 google-recaptcha_2.3.0-1.dsc ecc8bd13bc1cb494460d6a8d1de91c87ca2b33a1c15de069bfd7d3015eb769e6 43788 google-recaptcha_2.3.0.orig.tar.xz 6d862c1584b1116162e40a3fa89ba3c0f13820112f104a37a7cfccf143751fba 6596 google-recaptcha_2.3.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/g/google-recaptcha"
   ],
   "Files": [
-    "564dd1bae70616647b22b6cfae00b352 1535 google-recaptcha_1.4.2-1.dsc ae04f90721ef5bad0aa0db9316fe1c41 33100 google-recaptcha_1.4.2.orig.tar.xz 75a27564da8fd43cea5f9f0ae610cb77 5308 google-recaptcha_1.4.2-1.debian.tar.xz"
+    "bb428b729356c3bb150d74e8a4b7e091 1543 google-recaptcha_2.3.0-1.dsc 8b7eb1b4c4c934c023ce308f4e70e02a 43788 google-recaptcha_2.3.0.orig.tar.xz ccf4f7edfa062b27ca0db8545e20041a 6596 google-recaptcha_2.3.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -39,7 +39,7 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.7.3"
+    "4.7.4"
   ],
   "Testsuite": [
     "autopkgtest"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/php-team/pear/google-recaptcha.git -b debian/latest"
   ],
   "Version": [
-    "1.4.2-1"
+    "2.3.0-1"
   ]
 }

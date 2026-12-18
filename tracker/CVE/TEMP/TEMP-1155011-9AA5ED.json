@@ -1,0 +1,43 @@
+{
+  "Header": {
+    "Original": "CVE-2026-XXXX [Fix DoS via uncapped MAPI multi-value loop in rcube_tnef_decoder.]",
+    "ID": "TEMP-1155011-9AA5ED",
+    "Description": "[Fix DoS via uncapped MAPI multi-value loop in rcube_tnef_decoder.]"
+  },
+  "Annotations": [
+    {
+      "Original": "- roundcube 1.6.22+dfsg-1 (bug #1155011)",
+      "Type": "package",
+      "Package": "roundcube",
+      "Kind": "fixed",
+      "Version": "1.6.22+dfsg-1",
+      "BugNo": 1155011
+    },
+    {
+      "Original": "[trixie] - roundcube 1.6.22+dfsg-0+deb13u1",
+      "Type": "package",
+      "Release": "trixie",
+      "Package": "roundcube",
+      "Kind": "fixed",
+      "Version": "1.6.22+dfsg-0+deb13u1"
+    },
+    {
+      "Original": "[bookworm] - roundcube 1.6.5+dfsg-1+deb12u14",
+      "Type": "package",
+      "Release": "bookworm",
+      "Package": "roundcube",
+      "Kind": "fixed",
+      "Version": "1.6.5+dfsg-1+deb12u14"
+    },
+    {
+      "Original": "NOTE: https://github.com/roundcube/roundcubemail/commit/a8647463671c2e9e47cc62ad0a3b30e2cdadf912",
+      "Type": "NOTE",
+      "Description": "https://github.com/roundcube/roundcubemail/commit/a8647463671c2e9e47cc62ad0a3b30e2cdadf912"
+    },
+    {
+      "Original": "NOTE: https://github.com/roundcube/roundcubemail/commit/6c3806b504bcf01c8265512dfa89a91cfed126fa",
+      "Type": "NOTE",
+      "Description": "https://github.com/roundcube/roundcubemail/commit/6c3806b504bcf01c8265512dfa89a91cfed126fa"
+    }
+  ]
+}

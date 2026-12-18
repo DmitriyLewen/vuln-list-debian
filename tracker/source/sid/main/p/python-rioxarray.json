@@ -6,16 +6,16 @@
     "python3-rioxarray"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-sequence-numpy3, dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-dask, python3-netcdf4, python3-numpy, python3-packaging, python3-pyproj, python3-rasterio, python3-scipy, python3-setuptools, python3-pytest \u003c!nocheck\u003e, python3-pytest-cov \u003c!nocheck\u003e, python3-pytest-timeout \u003c!nocheck\u003e, python3-xarray"
+    "debhelper-compat (= 14), dh-sequence-numpy3, dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-dask, python3-netcdf4, python3-numpy, python3-packaging, python3-pyproj, python3-rasterio, python3-scipy, python3-setuptools, python3-pytest \u003c!nocheck\u003e, python3-pytest-cov \u003c!nocheck\u003e, python3-pytest-timeout \u003c!nocheck\u003e, python3-xarray"
   ],
   "Checksums-Sha256": [
-    "698d06fd853d481e08d173f8c8e555ec50850adb7565d848e7093b04d33a0bb6 2484 python-rioxarray_0.24.0-1.dsc c511c734ef77f8a2264c7848e8677a0e05a7e146d1e9508dc74a1ee4856a0d8c 4744711 python-rioxarray_0.24.0.orig.tar.gz bd5251f6f068a78836456f2ee2495274d95436a22fc9baf2447bba15036df61c 5376 python-rioxarray_0.24.0-1.debian.tar.xz"
+    "d0bd9c72c196026b283a967c7d822b3fbbf05c3ce69ce8b4497cafee8789cf17 2484 python-rioxarray_0.25.2-1.dsc dd4f00d2715ec3db2e7f06c0cb8fb7be0cd8d1ec61d5cb567b3aca036cdd5b18 4747351 python-rioxarray_0.25.2.orig.tar.gz f5d4a9fca9a67e04c38db0f2df0cebb3e7f77cb5ab033dd5c6e647f624297e9b 5128 python-rioxarray_0.25.2-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/p/python-rioxarray"
   ],
   "Files": [
-    "974ad1a5cb96ec0dc775fc0673227134 2484 python-rioxarray_0.24.0-1.dsc cef10467ed23a5198208a999472647d8 4744711 python-rioxarray_0.24.0.orig.tar.gz 62f1d287a24b144d79c255e1034b8842 5376 python-rioxarray_0.24.0-1.debian.tar.xz"
+    "d31a01a39e59265f15e64aa7d8dd3dbd 2484 python-rioxarray_0.25.2-1.dsc f4b35dfbb217b3fa28b1221384309aca 4747351 python-rioxarray_0.25.2.orig.tar.gz d52c1e82b39dffd9a6ba230a16adc10c 5128 python-rioxarray_0.25.2-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/science-team/python-rioxarray.git"
   ],
   "Version": [
-    "0.24.0-1"
+    "0.25.2-1"
   ]
 }

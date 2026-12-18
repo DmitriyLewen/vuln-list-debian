@@ -9,13 +9,13 @@
     "debhelper-compat (= 14), dh-sequence-phpcomposer, php-doctrine-annotations \u003c!nocheck\u003e, php-symfony-process \u003c!nocheck\u003e, phpab, phpunit \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "f78908f09bf58b3d5cc21d9fac938b92c17973d709761ecf5261eabda95d2100 2019 php-phpstan-phpdoc-parser_2.4.1-1.dsc 5062f1c9e6a497ffbbb07136cd29ea83bf05e081f2e942fb27ad26e261031859 115820 php-phpstan-phpdoc-parser_2.4.1.orig.tar.xz 1609c34da13ee02626fa8b5c6a715492ad6496da944925668908f717b53ac562 15388 php-phpstan-phpdoc-parser_2.4.1-1.debian.tar.xz"
+    "c5502b47a7156f84a7ee0eeb311ee4f0b7bf8d9be5a81b1f6052d14d3b005900 2019 php-phpstan-phpdoc-parser_2.6.1-1.dsc 2660d6e09ccf112f40759d018f4223ff592b7f1c7bacf8f0d927e1a5595dc666 139440 php-phpstan-phpdoc-parser_2.6.1.orig.tar.xz af9f16756ba7a36293642582e08c214c3f989ab5efffb036e77975b32df3ab19 15720 php-phpstan-phpdoc-parser_2.6.1-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/p/php-phpstan-phpdoc-parser"
   ],
   "Files": [
-    "a35134c6af92f766fc1051bf078178a3 2019 php-phpstan-phpdoc-parser_2.4.1-1.dsc 3840762a0ec9f7463f189ec5048ae529 115820 php-phpstan-phpdoc-parser_2.4.1.orig.tar.xz 90aa8b5e7c0b0b5156f1244c3b7deb1e 15388 php-phpstan-phpdoc-parser_2.4.1-1.debian.tar.xz"
+    "dea9e6d8f347856860e3da8d20dd5ae1 2019 php-phpstan-phpdoc-parser_2.6.1-1.dsc 6f089b92c47cf51df32c1ebf5b2d4889 139440 php-phpstan-phpdoc-parser_2.6.1.orig.tar.xz 5334cbe3d6baf493d628269742f6349d 15720 php-phpstan-phpdoc-parser_2.6.1-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/php-team/pear/php-phpstan-phpdoc-parser.git"
   ],
   "Version": [
-    "2.4.1-1"
+    "2.6.1-1"
   ]
 }

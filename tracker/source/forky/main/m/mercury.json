@@ -9,19 +9,19 @@
     "debhelper-compat (= 14), pkgconf, libasound2-dev, libpulse-dev, libhamlib-dev"
   ],
   "Checksums-Sha256": [
-    "2a648125318a922267570098ce0bf80eefbb43916865e7f32d430fbef5ab1722 1997 mercury_1.9.21+ds-1.dsc ba39418b89478953de6b05f8fbb00b64dc69cdd49c26b8955a1db0d554fb4fa1 54344296 mercury_1.9.21+ds.orig.tar.xz 84a598e54146d1575d208a968a0b4811b79556455f79088416c2a35842cdef15 6348 mercury_1.9.21+ds-1.debian.tar.xz"
+    "4def932a5fbd942f2ebfb3ed64042f941531da62734d8af2548956ced753930a 1403 mercury_1.9.26+ds-1.dsc edb19ff4039c9609f39486aeb3dc36cb870f7802a2c043ff3d092ca8a1270e0d 54902224 mercury_1.9.26+ds.orig.tar.xz 781a209aad143936c04bb2bb51b03e517b01f502cf1a2351985ea6b925f6a60f 6552 mercury_1.9.26+ds-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/m/mercury"
   ],
   "Files": [
-    "35b098debc9c5c9a958b60ede939011e 1997 mercury_1.9.21+ds-1.dsc 96a2b22e7e4162b9888cfc778667a3d5 54344296 mercury_1.9.21+ds.orig.tar.xz 82841b1293b5c9cf82bfc6fcc1cb6c02 6348 mercury_1.9.21+ds-1.debian.tar.xz"
+    "3950a3f88e6835c10d05ad73bc58784b 1403 mercury_1.9.26+ds-1.dsc 440749ad9fc1aa60c7ec52d9ef0de0e1 54902224 mercury_1.9.26+ds.orig.tar.xz 37fcbf78c6b1359a706e51fef357c2a9 6552 mercury_1.9.26+ds-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Homepage": [
-    "https://github.com/Rhizomatica/mercury"
+    "https://mercury.hermes.radio/"
   ],
   "Maintainer": [
     "Debian Hamradio Maintainers \u003cdebian-hams@lists.debian.org\u003e"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/debian-hamradio-team/mercury.git"
   ],
   "Version": [
-    "1.9.21+ds-1"
+    "1.9.26+ds-1"
   ]
 }

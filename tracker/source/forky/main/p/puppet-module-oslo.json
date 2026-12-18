@@ -1,0 +1,56 @@
+{
+  "Architecture": [
+    "all"
+  ],
+  "Binary": [
+    "puppet-module-oslo"
+  ],
+  "Build-Depends": [
+    "debhelper-compat (= 11), openstack-pkg-tools, python3-all, python3-pbr, python3-setuptools"
+  ],
+  "Checksums-Sha256": [
+    "0c8904204625f640e770b3c82f1036a0edc2ba87cc841dd148f0599cb5930a14 2102 puppet-module-oslo_29.0.0-1.dsc 9213b7d6d88248d73f9291c44cf52f0a494224401142e4ab064a722056207208 41408 puppet-module-oslo_29.0.0.orig.tar.xz 761fcde8bf7caab7e7fb0718e60eace0a18cf2406ab0aa63a3003411cc7f2fad 3268 puppet-module-oslo_29.0.0-1.debian.tar.xz"
+  ],
+  "Directory": [
+    "pool/main/p/puppet-module-oslo"
+  ],
+  "Files": [
+    "e1544fb9bf037eb3ef499ad68771785b 2102 puppet-module-oslo_29.0.0-1.dsc fd51e2448a7d67b183ac050842dd6cae 41408 puppet-module-oslo_29.0.0.orig.tar.xz 572706ddce3864a6e656eb066d6cdd7f 3268 puppet-module-oslo_29.0.0-1.debian.tar.xz"
+  ],
+  "Format": [
+    "3.0 (quilt)"
+  ],
+  "Homepage": [
+    "https://github.com/openstack/puppet-oslo"
+  ],
+  "Maintainer": [
+    "Debian OpenStack \u003cteam+openstack@tracker.debian.org\u003e"
+  ],
+  "Package": [
+    "puppet-module-oslo"
+  ],
+  "Package-List": [
+    "puppet-module-oslo deb admin optional arch=all"
+  ],
+  "Priority": [
+    "optional"
+  ],
+  "Section": [
+    "misc"
+  ],
+  "Standards-Version": [
+    "4.5.0"
+  ],
+  "Uploaders": [
+    "Thomas Goirand \u003czigo@debian.org\u003e"
+  ],
+  "Vcs-Browser": [
+    "https://salsa.debian.org/openstack-team/puppet/puppet-module-oslo"
+  ],
+  "Vcs-Git": [
+    "https://salsa.debian.org/openstack-team/puppet/puppet-module-oslo.git"
+  ],
+  "Version": [
+    "29.0.0-1"
+  ]
+}

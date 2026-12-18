@@ -3,19 +3,19 @@
     "any"
   ],
   "Binary": [
-    "postgresql-18-q3c"
+    "postgresql-19-q3c"
   ],
   "Build-Depends": [
     "debhelper-compat (= 13), architecture-is-64-bit \u003c!pkg.postgresql.32-bit\u003e, postgresql-all \u003c!nocheck\u003e, postgresql-server-dev-all"
   ],
   "Checksums-Sha256": [
-    "223bad53d9ff3d732948d4470ee1a3b7838cfc04037d7a98638225a9bb6af0dc 2273 postgresql-q3c_2.0.5-1.dsc d7e55d47a4889fb66ce920d2675130e3e1c49a263749132d45e4600739d42beb 1085764 postgresql-q3c_2.0.5.orig.tar.gz c2caa68c8420fa93962e7cf6fb72702deb0375e01cae210bb562c79052ecdc00 4296 postgresql-q3c_2.0.5-1.debian.tar.xz"
+    "054e7804c95a4600067be053513053bb69091d589e0b0ad878a66e6e90da40f2 2273 postgresql-q3c_2.0.6-2.dsc 911511d519d5bf1a874372ff3c453798f6ae0f53a5af31b22f15d589f5e0f0d0 1092752 postgresql-q3c_2.0.6.orig.tar.gz 639f16b71b082a7e450bb8977f3207ae2758df0fd0fe2f19471d666221b74bf8 4500 postgresql-q3c_2.0.6-2.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/p/postgresql-q3c"
   ],
   "Files": [
-    "dde7edf5250a2b54186eaf54d12c573a 2273 postgresql-q3c_2.0.5-1.dsc 59896a4eb35090f718ce717d6070e846 1085764 postgresql-q3c_2.0.5.orig.tar.gz 36f3649b227241ebf6247fc2dcd73263 4296 postgresql-q3c_2.0.5-1.debian.tar.xz"
+    "46cfc34d50a1293f9bccae7ca661e534 2273 postgresql-q3c_2.0.6-2.dsc 0dfc19a68bc7463a625031b18bdff3cf 1092752 postgresql-q3c_2.0.6.orig.tar.gz d391e42b622497f8e3bf9054339b4c33 4500 postgresql-q3c_2.0.6-2.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -30,7 +30,7 @@
     "postgresql-q3c"
   ],
   "Package-List": [
-    "postgresql-18-q3c deb database optional arch=any"
+    "postgresql-19-q3c deb database optional arch=any"
   ],
   "Priority": [
     "extra"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/postgresql/postgresql-q3c.git"
   ],
   "Version": [
-    "2.0.5-1"
+    "2.0.6-2"
   ]
 }

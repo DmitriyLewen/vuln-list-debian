@@ -12,22 +12,22 @@
     "libtest-simple-perl \u003c!nocheck\u003e, libyaml-libyaml-perl \u003c!nocheck\u003e, perl"
   ],
   "Checksums-Sha256": [
-    "aa38be6c775b3e941602d75f8d96c3723a4a92f7b5fae24cf341c313c28e4b58 2502 libcpansa-db-perl_20261027.002-1.dsc 589a66b743e05b2094fd782438c63b22e28b83534c51700869710b99c89f590b 2421289 libcpansa-db-perl_20261027.002.orig.tar.gz efb8faba71d8b8571384efd0f9e1231cbe6ead8f61b7814ccb05ca5b72c0e09b 5872 libcpansa-db-perl_20261027.002-1.debian.tar.xz"
+    "101362be678d087476bf91ddde5408a9b4545af29724d0795fb543a0f7f1fbd0 2502 libcpansa-db-perl_20261201.001-1.dsc b937b88695f3ebe13d4630abab6c05e76eec92821e541c55156ca9a9703f24a1 2726025 libcpansa-db-perl_20261201.001.orig.tar.gz 637239d9efbfb69db49a4157f6bb38050947e8397391d8685645143556871797 5916 libcpansa-db-perl_20261201.001-1.debian.tar.xz"
   ],
   "Dgit": [
-    "3c7d104c27e3759482c748dc10b7985862431dd1 debian archive/debian/20261027.002-1 https://git.dgit.debian.org/libcpansa-db-perl"
+    "59771103cd82f96fcf4620a565cc8d5732aa57dd debian archive/debian/20261201.001-1 https://git.dgit.debian.org/libcpansa-db-perl"
   ],
   "Directory": [
     "pool/main/libc/libcpansa-db-perl"
   ],
   "Files": [
-    "cd6a6bed098da03c581f2bef1175da38 2502 libcpansa-db-perl_20261027.002-1.dsc b71af1c6e132c6336fd54f5f54b42273 2421289 libcpansa-db-perl_20261027.002.orig.tar.gz 6eb5dc430b1def51706b1a4b37befe86 5872 libcpansa-db-perl_20261027.002-1.debian.tar.xz"
+    "7d9279bcf32169f6803b5a0010ab20c4 2502 libcpansa-db-perl_20261201.001-1.dsc 68da8700d31812cc43da07651937d0cc 2726025 libcpansa-db-perl_20261201.001.orig.tar.gz 722d759b27eab74dc065cc17a3b779c0 5916 libcpansa-db-perl_20261201.001-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Git-Tag-Info": [
-    "tag=292d7c0087f3a92cf5a02eee7e3b552c5e9639d1 fp=d1e1316e93a760a8104d85fabb3a68018649aa06"
+    "tag=8fd4775716aab25e947ba5fad7901a5e2668af95 fp=d1e1316e93a760a8104d85fabb3a68018649aa06"
   ],
   "Git-Tag-Tagger": [
     "gregor herrmann \u003cgregoa@debian.org\u003e"
@@ -66,6 +66,6 @@
     "https://salsa.debian.org/perl-team/modules/packages/libcpansa-db-perl.git"
   ],
   "Version": [
-    "20261027.002-1"
+    "20261201.001-1"
   ]
 }

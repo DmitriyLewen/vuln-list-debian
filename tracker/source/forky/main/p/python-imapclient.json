@@ -6,22 +6,31 @@
     "python3-imapclient, python-imapclient-doc"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-sequence-python3, python3-setuptools, python3-all"
+    "debhelper-compat (= 14), dh-sequence-python3, pybuild-plugin-pyproject, python3-setuptools, python3-all"
   ],
   "Build-Depends-Indep": [
     "python3-sphinx"
   ],
   "Checksums-Sha256": [
-    "c47c135804fa2dd1129af37c4f6dace5fafbdb7b76c3d0310ef1972b00866be8 2359 python-imapclient_3.1.0-1.dsc 5014ffe06782b9bf46833d14e2e5949e2b75a805558fdab92ee222becc45f690 93641 python-imapclient_3.1.0.orig.tar.gz a206752812a163c7c81f30fbc564beb5e11079e1f36c730188be5eeb038042ee 3396 python-imapclient_3.1.0-1.debian.tar.xz"
+    "29295307d9e853acd3b2b457cb9f51c327fad4cd6f6d3969c02c385ef39966b0 2535 python-imapclient_4.3.0-1.dsc a8e159264b3d23c1b1b4eaa8716e05a84a2ea4bcac67af588748e0faa0d1f1c1 217715 python-imapclient_4.3.0.orig.tar.gz a41afa4bfd217a5fa6cfe3bdeea2accc8c4c1abda82820a4603de1d730ca0e3f 3656 python-imapclient_4.3.0-1.debian.tar.xz"
+  ],
+  "Dgit": [
+    "6f5d88a3d461791de9994ef3fea226ba71f7817a debian archive/debian/4.3.0-1 https://git.dgit.debian.org/python-imapclient"
   ],
   "Directory": [
     "pool/main/p/python-imapclient"
   ],
   "Files": [
-    "882633464da6c4ee47b8f336d2a6e049 2359 python-imapclient_3.1.0-1.dsc 6bd7a6472db011bbd536cff77df57a6b 93641 python-imapclient_3.1.0.orig.tar.gz bba1b41daf48bdf8f4e6b5f8b5ed265b 3396 python-imapclient_3.1.0-1.debian.tar.xz"
+    "8140bedc9bc482863004a8ab3bb74b2f 2535 python-imapclient_4.3.0-1.dsc 3251958323259520246f173e9a26ffd1 217715 python-imapclient_4.3.0.orig.tar.gz 6c3bdd0e933a0660623794a8bc4aa6b7 3656 python-imapclient_4.3.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
+  ],
+  "Git-Tag-Info": [
+    "tag=2f62027f4c6b0991f199c191854abfb0c9252524 fp=06b62cd3c0aa27a44711a8e502e5cee70c852c7b"
+  ],
+  "Git-Tag-Tagger": [
+    "Peter Wienemann \u003cwiene@debian.org\u003e"
   ],
   "Homepage": [
     "https://github.com/mjs/imapclient"
@@ -42,7 +51,7 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.7.3"
+    "4.7.4"
   ],
   "Testsuite": [
     "autopkgtest"
@@ -60,6 +69,6 @@
     "https://salsa.debian.org/python-team/packages/python-imapclient.git"
   ],
   "Version": [
-    "3.1.0-1"
+    "4.3.0-1"
   ]
 }

@@ -6,16 +6,16 @@
     "php-embed"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 14), dh-sequence-phpcomposer, php-brick-varexporter \u003c!nocheck\u003e, php-composer-ca-bundle \u003c!nocheck\u003e, php-curl \u003c!nocheck\u003e, php-intl \u003c!nocheck\u003e, php-json \u003c!nocheck\u003e, php-mbstring \u003c!nocheck\u003e, php-ml-json-ld, php-nyholm-psr7 \u003c!nocheck\u003e, php-oscarotero-html-parser, php-psr-http-client, php-psr-http-factory, php-psr-http-message, php-symfony-css-selector, php-xml \u003c!nocheck\u003e, phpab, phpunit \u003c!nocheck\u003e"
+    "debhelper-compat (= 14), dh-sequence-phpcomposer, php-brick-varexporter \u003c!nocheck\u003e, php-composer-ca-bundle \u003c!nocheck\u003e, php-curl \u003c!nocheck\u003e, php-intl \u003c!nocheck\u003e, php-json \u003c!nocheck\u003e, php-mbstring \u003c!nocheck\u003e, php-nyholm-psr7 \u003c!nocheck\u003e, php-oscarotero-html-parser, php-psr-http-client, php-psr-http-factory, php-psr-http-message, php-symfony-css-selector, php-xml \u003c!nocheck\u003e, phpab, phpunit \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "6eea8bc5f07c3e7e994b961dc0c96276aaffc3386f7e8d4d58f381ae9ac2c336 2147 php-embed_4.6.0-1.dsc ab503cb12a21d351d0253148d679d920f513049f16f3723eb4bea940e04bc5c2 504164 php-embed_4.6.0.orig.tar.xz 47a00eb2179f12ff232fb8d9ac73a5537a769214f1b15ac2aa0123ee0d6fda4c 19540 php-embed_4.6.0-1.debian.tar.xz"
+    "881afed20e20cfc18a742c56ed3307f30099226b2c689b3f713aafdfba56f5c3 2131 php-embed_4.8.1-1.dsc db3e47c2e2cec8a21865c9e8fddcf719911a75378aae1983eb6dc1c7f8b0086f 516064 php-embed_4.8.1.orig.tar.xz e10b4ddc387408660675df9acdd55c61d3da9ca4d3b2f64f5b55cffdaf978105 20652 php-embed_4.8.1-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/p/php-embed"
   ],
   "Files": [
-    "23f853eafa5f7efb7d65e3e5429245b2 2147 php-embed_4.6.0-1.dsc 16bb380cc2d849ff9b1e1ff848abecbb 504164 php-embed_4.6.0.orig.tar.xz c966380748e913647aea51f6b4acce01 19540 php-embed_4.6.0-1.debian.tar.xz"
+    "a835587e091dbff3eb412636b76cd28a 2131 php-embed_4.8.1-1.dsc 8164c8746c4842b47bfad3a262365e36 516064 php-embed_4.8.1.orig.tar.xz e08a674aa28f15c614f8f5bbaca92506 20652 php-embed_4.8.1-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/php-team/pear/php-embed.git"
   ],
   "Version": [
-    "4.6.0-1"
+    "4.8.1-1"
   ]
 }

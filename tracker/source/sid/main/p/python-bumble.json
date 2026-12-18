@@ -12,22 +12,22 @@
     "python3-aiohttp \u003c!nocheck\u003e, python3-click \u003c!nocheck\u003e, python3-grpcio \u003c!nocheck\u003e, python3-humanize \u003c!nocheck\u003e, python3-platformdirs \u003c!nocheck\u003e, python3-prettytable \u003c!nocheck\u003e, python3-prompt-toolkit \u003c!nocheck\u003e, python3-pyee \u003c!nocheck\u003e, python3-pytest \u003c!nocheck\u003e, python3-pytest-asyncio \u003c!nocheck\u003e, python3-serial-asyncio \u003c!nocheck\u003e, python3-typing-extensions \u003c!nocheck\u003e, python3-usb1 \u003c!nocheck\u003e, python3-websockets \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "748d2e1fad1b933386d2fee05b52c5cd9ce42d009a7672077236833cc067a536 2884 python-bumble_0.0.236-1.dsc 4e478518eb035a25226d95ff039d3edfbe71d94b6fc48034b63307a0004953b2 1892324 python-bumble_0.0.236.orig.tar.xz bd44c451fc38b572101f74459659a9e236287d313298e88455a43410bff65aad 4776 python-bumble_0.0.236-1.debian.tar.xz"
+    "c176d6ffcce4dae0267480351df9a95b5013eb2c0cffdfb6db1e41dd245f2e93 2884 python-bumble_0.0.238-1.dsc ec168e6aaca338c6e800738656dff2887d91d83595c3ca2c8ec8b376e8c98c70 1928824 python-bumble_0.0.238.orig.tar.xz 659fcf017e6fb9979a1c8d526eb8b822ab6717c0d8f8285359f8fc94d7e72ffc 4768 python-bumble_0.0.238-1.debian.tar.xz"
   ],
   "Dgit": [
-    "fb347f7ee2ad6af7fc546e691dd6f6bc0d335d0d debian archive/debian/0.0.236-1 https://git.dgit.debian.org/python-bumble"
+    "4ced5e0c7263111f57623ea02ae215add6d4145f debian archive/debian/0.0.238-1 https://git.dgit.debian.org/python-bumble"
   ],
   "Directory": [
     "pool/main/p/python-bumble"
   ],
   "Files": [
-    "0334bb90bf659e961ac0c4ba4de5f46b 2884 python-bumble_0.0.236-1.dsc 745efcf3dca94601e134d0154b1bc7d8 1892324 python-bumble_0.0.236.orig.tar.xz 015877f24bdbbceddd24933dbe931cbe 4776 python-bumble_0.0.236-1.debian.tar.xz"
+    "357b4193eb4ed5b01fd76b461f0bc464 2884 python-bumble_0.0.238-1.dsc a366bb5c8b2dd9031a6101fb957576bc 1928824 python-bumble_0.0.238.orig.tar.xz 340619ccbeab705123c5212120e3d435 4768 python-bumble_0.0.238-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Git-Tag-Info": [
-    "tag=b45022f6a47bf2af8f7857c3b734e36fb31a9da4 fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
+    "tag=9f8e58349bbb065b8bdfd982494c471c12e1df2a fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
   ],
   "Git-Tag-Tagger": [
     "Edward Betts \u003cedward@4angle.com\u003e"
@@ -66,6 +66,6 @@
     "https://salsa.debian.org/homeassistant-team/deps/python-bumble.git"
   ],
   "Version": [
-    "0.0.236-1"
+    "0.0.238-1"
   ]
 }

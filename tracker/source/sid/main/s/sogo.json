@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), libcrypt-dev, libcurl4-openssl-dev, libgnustep-base-dev, liblasso3-dev, libldap2-dev, libmemcached-dev, liboath-dev, libsbjson-dev (\u003e= 2.3.2-5), libsodium-dev, libsope-dev (\u003e= 5.12), libssl-dev, libwbxml2-dev (\u003e= 0.11), libxml2-dev, libytnef-dev, libzip-dev, pkgconf, python3:any"
   ],
   "Checksums-Sha256": [
-    "93d07504e3df03830911ee11aa80f64c23768363fce0d0bf490f36860860d558 2298 sogo_5.12.12-1.dsc afaa47bc018829146ee7caea982c1d55d3e3c71fb4124c10d49ed67c56760517 38043562 sogo_5.12.12.orig.tar.gz 1d20fba0e90de56fa98bca0a6fa14b797fd8b6efd3acf6b08886ab10108f8ec6 27248 sogo_5.12.12-1.debian.tar.xz"
+    "2a4e5c446f4cdfd35302c7d4eab5fc2eb70f216fd15f334161423f8d15f7828e 2298 sogo_5.12.14-1.dsc 1df2a5240111ab23065357b94c077f2098804796b8e952e9331af1ea221b23b4 38117494 sogo_5.12.14.orig.tar.gz b432120a129e13385ce6445cf4f4c26268607f9e5af71fceba6bb5a3531baab5 29160 sogo_5.12.14-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/s/sogo"
   ],
   "Files": [
-    "a4945706f96c157d29f31243d6d9da6b 2298 sogo_5.12.12-1.dsc 4ffb0a2e4a7a4a6b3de56980baf24447 38043562 sogo_5.12.12.orig.tar.gz e1d2e75788b39f302904340aade1c17c 27248 sogo_5.12.12-1.debian.tar.xz"
+    "f066912736d39a5a41281a39915fe3fa 2298 sogo_5.12.14-1.dsc 5643d5a6bf6eea8979db17609432babf 38117494 sogo_5.12.14.orig.tar.gz bc9c5a289a1f19ae7dc83bcf845860a5 29160 sogo_5.12.14-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/debian/sogo.git"
   ],
   "Version": [
-    "5.12.12-1"
+    "5.12.14-1"
   ]
 }

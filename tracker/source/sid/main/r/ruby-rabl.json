@@ -6,16 +6,16 @@
     "ruby-rabl"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), gem2deb, ruby-activesupport, ruby-bson, ruby-builder, ruby-hashie, ruby-json, ruby-msgpack, ruby-oj, ruby-plist, ruby-riot, ruby-tilt"
+    "debhelper-compat (= 14), dh-sequence-single-binary, gem2deb, rake, ruby-activerecord (\u003e= 6.1), ruby-activesupport (\u003e= 6.1), ruby-bson, ruby-builder, ruby-hashie, ruby-i18n, ruby-json, ruby-msgpack, ruby-oj (\u003e= 3.17.7), ruby-plist, ruby-riot, ruby-rr, ruby-sqlite3, ruby-tilt"
   ],
   "Checksums-Sha256": [
-    "cbbcf357cb4a9a921df4bee28099cf0fbe8ad53b1f955f0b05753f946326e533 2097 ruby-rabl_0.17.0-1.dsc d0087e2bf955bb7bffc6bc617b27d6f8898f2c3192325c441708117bcf91ae3b 175181 ruby-rabl_0.17.0.orig.tar.gz 3a406dd8d6242bb33b08811310df5dbd1b7fda70798a2aef7bc23440b49aa044 5136 ruby-rabl_0.17.0-1.debian.tar.xz"
+    "00a3e76f85399dbee4a4f1c8a2c27e234a47caad1aea09215a3821591b7f0783 2213 ruby-rabl_0.19.2-1.dsc df17d7a5a781b2354e2771e19e33b7ab3bbe02fef22f101920a28a67a0536749 113544 ruby-rabl_0.19.2.orig.tar.gz ac79c4d1e654eeb7976dab1f811499151b3f43a361feff8150d1ced09fb94810 5128 ruby-rabl_0.19.2-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/ruby-rabl"
   ],
   "Files": [
-    "fcf8d74e0e4d4bb64f52d49924604f4c 2097 ruby-rabl_0.17.0-1.dsc dfaff321383b19374ab0db907e3572d9 175181 ruby-rabl_0.17.0.orig.tar.gz a4bbaa8e394dfdca32d5b97559a93731 5136 ruby-rabl_0.17.0-1.debian.tar.xz"
+    "b3af60eedc404b7a5b5eaa4cc0ef484b 2213 ruby-rabl_0.19.2-1.dsc c366cbf03abeade8b1b90bbf8ff17828 113544 ruby-rabl_0.19.2.orig.tar.gz 1926872a17177675633af39d030ab712 5128 ruby-rabl_0.19.2-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -39,7 +39,7 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.7.3"
+    "4.7.4"
   ],
   "Testsuite": [
     "autopkgtest-pkg-ruby"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/ruby-team/ruby-rabl.git"
   ],
   "Version": [
-    "0.17.0-1"
+    "0.19.2-1"
   ]
 }

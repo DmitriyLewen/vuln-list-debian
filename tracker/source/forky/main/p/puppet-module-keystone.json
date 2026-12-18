@@ -1,0 +1,56 @@
+{
+  "Architecture": [
+    "all"
+  ],
+  "Binary": [
+    "puppet-module-keystone"
+  ],
+  "Build-Depends": [
+    "debhelper-compat (= 11), openstack-pkg-tools, python3-all, python3-pbr, python3-setuptools"
+  ],
+  "Checksums-Sha256": [
+    "087aef9023f0af7882f6836768201dde2304ee7919fccc7a97cce6c33e93f054 2153 puppet-module-keystone_29.0.0-1.dsc 12f30a4a2249604e8228e5f3c9f5fdac465ceb97473a4510025e8834b35ee338 111984 puppet-module-keystone_29.0.0.orig.tar.xz 0103778c5cb66a2de208d622685b49e872b144ecac61bdfa71bdce1ec6a8cffe 4420 puppet-module-keystone_29.0.0-1.debian.tar.xz"
+  ],
+  "Directory": [
+    "pool/main/p/puppet-module-keystone"
+  ],
+  "Files": [
+    "bc639d8d018ec0bee0e827be25c0e91d 2153 puppet-module-keystone_29.0.0-1.dsc 0c7a4dcab1355611898adf707bd2c428 111984 puppet-module-keystone_29.0.0.orig.tar.xz b6f2e0d6513e9f2c162adb7025071a23 4420 puppet-module-keystone_29.0.0-1.debian.tar.xz"
+  ],
+  "Format": [
+    "3.0 (quilt)"
+  ],
+  "Homepage": [
+    "https://github.com/openstack/puppet-keystone"
+  ],
+  "Maintainer": [
+    "Debian OpenStack \u003cteam+openstack@tracker.debian.org\u003e"
+  ],
+  "Package": [
+    "puppet-module-keystone"
+  ],
+  "Package-List": [
+    "puppet-module-keystone deb admin optional arch=all"
+  ],
+  "Priority": [
+    "optional"
+  ],
+  "Section": [
+    "misc"
+  ],
+  "Standards-Version": [
+    "4.5.0"
+  ],
+  "Uploaders": [
+    "Thomas Goirand \u003czigo@debian.org\u003e"
+  ],
+  "Vcs-Browser": [
+    "https://salsa.debian.org/openstack-team/puppet/puppet-module-keystone"
+  ],
+  "Vcs-Git": [
+    "https://salsa.debian.org/openstack-team/puppet/puppet-module-keystone.git"
+  ],
+  "Version": [
+    "29.0.0-1"
+  ]
+}

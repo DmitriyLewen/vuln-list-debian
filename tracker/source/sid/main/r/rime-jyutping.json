@@ -1,21 +1,21 @@
 {
   "Architecture": [
-    "all"
+    "any"
   ],
   "Binary": [
     "rime-data-jyutping"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), librime-bin (\u003e= 1.7.3+dfsg1-2~), rime-essay, rime-prelude, rime-data-luna-pinyin"
+    "debhelper-compat (= 13), dh-sequence-rime, librime-bin (\u003e= 1.18.0+dfsg2-1~), rime-essay (\u003e= 0.0~git20261112.d95eeae), rime-prelude, rime-data-luna-pinyin (\u003e= 0.0~git20261121.84685a7)"
   ],
   "Checksums-Sha256": [
-    "d9844d1cde7211c91323135cf7dc11fe0284c9f1aed19528d1847cd7654bdc89 2195 rime-jyutping_0.0~git20251230.ee5e72b-1.dsc 3d162871b89aab4d78d16cab528db2a9e65bc71964f74830ad1618d04fc8e588 2382940 rime-jyutping_0.0~git20251230.ee5e72b.orig.tar.xz d79cdfaa38c2b752560b654f946ed62815b3c69610f137dc68bfdaeda6ea1412 2104 rime-jyutping_0.0~git20251230.ee5e72b-1.debian.tar.xz"
+    "26bed9cb902a3c0f1000e9b48f72fb5a799989390f9c3a524dab1aedb5bf1574 2272 rime-jyutping_0.0~git20251230.ee5e72b-3.dsc 3d162871b89aab4d78d16cab528db2a9e65bc71964f74830ad1618d04fc8e588 2382940 rime-jyutping_0.0~git20251230.ee5e72b.orig.tar.xz 50ac7007322e85dd83c6afe044a5e08a514e9bcbfeeff5c6e18eae8f00068d76 2404 rime-jyutping_0.0~git20251230.ee5e72b-3.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/rime-jyutping"
   ],
   "Files": [
-    "e406e70cc0a01f5e0b7a85ea27f9b01b 2195 rime-jyutping_0.0~git20251230.ee5e72b-1.dsc 3d1a0ea2953b5ef63025b6ef66957bfd 2382940 rime-jyutping_0.0~git20251230.ee5e72b.orig.tar.xz 737d780e7887aa8db5742fa4a4d0711e 2104 rime-jyutping_0.0~git20251230.ee5e72b-1.debian.tar.xz"
+    "5ca6dc09c323d5f162e9b12dabd481a0 2272 rime-jyutping_0.0~git20251230.ee5e72b-3.dsc 3d1a0ea2953b5ef63025b6ef66957bfd 2382940 rime-jyutping_0.0~git20251230.ee5e72b.orig.tar.xz c763dd16ce24472eb9489d546c00148b 2404 rime-jyutping_0.0~git20251230.ee5e72b-3.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -30,7 +30,7 @@
     "rime-jyutping"
   ],
   "Package-List": [
-    "rime-data-jyutping deb utils optional arch=all"
+    "rime-data-jyutping deb utils optional arch=any"
   ],
   "Priority": [
     "optional"
@@ -39,7 +39,7 @@
     "utils"
   ],
   "Standards-Version": [
-    "4.7.3"
+    "4.7.4"
   ],
   "Uploaders": [
     "Boyuan Yang \u003cbyang@debian.org\u003e"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/input-method-team/rime-jyutping.git"
   ],
   "Version": [
-    "0.0~git20251230.ee5e72b-1"
+    "0.0~git20251230.ee5e72b-3"
   ]
 }

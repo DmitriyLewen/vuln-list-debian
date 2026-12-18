@@ -6,10 +6,10 @@
     "libyaz5, yaz, yaz-doc, libyaz-dev, yaz-illclient, yaz-icu"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), autoconf, automake, bison, docbook-dsssl, docbook-xml, docbook-xsl, gawk, libgnutls28-dev, libicu-dev, libpcap0.8-dev, libreadline-dev, libtool, libwrap0-dev, libxslt1-dev, pkgconf, tcl, xsltproc"
+    "debhelper-compat (= 14), autoconf, automake, bison, docbook-dsssl, docbook-xml, docbook-xsl, gawk, libgnutls28-dev, libicu-dev, libpcap0.8-dev, libreadline-dev, libstemmer-dev, libtool, libwrap0-dev, libxslt1-dev, pkgconf, tcl, xsltproc"
   ],
   "Checksums-Sha256": [
-    "7e79c22572c5dc268bbfac7d54973e26d2c75e54287e4158b750a50b3c11e8fb 2608 yaz_5.38.0-1.dsc c35f3994d382b42c43954253c1f24d1c0f93f0cb960532b69efa399b31b39b10 2659907 yaz_5.38.0.orig.tar.gz b73192aed3997652237a7e76ad7696bea6941f287380929a5bbe0601f71bbc41 21392 yaz_5.38.0-1.debian.tar.xz"
+    "79cf8be072f1601ab7a0082d7ba71e7be5d18a78725175e3eb7f7c48f4801374 2645 yaz_5.39.0+ds-1.dsc 4bf093ee9f8650ec44ba5350d4e902eb0831ae7f80a31e4aa9b51e20f1f6bf99 1094532 yaz_5.39.0+ds.orig.tar.xz 3c2ab894c681226cc7a200393156f7ba8c1d4410e1c219bbbcb8de9fe983387b 21192 yaz_5.39.0+ds-1.debian.tar.xz"
   ],
   "Description": [
     "Z39.50/SRW/SRU toolkit YAZ is a toolkit for the development of client and server software built around the ANSI Z39.50 (ISO 23950) standard for information retrieval. . YAZ supports Z39.50-2003 (version 3), SRU versions 1.1 to 2.0, and the industry standard ZOOM API for Z39.50."
@@ -18,7 +18,7 @@
     "pool/main/y/yaz"
   ],
   "Files": [
-    "3af67646a8b5b4d41e6e5f059fbd1d99 2608 yaz_5.38.0-1.dsc 33ad8667c0a005d4427e0c400e5591b1 2659907 yaz_5.38.0.orig.tar.gz 662da0ca7263393aac04ce002c1866fe 21392 yaz_5.38.0-1.debian.tar.xz"
+    "bb46c16b0df9864e8f05af35b410646e 2645 yaz_5.39.0+ds-1.dsc 2c68ab6a08129e1d7f56e0893be3f465 1094532 yaz_5.39.0+ds.orig.tar.xz 1a82908ed586b76b1dc74086e664c486 21192 yaz_5.39.0+ds-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/debian/yaz.git"
   ],
   "Version": [
-    "5.38.0-1"
+    "5.39.0+ds-1"
   ]
 }

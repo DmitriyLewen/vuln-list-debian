@@ -6,25 +6,25 @@
     "hifiberry-dsp"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 14), dh-sequence-cruft, dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-setuptools"
+    "debhelper-compat (= 14), dh-sequence-cruft, dh-sequence-python3, dh-sequence-single-binary, pybuild-plugin-pyproject, python3-all, python3-setuptools"
   ],
   "Checksums-Sha256": [
-    "6e8d475828374b5658d8c295da5e90667a26702661be0f89207c2daaec5b4ada 2281 hifiberry-dsp_1.3.13-1.dsc f9cc07baf2e80966547737eabeb283b63e1df807aba8eabba044c08f2e29afd0 9214408 hifiberry-dsp_1.3.13.orig.tar.xz c84d7755bc66f61c7bcb417e95533f7fde0efacd3d979694f3cec095483f1aa1 2336 hifiberry-dsp_1.3.13-1.debian.tar.xz"
+    "f25890849224325eda99dd473ab6f03fb5090ab28794ac11efcbec0984c4a1fb 2300 hifiberry-dsp_1.5.9-1.dsc 2f87016c23ae726267cf50cf8d1138a007ee8d6d8460c6289a9ed24a8c81a850 9135936 hifiberry-dsp_1.5.9.orig.tar.xz 83e234eaa17e8cb9fc5b6492c83df9072ea2150fea63832990f8e1c61612b1ba 2404 hifiberry-dsp_1.5.9-1.debian.tar.xz"
   ],
   "Dgit": [
-    "598568933ba282220f375de99548f756ac597cc4 debian archive/debian/1.3.13-1 https://git.dgit.debian.org/hifiberry-dsp"
+    "ac1536b2ca3fa71cd1afba9991ed96353e7dddbb debian archive/debian/1.5.9-1 https://git.dgit.debian.org/hifiberry-dsp"
   ],
   "Directory": [
     "pool/main/h/hifiberry-dsp"
   ],
   "Files": [
-    "56307650c84a41dc4ffc4d0af4536607 2281 hifiberry-dsp_1.3.13-1.dsc 1bbaaa0795da75edb1138f47a3a19045 9214408 hifiberry-dsp_1.3.13.orig.tar.xz d386184a8174a207e8e65533a075af2b 2336 hifiberry-dsp_1.3.13-1.debian.tar.xz"
+    "3efdce0ea69fc70ccbbf903621c85114 2300 hifiberry-dsp_1.5.9-1.dsc a822682646e30af50cabddf529e524b2 9135936 hifiberry-dsp_1.5.9.orig.tar.xz fbe0c5d6bf6c626fb62a36b534491402 2404 hifiberry-dsp_1.5.9-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Git-Tag-Info": [
-    "tag=8959e841b8db4cf18d99d99486b0b4efe6da513b fp=73b299cbd4eeaddcc017e87a5bffdcc258e69433"
+    "tag=4b7b0c255314fd9db19c120a3c68f3313f677e57 fp=73b299cbd4eeaddcc017e87a5bffdcc258e69433"
   ],
   "Git-Tag-Tagger": [
     "Jochen Sprickerhof \u003cjspricke@debian.org\u003e"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/debian/hifiberry-dsp.git"
   ],
   "Version": [
-    "1.3.13-1"
+    "1.5.9-1"
   ]
 }

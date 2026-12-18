@@ -1,0 +1,33 @@
+{
+  "Header": {
+    "Original": "CVE-2026-XXXX [Parsing of \"up\" extra field needs some hardening]",
+    "ID": "TEMP-1153750-98581D",
+    "Description": "[Parsing of \"up\" extra field needs some hardening]"
+  },
+  "Annotations": [
+    {
+      "Original": "- unzip 6.0-32 (bug #1153750)",
+      "Type": "package",
+      "Package": "unzip",
+      "Kind": "fixed",
+      "Version": "6.0-32",
+      "BugNo": 1153750
+    },
+    {
+      "Original": "[trixie] - unzip \u003cpostponed\u003e (Minor issue; can be included in a future update either via DSA or point release)",
+      "Type": "package",
+      "Release": "trixie",
+      "Package": "unzip",
+      "Kind": "postponed",
+      "Description": "Minor issue; can be included in a future update either via DSA or point release"
+    },
+    {
+      "Original": "[bookworm] - unzip \u003cpostponed\u003e (Minor issue; follow trixie)",
+      "Type": "package",
+      "Release": "bookworm",
+      "Package": "unzip",
+      "Kind": "postponed",
+      "Description": "Minor issue; follow trixie"
+    }
+  ]
+}

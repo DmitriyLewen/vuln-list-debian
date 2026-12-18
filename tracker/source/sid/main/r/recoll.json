@@ -6,16 +6,16 @@
     "recoll, recollcmd, recollgui, python3-recoll, librecoll39, librecoll39-dev"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-python, bison, libaspell-dev, libchm-dev, libjsoncpp-dev, libmagic-dev, libx11-dev, libxapian-dev, libxslt1-dev, libz-dev, meson, ninja-build, pkgconf, python3-all, python3-all-dev, python3-setuptools, qt6-base-dev, qt6-l10n-tools, qt6-webengine-dev"
+    "debhelper-compat (= 14), dh-python, bison, libaspell-dev, libchm-dev, libjsoncpp-dev, libmagic-dev, libx11-dev, libxapian-dev, libxslt1-dev, libz-dev, meson, ninja-build, pkgconf, python3-all, python3-all-dev, python3-setuptools, qt6-base-dev, qt6-l10n-tools, qt6-webengine-dev"
   ],
   "Checksums-Sha256": [
-    "da995947a5e544e0c0cbecb18a59ae613822ccd1296c0040c7c031bd6d48e842 2586 recoll_1.43.16-1.dsc 1fc11fcaea013aa027343db4fae0794491953d82b9b50777cb8751a78782c36a 3374124 recoll_1.43.16.orig.tar.gz c2c8119f9858f7b92377096826187b80723c139264562f45733b5313a9f57998 833 recoll_1.43.16.orig.tar.gz.asc 8f0851f36df5bc4864f8da2c576d655872d9312c648323bb7766269bd5927da6 14908 recoll_1.43.16-1.debian.tar.xz"
+    "579924c23096a8e0b070d28ad123fd3e15a1587ae2b45144032b45bbbe21ee39 2576 recoll_1.46.2-1.dsc 12247a1579addfcf21c20dfa7f57b807a4b0c30ef41b9d8005fea60293cd50a8 3522061 recoll_1.46.2.orig.tar.gz 4dba25252f6f724f759e03ecd0bd580d08e190e537b2855b8adacfdd4deb7cdb 833 recoll_1.46.2.orig.tar.gz.asc 08bde4065d8a15425d57913c9f508b655d8bbe9ab36b2fde2cd272af7fe9ba05 15172 recoll_1.46.2-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/recoll"
   ],
   "Files": [
-    "fd91aca3be2627920c7d8a90c8d2f34f 2586 recoll_1.43.16-1.dsc e0c98d695765229277650ef09f7fb5ae 3374124 recoll_1.43.16.orig.tar.gz f041e2abb86e28dbe5f2f3a23374b7fb 833 recoll_1.43.16.orig.tar.gz.asc a5cbd861e9e64b3688bbb9775cc93aa9 14908 recoll_1.43.16-1.debian.tar.xz"
+    "6edd0a411e722335caa2973e2479d722 2576 recoll_1.46.2-1.dsc 3503490c8f7a0926d920524375e6b90c 3522061 recoll_1.46.2.orig.tar.gz eface48a4b2048de57e77f65e3a54675 833 recoll_1.46.2.orig.tar.gz.asc c00ae79e4ec99740d4b5d11ccfaeabff 15172 recoll_1.46.2-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -48,6 +48,6 @@
     "https://salsa.debian.org/debian/recoll.git"
   ],
   "Version": [
-    "1.43.16-1"
+    "1.46.2-1"
   ]
 }

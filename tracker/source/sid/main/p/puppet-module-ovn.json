@@ -9,13 +9,13 @@
     "debhelper-compat (= 11), openstack-pkg-tools, python3-all, python3-pbr, python3-setuptools"
   ],
   "Checksums-Sha256": [
-    "10fbc8e73630c1cfe35a31551063346bee2aadfa2b347389336c44d2a3070eff 2090 puppet-module-ovn_28.0.0-2.dsc 73c2b82c03192618b377ba6d48db0f192ed1e4da6e61d0cf359e92de729cccbd 21036 puppet-module-ovn_28.0.0.orig.tar.xz 86970a2a5a886df20749d4a8a313f16fa1d2c9f1ff0aed0430a891441d950de1 2556 puppet-module-ovn_28.0.0-2.debian.tar.xz"
+    "17fe2846df2bea1f17c49c5c9bcdf89b4364edb7bb7ca0c555da5a6827176f91 2090 puppet-module-ovn_29.0.0-1.dsc ec010ebc808c0c174a3ecba2fcb635ec0d6a3589f5d901ec3f650fcca13963ad 21036 puppet-module-ovn_29.0.0.orig.tar.xz d696bbe6ca5610af0494dedf6055fd9afd009d336e80e78ec051e5ac5d8a18ef 4492 puppet-module-ovn_29.0.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/p/puppet-module-ovn"
   ],
   "Files": [
-    "58ae6da597817c870e26a8be3dd4d7a3 2090 puppet-module-ovn_28.0.0-2.dsc ad6891996989ed668c54f2cc22f79bc9 21036 puppet-module-ovn_28.0.0.orig.tar.xz 2c13920bfaf5157c0e6458400889e25c 2556 puppet-module-ovn_28.0.0-2.debian.tar.xz"
+    "e13ddfc07521813b5b2df7e041de0e1a 2090 puppet-module-ovn_29.0.0-1.dsc 75f436e35c123dc0029ee941b30636e8 21036 puppet-module-ovn_29.0.0.orig.tar.xz 655e68d6dc417851e35643fa208654ef 4492 puppet-module-ovn_29.0.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/openstack-team/puppet/puppet-module-ovn.git"
   ],
   "Version": [
-    "28.0.0-2"
+    "29.0.0-1"
   ]
 }

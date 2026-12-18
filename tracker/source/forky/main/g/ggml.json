@@ -3,19 +3,19 @@
     "amd64 arm64 loong64 ppc64 ppc64el riscv64 s390x"
   ],
   "Binary": [
-    "libggml0, libggml-dev, libggml0-backend-blas, libggml0-backend-hip, libggml0-backend-rpc, libggml0-backend-vulkan"
+    "libggml1, libggml-dev, libggml1-backend-blas, libggml1-backend-hip, libggml1-backend-rpc, libggml1-backend-vulkan"
   ],
   "Build-Depends": [
-    "cmake, debhelper-compat (= 13), libblas-dev \u003c!pkg.ggml.noblas\u003e, pkgconf, libvulkan-dev \u003c!pkg.ggml.novulkan\u003e, glslc \u003c!pkg.ggml.novulkan\u003e, spirv-headers \u003c!pkg.ggml.novulkan\u003e, pkg-rocm-tools (\u003e= 0.9.1~) \u003c!pkg.ggml.nohip\u003e, libamdhip64-dev (\u003e= 5.7.1-6+deb13u1) [amd64] \u003c!pkg.ggml.nohip\u003e, hipcc (\u003e= 7.0.2+dfsg-2) [amd64] \u003c!pkg.ggml.nohip\u003e, libhipblas-dev [amd64] \u003c!pkg.ggml.nohip\u003e, librocblas-dev [amd64] \u003c!pkg.ggml.nohip\u003e"
+    "cmake, debhelper-compat (= 13), libblas-dev \u003c!pkg.ggml.noblas\u003e, pkgconf, libvulkan-dev \u003c!pkg.ggml.novulkan\u003e, glslc \u003c!pkg.ggml.novulkan\u003e, spirv-headers \u003c!pkg.ggml.novulkan\u003e, pkg-rocm-tools (\u003e= 0.9.1~) [amd64] \u003c!pkg.ggml.nohip\u003e, libamdhip64-dev (\u003e= 5.7.1-6+deb13u1) [amd64] \u003c!pkg.ggml.nohip\u003e, hipcc (\u003e= 7.0.2+dfsg-2) [amd64] \u003c!pkg.ggml.nohip\u003e, libhipblas-dev [amd64] \u003c!pkg.ggml.nohip\u003e, librocblas-dev [amd64] \u003c!pkg.ggml.nohip\u003e"
   ],
   "Checksums-Sha256": [
-    "5722b5cfa7f9172974d08f764abd3bcab6bc8ca53f47455e04d95120fee81b25 3137 ggml_0.28.0-1.dsc 2e58de7be377876f43ae43fb1608895d969eb8143285803b22b5717bd0ac3fd1 4416927 ggml_0.28.0.orig.tar.gz ba3a1ffae8768ae21944537e7e3d48434dbd96871de227d1ee3835387910061e 38228 ggml_0.28.0-1.debian.tar.xz"
+    "4bb0a6a2d19d5257967d4e720eed6d22b8a5f23b6d41b3798f72901ce26cd92e 3148 ggml_1.1.1-3.dsc 24097461b3021a628c4dd31a21a78b9f2483e0ee671e44a6c29629b777132450 5111144 ggml_1.1.1.orig.tar.gz 09d74afc3da30e9e37afe234066d0d31e86d419f6868dead89f409d7b460cc80 40400 ggml_1.1.1-3.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/g/ggml"
   ],
   "Files": [
-    "5b29524b0ca79e819997c455f6637809 3137 ggml_0.28.0-1.dsc 58ab61bcf574240ffbdc56a631811776 4416927 ggml_0.28.0.orig.tar.gz 131ffebbb76b11d02faa5b91e18856ff 38228 ggml_0.28.0-1.debian.tar.xz"
+    "3ad333b94beb789dea13c25115361472 3148 ggml_1.1.1-3.dsc 907e6cea296357a3b3c451f120b4394a 5111144 ggml_1.1.1.orig.tar.gz bac37680ea12477d115e0578d159d680 40400 ggml_1.1.1-3.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -30,7 +30,7 @@
     "ggml"
   ],
   "Package-List": [
-    "libggml-dev deb libdevel optional arch=amd64,arm64,loong64,ppc64,ppc64el,riscv64,s390x libggml0 deb libs optional arch=amd64,arm64,loong64,ppc64,ppc64el,riscv64,s390x libggml0-backend-blas deb libs optional arch=amd64,arm64,loong64,ppc64,ppc64el,riscv64,s390x profile=!pkg.ggml.noblas libggml0-backend-hip deb libs optional arch=amd64 profile=!pkg.ggml.nohip libggml0-backend-rpc deb libs optional arch=amd64,arm64,loong64,ppc64,ppc64el,riscv64,s390x profile=!pkg.ggml.noblas libggml0-backend-vulkan deb libs optional arch=amd64,arm64,loong64,ppc64,ppc64el,riscv64,s390x profile=!pkg.ggml.novulkan"
+    "libggml-dev deb libdevel optional arch=amd64,arm64,loong64,ppc64,ppc64el,riscv64,s390x libggml1 deb libs optional arch=amd64,arm64,loong64,ppc64,ppc64el,riscv64,s390x libggml1-backend-blas deb libs optional arch=amd64,arm64,loong64,ppc64,ppc64el,riscv64,s390x profile=!pkg.ggml.noblas libggml1-backend-hip deb libs optional arch=amd64 profile=!pkg.ggml.nohip libggml1-backend-rpc deb libs optional arch=amd64,arm64,loong64,ppc64,ppc64el,riscv64,s390x profile=!pkg.ggml.noblas libggml1-backend-vulkan deb libs optional arch=amd64,arm64,loong64,ppc64,ppc64el,riscv64,s390x profile=!pkg.ggml.novulkan"
   ],
   "Priority": [
     "optional"
@@ -45,7 +45,7 @@
     "autopkgtest"
   ],
   "Testsuite-Triggers": [
-    "libopenblas0-pthread, mesa-vulkan-drivers, nvidia-vulkan-icd"
+    "dpkg-dev, libopenblas0-pthread, mesa-vulkan-drivers, nvidia-vulkan-icd"
   ],
   "Uploaders": [
     "Christian Kastner \u003cckk@debian.org\u003e, Mathieu Baudier \u003cmbaudier@argeo.org\u003e,"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/deeplearning-team/ggml.git"
   ],
   "Version": [
-    "0.28.0-1"
+    "1.1.1-3"
   ]
 }

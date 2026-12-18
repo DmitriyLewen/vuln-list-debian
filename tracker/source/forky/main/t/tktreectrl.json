@@ -9,13 +9,13 @@
     "debhelper-compat (= 14), tcl-dev, tcl8.6-dev, tcl9.1-dev, tk-dev, tk8.6-dev, tk9.1-dev"
   ],
   "Checksums-Sha256": [
-    "d1dee7ea552a2b1edd55189b8d9140fac8037a4d4b08a1df562d28305eee4c00 1994 tktreectrl_2.4.1-4.dsc c2d19cfc7ce8b150cb50a6b63dc6327c91fb71f76b4f2947e0334a15d5f869d3 945101 tktreectrl_2.4.1.orig.tar.gz 5d2d9de2b6b75ee689b1dde5c9512bd75446050f22c382af5440b5aea65e861d 12156 tktreectrl_2.4.1-4.debian.tar.xz"
+    "e7088318b68a4abe136d1478e216620f0e70ea5431da30989c5f275bcd521779 2019 tktreectrl_2.4.1-6.dsc c2d19cfc7ce8b150cb50a6b63dc6327c91fb71f76b4f2947e0334a15d5f869d3 945101 tktreectrl_2.4.1.orig.tar.gz 06093d78e8ab7e85c9b3aadd110214a0f1d5998ba6f5ef2684275982409facfe 13580 tktreectrl_2.4.1-6.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/t/tktreectrl"
   ],
   "Files": [
-    "38bab6c017c7b72c26fab77d5f8e60e0 1994 tktreectrl_2.4.1-4.dsc 6be56f3c64b705df519106be12185ac8 945101 tktreectrl_2.4.1.orig.tar.gz ede9a96893c317f52727067b098a4571 12156 tktreectrl_2.4.1-4.debian.tar.xz"
+    "ca54c6b222ae728b46e7075b2f787a74 2019 tktreectrl_2.4.1-6.dsc 6be56f3c64b705df519106be12185ac8 945101 tktreectrl_2.4.1.orig.tar.gz 36663ac52e7e5f82194efc796192e445 13580 tktreectrl_2.4.1-6.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/tcltk-team/tktreectrl.git"
   ],
   "Version": [
-    "2.4.1-4"
+    "2.4.1-6"
   ]
 }

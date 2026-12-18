@@ -1,0 +1,56 @@
+{
+  "Architecture": [
+    "all"
+  ],
+  "Binary": [
+    "puppet-module-nova"
+  ],
+  "Build-Depends": [
+    "debhelper-compat (= 11), openstack-pkg-tools, python3-all, python3-pbr, python3-setuptools"
+  ],
+  "Checksums-Sha256": [
+    "21fb3b62d4946332985227b53ba5b5911341b9daf3189de0e735e2ddf1525b06 2105 puppet-module-nova_29.0.0-1.dsc 8f17a746395994a87e99ec326c4149693972092b4a71f8ce32b5519cc99e22db 152448 puppet-module-nova_29.0.0.orig.tar.xz 2c6a7631af14f3dbadf22577ba5efed94e883ef9f3a75c3e48ad68c106bbfc73 4908 puppet-module-nova_29.0.0-1.debian.tar.xz"
+  ],
+  "Directory": [
+    "pool/main/p/puppet-module-nova"
+  ],
+  "Files": [
+    "f3719194d8449c20ab37f6c5e85c446d 2105 puppet-module-nova_29.0.0-1.dsc 0b78ec68bfd6a2bb9fcfe409cb40695d 152448 puppet-module-nova_29.0.0.orig.tar.xz 6af5900adedc00dd031071ae5928034d 4908 puppet-module-nova_29.0.0-1.debian.tar.xz"
+  ],
+  "Format": [
+    "3.0 (quilt)"
+  ],
+  "Homepage": [
+    "https://github.com/openstack/puppet-nova"
+  ],
+  "Maintainer": [
+    "Debian OpenStack \u003cteam+openstack@tracker.debian.org\u003e"
+  ],
+  "Package": [
+    "puppet-module-nova"
+  ],
+  "Package-List": [
+    "puppet-module-nova deb admin optional arch=all"
+  ],
+  "Priority": [
+    "optional"
+  ],
+  "Section": [
+    "misc"
+  ],
+  "Standards-Version": [
+    "4.5.0"
+  ],
+  "Uploaders": [
+    "Thomas Goirand \u003czigo@debian.org\u003e"
+  ],
+  "Vcs-Browser": [
+    "https://salsa.debian.org/openstack-team/puppet/puppet-module-nova"
+  ],
+  "Vcs-Git": [
+    "https://salsa.debian.org/openstack-team/puppet/puppet-module-nova.git"
+  ],
+  "Version": [
+    "29.0.0-1"
+  ]
+}

@@ -12,13 +12,13 @@
     "amd64"
   ],
   "Checksums-Sha256": [
-    "3e3a40ca18962b03ae11e450b7baeaa4c67985d060ef38036eba09e8abf8d18d 3156 edk2_2026.08+ds-2.dsc ac1c2ba6dc2f7bdfc197668a6addfc2e61736ade9182b298e54012c9b6d7e424 61556488 edk2_2026.08+ds.orig.tar.xz 35ff83d0b1fe7d1804ae6cd3c2e5673168ddc6750c745977e048a494bcba502b 79140 edk2_2026.08+ds-2.debian.tar.xz"
+    "04b4e3e8570db881f309c77f3ab9c762147c30e05d923b4b696ae656e33d5376 3156 edk2_2026.11+ds-1.dsc 54f9f074568d9f56ffa00014dad5013964e2b94b0c97ec99c95ec2db48179565 62221084 edk2_2026.11+ds.orig.tar.xz f36644e2219a4d26365ce1f5d77ef097b7d3a34ac2384d399431e06a80713dae 79668 edk2_2026.11+ds-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/e/edk2"
   ],
   "Files": [
-    "61ee90da3129fdebf3745ef4ac13638e 3156 edk2_2026.08+ds-2.dsc 5b1f4ec27cdeee8b5dc91612a0d0f9f2 61556488 edk2_2026.08+ds.orig.tar.xz d19bf08cdd751173121cd46e2a7e3d48 79140 edk2_2026.08+ds-2.debian.tar.xz"
+    "9ba6587286670b3f2bdc5da25bc0d64b 3156 edk2_2026.11+ds-1.dsc 9b93d837c64aca694d7bbfb37cf0c8ac 62221084 edk2_2026.11+ds.orig.tar.xz 2dc66baab0fbfc243a3f25f9f9565929 79668 edk2_2026.11+ds-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/qemu-team/edk2.git"
   ],
   "Version": [
-    "2026.08+ds-2"
+    "2026.11+ds-1"
   ]
 }

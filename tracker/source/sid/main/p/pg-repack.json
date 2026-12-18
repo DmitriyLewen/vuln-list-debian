@@ -3,19 +3,19 @@
     "any"
   ],
   "Binary": [
-    "postgresql-18-repack"
+    "postgresql-19-repack"
   ],
   "Build-Depends": [
     "debhelper-compat (= 13), architecture-is-64-bit \u003c!pkg.postgresql.32-bit\u003e, postgresql-all \u003c!nocheck\u003e, postgresql-server-dev-all"
   ],
   "Checksums-Sha256": [
-    "b601824bb3d47ca16ecad998a3702199838a9ddcfadbceb756b92c717bb61b5f 2170 pg-repack_1.5.3-1.dsc 9439892c0b7c7575677f61133e5692f3e8cfd5c6688c5db4fb202320c668c745 100851 pg-repack_1.5.3.orig.tar.gz e6df5c84883f475981409c31e2c7c30461e7dcba68176e66d1e5dc141a1eaced 4748 pg-repack_1.5.3-1.debian.tar.xz"
+    "d1fd6793b010b99b2b05684ef785a90c6583838a2268e3b415507857ca84658a 2168 pg-repack_1.5.3-3.dsc 9439892c0b7c7575677f61133e5692f3e8cfd5c6688c5db4fb202320c668c745 100851 pg-repack_1.5.3.orig.tar.gz 6311d99b8f089e71cff270f97461928507f25d9d980f4404175fabf7d1d4db06 5232 pg-repack_1.5.3-3.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/p/pg-repack"
   ],
   "Files": [
-    "0d779c975b8b7d16ad00fd5ee25b593d 2170 pg-repack_1.5.3-1.dsc a7418c45d5cc24399348ea93aae1ddd3 100851 pg-repack_1.5.3.orig.tar.gz c9ab47851dfc9782882c559a08308baf 4748 pg-repack_1.5.3-1.debian.tar.xz"
+    "6d797753ff3f00595a616d6f559e417b 2168 pg-repack_1.5.3-3.dsc a7418c45d5cc24399348ea93aae1ddd3 100851 pg-repack_1.5.3.orig.tar.gz e62161f5076559538d7fef92620b75e2 5232 pg-repack_1.5.3-3.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -30,7 +30,7 @@
     "pg-repack"
   ],
   "Package-List": [
-    "postgresql-18-repack deb database optional arch=any"
+    "postgresql-19-repack deb database optional arch=any"
   ],
   "Priority": [
     "optional"
@@ -39,7 +39,7 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.7.2"
+    "4.7.4"
   ],
   "Testsuite": [
     "autopkgtest"
@@ -48,7 +48,7 @@
     "postgresql-common-dev"
   ],
   "Uploaders": [
-    "Christoph Berg \u003cmyon@debian.org\u003e, Adrian Vondendriesch \u003cadrian.vondendriesch@credativ.de\u003e,"
+    "Christoph Berg \u003cmyon@debian.org\u003e, Adrian Vondendriesch \u003cadrian.vondendriesch@credativ.de\u003e"
   ],
   "Vcs-Browser": [
     "https://salsa.debian.org/postgresql/pg-repack"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/postgresql/pg-repack.git"
   ],
   "Version": [
-    "1.5.3-1"
+    "1.5.3-3"
   ]
 }

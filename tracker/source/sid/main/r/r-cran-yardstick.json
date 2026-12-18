@@ -1,0 +1,62 @@
+{
+  "Architecture": [
+    "any"
+  ],
+  "Binary": [
+    "r-cran-yardstick"
+  ],
+  "Build-Depends": [
+    "debhelper-compat (= 14), dh-r, r-base-dev, r-cran-cli, r-cran-dplyr (\u003e= 1.1.0), r-cran-generics, r-cran-hardhat (\u003e= 1.4.3), r-cran-lifecycle, r-cran-rlang (\u003e= 1.1.4), r-cran-tibble, r-cran-tidyselect, r-cran-vctrs, r-cran-withr, r-pkg-team-core-architecture"
+  ],
+  "Checksums-Sha256": [
+    "0900e41ce1a0dcfa599e0f7dadd12cecc565f9479ea46c6066bc48fc5d496471 2454 r-cran-yardstick_1.5.0-1.dsc 95ae54b1e94b9172369b447d072cfa8874b2f3d148f9f63a998c4ebdb53fe125 1636714 r-cran-yardstick_1.5.0.orig.tar.gz f08cdf716d521a1a8aca44e593393d7bd6a8176d61be52c43e1740e0e04da243 3288 r-cran-yardstick_1.5.0-1.debian.tar.xz"
+  ],
+  "Directory": [
+    "pool/main/r/r-cran-yardstick"
+  ],
+  "Files": [
+    "1d715406e57928166c2e3daacd8235c2 2454 r-cran-yardstick_1.5.0-1.dsc 2497f86dd35f07b46660a2b4290781cf 1636714 r-cran-yardstick_1.5.0.orig.tar.gz 1ce333b6c5e5181450ebf58af9e04e97 3288 r-cran-yardstick_1.5.0-1.debian.tar.xz"
+  ],
+  "Format": [
+    "3.0 (quilt)"
+  ],
+  "Homepage": [
+    "https://cran.r-project.org/package=yardstick"
+  ],
+  "Maintainer": [
+    "Debian R Packages Maintainers \u003cr-pkg-team@alioth-lists.debian.net\u003e"
+  ],
+  "Package": [
+    "r-cran-yardstick"
+  ],
+  "Package-List": [
+    "r-cran-yardstick deb gnu-r optional arch=any"
+  ],
+  "Priority": [
+    "optional"
+  ],
+  "Section": [
+    "gnu-r"
+  ],
+  "Standards-Version": [
+    "4.7.4"
+  ],
+  "Testsuite": [
+    "autopkgtest, autopkgtest-pkg-r"
+  ],
+  "Testsuite-Triggers": [
+    "r-cran-covr, r-cran-ggplot2, r-cran-knitr, r-cran-quarto, r-cran-rmarkdown, r-cran-survival, r-cran-testthat, r-cran-tidyr"
+  ],
+  "Uploaders": [
+    "Charles Plessy \u003cplessy@debian.org\u003e"
+  ],
+  "Vcs-Browser": [
+    "https://salsa.debian.org/r-pkg-team/r-cran-yardstick"
+  ],
+  "Vcs-Git": [
+    "https://salsa.debian.org/r-pkg-team/r-cran-yardstick.git"
+  ],
+  "Version": [
+    "1.5.0-1"
+  ]
+}

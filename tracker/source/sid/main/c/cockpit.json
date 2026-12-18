@@ -12,13 +12,13 @@
     "esbuild, nodejs"
   ],
   "Checksums-Sha256": [
-    "e6f7b3df789274e54d607322ae7d9c05f92c4224906fcf3f03e7242227e6a1fb 3241 cockpit_371-1.dsc 0bc6e2ba2b4425b485f5f7f3c52618e6e4201e32adf38fd8a6853056ab46d600 39791160 cockpit_371.orig-node.tar.xz fe6a64f44b62b7655b81dee2bcbaf0893bac4d026f2da1c896b62516f715c3e2 16011160 cockpit_371.orig.tar.xz 5117f47cafa81fe2bab4a750a0410a908104bcdcf5653a3d30bc1df0d2086d1d 27016 cockpit_371-1.debian.tar.xz"
+    "4009bee338c2c61040744bd28053d6315fe25ee2e0516efa9c549508d306c84c 3241 cockpit_375-1.dsc 2987669335ba238b8999149a624db7d5e40d4d939835782ff1ae3bb0a3172c57 37619472 cockpit_375.orig-node.tar.xz 54dd59acf2183dd3e2f35c6417572d2aa68b4528b3c28aa91eb07da4def557bd 16313328 cockpit_375.orig.tar.xz 0bf90f5f8282cc61c430f1b78d2ff9ee7e877635c2526541ebaf86805a360b22 26740 cockpit_375-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/c/cockpit"
   ],
   "Files": [
-    "e886f867af9a5a393b0c44590a8d357c 3241 cockpit_371-1.dsc dc5d2f93240ca3ec9b92ebcc5ab17b0d 39791160 cockpit_371.orig-node.tar.xz 85f9d95f4b9f72894c8fb29d28617191 16011160 cockpit_371.orig.tar.xz 7d881c3706986181abc71776f44c9137 27016 cockpit_371-1.debian.tar.xz"
+    "ac85313b02097d33dba9d7cae5d7645d 3241 cockpit_375-1.dsc 07891fe94a4f56d76c7a200220f77e36 37619472 cockpit_375.orig-node.tar.xz b6b5792dff10422d711845c80c0aa338 16313328 cockpit_375.orig.tar.xz cfaf14191581fb3bf314142160be73b0 26740 cockpit_375-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/utopia-team/cockpit.git"
   ],
   "Version": [
-    "371-1"
+    "375-1"
   ]
 }

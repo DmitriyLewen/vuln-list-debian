@@ -9,22 +9,22 @@
     "debhelper-compat (= 13), php-cli, dh-apache2, libjs-jush"
   ],
   "Checksums-Sha256": [
-    "fe5639b3cf3fbc6a777f57b82fbe9e27eba70a5b5b3011782aba7fcf61f6edec 2161 adminer_6.3.0-1.dsc 9f13efa636ce6955ffb3bccd09661897ba8a441c951823c71074888cfb193f11 627768 adminer_6.3.0.orig.tar.xz 5ee8f7ccd5babff2266abbd026a1748183836615093a41967f77038dce69c97d 7844 adminer_6.3.0-1.debian.tar.xz"
+    "4e3ee01ad96958e98455df98701c416a4e2bee321a92dd740cb28590cf801780 2161 adminer_6.3.2-1.dsc 38265d31dd835bc20cdc8e9695e231a2c0284940762f506a6fe5d899e7f4065f 634196 adminer_6.3.2.orig.tar.xz 3d9a6eaaa9745331496e11ab0e69d80d083a54da2ef3328e6b09a3cdbc84d077 7996 adminer_6.3.2-1.debian.tar.xz"
   ],
   "Dgit": [
-    "e96df78542b0ad403edf65df586d78d671503894 debian archive/debian/6.3.0-1 https://git.dgit.debian.org/adminer"
+    "57b992cb5b90ec866bfec2ca49e6c45109f06a52 debian archive/debian/6.3.2-1 https://git.dgit.debian.org/adminer"
   ],
   "Directory": [
     "pool/main/a/adminer"
   ],
   "Files": [
-    "e646eb600d2cd828c78a134064672852 2161 adminer_6.3.0-1.dsc 431c594eea5c322c027afedf522a5d93 627768 adminer_6.3.0.orig.tar.xz 5e13410fe2735ccab6d0a737825692d5 7844 adminer_6.3.0-1.debian.tar.xz"
+    "114dcee704af45eb67df004983acc0f4 2161 adminer_6.3.2-1.dsc 551103ffeb87ed84c37a284d71abb943 634196 adminer_6.3.2.orig.tar.xz 31f2a3fa2eec2a1be82cae6c1d42cb58 7996 adminer_6.3.2-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Git-Tag-Info": [
-    "tag=10815a707acd8fdb09363d7ba4941c901865105f fp=4cf4b452c6f986eeba0f17f5972af09cfeceeace"
+    "tag=7750b5f2cb10ff7bd6f55cc56e1ee3f717b18a74 fp=4cf4b452c6f986eeba0f17f5972af09cfeceeace"
   ],
   "Git-Tag-Tagger": [
     "Alexandre Rossi \u003calexandre.rossi@gmail.com\u003e"
@@ -63,6 +63,6 @@
     "https://salsa.debian.org/debian/adminer.git"
   ],
   "Version": [
-    "6.3.0-1"
+    "6.3.2-1"
   ]
 }

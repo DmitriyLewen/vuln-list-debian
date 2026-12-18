@@ -6,16 +6,16 @@
     "golang-github-nicholas-fedor-shoutrrr-dev"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 14), dh-sequence-golang, dh-sequence-single-binary, golang-1.27, golang-codeberg-mellium-reader-dev, golang-codeberg-mellium-sasl-dev, golang-codeberg-mellium-xmlstream-dev, golang-codeberg-mellium-xmpp-dev, golang-github-eclipse-paho.golang-dev, golang-github-fatih-color-dev, golang-github-gorilla-websocket-dev, golang-github-jarcoal-httpmock-dev, golang-github-mattn-go-colorable-dev, golang-github-onsi-ginkgo-v2-dev, golang-github-spf13-cobra-dev, golang-github-spf13-viper-dev, golang-golang-x-net-dev, golang-golang-x-oauth2-google-dev, golang-gomega-dev"
+    "debhelper-compat (= 14), dh-sequence-golang, dh-sequence-single-binary, golang-go:native (\u003e= 2:1.27~), golang-codeberg-mellium-reader-dev, golang-codeberg-mellium-sasl-dev, golang-codeberg-mellium-xmlstream-dev, golang-codeberg-mellium-xmpp-dev, golang-github-eclipse-paho.golang-dev (\u003e= 0.24), golang-github-fatih-color-dev, golang-github-gorilla-websocket-dev, golang-github-jarcoal-httpmock-dev, golang-github-mattn-go-colorable-dev, golang-github-onsi-ginkgo-v2-dev, golang-github-spf13-cobra-dev, golang-github-spf13-viper-dev, golang-golang-x-net-dev, golang-golang-x-oauth2-google-dev, golang-gomega-dev"
   ],
   "Checksums-Sha256": [
-    "38d59c3a008f601bbb18d6c565ad9a946c4a97c8fcc268996584cb389b5f7117 2239 golang-github-nicholas-fedor-shoutrrr_0.22.1+dfsg-1.dsc 8c5efa0245a9882f0ed3616645a6eabc76c44223613c89c025b92f42dd5f99f3 3735772 golang-github-nicholas-fedor-shoutrrr_0.22.1+dfsg.orig.tar.xz 43da840d6d18d1db7226d7c76f1c49035b6de6daaf57dabd1e4827f49ea03ac8 2976 golang-github-nicholas-fedor-shoutrrr_0.22.1+dfsg-1.debian.tar.xz"
+    "49a05f8b3e79df049aab0542dcd254db49272646218b21a810effac0b2ad70f8 2267 golang-github-nicholas-fedor-shoutrrr_0.25.1+dfsg-1.dsc 38516e9801a093929a8445daa6dba9fe696de0b4d32a329ab7c993fcc17334de 3989224 golang-github-nicholas-fedor-shoutrrr_0.25.1+dfsg.orig.tar.xz c5164cc29985ab47420b2eea7ed996329a575d504919e6525f715b19793db406 3016 golang-github-nicholas-fedor-shoutrrr_0.25.1+dfsg-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/g/golang-github-nicholas-fedor-shoutrrr"
   ],
   "Files": [
-    "ddd418d8f861dda5d90f41d94f2b9968 2239 golang-github-nicholas-fedor-shoutrrr_0.22.1+dfsg-1.dsc 6599c0b991a1e01a90bc9d4fd1b38ced 3735772 golang-github-nicholas-fedor-shoutrrr_0.22.1+dfsg.orig.tar.xz 4d50837bbd03e141083ce1ded322c265 2976 golang-github-nicholas-fedor-shoutrrr_0.22.1+dfsg-1.debian.tar.xz"
+    "3c02118958b12b7d5cc85db2a68067a4 2267 golang-github-nicholas-fedor-shoutrrr_0.25.1+dfsg-1.dsc 04b9215edc2ca2c3c39f8135aea973c7 3989224 golang-github-nicholas-fedor-shoutrrr_0.25.1+dfsg.orig.tar.xz d5118aa49c3360cf4bf5598b5beae14d 3016 golang-github-nicholas-fedor-shoutrrr_0.25.1+dfsg-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -54,6 +54,6 @@
     "https://forgejo.debian.net/golang/golang-github-nicholas-fedor-shoutrrr"
   ],
   "Version": [
-    "0.22.1+dfsg-1"
+    "0.25.1+dfsg-1"
   ]
 }

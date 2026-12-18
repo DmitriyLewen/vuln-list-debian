@@ -9,13 +9,13 @@
     "cmake, debhelper-compat (= 13), libomp-dev [amd64 arm64 armhf i386 loong64 ppc64el riscv64 ppc64], ninja-build"
   ],
   "Checksums-Sha256": [
-    "f57ac12fe52427ad94de55c2f6c49893fbf563139b1a20ceb45e6a274a1727fa 2217 aklomp-base64_0.5.2-4.dsc 3089d41bb1f9d90e9f3aa97ccae112315acda8881a651c65fa656b0c70110a0f 105592 aklomp-base64_0.5.2.orig.tar.gz 2c281fff219d8d0335e4671df5c26946c48d651963cba8a861c22da4ad11e4bc 4948 aklomp-base64_0.5.2-4.debian.tar.xz"
+    "2dac2f0280f9d33ba0dc6b748bcb94eedcaadb8712af0bb8ff63dd6913f64745 2217 aklomp-base64_0.6.0-1.dsc d0de5bb47e1179cee1963fb6d1c9323a78ae5bfad84a66cd538a5d44db34d87e 112031 aklomp-base64_0.6.0.orig.tar.gz f6a198e9e6f4d2d10d10935d9beb074f32044b44cfefa3b0c7723f196a50225f 4992 aklomp-base64_0.6.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/a/aklomp-base64"
   ],
   "Files": [
-    "41e50f7722d3577d39f38eec89e71fc6 2217 aklomp-base64_0.5.2-4.dsc 995bc1251518b4717a0d67cadae566ea 105592 aklomp-base64_0.5.2.orig.tar.gz 0541b593b92951d8cc118c2be4917796 4948 aklomp-base64_0.5.2-4.debian.tar.xz"
+    "795aa4b99810215a108a1599fbaf7e37 2217 aklomp-base64_0.6.0-1.dsc 9877ca9f8cb1bfb8e2e2e890f8e456c1 112031 aklomp-base64_0.6.0.orig.tar.gz 0e556a6e1a89fd88b8380910f8e3b325 4992 aklomp-base64_0.6.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/debian/aklomp-base64.git"
   ],
   "Version": [
-    "0.5.2-4"
+    "0.6.0-1"
   ]
 }

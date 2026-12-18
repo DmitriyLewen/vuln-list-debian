@@ -12,13 +12,13 @@
     "ghc-doc, libghc-unicode-data-doc, libghc-unicode-transforms-doc"
   ],
   "Checksums-Sha256": [
-    "792953e3b5d727920a81805026defe38f19a574078f55c2d7433f663ecd52c78 2733 haskell-commonmark_0.3-1.dsc cbc892149a1daa4b8dd8a75b624872361b289a27047b12a49e7f568b7a40eeeb 105711 haskell-commonmark_0.3.orig.tar.gz 584233a602258e7b04d65888e657714ef941e9ffbedf9b16c32e89b3ea31bd8d 3280 haskell-commonmark_0.3-1.debian.tar.xz"
+    "8b063937332113044e2eedbfe2326836badcec2bde753db0a07dc56c8fce902d 2747 haskell-commonmark_0.3.2-2.dsc ba4232bdbb529d6869d9eef3100ee8f2252254b79a983c560744c305c9d20e60 109064 haskell-commonmark_0.3.2.orig.tar.gz 8e1ef69d08500191db5562a9bc6425cc7ff6fff8b6bf9b9e1f569578a2c8002e 3704 haskell-commonmark_0.3.2-2.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/h/haskell-commonmark"
   ],
   "Files": [
-    "b015571a3f1f043cf0e9f8778364fcc6 2733 haskell-commonmark_0.3-1.dsc e21cb170481fe8b0abb7d60888abc76c 105711 haskell-commonmark_0.3.orig.tar.gz e937f4f1fae67ba0db91448e783b4495 3280 haskell-commonmark_0.3-1.debian.tar.xz"
+    "84dc7581bff1c1297a04e9f604862666 2747 haskell-commonmark_0.3.2-2.dsc 5c68386f5a4d931e7b0982e775c365ce 109064 haskell-commonmark_0.3.2.orig.tar.gz 8b0ec3cbf0bf03de72b9dc988e513264 3704 haskell-commonmark_0.3.2-2.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/haskell-team/DHG_packages.git [p/haskell-commonmark]"
   ],
   "Version": [
-    "0.3-1"
+    "0.3.2-2"
   ]
 }

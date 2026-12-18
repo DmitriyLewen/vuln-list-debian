@@ -9,13 +9,13 @@
     "debhelper-compat (= 14), dh-sequence-single-binary, cmake (\u003e= 3.7), deepin-gettext-tools, libdtk6core-dev, libdtk6gui-dev, libdtk6widget-dev, libgcrypt20-dev, libgtest-dev, libical-dev, pkgconf, qt6-base-dev, qt6-tools-dev, qt6-tools-dev-tools, qt6-svg-dev"
   ],
   "Checksums-Sha256": [
-    "01cbb390f2b8add2488deb51a08b3b0cb1e0aa56ce858e1be788486825be3b9b 2400 dde-calendar_6.5.42-2.dsc 65f60a8f2b7f05b6073951e7df4b91e4c4cfed297652186a78eabcd89685b5e0 3743334 dde-calendar_6.5.42.orig.tar.gz 13abf4aa1cf862ce8e9416355f29b7263d2323ee72858b8158ef8dcd177654df 5488 dde-calendar_6.5.42-2.debian.tar.xz"
+    "ea7882e685abbb2501af47156f2518070a343c4a11794acee48f592ac00b2831 2400 dde-calendar_6.6.10-1.dsc 703aec1aef75351aa0695db80d0fbaf0b23878395222d08c3254a3f1055b65ce 4352793 dde-calendar_6.6.10.orig.tar.gz 82ba4c3c540952b735debd5e9167f9b7e93c38de63ab88f51147017bd22f8113 8256 dde-calendar_6.6.10-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/d/dde-calendar"
   ],
   "Files": [
-    "2f6f210a16a8dc0186e6aa407177f193 2400 dde-calendar_6.5.42-2.dsc 86c0c3b5000df3a4bf6e3a80b4e47f07 3743334 dde-calendar_6.5.42.orig.tar.gz a701b95e465168b417dd3679a4e822e7 5488 dde-calendar_6.5.42-2.debian.tar.xz"
+    "55b160f20d1f2c01afe6a2d4b2c9c4a9 2400 dde-calendar_6.6.10-1.dsc c695a3c3537be94447b3b6fa9b27bb41 4352793 dde-calendar_6.6.10.orig.tar.gz f9aca90f1a9f4f3d1f8e88d156f3ace7 8256 dde-calendar_6.6.10-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/pkg-deepin-team/dde-calendar.git"
   ],
   "Version": [
-    "6.5.42-2"
+    "6.6.10-1"
   ]
 }

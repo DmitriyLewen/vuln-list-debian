@@ -6,16 +6,16 @@
     "gant"
   ],
   "Build-Depends": [
-    "ant, gradle-debian-helper, debhelper-compat (= 13), default-jdk-headless | default-jdk"
+    "debhelper-compat (= 13), ant, default-jdk-headless | default-jdk, gradle-debian-helper"
   ],
   "Checksums-Sha256": [
-    "63ee9f6ccecadd56469f12e91e75313948344daa547912479a8f0f372fc5a416 1993 gant_1.9.11-8.dsc f1cb6826a114fa491fded9a4b797d005bbe1c0b9bc0d1daa013478d9e5532976 86392 gant_1.9.11.orig.tar.xz 935410ed6958b1a6f920b527d9aed16d3716dfed3d783df1f4035ab41f2f8d91 5336 gant_1.9.11-8.debian.tar.xz"
+    "573299bcc21b5bf3dfc58a99d2931303b779ea822122e42be176bca25cf1c0fe 1957 gant_1.9.11-11.dsc f1cb6826a114fa491fded9a4b797d005bbe1c0b9bc0d1daa013478d9e5532976 86392 gant_1.9.11.orig.tar.xz b43c09b2b415095a632848b4ffd6873f149770d8f758a5598a8dd5da5a8b56d6 6948 gant_1.9.11-11.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/g/gant"
   ],
   "Files": [
-    "026fb205188de6c970dbf60251ef11ab 1993 gant_1.9.11-8.dsc a78c96e12c771710444ff80879bdaf72 86392 gant_1.9.11.orig.tar.xz 6d8361ddbd006822b8ee6a81769847cd 5336 gant_1.9.11-8.debian.tar.xz"
+    "b6e3c6c43814b81a8751c91531f0034c 1957 gant_1.9.11-11.dsc a78c96e12c771710444ff80879bdaf72 86392 gant_1.9.11.orig.tar.xz 359758eacda5508e771e63bbf02e4309 6948 gant_1.9.11-11.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -39,10 +39,10 @@
     "devel"
   ],
   "Standards-Version": [
-    "4.5.1"
+    "4.7.4"
   ],
   "Uploaders": [
-    "Varun Hiremath \u003cvarun@debian.org\u003e, Torsten Werner \u003ctwerner@debian.org\u003e"
+    "Emmanuel Bourg \u003cebourg@apache.org\u003e"
   ],
   "Vcs-Browser": [
     "https://salsa.debian.org/java-team/gant"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/java-team/gant.git"
   ],
   "Version": [
-    "1.9.11-8"
+    "1.9.11-11"
   ]
 }

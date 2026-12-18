@@ -6,16 +6,16 @@
     "pngmeta"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), libpng-dev, zlib1g-dev"
+    "debhelper-compat (= 14), dh-sequence-single-binary, libpng-dev, zlib1g-dev"
   ],
   "Checksums-Sha256": [
-    "597366d01e7b543893b5ad0a5aa83fb6b2bd332a9b7d048157905a299ce2e1d0 1977 pngmeta_1.11-11.dsc ca37f7d4c6ab655a7275616c17a86ad646c801c950b169c7f8553d6bacaa35ad 71094 pngmeta_1.11.orig.tar.gz 4f5894ba77a299898c4f9452512b045e4e06b198d152e7a60be00212133953da 8752 pngmeta_1.11-11.debian.tar.xz"
+    "ce6d32352899d459d9d9c58b0e973caea7bd199f27672543ca40b9461c491c52 2003 pngmeta_1.11.0.1-1.dsc 4f740d12cf5d803e321b2cb3afb1b1c1897f16cdd0167a56595db79fbbd8bc66 39860 pngmeta_1.11.0.1.orig.tar.gz 5d5983f8532ac9dcd3319f8e2fb468e1c58672c9b79fec3c2ddfa215651bf64d 9424 pngmeta_1.11.0.1-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/p/pngmeta"
   ],
   "Files": [
-    "261b57f9878f15f154cbfb9bb05e1435 1977 pngmeta_1.11-11.dsc 89b1692b3c9136bb3f1198615f053a6a 71094 pngmeta_1.11.orig.tar.gz 82d366a94f136fe1cb6ff9a3d8473a67 8752 pngmeta_1.11-11.debian.tar.xz"
+    "1569ebc67dc219c54198922467e88db8 2003 pngmeta_1.11.0.1-1.dsc 5d495f7668f7ccc64a1576c8cfd15506 39860 pngmeta_1.11.0.1.orig.tar.gz ed6b9597d37bf5e0a8dd883490eb3866 9424 pngmeta_1.11.0.1-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/debian-phototools-team/pngmeta.git"
   ],
   "Version": [
-    "1.11-11"
+    "1.11.0.1-1"
   ]
 }

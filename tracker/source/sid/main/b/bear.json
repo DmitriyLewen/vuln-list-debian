@@ -6,16 +6,16 @@
     "bear"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 14), dh-shell-completions, dh-rust, cargo, rustc, lld, librust-thiserror-dev, librust-anyhow-dev, librust-serde-dev, librust-serde-json-dev, librust-crossbeam-channel-dev, librust-clap-dev, librust-clap-complete-dev, librust-log-dev, librust-serde-saphyr-dev, librust-env-logger-dev, librust-shell-words-dev, librust-tempfile-dev, librust-signal-hook-dev, librust-regex-lite-dev, librust-libc-dev, librust-errno-dev, librust-ctor-dev, librust-which-dev, librust-cc-dev, librust-assert-cmd-dev, librust-assert-fs-dev, librust-predicates-dev, librust-mockall-dev, librust-insta-dev, librust-proptest-dev, librust-encoding-rs-dev, librust-glob-dev, procps \u003c!nocheck\u003e"
+    "debhelper-compat (= 14), dh-shell-completions, dh-rust, cargo, rustc, lld, librust-thiserror-dev, librust-anyhow-dev, librust-serde-dev, librust-serde-json-dev, librust-crossbeam-channel-dev, librust-clap-dev, librust-clap-complete-dev, librust-log-dev, librust-serde-saphyr-dev (\u003e= 2.0), librust-env-logger-dev, librust-shell-words-dev, librust-tempfile-dev, librust-signal-hook-dev, librust-regex-lite-dev, librust-libc-dev, librust-errno-dev, librust-ctor-dev, librust-which-dev, librust-cc-dev, librust-assert-cmd-dev, librust-assert-fs-dev, librust-predicates-dev, librust-mockall-dev, librust-insta-dev, librust-proptest-dev, librust-encoding-rs-dev, librust-glob-dev, procps \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "aeb0aaeaf0296639652111a0a77b534df9d9fd492d780e305e7b84bc8a2771e1 2562 bear_4.2.3-1.dsc 8c7a8d3ec09047b56789d1e44394107935bc3f7c6ec8b98b2e3168b6ba24b6f7 705018 bear_4.2.3.orig.tar.gz 279f85900b2eb492ad5578cf438ae512c295b4c5f2fbbe3b602cb62a425d09ab 6196 bear_4.2.3-1.debian.tar.xz"
+    "95d4b965fdebdb962f9bba696680bb49bb5efc81b6ac1a2a5ef6cb19c8307850 2571 bear_4.3.0-1.dsc cc529480c5cbc041ba09b52e0eb21bac19f7e7ceb2e82dbba6eac48e6cc06c00 815984 bear_4.3.0.orig.tar.gz cecb1a5079b5d0db5eb560646b08da29c6a75fc14bd325f687395e9081e9cbd2 6588 bear_4.3.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/b/bear"
   ],
   "Files": [
-    "d5d77184e41886f13272f3f57cab1dd8 2562 bear_4.2.3-1.dsc 59d8b23f48a2c4962b8dfae0b0b945d8 705018 bear_4.2.3.orig.tar.gz 7027b1006653db32a0f8f1ff978b7c28 6196 bear_4.2.3-1.debian.tar.xz"
+    "54f5d71e947518276e84598d5b7e0f94 2571 bear_4.3.0-1.dsc 5993df9a552cf6462488aadbf7a34df5 815984 bear_4.3.0.orig.tar.gz 8287f6acc780802ca502dd0f6b0a603a 6588 bear_4.3.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/debian/bear.git"
   ],
   "Version": [
-    "4.2.3-1"
+    "4.3.0-1"
   ]
 }

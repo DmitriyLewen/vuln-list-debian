@@ -3,19 +3,19 @@
     "any"
   ],
   "Binary": [
-    "libzxc-dev, libzxc5, zxc"
+    "libzxc-dev, libzxc6, zxc"
   ],
   "Build-Depends": [
     "debhelper-compat (= 13), cmake"
   ],
   "Checksums-Sha256": [
-    "f0de3f4ad99e4a6e49e73410cd17362f1c1efb3ce8dea07946edc63faafdc02e 1881 zxc_0.15.0-1.dsc 4bf58a5915b7bfec7718ebc1f386a88c95065a311577bf4f04433b605e719334 1022120 zxc_0.15.0.orig.tar.gz fcc08d0433baf378a15222af65f1d601c167fa746053c7add0b7c070ac65c487 7736 zxc_0.15.0-1.debian.tar.xz"
+    "0e0d437b75fd4f245ee1ad915abdcd8ea3f1efb2aeeca5b91d83163ac1be0442 1871 zxc_1.0.3-1.dsc dbc9dbe3b656eeb469fb8ed03226aba758e9115912bf8b84ee615bea3217bb25 914390 zxc_1.0.3.orig.tar.gz 94d0cb6e81747e6277e64b4068a163ec90067b77cbc3b78f93dac3c0f6c74ecc 7804 zxc_1.0.3-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/z/zxc"
   ],
   "Files": [
-    "4bce600a5f956f77f183ac4e9d53452a 1881 zxc_0.15.0-1.dsc 71213f71708cc73215f08e30757a9aec 1022120 zxc_0.15.0.orig.tar.gz 894befca83d3c985596fbdd782622fa0 7736 zxc_0.15.0-1.debian.tar.xz"
+    "9976910c0db418a59af8488da2107ca6 1871 zxc_1.0.3-1.dsc b1aa24ea36d0f3a2b8e8ae7978c1028d 914390 zxc_1.0.3.orig.tar.gz 3c71467f2a94cf7aadd7af8b23e8e533 7804 zxc_1.0.3-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -30,7 +30,7 @@
     "zxc"
   ],
   "Package-List": [
-    "libzxc-dev deb libdevel optional arch=any libzxc5 deb libs optional arch=any zxc deb utils optional arch=any"
+    "libzxc-dev deb libdevel optional arch=any libzxc6 deb libs optional arch=any zxc deb utils optional arch=any"
   ],
   "Priority": [
     "optional"
@@ -48,6 +48,6 @@
     "https://salsa.debian.org/debian/zxc.git"
   ],
   "Version": [
-    "0.15.0-1"
+    "1.0.3-1"
   ]
 }

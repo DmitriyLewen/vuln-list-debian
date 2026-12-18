@@ -3,19 +3,19 @@
     "any all"
   ],
   "Binary": [
-    "kirigami-addons-data, kirigami-addons-dev, libkirigamiaddonscomponents6, libkirigamiaddonsstatefulapp6, libkirigamiapp6, qml6-module-org-kde-kirigamiaddons-actions, qml6-module-org-kde-kirigamiaddons-components, qml6-module-org-kde-kirigamiaddons-datetime, qml6-module-org-kde-kirigamiaddons-delegates, qml6-module-org-kde-kirigamiaddons-formcard, qml6-module-org-kde-kirigamiaddons-labs-components, qml6-module-org-kde-kirigamiaddons-onboarding, qml6-module-org-kde-kirigamiaddons-settings, qml6-module-org-kde-kirigamiaddons-sounds, qml6-module-org-kde-kirigamiaddons-statefulapp, qml6-module-org-kde-kirigamiaddons-tableview, qml6-module-org-kde-kirigamiaddons-treeview"
+    "kirigami-addons-data, kirigami-addons-dev, libkirigamiaddonscomponents6, libkirigamiaddonsstatefulapp6, libkirigamiapp6, qml6-module-org-kde-kirigamiaddons-actions, qml6-module-org-kde-kirigamiaddons-components, qml6-module-org-kde-kirigamiaddons-datetime, qml6-module-org-kde-kirigamiaddons-delegates, qml6-module-org-kde-kirigamiaddons-formcard, qml6-module-org-kde-kirigamiaddons-labs-components, qml6-module-org-kde-kirigamiaddons-onboarding, qml6-module-org-kde-kirigamiaddons-private, qml6-module-org-kde-kirigamiaddons-settings, qml6-module-org-kde-kirigamiaddons-sounds, qml6-module-org-kde-kirigamiaddons-statefulapp, qml6-module-org-kde-kirigamiaddons-tableview, qml6-module-org-kde-kirigamiaddons-treeview"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 14), dh-sequence-kf6, dh-sequence-pkgkde-symbolshelper, dh-sequence-qmldeps, dh-sequence-sodeps, cmake (\u003e= 3.29~), extra-cmake-modules (\u003e= 6.25.0~), libkf6colorscheme-dev (\u003e= 6.25.0-~), libkf6config-dev (\u003e= 6.25.0~), libkf6coreaddons-dev (\u003e= 6.25.0~), libkf6crash-dev (\u003e= 6.25.0-~), libkf6globalaccel-dev (\u003e= 6.25.0~), libkf6guiaddons-dev (\u003e= 6.25.0~), libkf6i18n-dev (\u003e= 6.25.0~), libkf6iconthemes-dev (\u003e= 6.25.0-~), libkirigami-dev (\u003e= 6.25.0~), pkgconf, qml6-module-org-kde-config, qml6-module-org-kde-coreaddons, qml6-module-org-kde-desktop, qml6-module-org-kde-kitemmodels, qml6-module-org-kde-sonnet, qml6-module-qtmultimedia, qt6-base-dev (\u003e= 6.10.0~), qt6-declarative-dev (\u003e= 6.10.0~)"
+    "debhelper-compat (= 14), dh-sequence-kf6, dh-sequence-pkgkde-symbolshelper, dh-sequence-qmldeps, dh-sequence-sodeps, cmake (\u003e= 3.29~), extra-cmake-modules (\u003e= 6.27.0~), libkf6colorscheme-dev (\u003e= 6.27.0~), libkf6config-dev (\u003e= 6.27.0~), libkf6coreaddons-dev (\u003e= 6.27.0~), libkf6crash-dev (\u003e= 6.27.0~), libkf6globalaccel-dev (\u003e= 6.27.0~), libkf6guiaddons-dev (\u003e= 6.27.0~), libkf6i18n-dev (\u003e= 6.27.0~), libkf6iconthemes-dev (\u003e= 6.27.0~), libkirigami-dev (\u003e= 6.27.0~), pkgconf, qml6-module-org-kde-config, qml6-module-org-kde-coreaddons, qml6-module-org-kde-desktop, qml6-module-org-kde-kitemmodels, qml6-module-org-kde-sonnet, qml6-module-qtmultimedia, qt6-base-dev (\u003e= 6.10.0~), qt6-declarative-dev (\u003e= 6.10.0~)"
   ],
   "Checksums-Sha256": [
-    "252bd3460244f9546a641fa5350effd2258a353a6fef4800d2e8089adb48ff38 4784 kirigami-addons_1.15.0-1.dsc 82436c7589cdab2e2ee6b2e7d5ab3bedfa049fa7ded5498c01a90a04b9cdbbb3 3087076 kirigami-addons_1.15.0.orig.tar.xz 866db981147b4600bbb57365242fb56dcf941917480fe19aafe1d72c88668973 488 kirigami-addons_1.15.0.orig.tar.xz.asc e82a273c1314695ac648d00e6dbbe3f591ca673cd20485217cd1f005396faefc 21792 kirigami-addons_1.15.0-1.debian.tar.xz"
+    "b5ea9e7ad552fe734cbc8c5f171e0e0a99448ede3f98e30c6e140993a9bbe2b5 4896 kirigami-addons_1.16.2-1.dsc 71e5c4dcadfb73547450bae0f8bfe3688832045aa7a84e5b9027fe9d810a9673 3121148 kirigami-addons_1.16.2.orig.tar.xz 2ba73097f763034855b2759d841f75b9599547b811461b70f86a29d98e2178c9 488 kirigami-addons_1.16.2.orig.tar.xz.asc 6f8ad2b0021eb2367bb7f26a28ad8c952274bd9e6dcf62cdfb31ec904c4e17c3 22292 kirigami-addons_1.16.2-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/k/kirigami-addons"
   ],
   "Files": [
-    "b150db20cc53247cc5b5a7a62fa5d1c9 4784 kirigami-addons_1.15.0-1.dsc 458b64d6c143c44c2e12f80922e8e274 3087076 kirigami-addons_1.15.0.orig.tar.xz da0d6eadc892fb0d2e81896d05b31dd5 488 kirigami-addons_1.15.0.orig.tar.xz.asc 060e2d4f74d189d2bef73cdea0ff5a24 21792 kirigami-addons_1.15.0-1.debian.tar.xz"
+    "7bb29d7c6401f0b6f49d6c3473cde4e1 4896 kirigami-addons_1.16.2-1.dsc eef8cdb70ad1ead1683017960041c3d2 3121148 kirigami-addons_1.16.2.orig.tar.xz 8c4a9ddb49b066089877c889e3f4233a 488 kirigami-addons_1.16.2.orig.tar.xz.asc 822c09b9c8c5718c8217ae6116b967e1 22292 kirigami-addons_1.16.2-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -30,7 +30,7 @@
     "kirigami-addons"
   ],
   "Package-List": [
-    "kirigami-addons-data deb libs optional arch=all kirigami-addons-dev deb libdevel optional arch=any libkirigamiaddonscomponents6 deb libs optional arch=any libkirigamiaddonsstatefulapp6 deb libs optional arch=any libkirigamiapp6 deb libs optional arch=any qml6-module-org-kde-kirigamiaddons-actions deb libs optional arch=any qml6-module-org-kde-kirigamiaddons-components deb libs optional arch=any qml6-module-org-kde-kirigamiaddons-datetime deb libs optional arch=any qml6-module-org-kde-kirigamiaddons-delegates deb libs optional arch=any qml6-module-org-kde-kirigamiaddons-formcard deb libs optional arch=any qml6-module-org-kde-kirigamiaddons-labs-components deb libs optional arch=any qml6-module-org-kde-kirigamiaddons-onboarding deb libs optional arch=any qml6-module-org-kde-kirigamiaddons-settings deb libs optional arch=any qml6-module-org-kde-kirigamiaddons-sounds deb libs optional arch=any qml6-module-org-kde-kirigamiaddons-statefulapp deb libs optional arch=any qml6-module-org-kde-kirigamiaddons-tableview deb libs optional arch=any qml6-module-org-kde-kirigamiaddons-treeview deb libs optional arch=any"
+    "kirigami-addons-data deb libs optional arch=all kirigami-addons-dev deb libdevel optional arch=any libkirigamiaddonscomponents6 deb libs optional arch=any libkirigamiaddonsstatefulapp6 deb libs optional arch=any libkirigamiapp6 deb libs optional arch=any qml6-module-org-kde-kirigamiaddons-actions deb libs optional arch=any qml6-module-org-kde-kirigamiaddons-components deb libs optional arch=any qml6-module-org-kde-kirigamiaddons-datetime deb libs optional arch=any qml6-module-org-kde-kirigamiaddons-delegates deb libs optional arch=any qml6-module-org-kde-kirigamiaddons-formcard deb libs optional arch=any qml6-module-org-kde-kirigamiaddons-labs-components deb libs optional arch=any qml6-module-org-kde-kirigamiaddons-onboarding deb libs optional arch=any qml6-module-org-kde-kirigamiaddons-private deb libs optional arch=any qml6-module-org-kde-kirigamiaddons-settings deb libs optional arch=any qml6-module-org-kde-kirigamiaddons-sounds deb libs optional arch=any qml6-module-org-kde-kirigamiaddons-statefulapp deb libs optional arch=any qml6-module-org-kde-kirigamiaddons-tableview deb libs optional arch=any qml6-module-org-kde-kirigamiaddons-treeview deb libs optional arch=any"
   ],
   "Priority": [
     "optional"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/qt-kde-team/extras/kirigami-addons.git"
   ],
   "Version": [
-    "1.15.0-1"
+    "1.16.2-1"
   ]
 }

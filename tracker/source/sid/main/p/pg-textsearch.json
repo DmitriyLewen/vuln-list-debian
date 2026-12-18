@@ -3,19 +3,19 @@
     "any"
   ],
   "Binary": [
-    "postgresql-18-pg-textsearch"
+    "postgresql-19-pg-textsearch"
   ],
   "Build-Depends": [
     "architecture-is-64-bit \u003c!pkg.postgresql.32-bit\u003e, debhelper-compat (= 13), postgresql-all \u003c!nocheck\u003e, postgresql-server-dev-all (\u003e= 217~), python3"
   ],
   "Checksums-Sha256": [
-    "32e073e7a01eced7b9772b4d18fc71f2f0949529d3b264589b869c7177bf0319 2244 pg-textsearch_1.5.1-3.dsc c4c09c2cb23ba7e5e3b34d0bbfef2bf452427a4bc32f5507fd25b84f0a5c2012 2297821 pg-textsearch_1.5.1.orig.tar.gz 9e20b300265608bed46431cfaa6b6ce98a74b31f8dd7eb3ab3c1ec5500aaa694 2976 pg-textsearch_1.5.1-3.debian.tar.xz"
+    "6422f9b5ac2bfd655f7dc698ba760b675489cdf6daf07c12988d8a0c47e546bb 2278 pg-textsearch_1.6.1+dfsg-1.dsc fc4a4d0b921d236ef1f613aa88d376792c9a75e2552691ee4bf18b01f2f25d65 1281332 pg-textsearch_1.6.1+dfsg.orig.tar.xz 0a761efd4782b7bd5ff9d5102a708cd5d3967f82b2a786126fe7823a021f283f 3688 pg-textsearch_1.6.1+dfsg-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/p/pg-textsearch"
   ],
   "Files": [
-    "97d8c9870d53d2694d625fb7f150e7c5 2244 pg-textsearch_1.5.1-3.dsc 9e9fc3145fb2825c1f80b333a7748392 2297821 pg-textsearch_1.5.1.orig.tar.gz a1bfca476d58b5221a0da7f67bae977a 2976 pg-textsearch_1.5.1-3.debian.tar.xz"
+    "f8d0dc18e3e59628fb10e3dba41f29f1 2278 pg-textsearch_1.6.1+dfsg-1.dsc ce0245619e838b939a10726f0f1796c5 1281332 pg-textsearch_1.6.1+dfsg.orig.tar.xz 9ed7199120ff0e32eb542b35ee6ed016 3688 pg-textsearch_1.6.1+dfsg-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -30,7 +30,7 @@
     "pg-textsearch"
   ],
   "Package-List": [
-    "postgresql-18-pg-textsearch deb database optional arch=any"
+    "postgresql-19-pg-textsearch deb database optional arch=any"
   ],
   "Priority": [
     "optional"
@@ -45,7 +45,7 @@
     "autopkgtest"
   ],
   "Testsuite-Triggers": [
-    "build-essential, postgresql-common-dev, postgresql-server-dev-all, python3"
+    "build-essential, postgresql-common-dev, postgresql-server-dev-19, python3"
   ],
   "Uploaders": [
     "Christoph Berg \u003cmyon@debian.org\u003e"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/postgresql/pg-textsearch.git"
   ],
   "Version": [
-    "1.5.1-3"
+    "1.6.1+dfsg-1"
   ]
 }

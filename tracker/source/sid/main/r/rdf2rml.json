@@ -6,16 +6,16 @@
     "rdf2rml"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), libfindbin-libs-perl \u003c!nocheck\u003e, libpath-tiny-perl \u003c!nocheck\u003e, librdf-query-perl \u003c!nocheck\u003e, librdf-trine-perl \u003c!nocheck\u003e, libtest-file-contents-perl \u003c!nocheck\u003e, libtest-script-perl \u003c!nocheck\u003e, pandoc \u003c!nodoc\u003e, perl \u003c!nocheck\u003e"
+    "debhelper-compat (= 14), dh-sequence-single-binary, libattean-perl (\u003e= 0.042) \u003c!nocheck\u003e, libfindbin-libs-perl \u003c!nocheck\u003e, libpath-tiny-perl \u003c!nocheck\u003e, libtest-file-contents-perl \u003c!nocheck\u003e, libtest-script-perl \u003c!nocheck\u003e, pandoc \u003c!nodoc\u003e, perl \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "0ac05bb22a3d9bf2b190a4a6c52f00dea5c00788e0fa75d39822e17d6fd71a47 2221 rdf2rml_0~20250711+dfsg-1.dsc edf06628630dc213d2e73b0cf5e93321714760e89e09b2652a220c98844fc556 5468440 rdf2rml_0~20250711+dfsg.orig.tar.xz 5f6e0ba8ef433ca3eec704d51d0abd94835fb1dea058cc622b304d2a3524b219 53388 rdf2rml_0~20250711+dfsg-1.debian.tar.xz"
+    "fcb14f1da1dea089fcd3f9b2e281173b8fda1e492dd2c9fd77d564db42aa3281 2095 rdf2rml_1.0.0+ds-1.dsc 192b7463996b683096a8b42227bac9c7aaa699aa2dacd86acbfdd1ba1e686115 6903300 rdf2rml_1.0.0+ds.orig.tar.xz c6ed1700f0c2cc27dd1bb31d447bdec41aec0ccb9bc32f4c6003bf47694b512d 64684 rdf2rml_1.0.0+ds-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/rdf2rml"
   ],
   "Files": [
-    "d7bb75949c3d4cdeb29e364918e59e1c 2221 rdf2rml_0~20250711+dfsg-1.dsc a05a8856a9859020bcfa45b1e82808f7 5468440 rdf2rml_0~20250711+dfsg.orig.tar.xz e0f586d4bca9cda43b5851ece74e2af8 53388 rdf2rml_0~20250711+dfsg-1.debian.tar.xz"
+    "56ddf64957fbe74b1610a3d510b28887 2095 rdf2rml_1.0.0+ds-1.dsc 9ddeac409dc45d375c1f8bf6f4f43bdb 6903300 rdf2rml_1.0.0+ds.orig.tar.xz 2eb472fec8c2a5f48c998a326824b35a 64684 rdf2rml_1.0.0+ds-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -39,7 +39,7 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.7.2"
+    "4.7.4"
   ],
   "Vcs-Browser": [
     "https://salsa.debian.org/debian/rdf2rml"
@@ -48,6 +48,6 @@
     "https://salsa.debian.org/debian/rdf2rml.git"
   ],
   "Version": [
-    "0~20250711+dfsg-1"
+    "1.0.0+ds-1"
   ]
 }

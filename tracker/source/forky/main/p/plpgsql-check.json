@@ -3,19 +3,19 @@
     "any"
   ],
   "Binary": [
-    "postgresql-18-plpgsql-check"
+    "postgresql-19-plpgsql-check"
   ],
   "Build-Depends": [
     "debhelper-compat (= 13), architecture-is-64-bit \u003c!pkg.postgresql.32-bit\u003e, libicu-dev, postgresql-all \u003c!nocheck\u003e, postgresql-server-dev-all"
   ],
   "Checksums-Sha256": [
-    "5c53fbf1c8f2d748315742c23d651ce80d1a494ab843975e9d127eb326fc3fad 2244 plpgsql-check_2.10.16-1.dsc e8a31eaa6ccabf7473e3fb5214272aba4de9e2ccf87ab086eb7467b311864960 399443 plpgsql-check_2.10.16.orig.tar.gz 8771f573471a9cfe8441de38c2511afb47484f0da5fc33f6a35871bcbd92e227 4040 plpgsql-check_2.10.16-1.debian.tar.xz"
+    "a3783c2d6ef2c2933d349adf07ad82c2aaa319d87d5df9bcb9d585f3aed62045 2237 plpgsql-check_2.12.1-1.dsc 946daf9586b9ff9ce1e64ea2ff68873d4ee63d9cb665134f0cd2e9a1ffd85a1f 447261 plpgsql-check_2.12.1.orig.tar.gz e7a06b1749a1ba48aef7ffd5898a0d8bccf256784d985f19001cba0c520b62f5 4120 plpgsql-check_2.12.1-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/p/plpgsql-check"
   ],
   "Files": [
-    "77324d8513ddaf783d88e56b9914e907 2244 plpgsql-check_2.10.16-1.dsc 72bc3b6f94c86e120ab3975569dbb581 399443 plpgsql-check_2.10.16.orig.tar.gz 259b36aac993919ee82812d5461d398e 4040 plpgsql-check_2.10.16-1.debian.tar.xz"
+    "304f8f6f2a6419c7998ddce033e04b40 2237 plpgsql-check_2.12.1-1.dsc 09a58ede7f05a952f9c5bd4f0c9231eb 447261 plpgsql-check_2.12.1.orig.tar.gz 207ce1905dd81e78cc4f64d6d2dfc0d4 4120 plpgsql-check_2.12.1-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -30,7 +30,7 @@
     "plpgsql-check"
   ],
   "Package-List": [
-    "postgresql-18-plpgsql-check deb database optional arch=any"
+    "postgresql-19-plpgsql-check deb database optional arch=any"
   ],
   "Priority": [
     "extra"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/postgresql/plpgsql-check.git"
   ],
   "Version": [
-    "2.10.16-1"
+    "2.12.1-1"
   ]
 }

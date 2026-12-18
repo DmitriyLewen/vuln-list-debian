@@ -1,0 +1,62 @@
+{
+  "Architecture": [
+    "any"
+  ],
+  "Binary": [
+    "canu"
+  ],
+  "Build-Depends": [
+    "debhelper-compat (= 13), architecture-is-64-bit [!x32], libboost-dev, libmeryl-dev, libsnappy-dev, libparasail-dev, libfilesys-df-perl, mhap, zlib1g-dev, libcurl4-openssl-dev, liblzma-dev, libbz2-dev, libbacktrace-dev, debhelper"
+  ],
+  "Checksums-Sha256": [
+    "afa48fc612d442d562b7687f01b8dc0a7fc6ffb8c794bfc4ccca846911cbcb10 2190 canu_2.3+dfsg2-1.dsc a90f83bfe9d4ba35b1994754c1a4be1c1505ae509757926ee820a97ca59227e4 1807464 canu_2.3+dfsg2.orig.tar.xz 1cbb94b34e0d406d1904ce32f3aace4f239e065b401cf5fcd4dbb46ce3681b59 13708 canu_2.3+dfsg2-1.debian.tar.xz"
+  ],
+  "Directory": [
+    "pool/main/c/canu"
+  ],
+  "Files": [
+    "37c077a32fa6d0c0d2078e8d51d65c44 2190 canu_2.3+dfsg2-1.dsc 57938a4ad5fd149ec91563ad2c70988b 1807464 canu_2.3+dfsg2.orig.tar.xz cb1cf52117cf5a3fca019872773bd435 13708 canu_2.3+dfsg2-1.debian.tar.xz"
+  ],
+  "Format": [
+    "3.0 (quilt)"
+  ],
+  "Homepage": [
+    "https://canu.readthedocs.org/en/latest/"
+  ],
+  "Maintainer": [
+    "Debian Med Packaging Team \u003cdebian-med-packaging@lists.alioth.debian.org\u003e"
+  ],
+  "Package": [
+    "canu"
+  ],
+  "Package-List": [
+    "canu deb science optional arch=any"
+  ],
+  "Priority": [
+    "optional"
+  ],
+  "Section": [
+    "misc"
+  ],
+  "Standards-Version": [
+    "4.7.4"
+  ],
+  "Testsuite": [
+    "autopkgtest"
+  ],
+  "Testsuite-Triggers": [
+    "curl, procps"
+  ],
+  "Uploaders": [
+    "Charles Plessy \u003cplessy@debian.org\u003e"
+  ],
+  "Vcs-Browser": [
+    "https://salsa.debian.org/med-team/canu"
+  ],
+  "Vcs-Git": [
+    "https://salsa.debian.org/med-team/canu.git"
+  ],
+  "Version": [
+    "2.3+dfsg2-1"
+  ]
+}

@@ -6,16 +6,16 @@
     "kalign"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), libsimde-dev, cmake"
+    "debhelper-compat (= 14), cmake, libsimde-dev, pybuild-plugin-pyproject"
   ],
   "Checksums-Sha256": [
-    "9c48543df9cc547a4ed9701bc9a9342415f92119a9f2c9764c8ecb938fb59ccb 1990 kalign_3.5.1-1.dsc 983bfd7da76010d59c3de3bae3d977cac78642c5eb061009dd12b11b9db5190d 1348723 kalign_3.5.1.orig.tar.gz e33c1b13c89345fbfbe5657eaef496536f86484a31fdcf2d3f8a9b87b66493a4 12684 kalign_3.5.1-1.debian.tar.xz"
+    "7f4930068dcf7cc5f5e8870007932f6d7ea2b8da5ec6e79628063b5fad10d36b 2019 kalign_4.0.0-2.dsc 7a25fdc30bbb4172521164254d2dbe7bd363b68a6872fbb6477e9d1ee9f33acd 10686361 kalign_4.0.0.orig.tar.gz 09e880daff0ed3e72bc28572659f5a8da17f4198eedc997039c04fb8837e7f44 14060 kalign_4.0.0-2.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/k/kalign"
   ],
   "Files": [
-    "84bb4701a479a3d301d18f5c4a4d93ff 1990 kalign_3.5.1-1.dsc f4d965f45b2865f5d2891acb451f5157 1348723 kalign_3.5.1.orig.tar.gz 5a2c33dd57f173cdedd273121a4afc1f 12684 kalign_3.5.1-1.debian.tar.xz"
+    "aa8930638dfa2f9d4cb417d1e9ce6958 2019 kalign_4.0.0-2.dsc c3d1276c764b7214d4e009c55c24810b 10686361 kalign_4.0.0.orig.tar.gz 43a3e081b1ba1b39f6877ae3a2107dc4 14060 kalign_4.0.0-2.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -39,7 +39,7 @@
     "science"
   ],
   "Standards-Version": [
-    "4.7.3"
+    "4.7.4"
   ],
   "Testsuite": [
     "autopkgtest"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/med-team/kalign.git"
   ],
   "Version": [
-    "1:3.5.1-1"
+    "1:4.0.0-2"
   ]
 }

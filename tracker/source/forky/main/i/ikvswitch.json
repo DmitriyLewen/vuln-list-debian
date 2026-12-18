@@ -6,16 +6,16 @@
     "ikvswitch"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 10), openstack-pkg-tools"
+    "debhelper-compat (= 13), openstack-pkg-tools (\u003e= 157~)"
   ],
   "Checksums-Sha256": [
-    "7851c6cb095f6424eed67ae330098e26c390307a551c430f984c679e98a1aed6 1697 ikvswitch_1.0.5.dsc 5c1dd91080b8dce28360fc353642f9b0fe531d4345720547531dcbbca99d757a 15308 ikvswitch_1.0.5.tar.xz"
+    "35d25f1b6e5fb7b38b1bb565f030d3dadc46b5c78c9b9076e63690cc2b3e9b5d 1768 ikvswitch_1.0.8.dsc fbc1e011243829154a6ed884bacd4381285e37fd49c9af787f33144722abe62f 41896 ikvswitch_1.0.8.tar.xz"
   ],
   "Directory": [
     "pool/main/i/ikvswitch"
   ],
   "Files": [
-    "a3739b2b053779384cdcd1b9dbb22d64 1697 ikvswitch_1.0.5.dsc 5e2a66ca2063554d3dec0ee45a6b9096 15308 ikvswitch_1.0.5.tar.xz"
+    "c46cf1b8204287573aa88f7bf430acbe 1768 ikvswitch_1.0.8.dsc e2a3e22533fd61d90328f3c4cd4ed6e6 41896 ikvswitch_1.0.8.tar.xz"
   ],
   "Format": [
     "3.0 (native)"
@@ -39,10 +39,16 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.6.1"
+    "4.7.4"
+  ],
+  "Testsuite": [
+    "autopkgtest"
+  ],
+  "Testsuite-Triggers": [
+    "openstack-pkg-tools"
   ],
   "Uploaders": [
-    "Thomas Goirand \u003czigo@debian.org\u003e,"
+    "Thomas Goirand \u003czigo@debian.org\u003e"
   ],
   "Vcs-Browser": [
     "https://salsa.debian.org/openstack-team/debian/ikvswitch"
@@ -51,6 +57,6 @@
     "https://salsa.debian.org/openstack-team/debian/ikvswitch.git"
   ],
   "Version": [
-    "1.0.5"
+    "1.0.8"
   ]
 }

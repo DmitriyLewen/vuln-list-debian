@@ -9,16 +9,16 @@
     "debhelper-compat (= 13), dh-sequence-cargo"
   ],
   "Build-Depends-Arch": [
-    "cargo:native \u003c!nocheck\u003e, rustc:native (\u003e= 1.80) \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-futures-util-0.3+default-dev \u003c!nocheck\u003e, librust-pastey-0.2+default-dev \u003c!nocheck\u003e, librust-serde-1+default-dev \u003c!nocheck\u003e, librust-serde-1+derive-dev \u003c!nocheck\u003e, librust-tokio-1+default-dev \u003c!nocheck\u003e, librust-tokio-1+macros-dev \u003c!nocheck\u003e, librust-tokio-1+rt-dev \u003c!nocheck\u003e, librust-zbus-5+tokio-dev \u003c!nocheck\u003e, librust-zbus-5-dev \u003c!nocheck\u003e"
+    "cargo:native \u003c!nocheck\u003e, rustc:native (\u003e= 1.89) \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-arc-swap-1+default-dev \u003c!nocheck\u003e, librust-crossbeam-queue-0.3+default-dev \u003c!nocheck\u003e, librust-futures-util-0.3+default-dev \u003c!nocheck\u003e, librust-pastey-0.2+default-dev \u003c!nocheck\u003e, librust-serde-1+default-dev \u003c!nocheck\u003e, librust-serde-1+derive-dev \u003c!nocheck\u003e, librust-tokio-1+default-dev \u003c!nocheck\u003e, librust-tokio-1+macros-dev \u003c!nocheck\u003e, librust-tokio-1+rt-dev \u003c!nocheck\u003e, librust-zbus-6+proxy-dev \u003c!nocheck\u003e, librust-zbus-6+service-dev \u003c!nocheck\u003e, librust-zbus-6+tokio-dev \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "f6c049b6fa29bc10fa5523bed9ff43b845bf7b76d95558491ae8a7b7e27cfb09 2764 rust-ksni_0.3.6-1.dsc 814b44c24cd2cb236c3b8a41c7f08237b452a8e76ecaa81f1cec40b5b678215b 131591 rust-ksni_0.3.6.orig.tar.gz 63c8a829400f6c97eda0ae5a0c0570cddc34e77e616746ddce8049c0adacebc9 3252 rust-ksni_0.3.6-1.debian.tar.xz"
+    "c87106a4b5e49587e95a3e78c40b98d321c63cb94af09753d774c9bca19f01c2 3099 rust-ksni_0.3.8-1.dsc d49a7ac89853917f01d75f6bac3e7c8e282ae621dd63fbbfc50fe331304fa580 153741 rust-ksni_0.3.8.orig.tar.gz de7ed360c1b4676b996ad80463d2ba24ade39c1b997fa579c90a69ed36095b95 12776 rust-ksni_0.3.8-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/rust-ksni"
   ],
   "Files": [
-    "98afdfd60d67444ac2122d7e49b7c4f9 2764 rust-ksni_0.3.6-1.dsc ac10241228aa367e0b72531e4a9f6f4c 131591 rust-ksni_0.3.6.orig.tar.gz e3b587623f1a2aa543c2f5ed613fdb5e 3252 rust-ksni_0.3.6-1.debian.tar.xz"
+    "59f3988705f7bbff7e40f026001f49e5 3099 rust-ksni_0.3.8-1.dsc 07e65d0a58dcf43fb11311ad20605b48 153741 rust-ksni_0.3.8.orig.tar.gz 1820a6f2c0500e6867b4f9ba65edf861 12776 rust-ksni_0.3.8-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -48,7 +48,7 @@
     "autopkgtest"
   ],
   "Testsuite-Triggers": [
-    "dbus-daemon, dh-cargo, librust-ashpd-0.13+async-io-dev, librust-chrono-0.4+default-dev, librust-image-0.25+default-dev, librust-macro-rules-attribute-0.2+default-dev, librust-smol-2+default-dev, librust-smol-macros-0.1+default-dev, librust-zbus-5+blocking-api-dev, rustc"
+    "dbus-daemon, dh-cargo, librust-ashpd-0.13+async-io-dev, librust-chrono-0.4+default-dev, librust-futures-executor-0.3+default-dev, librust-gtk4-0.11+default-dev, librust-image-0.25+default-dev, librust-macro-rules-attribute-0.2+default-dev, librust-smol-2+default-dev, librust-smol-macros-0.1+default-dev, librust-tokio-1+default-dev, librust-tokio-1+process-dev, librust-tokio-1+rt-multi-thread-dev, librust-zbus-6+default-rt-dev, librust-zbus-6+proxy-dev, rustc"
   ],
   "Uploaders": [
     "Simon Quigley \u003ctsimonq2@debian.org\u003e"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/rust-team/debcargo-conf.git [src/ksni]"
   ],
   "Version": [
-    "0.3.6-1"
+    "0.3.8-1"
   ]
 }

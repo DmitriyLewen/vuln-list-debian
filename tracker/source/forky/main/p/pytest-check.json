@@ -9,16 +9,16 @@
     "debhelper-compat (= 14), dh-sequence-python3, python3-all"
   ],
   "Build-Depends-Indep": [
-    "pybuild-plugin-pyproject, python3-hatchling, python3-pytest \u003c!nocheck\u003e"
+    "pybuild-plugin-pyproject, python3-hatchling, python3-pytest \u003c!nocheck\u003e, python3-pytest-run-parallel \u003c!nocheck\u003e, python3-pytest-xdist \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "00371511c785ecf35af84fdf6bf63b62bfc8065e32fb6c36c321206837d2dfc5 2240 pytest-check_2.9.1-1.dsc 9506a12d3a10e369a4c39d3f028fba567ae9921e92c8cd2a533bb834599194c9 40292 pytest-check_2.9.1.orig.tar.gz 833279ac63c9eb94df5bfd495055c3f268231335e3eaf26fddaf2b80adbb9eed 3776 pytest-check_2.9.1-1.debian.tar.xz"
+    "d590e02d6c57fecdc14ebdfdb6ed37901c76aecc1c6e2bb522ba8fa0b608d322 2364 pytest-check_3.2.0-1.dsc 1d8941c2c2bdb4af5ca12f18971c7e6eee8a7c526d731e0f4b58381f7ae34b0e 53587 pytest-check_3.2.0.orig.tar.gz 592a1ca03dbc5f1477850dc01d7da74071c563c43c1ab456757f34628f20f8b8 3980 pytest-check_3.2.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/p/pytest-check"
   ],
   "Files": [
-    "c57b42b7927418040b3338c645aad796 2240 pytest-check_2.9.1-1.dsc 8ce6e79d5b086bcc127ab9cbabfb1c22 40292 pytest-check_2.9.1.orig.tar.gz bb2a9d97578dc68e8bdb61bad853dcd5 3776 pytest-check_2.9.1-1.debian.tar.xz"
+    "4477ed1e52b1b52d9aafe120487d0406 2364 pytest-check_3.2.0-1.dsc e1c25efb36b9f8a8dc19f184c6ea20c1 53587 pytest-check_3.2.0.orig.tar.gz 497088c5c8098efadf50a09fc09f8c8b 3980 pytest-check_3.2.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -48,7 +48,7 @@
     "autopkgtest, autopkgtest-pkg-python"
   ],
   "Testsuite-Triggers": [
-    "python3-all, python3-pytest"
+    "python3-all, python3-pytest, python3-pytest-run-parallel, python3-pytest-xdist"
   ],
   "Uploaders": [
     "Kathara Sasikumar \u003ckatharasasikumar007@gmail.com\u003e"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/python-team/packages/pytest-check"
   ],
   "Version": [
-    "2.9.1-1"
+    "3.2.0-1"
   ]
 }

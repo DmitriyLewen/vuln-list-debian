@@ -12,19 +12,28 @@
     "doxygen"
   ],
   "Checksums-Sha256": [
-    "a5de32db3d473f66a8589a022e29e39daa7b75cbc5aecfac97fe4da6b9db5317 2225 cpprest_2.10.19-6.dsc 4b0d14e5bfe77ce419affd253366e861968ae6ef2c35ae293727c1415bd145c8 1749647 cpprest_2.10.19.orig.tar.gz b9a46feac3f6618d51978213654477189fe0183fe17f33db24bd8c96a806a27b 14408 cpprest_2.10.19-6.debian.tar.xz"
+    "394afa98ecd9c39fcb337409142befb24764c63b35320f13410bbc288096bb0f 2603 cpprest_2.10.22+cpprest-lts-1.dsc 4b3b6c447f9c6828edc073108bcb5343138259d490dd6556f6b4adef76d1e69f 1764601 cpprest_2.10.22+cpprest-lts.orig.tar.gz 687973930fbb6c41041fe7c3338e1d4a30201e01d35ff0e9743e9428b405df6e 7804 cpprest_2.10.22+cpprest-lts-1.debian.tar.xz"
+  ],
+  "Dgit": [
+    "425ee0b886342358f10295a1cf18e63e8a9b5cc9 debian archive/debian/2.10.22+cpprest-lts-1 https://git.dgit.debian.org/cpprest"
   ],
   "Directory": [
     "pool/main/c/cpprest"
   ],
   "Files": [
-    "5fd6e14bfc5a91c3a2ecdbb949082527 2225 cpprest_2.10.19-6.dsc a7f8a8b55cd2f799cb9d712f172b1af1 1749647 cpprest_2.10.19.orig.tar.gz 5920bdccc4dcedbab9544774f46c9ffc 14408 cpprest_2.10.19-6.debian.tar.xz"
+    "ff180e158b193d5a130854b1c1c391dc 2603 cpprest_2.10.22+cpprest-lts-1.dsc bb246861658e7747a04626169234213b 1764601 cpprest_2.10.22+cpprest-lts.orig.tar.gz 9351feb7b5d9c7ea76febbb4b3d13560 7804 cpprest_2.10.22+cpprest-lts-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
+  "Git-Tag-Info": [
+    "tag=9590271b83fa52c7f5c64ae0c45fced9f31c9d1c fp=92978a6e195e4921825f7ff0f34f09744e9f5dd9"
+  ],
+  "Git-Tag-Tagger": [
+    "Gianfranco Costamagna \u003clocutusofborg@debian.org\u003e"
+  ],
   "Homepage": [
-    "https://github.com/Microsoft/cpprestsdk"
+    "https://github.com/cpprest-lts/cpprestsdk"
   ],
   "Maintainer": [
     "Gianfranco Costamagna \u003clocutusofborg@debian.org\u003e"
@@ -42,7 +51,7 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.7.3"
+    "4.7.4"
   ],
   "Vcs-Browser": [
     "https://salsa.debian.org/debian/cpprest"
@@ -51,6 +60,6 @@
     "https://salsa.debian.org/debian/cpprest.git"
   ],
   "Version": [
-    "2.10.19-6"
+    "2.10.22+cpprest-lts-1"
   ]
 }

@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), esbuild, nodejs, gettext (\u003e= 0.19.7), gettext (\u003e= 0.21) | appstream"
   ],
   "Checksums-Sha256": [
-    "6b3e54784df836f88225d1ae4ef27737e224fdf88a817b253712afbfc02e4185 2455 cockpit-machines_360-1.dsc 541067c0fc934e5bd75a0a72e1aa09c56170f30dd2c44d9be1da077c0b6a5eb5 39721392 cockpit-machines_360.orig-node.tar.xz 484bd4eeff29d237effcc31f8655981a104b09ff609036b0c68cc0573c673915 1791816 cockpit-machines_360.orig.tar.xz 3268070ff22c7484a71b8501f144fe1072c5b062c756f4fa1338df48e852220a 12164 cockpit-machines_360-1.debian.tar.xz"
+    "c095bdbe9c21b6ae1ea07fd883443e373febba1f89abba73e3494063bff39728 2455 cockpit-machines_362-1.dsc 0dff160eb7a4a549bb46e2b0da6154fcd469e13da9ebd598f4f6c1e46bb645e6 37451996 cockpit-machines_362.orig-node.tar.xz 409ce3970e050fa650f5c590096e57e6b9b7a2142b7aead1b1c4e75f25e754cc 1826704 cockpit-machines_362.orig.tar.xz b03de5754492f764b3313152de3c2d29710c4b9a5c25633a4c755187c42a1ddd 11760 cockpit-machines_362-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/c/cockpit-machines"
   ],
   "Files": [
-    "94a01d5b1e58804fe5488455b77a3392 2455 cockpit-machines_360-1.dsc e6d2023e96d5ad36fddfb8cf9105aaf5 39721392 cockpit-machines_360.orig-node.tar.xz a7cfd70cc2add49474b3497c76c9a625 1791816 cockpit-machines_360.orig.tar.xz f0644d93f346c20def9a63b626ac0dce 12164 cockpit-machines_360-1.debian.tar.xz"
+    "2890845daffbc7661c065f11083cb5d4 2455 cockpit-machines_362-1.dsc 9454bff2e5e07d9304a80554d9c3d5bd 37451996 cockpit-machines_362.orig-node.tar.xz c2f3f8c63bb8ca7be72fc4850958fdac 1826704 cockpit-machines_362.orig.tar.xz f7b57bae7147c4339e87d0aa1e93d797 11760 cockpit-machines_362-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/debian/cockpit-machines.git"
   ],
   "Version": [
-    "360-1"
+    "362-1"
   ]
 }

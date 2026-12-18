@@ -6,16 +6,16 @@
     "rime-data-array30"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), librime-bin (\u003e= 1.7.3+dfsg1-2~), rime-essay, rime-prelude"
+    "debhelper-compat (= 13), dh-sequence-rime, librime-bin (\u003e= 1.18.0+dfsg2-1~), rime-essay (\u003e= 0.0~git20261112.d95eeae), rime-prelude"
   ],
   "Checksums-Sha256": [
-    "ec4d73390d7de36e7c3ae521b92907ec908b43beda5217beabe6de33a7ca0831 2142 rime-array_0.0~git20240426.557dbe3-1.dsc 7aecd5d87e9de651d2eaa096b22510634ffe87118ead4931d3169c7c9018d329 1183360 rime-array_0.0~git20240426.557dbe3.orig.tar.xz c5737101e37bf3e3797d247d081216dfb020205806472ddfffc300ddbe09ae05 3260 rime-array_0.0~git20240426.557dbe3-1.debian.tar.xz"
+    "4a9ae8b9aa077220fa89c81b24a10b80a498564580a54a673e95bfbd8e32079e 2188 rime-array_0.0~git20240426.557dbe3-3.dsc 7aecd5d87e9de651d2eaa096b22510634ffe87118ead4931d3169c7c9018d329 1183360 rime-array_0.0~git20240426.557dbe3.orig.tar.xz 0f66f27924288e7a5d509a4a22034e64c88ae3804bc638c3c9a747a6194f1e60 3448 rime-array_0.0~git20240426.557dbe3-3.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/rime-array"
   ],
   "Files": [
-    "815bffa5bf3d572baf1c62d39df83bf9 2142 rime-array_0.0~git20240426.557dbe3-1.dsc 826958a82ddb91731887a39d32882f88 1183360 rime-array_0.0~git20240426.557dbe3.orig.tar.xz 2c07924ec8780a8a1f3b64ada3c914f0 3260 rime-array_0.0~git20240426.557dbe3-1.debian.tar.xz"
+    "4defba88508c2a389d551722ab68f680 2188 rime-array_0.0~git20240426.557dbe3-3.dsc 826958a82ddb91731887a39d32882f88 1183360 rime-array_0.0~git20240426.557dbe3.orig.tar.xz b5553ac29cd15297b0018ca070d4be77 3448 rime-array_0.0~git20240426.557dbe3-3.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -39,10 +39,10 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.7.0"
+    "4.7.4"
   ],
   "Uploaders": [
-    "Boyuan Yang \u003cbyang@debian.org\u003e,"
+    "Boyuan Yang \u003cbyang@debian.org\u003e"
   ],
   "Vcs-Browser": [
     "https://salsa.debian.org/input-method-team/rime-array"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/input-method-team/rime-array.git"
   ],
   "Version": [
-    "0.0~git20240426.557dbe3-1"
+    "0.0~git20240426.557dbe3-3"
   ]
 }

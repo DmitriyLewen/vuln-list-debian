@@ -9,13 +9,13 @@
     "debhelper-compat (= 13)"
   ],
   "Checksums-Sha256": [
-    "2f1d7c6dd1d0939a33a1ad74b4c1afe9a37a7af0d4ab1d0ad1f9e89276f664d2 2017 icinga-php-library_1.2.0-1.dsc 27dab17f0dd50b7fe47f25f6d730522da65a99224e53f6e855cb861990cbff2d 4269672 icinga-php-library_1.2.0.orig.tar.gz a82b07cda26560037653db9fb0c7bf2c57d3b0b6cc045590706e002e4e145575 7032 icinga-php-library_1.2.0-1.debian.tar.xz"
+    "567437f095a32ebd8036926a7c1bc7f044c4983678755f7c272dc5760e7b2db2 2017 icinga-php-library_1.2.2-1.dsc 168e03f1eaf58ccad2684ab0293f205bbd975083d4eadfeaed4d46747e40c223 4275138 icinga-php-library_1.2.2.orig.tar.gz 130660a51f69bc61dfb100f4ccaafbe6232569f899d0990c457233e3e9bd945f 7064 icinga-php-library_1.2.2-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/i/icinga-php-library"
   ],
   "Files": [
-    "e1c5146452c6cd68baa85ece2c5c5820 2017 icinga-php-library_1.2.0-1.dsc 17fdaf701491565985019733d3e42735 4269672 icinga-php-library_1.2.0.orig.tar.gz bc523785d02f54d9ffe266d9a56ec5ca 7032 icinga-php-library_1.2.0-1.debian.tar.xz"
+    "2b98c9ee3bbd0fe03b4a0c5f3fe357ce 2017 icinga-php-library_1.2.2-1.dsc fa818b20d09074080c1bcbd044f0d25b 4275138 icinga-php-library_1.2.2.orig.tar.gz f208dfea46c11bc1c8df95d27be1f9fc 7064 icinga-php-library_1.2.2-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/nagios-team/icinga-php-library.git"
   ],
   "Version": [
-    "1.2.0-1"
+    "1.2.2-1"
   ]
 }

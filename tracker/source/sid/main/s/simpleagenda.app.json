@@ -6,16 +6,16 @@
     "simpleagenda.app, agenda.app"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 14), imagemagick, libaddresses-dev (\u003e= 0.4.8-7), libdbuskit-dev, libgnustep-gui-dev (\u003e= 0.31.1-7), libical-dev, uuid-dev"
+    "debhelper-compat (= 14), imagemagick, libaddresses-dev (\u003e= 0.4.8-7), libdbuskit-dev, libgnustep-gui-dev (\u003e= 0.31.1-7), libical-dev"
   ],
   "Checksums-Sha256": [
-    "b5f5fec803794e656d79ae6ccaae73aae047f37b5e970d5561ac2555290f1890 2238 simpleagenda.app_0.48-3.dsc 0d2833d05bd56c85f09f29e749f35afdbda5fb5b25676497b700107d866ee848 207345 simpleagenda.app_0.48.orig.tar.gz 5b54b9471744c2e837ef02ce4f7378ab99fec4581e1210efac28b0f797529f15 6872 simpleagenda.app_0.48-3.debian.tar.xz"
+    "a7f4c6476f9aa83f87f294e351f6dac85faeec23f4f64959611f4c1bb7801816 2228 simpleagenda.app_0.51-1.dsc 388846c8761bce8af49aed94e0c48360f40f325c5d81ecaca5f03157ab8134ee 256557 simpleagenda.app_0.51.orig.tar.gz b5e72dd69b1b84fe74501a51095dab2252d88971d46ed9230990884bbccc233f 6764 simpleagenda.app_0.51-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/s/simpleagenda.app"
   ],
   "Files": [
-    "3c9f2599b499a8dc17d9b43314f9556e 2238 simpleagenda.app_0.48-3.dsc 1d9d13d3edee11962a7e3fd842d22b3b 207345 simpleagenda.app_0.48.orig.tar.gz c86b209a3649e7cc9714a9653e48f0e6 6872 simpleagenda.app_0.48-3.debian.tar.xz"
+    "493fe574e84d3d527228d8ca95450a12 2228 simpleagenda.app_0.51-1.dsc 25c7408b4f7d51d577190e8ab399581f 256557 simpleagenda.app_0.51.orig.tar.gz 9f310def22132e1940c76f5150cc5931 6764 simpleagenda.app_0.51-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/gnustep-team/simpleagenda.app.git"
   ],
   "Version": [
-    "0.48-3"
+    "0.51-1"
   ]
 }

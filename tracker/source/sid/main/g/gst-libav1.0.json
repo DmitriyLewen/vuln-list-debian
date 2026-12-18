@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), meson (\u003e= 1.4.0), pkgconf, xvfb, xauth, libglib2.0-dev, libgstreamer1.0-dev (\u003e= 1.28.0), libgstreamer-plugins-base1.0-dev (\u003e= 1.28.0), gstreamer1.0-plugins-base (\u003e= 1.28.0), gstreamer1.0-plugins-good (\u003e= 1.28.0), liborc-0.4-dev, zlib1g-dev, liblzma-dev, libbz2-dev, libavutil-dev, libavcodec-dev, libavfilter-dev, libavformat-dev, libswscale-dev"
   ],
   "Checksums-Sha256": [
-    "d34fd1579e601260aad993447297c5f82df14d5690544a4f4a18e4ddbb56c753 2699 gst-libav1.0_1.28.8-1.dsc 98ad3d7f8932c495e268708903f1c3388d5f26a0db34727a9f861ee23b724177 224460 gst-libav1.0_1.28.8.orig.tar.xz bf6d1395ad0e0601653abe3994d04e55a45289238be0b0f365efda1abdd3f944 833 gst-libav1.0_1.28.8.orig.tar.xz.asc d1e1b92f85c97783a35e90129d1ac0715d80ae8b1b3a1b59c0e9ada2baa55ffd 18036 gst-libav1.0_1.28.8-1.debian.tar.xz"
+    "31d795ad23f04ec3ff1bb2080e8bca6bc447a62b1ddb46436c39013bae47f51f 2709 gst-libav1.0_1.28.10-1.dsc 0a1988dff6fee52a238544187c58a843091d054b2c93bcb559cb505153930153 232800 gst-libav1.0_1.28.10.orig.tar.xz 7cf1d6e3b538300bea543bc5163a631bed242ac1e38f50b67834d99484430ff9 833 gst-libav1.0_1.28.10.orig.tar.xz.asc a7a89e5baff49c05113bdc8bfced2a2211252da8fc2976b52332f212ccdd513d 18048 gst-libav1.0_1.28.10-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/g/gst-libav1.0"
   ],
   "Files": [
-    "352df49156ac2cdb08753a6476402751 2699 gst-libav1.0_1.28.8-1.dsc 99f5abc68b37d731d0debb52f4084d16 224460 gst-libav1.0_1.28.8.orig.tar.xz e03ecb84a85043f580db3bcfab0603d4 833 gst-libav1.0_1.28.8.orig.tar.xz.asc 8a491de9db72029edd39313bef78dc3b 18036 gst-libav1.0_1.28.8-1.debian.tar.xz"
+    "98320973d767edb7913451801d95b507 2709 gst-libav1.0_1.28.10-1.dsc de61ed46642915f47c1fd5df6f25c975 232800 gst-libav1.0_1.28.10.orig.tar.xz c293183544bfc14bbe02802ea213f1a4 833 gst-libav1.0_1.28.10.orig.tar.xz.asc 22a13fe796276f9b0f870417f0713741 18048 gst-libav1.0_1.28.10-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/gstreamer-team/gst-libav1.0.git"
   ],
   "Version": [
-    "1.28.8-1"
+    "1.28.10-1"
   ]
 }

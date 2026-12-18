@@ -6,16 +6,16 @@
     "php-webmozart-assert"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-sequence-phpcomposer, phpab, phpunit \u003c!nocheck\u003e"
+    "debhelper-compat (= 14), dh-sequence-phpcomposer, phpab, phpunit \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "0313dffc00a3f454671bba181bbadf59ded6a9c9151f422a2f3c02ac5eac9b72 1893 php-webmozart-assert_1.12.1-1.dsc 97efe217d0431d11a1e16a5c709c314a9286ae160e01b8dc18ecdc65ceaf5af3 52020 php-webmozart-assert_1.12.1.orig.tar.xz 943543eafa5904ca4e350da53155c299d05b8eddc3158dd1744624712c1e4301 5692 php-webmozart-assert_1.12.1-1.debian.tar.xz"
+    "26f4ed8e6cffbed530b244985fe0ef08dfb3913b3bab3e1f7f5490d3d5d57114 1886 php-webmozart-assert_2.6.0-1.dsc 45f0f092191f517e3de6bc6bda521c3dd5304ab6e8b49581b6d487a0cfb9c4bf 71080 php-webmozart-assert_2.6.0.orig.tar.xz 498a990307d222ee4f70a0c51796ea3780a3d62b7dad488f0239c7ad6b5a36eb 5152 php-webmozart-assert_2.6.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/p/php-webmozart-assert"
   ],
   "Files": [
-    "0fd4e8c940f025ce24e07d22d2d708c1 1893 php-webmozart-assert_1.12.1-1.dsc dccdd2141fe2e5b646ae19c971e04dab 52020 php-webmozart-assert_1.12.1.orig.tar.xz 92862eb83d0023c551e03b59599aafc2 5692 php-webmozart-assert_1.12.1-1.debian.tar.xz"
+    "50ab4450561dfb0a1c13b24b14742e9e 1886 php-webmozart-assert_2.6.0-1.dsc c6699a39e02bd887745b04f1c0774f83 71080 php-webmozart-assert_2.6.0.orig.tar.xz a22b64c96e27688eba3b2070d1bec469 5152 php-webmozart-assert_2.6.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -39,7 +39,7 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.7.2"
+    "4.7.4"
   ],
   "Testsuite": [
     "autopkgtest"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/php-team/pear/php-webmozart-assert.git"
   ],
   "Version": [
-    "1.12.1-1"
+    "2.6.0-1"
   ]
 }

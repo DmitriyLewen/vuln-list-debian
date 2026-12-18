@@ -1,0 +1,62 @@
+{
+  "Architecture": [
+    "all"
+  ],
+  "Binary": [
+    "php-web-token-jwt-library"
+  ],
+  "Build-Depends": [
+    "debhelper-compat (= 14), dh-sequence-phpcomposer, openssl \u003c!nocheck\u003e, php-brick-math \u003c!nocheck\u003e, php-gmp \u003c!nocheck\u003e, php-psr-clock \u003c!nocheck\u003e, php-spomky-labs-aes-key-wrap, php-spomky-labs-pki-framework, php-symfony-console, php-symfony-dependency-injection \u003c!nocheck\u003e, php-symfony-framework-bundle \u003c!nocheck\u003e, php-symfony-http-client, php-symfony-yaml \u003c!nocheck\u003e, phpab, phpunit \u003c!nocheck\u003e"
+  ],
+  "Checksums-Sha256": [
+    "0b0c55f188510b3ed05eb593060327e9568dcec1d9dd5f48b0692ae2bcb7274f 2421 php-web-token-jwt-framework_4.3.1-1.dsc 25e5b1d839b53a3e81dfe6957359eb653b163a505fc01f621ea0e07333d9c0bd 768744 php-web-token-jwt-framework_4.3.1.orig.tar.xz b92b4789ebb37b9256227f2ee22a06a09a1f28e798470f2c66110ef734a28f32 10436 php-web-token-jwt-framework_4.3.1-1.debian.tar.xz"
+  ],
+  "Directory": [
+    "pool/main/p/php-web-token-jwt-framework"
+  ],
+  "Files": [
+    "1b5ed7563ce18754c1ccd11036510ed8 2421 php-web-token-jwt-framework_4.3.1-1.dsc 804f8d510503448b1e49d9c92a9d4da3 768744 php-web-token-jwt-framework_4.3.1.orig.tar.xz 228c3333a7367b365b6f2864b3005b8d 10436 php-web-token-jwt-framework_4.3.1-1.debian.tar.xz"
+  ],
+  "Format": [
+    "3.0 (quilt)"
+  ],
+  "Homepage": [
+    "https://docs.spomky-labs.com/jwt/latest/"
+  ],
+  "Maintainer": [
+    "Debian PHP PEAR Maintainers \u003cpkg-php-pear@lists.alioth.debian.org\u003e"
+  ],
+  "Package": [
+    "php-web-token-jwt-framework"
+  ],
+  "Package-List": [
+    "php-web-token-jwt-library deb php optional arch=all"
+  ],
+  "Priority": [
+    "optional"
+  ],
+  "Section": [
+    "php"
+  ],
+  "Standards-Version": [
+    "4.7.4"
+  ],
+  "Testsuite": [
+    "autopkgtest"
+  ],
+  "Testsuite-Triggers": [
+    "openssl, php-gmp, php-spomky-labs-aes-key-wrap, php-symfony-console, php-symfony-dependency-injection, php-symfony-framework-bundle, php-symfony-http-client, php-symfony-yaml, phpab, phpunit, pkg-php-tools"
+  ],
+  "Uploaders": [
+    "David Prévot \u003ctaffit@debian.org\u003e"
+  ],
+  "Vcs-Browser": [
+    "https://salsa.debian.org/php-team/pear/php-web-token-jwt-framework"
+  ],
+  "Vcs-Git": [
+    "https://salsa.debian.org/php-team/pear/php-web-token-jwt-framework.git"
+  ],
+  "Version": [
+    "4.3.1-1"
+  ]
+}

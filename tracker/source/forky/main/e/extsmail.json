@@ -6,16 +6,16 @@
     "extsmail"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), bison, flex, libbsd-dev"
+    "debhelper-compat (= 14), dh-sequence-single-binary, athena-jot, bison, flex, libbsd-dev, procps \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "470c7ed163ad8d8337d948c899fd1e7d2be9a622ede31874dcc6133343dc9a2e 1863 extsmail_2.5-4.dsc a2c184a9365115f40190fe0e28866e6c6f816c6411006915e9a8072dec7c2079 67418 extsmail_2.5.orig.tar.gz 95010ad27761c2c312e54ec833ba09464d466cbbf07b99864742bc947203eddb 3808 extsmail_2.5-4.debian.tar.xz"
+    "674064049c22b6c2f7fd3c53cf70875671d88bcc062797ddff7a1af0da1dd269 1921 extsmail_2.9-1.dsc c43a8a64888f221a66c12b08fb454dfd7c3940eab4f2a4150e3a74cf98280c8a 72902 extsmail_2.9.orig.tar.gz 0391e1002cd5384530015c3e5de9c2066459e9a06472f50fac8ab8840729e8a4 4420 extsmail_2.9-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/e/extsmail"
   ],
   "Files": [
-    "98d9e3d51dadc6417a6da69a2c10520b 1863 extsmail_2.5-4.dsc 1139481810a5e3f75b4a2d8b550e157c 67418 extsmail_2.5.orig.tar.gz ee83bb29d4680aa27a9b3d6b5ec804de 3808 extsmail_2.5-4.debian.tar.xz"
+    "78382f382e210cf9c96c90f7b3135f0e 1921 extsmail_2.9-1.dsc ce7c2c7bf5a99b323b54108089e4fe3d 72902 extsmail_2.9.orig.tar.gz 34d5d0d4ea06e9b05a07bcfee5caf905 4420 extsmail_2.9-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/debian/extsmail.git"
   ],
   "Version": [
-    "2.5-4"
+    "2.9-1"
   ]
 }

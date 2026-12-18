@@ -9,13 +9,13 @@
     "debhelper-compat (= 14), zlib1g-dev, libtommath-dev"
   ],
   "Checksums-Sha256": [
-    "ef6ee426a4a9f21dbbe55292c23827ed6405c5a6ba5fd5fbc9bf7a229eec44e5 2113 tcl9.1_9.1.0+dfsg-2.dsc 47d903f5dfa7156a5d80723e224c40191979a9e56904f720865857649764c173 5501228 tcl9.1_9.1.0+dfsg.orig.tar.xz 09bfc60abd55ac6d756eaf7d0ffb7b069092c297f2f8447869f4eae90e9d641f 18504 tcl9.1_9.1.0+dfsg-2.debian.tar.xz"
+    "8afd2f98c24620746a2fdb9c6e42c7e85683e32d96982817414865c651bdf3d5 2113 tcl9.1_9.1.0+dfsg-5.dsc 47d903f5dfa7156a5d80723e224c40191979a9e56904f720865857649764c173 5501228 tcl9.1_9.1.0+dfsg.orig.tar.xz beb9a20e2169db715e5104432263fbdee709f1a5600877bb8d979c1bc026e630 18688 tcl9.1_9.1.0+dfsg-5.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/t/tcl9.1"
   ],
   "Files": [
-    "6dc65505ff8d7c0bf65cb3d3ff49e5c5 2113 tcl9.1_9.1.0+dfsg-2.dsc 92b75a5152b026a9f4e2c7d5109a9f8c 5501228 tcl9.1_9.1.0+dfsg.orig.tar.xz f187dc5a0d962ef7201da568efeef459 18504 tcl9.1_9.1.0+dfsg-2.debian.tar.xz"
+    "3c6a0c9b75c933d010b6bdc5dce23497 2113 tcl9.1_9.1.0+dfsg-5.dsc 92b75a5152b026a9f4e2c7d5109a9f8c 5501228 tcl9.1_9.1.0+dfsg.orig.tar.xz b46a63d0bdd85bffe4c6554f49ea2d7e 18688 tcl9.1_9.1.0+dfsg-5.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/tcltk-team/tcl9.1.git"
   ],
   "Version": [
-    "9.1.0+dfsg-2"
+    "9.1.0+dfsg-5"
   ]
 }

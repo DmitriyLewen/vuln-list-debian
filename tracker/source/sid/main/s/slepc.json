@@ -3,19 +3,19 @@
     "any all"
   ],
   "Binary": [
-    "slepc-dev, libslepc-real-dev, libslepc-complex-dev, libslepc-real3.25-dev, libslepc3.25-dev-examples, libslepc-real3.25, slepc3.25-doc, libslepc-complex3.25-dev, libslepc-complex3.25, slepc64-dev, libslepc64-real-dev, libslepc64-complex-dev, libslepc64-real3.25-dev, libslepc64-real3.25, libslepc64-complex3.25-dev, libslepc64-complex3.25"
+    "slepc-dev, libslepc-real-dev, libslepc-complex-dev, libslepc-real3.26-dev, libslepc3.26-dev-examples, libslepc-real3.26, slepc3.26-doc, libslepc-complex3.26-dev, libslepc-complex3.26, slepc64-dev, libslepc64-real-dev, libslepc64-complex-dev, libslepc64-real3.26-dev, libslepc64-real3.26, libslepc64-complex3.26-dev, libslepc64-complex3.26"
   ],
   "Build-Depends": [
-    "dpkg-dev (\u003e= 1.22.5), debhelper-compat (= 13), python3, pkgconf, dh-sequence-python3, gfortran, chrpath, dh-fortran, libpetsc-real3.25-dev, libpetsc-complex3.25-dev, libpetsc3.25-dev-examples, libpetsc64-real3.25-dev, libpetsc64-complex3.25-dev, libarpack2-dev, libparpack2-dev, python3-setuptools"
+    "dpkg-dev (\u003e= 1.22.5), debhelper-compat (= 14), python3, pkgconf, dh-sequence-python3, gfortran, chrpath, dh-fortran, libpetsc-real3.26-dev, libpetsc-complex3.26-dev, libpetsc3.26-dev-examples, libpetsc64-real3.26-dev, libpetsc64-complex3.26-dev, libarpack2-dev, libparpack2-dev, python3-setuptools"
   ],
   "Checksums-Sha256": [
-    "61a2a2076625419630e128b1bec6f260d5cf74fb4facd6d375da7d539afec845 3470 slepc_3.25.1+dfsg1-3.dsc 3231cf588f2448b403c580e9ee57dcefe6362b8435eec3740fb019537c18a4b8 23576368 slepc_3.25.1+dfsg1.orig.tar.xz c26322d4dc62faab4874f8a869f8e69da6c5cae9e57327a339b27503dc5dee13 23620 slepc_3.25.1+dfsg1-3.debian.tar.xz"
+    "826e604b3b7dfb6f15edc019065df12ef47e595a35b667270a4ffb4f3dd33504 3470 slepc_3.26.1+dfsg1-2.dsc aba80285afbe8671635068150645b385842d36adfaba91cce919b7f4d3f0df6a 23607500 slepc_3.26.1+dfsg1.orig.tar.xz 2ca9de11c6c4f5e3a99c56e540f9cc58d63032c8bc8355f0f9d2eae12d5e6415 24376 slepc_3.26.1+dfsg1-2.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/s/slepc"
   ],
   "Files": [
-    "9b46be81f395e23dded435bf227b6621 3470 slepc_3.25.1+dfsg1-3.dsc 6748ff11637fd7baa6a61eacec260c4e 23576368 slepc_3.25.1+dfsg1.orig.tar.xz c3b4450b0bc73f2e1f004796c23e99d8 23620 slepc_3.25.1+dfsg1-3.debian.tar.xz"
+    "f2f237c2ad66a4b22d4e6140dc7b26fb 3470 slepc_3.26.1+dfsg1-2.dsc ad13f59201d3a16dd54f5e32cb3d9862 23607500 slepc_3.26.1+dfsg1.orig.tar.xz 0a8aed5a54a8b291615e578ad612c0dd 24376 slepc_3.26.1+dfsg1-2.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -30,7 +30,7 @@
     "slepc"
   ],
   "Package-List": [
-    "libslepc-complex-dev deb libdevel optional arch=any libslepc-complex3.25 deb libs optional arch=any libslepc-complex3.25-dev deb libdevel optional arch=any libslepc-real-dev deb libdevel optional arch=any libslepc-real3.25 deb libs optional arch=any libslepc-real3.25-dev deb libdevel optional arch=any libslepc3.25-dev-examples deb libdevel optional arch=all libslepc64-complex-dev deb libdevel optional arch=any libslepc64-complex3.25 deb libs optional arch=any libslepc64-complex3.25-dev deb libdevel optional arch=any libslepc64-real-dev deb libdevel optional arch=any libslepc64-real3.25 deb libs optional arch=any libslepc64-real3.25-dev deb libdevel optional arch=any slepc-dev deb libdevel optional arch=any slepc3.25-doc deb doc optional arch=all slepc64-dev deb libdevel optional arch=any"
+    "libslepc-complex-dev deb libdevel optional arch=any libslepc-complex3.26 deb libs optional arch=any libslepc-complex3.26-dev deb libdevel optional arch=any libslepc-real-dev deb libdevel optional arch=any libslepc-real3.26 deb libs optional arch=any libslepc-real3.26-dev deb libdevel optional arch=any libslepc3.26-dev-examples deb libdevel optional arch=all libslepc64-complex-dev deb libdevel optional arch=any libslepc64-complex3.26 deb libs optional arch=any libslepc64-complex3.26-dev deb libdevel optional arch=any libslepc64-real-dev deb libdevel optional arch=any libslepc64-real3.26 deb libs optional arch=any libslepc64-real3.26-dev deb libdevel optional arch=any slepc-dev deb libdevel optional arch=any slepc3.26-doc deb doc optional arch=all slepc64-dev deb libdevel optional arch=any"
   ],
   "Priority": [
     "optional"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/science-team/slepc.git"
   ],
   "Version": [
-    "3.25.1+dfsg1-3"
+    "3.26.1+dfsg1-2"
   ]
 }

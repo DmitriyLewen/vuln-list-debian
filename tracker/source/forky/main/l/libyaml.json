@@ -12,13 +12,13 @@
     "doxygen (\u003e= 1.8.4-1~)"
   ],
   "Checksums-Sha256": [
-    "c1c3dab54fe7b355753f46a8c783b74a0a6e1099fb3878f4963a175691351477 2040 libyaml_0.2.5-2.dsc fa240dbf262be053f3898006d502d514936c818e422afdcf33921c63bed9bf2e 85055 libyaml_0.2.5.orig.tar.gz 3bdf4ab4a530c66358e44129e0f96183a13fcfef4355a41df296b1c5e0cf63d8 5656 libyaml_0.2.5-2.debian.tar.xz"
+    "d14d53177e339f02261907e13c2fa448a9d26dec92c5bc76fce53946d86f7034 2040 libyaml_0.2.7-1.dsc 7f76964485c67dc4e1537fdfd4ad5c8772bcef501c5451b617e43f831034994e 121850 libyaml_0.2.7.orig.tar.gz 2e810869a6117e5c115360af6731e1b4f43bc1005c8f7b4f022662362b76d297 5848 libyaml_0.2.7-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/liby/libyaml"
   ],
   "Files": [
-    "0c52631c9d5dc41dd5259fe3569c796f 2040 libyaml_0.2.5-2.dsc 163fc1e22153d3e2cebfe5cbb43a1769 85055 libyaml_0.2.5.orig.tar.gz e3f7ca0c369fdcac8397a45eb638a471 5656 libyaml_0.2.5-2.debian.tar.xz"
+    "1ce9a4482dcf525640be87015fe1690f 2040 libyaml_0.2.7-1.dsc e65b393cd8d4aebb2e51d90184acf259 121850 libyaml_0.2.7.orig.tar.gz 313e8305bfd3473d65676401b53a8965 5848 libyaml_0.2.7-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -42,13 +42,13 @@
     "libs"
   ],
   "Standards-Version": [
-    "4.7.0"
+    "4.7.4"
   ],
   "Testsuite": [
     "autopkgtest"
   ],
   "Testsuite-Triggers": [
-    "build-essential, pkg-config"
+    "build-essential, pkgconf"
   ],
   "Vcs-Browser": [
     "https://salsa.debian.org/debian/libyaml"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/debian/libyaml.git"
   ],
   "Version": [
-    "0.2.5-2"
+    "0.2.7-1"
   ]
 }

@@ -9,13 +9,13 @@
     "pkg-php-tools, pear-channels, php-dev, dh-php, liblz4-dev, debhelper-compat (= 13)"
   ],
   "Checksums-Sha256": [
-    "53644971522ebc574309d0246a90d4109abbd8260d0709cd8f8624f2c2eb33d9 2125 php-horde-lz4_1.0.10-10.dsc 49a176597aabc7453fb35666bde1071d3208b870c90082ae7361e04cd9318232 31229 php-horde-lz4_1.0.10.orig.tar.gz 83a35812d1ec0c0f80dab32a771aaa6378a4681e992e80da0d6cef8aa0f9207c 5756 php-horde-lz4_1.0.10-10.debian.tar.xz"
+    "6b46ac9750de2971cb4074095ab2ea58c90f03f0be634885c37fea5dbb1aea9b 2154 php-horde-lz4_1.0.10-12.dsc 49a176597aabc7453fb35666bde1071d3208b870c90082ae7361e04cd9318232 31229 php-horde-lz4_1.0.10.orig.tar.gz 4775e40d56448c79e0577cdffd91d5f403da392218019ac4013283c06d0368f9 7396 php-horde-lz4_1.0.10-12.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/p/php-horde-lz4"
   ],
   "Files": [
-    "5d4018e8c618cb5876012cbdc0fced65 2125 php-horde-lz4_1.0.10-10.dsc a29134471cf9d70a62b668772eb8150e 31229 php-horde-lz4_1.0.10.orig.tar.gz f45b35ac4ae082bfffe4db23c76947db 5756 php-horde-lz4_1.0.10-10.debian.tar.xz"
+    "44ecf9bb26ac5cba7177b3f3534b8de2 2154 php-horde-lz4_1.0.10-12.dsc a29134471cf9d70a62b668772eb8150e 31229 php-horde-lz4_1.0.10.orig.tar.gz 2cdbf97003c59190652518d0aa855ce4 7396 php-horde-lz4_1.0.10-12.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/horde-team/php-horde-lz4.git"
   ],
   "Version": [
-    "1.0.10-10"
+    "1.0.10-12"
   ]
 }

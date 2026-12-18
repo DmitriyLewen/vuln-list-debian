@@ -6,19 +6,28 @@
     "python3-aioairzone"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-setuptools"
+    "debhelper-compat (= 14), dh-sequence-python3, dh-sequence-single-binary, pybuild-plugin-pyproject, python3-all, python3-setuptools"
   ],
   "Checksums-Sha256": [
-    "f7182405f96f2818da2d07a2b31a9946a9e3287807b5e3f99785c7a4131ce353 2036 aioairzone_1.0.5-1.dsc 674bd3fceecc0820fc473e22668f75b6bf40021aa04bc939e9a5ba5d4c3f707b 271740 aioairzone_1.0.5.orig.tar.gz 00f1126750d77e048d61c4688f83849d4f969c3abf50872ff3485388b26f553e 2424 aioairzone_1.0.5-1.debian.tar.xz"
+    "a60ae78bb1b60ebf60a7e40c4c3ce423df355d2f4b2845f73279d6706783eeb1 2329 aioairzone_1.2.1-1.dsc 2a8adcbd6c91142499292393fdecae90b3826b212d565bad3b7187a772becfda 280980 aioairzone_1.2.1.orig.tar.gz 9ed1c7b1bef776f251a676612e8d1b5f7962a4159f39f96a774d409fe367a956 2556 aioairzone_1.2.1-1.debian.tar.xz"
+  ],
+  "Dgit": [
+    "bb3fbf59e43b88b599235977a69f10b19cda707e debian archive/debian/1.2.1-1 https://git.dgit.debian.org/aioairzone"
   ],
   "Directory": [
     "pool/main/a/aioairzone"
   ],
   "Files": [
-    "4640f21f3f1cbc7d284b30ba0c17949d 2036 aioairzone_1.0.5-1.dsc 20c53890f3f2090fdcb3ab2312c127b3 271740 aioairzone_1.0.5.orig.tar.gz 015de37058db56dcc5159a4907f9cca0 2424 aioairzone_1.0.5-1.debian.tar.xz"
+    "16126a3b6b0361813fbdaef947e4ee77 2329 aioairzone_1.2.1-1.dsc 4a1b7b2415a526788137ad1675b3a74b 280980 aioairzone_1.2.1.orig.tar.gz 6d15bff3f162bdfc2fd57340b3236823 2556 aioairzone_1.2.1-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
+  ],
+  "Git-Tag-Info": [
+    "tag=701f58362274c4595afa73f31844146b0debe062 fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
+  ],
+  "Git-Tag-Tagger": [
+    "Edward Betts \u003cedward@4angle.com\u003e"
   ],
   "Homepage": [
     "https://github.com/Noltari/aioairzone"
@@ -39,10 +48,10 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.7.3"
+    "4.7.4"
   ],
   "Uploaders": [
-    "Edward Betts \u003cedward@4angle.com\u003e,"
+    "Edward Betts \u003cedward@4angle.com\u003e"
   ],
   "Vcs-Browser": [
     "https://salsa.debian.org/python-team/packages/aioairzone"
@@ -51,6 +60,6 @@
     "https://salsa.debian.org/python-team/packages/aioairzone.git"
   ],
   "Version": [
-    "1.0.5-1"
+    "1.2.1-1"
   ]
 }

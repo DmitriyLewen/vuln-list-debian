@@ -1,0 +1,65 @@
+{
+  "Architecture": [
+    "any"
+  ],
+  "Binary": [
+    "librust-reqsign-google-dev"
+  ],
+  "Build-Depends": [
+    "debhelper-compat (= 13), dh-sequence-cargo"
+  ],
+  "Build-Depends-Arch": [
+    "cargo:native \u003c!nocheck\u003e, rustc:native (\u003e= 1.86.0) \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-bytes-1+default-dev \u003c!nocheck\u003e, librust-form-urlencoded-1+default-dev \u003c!nocheck\u003e, librust-http-1+default-dev \u003c!nocheck\u003e, librust-log-0.4+default-dev \u003c!nocheck\u003e, librust-percent-encoding-2+default-dev \u003c!nocheck\u003e, librust-reqsign-aws-v4-3+default-dev (\u003e= 3.3.1) \u003c!nocheck\u003e, librust-reqsign-core-3+default-dev (\u003e= 3.3.2) \u003c!nocheck\u003e, librust-reqsign-core-3+jwt-dev (\u003e= 3.3.2) \u003c!nocheck\u003e, librust-rsa-0.9+default-dev (\u003e= 0.9.2) \u003c!nocheck\u003e, librust-rsa-0.9+pkcs5-dev (\u003e= 0.9.2) \u003c!nocheck\u003e, librust-rsa-0.9+sha2-dev (\u003e= 0.9.2) \u003c!nocheck\u003e, librust-serde-1+default-dev \u003c!nocheck\u003e, librust-serde-1+derive-dev \u003c!nocheck\u003e, librust-serde-json-1+default-dev \u003c!nocheck\u003e, librust-tokio-1+time-dev \u003c!nocheck\u003e"
+  ],
+  "Checksums-Sha256": [
+    "475133ce575f283fca44b3fea90a02c8eec4271f18130bad6fbf595357501eb2 3320 rust-reqsign-google_3.2.0-1.dsc 719e55931cc81b8dcd69f95f0a2def55617cb76cb3aa2f8c439e10682e46fa10 115879 rust-reqsign-google_3.2.0.orig.tar.gz bdb86d6170df05070739c431fb55a8202f336094f434a7a50dccf4bdb43e5520 3016 rust-reqsign-google_3.2.0-1.debian.tar.xz"
+  ],
+  "Directory": [
+    "pool/main/r/rust-reqsign-google"
+  ],
+  "Files": [
+    "d53c1118897894a375063633fba50074 3320 rust-reqsign-google_3.2.0-1.dsc 38533103fe0f9d98fc43025f6e599504 115879 rust-reqsign-google_3.2.0.orig.tar.gz 76865ff327b3496d05d3305ee966535e 3016 rust-reqsign-google_3.2.0-1.debian.tar.xz"
+  ],
+  "Format": [
+    "3.0 (quilt)"
+  ],
+  "Homepage": [
+    "https://github.com/apache/opendal-reqsign"
+  ],
+  "Maintainer": [
+    "Debian Rust Maintainers \u003cpkg-rust-maintainers@alioth-lists.debian.net\u003e"
+  ],
+  "Package": [
+    "rust-reqsign-google"
+  ],
+  "Package-List": [
+    "librust-reqsign-google-dev deb rust optional arch=any"
+  ],
+  "Priority": [
+    "optional"
+  ],
+  "Section": [
+    "rust"
+  ],
+  "Standards-Version": [
+    "4.7.4"
+  ],
+  "Testsuite": [
+    "autopkgtest"
+  ],
+  "Testsuite-Triggers": [
+    "dh-cargo, librust-asyncband-0.7+default-dev, librust-asyncband-0.7+mutex-dev, librust-asyncband-0.7+semaphore-dev, librust-dotenvy-0.15+default-dev, librust-env-logger-0.11+default-dev, librust-reqsign-file-read-tokio-3+default-dev, librust-reqsign-http-send-reqwest-4+default-dev, librust-reqwest-0.13+default-tls-dev, librust-tokio-1+full-dev, rustc"
+  ],
+  "Uploaders": [
+    "Antonin Delpeuch \u003cantonin@delpeuch.eu\u003e"
+  ],
+  "Vcs-Browser": [
+    "https://salsa.debian.org/rust-team/debcargo-conf/tree/master/src/reqsign-google"
+  ],
+  "Vcs-Git": [
+    "https://salsa.debian.org/rust-team/debcargo-conf.git [src/reqsign-google]"
+  ],
+  "Version": [
+    "3.2.0-1"
+  ]
+}

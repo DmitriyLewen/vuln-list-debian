@@ -6,16 +6,16 @@
     "ruby-hashdiff"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), gem2deb (\u003e= 1), rake, ruby-rspec"
+    "debhelper-compat (= 14), dh-sequence-single-binary, gem2deb (\u003e= 1), rake, ruby-rspec"
   ],
   "Checksums-Sha256": [
-    "7e7a56c06f7a41cfcff705b19b5b16c2147d0d5275ee857765625d944681228a 2036 ruby-hashdiff_1.2.1-1.dsc 164a16eb9a758ae9f71d96652ee88dfb3d008b2c0ff231105413a975fa5e843a 18996 ruby-hashdiff_1.2.1.orig.tar.gz 246387d7d9798413f9a6d38d2125001965eb6217a3f0f98dd1b2cf17aff85a08 2724 ruby-hashdiff_1.2.1-1.debian.tar.xz"
+    "ab0e2460c20bdc045630fafd03473d2c2947e2b8243cc24b540fe7eb4ffa6507 2063 ruby-hashdiff_2.0.0-1.dsc 21564ce7cb2165c49c8c6bd555ed8c00b861def6789fa0b8337c599672d18eea 24989 ruby-hashdiff_2.0.0.orig.tar.gz 88afda62d7a0270c95d8744880ad6f2f354875be5c20babd059af8121fff9693 3340 ruby-hashdiff_2.0.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/ruby-hashdiff"
   ],
   "Files": [
-    "8efe6c06a0412c2abb63926f6c0b1199 2036 ruby-hashdiff_1.2.1-1.dsc d685472d89af8a178afbcfcd167918d0 18996 ruby-hashdiff_1.2.1.orig.tar.gz 5df878c4a4aa38eb2e33b84ff0e508eb 2724 ruby-hashdiff_1.2.1-1.debian.tar.xz"
+    "82070c3ad869acfd832c6b7463f189c5 2063 ruby-hashdiff_2.0.0-1.dsc 31d69087fa0474a700b36e651c28e2af 24989 ruby-hashdiff_2.0.0.orig.tar.gz d8d7d7875526adfaed557adeff312f86 3340 ruby-hashdiff_2.0.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -39,7 +39,7 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.7.2"
+    "4.7.4"
   ],
   "Testsuite": [
     "autopkgtest-pkg-ruby"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/ruby-team/ruby-hashdiff.git"
   ],
   "Version": [
-    "1.2.1-1"
+    "2.0.0-1"
   ]
 }

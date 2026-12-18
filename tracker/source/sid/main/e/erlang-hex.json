@@ -9,13 +9,13 @@
     "debhelper-compat (= 14), elixir (\u003e= 1.18), erlang-dev"
   ],
   "Checksums-Sha256": [
-    "7d1c27da9cdef54827bee77d9af0509aae8fc6beb831bba17bc9fc236a96fb80 1936 erlang-hex_2.6.0-1.dsc 779f298713e6a506acbb5946b3c4a357966698ebcbfca2b1e62bbcac6efdae2a 711283 erlang-hex_2.6.0.orig.tar.gz 5e7fb31cdcc7d2472469ca1f55317be5add78929fdf091a651dd40c7d8770467 4020 erlang-hex_2.6.0-1.debian.tar.xz"
+    "c2a7dff3d16bdec9852fcc517401cdaab7ea915da896b5aaf34220cf08cbc652 1936 erlang-hex_2.8.0-1.dsc 9eec4db0594ceb1b05d100d253e67191388028203a3f466ed6118fa0db8f885f 755053 erlang-hex_2.8.0.orig.tar.gz e795c4acf0a6d8bdfe09dd1c3d41272f7cfe24bad195c934f3f5242033a80ce9 4048 erlang-hex_2.8.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/e/erlang-hex"
   ],
   "Files": [
-    "a168c298a71e980320c35c310f2f37a3 1936 erlang-hex_2.6.0-1.dsc 3b0017fcf805e47ca5acac450d51bfa1 711283 erlang-hex_2.6.0.orig.tar.gz da62fdad02d45b8f33b20458d67d0eb5 4020 erlang-hex_2.6.0-1.debian.tar.xz"
+    "f8f585a0b727420907171310ef847193 1936 erlang-hex_2.8.0-1.dsc 88b8a4451c919e398b98502818f5d451 755053 erlang-hex_2.8.0.orig.tar.gz f56b9c1b0d0813c9b0aaf2a16d9a127d 4048 erlang-hex_2.8.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/debian/erlang-hex.git"
   ],
   "Version": [
-    "2.6.0-1"
+    "2.8.0-1"
   ]
 }

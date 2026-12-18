@@ -6,16 +6,16 @@
     "ansible-core"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3 (\u003e= 3.9.0~), python3-docutils, python3-jinja2 (\u003e= 3.1.0~), python3-packaging, python3-resolvelib (\u003e= 0.5.3~) \u003c!nocheck\u003e, python3-resolvelib (\u003c\u003c 2.0.0) \u003c!nocheck\u003e, python3-setuptools, python3-yaml (\u003e= 5.1~)"
+    "debhelper-compat (= 14), dh-sequence-python3, pybuild-plugin-pyproject, python3 (\u003e= 3.9.0~), python3-docutils, python3-jinja2 (\u003e= 3.1.0~), python3-packaging, python3-resolvelib (\u003e= 0.5.3~) \u003c!nocheck\u003e, python3-resolvelib (\u003c\u003c 2.0.0) \u003c!nocheck\u003e, python3-setuptools, python3-yaml (\u003e= 5.1~)"
   ],
   "Checksums-Sha256": [
-    "0e24220d0f6baf2a53939245b342a862214c57ad4a18720524ab8bab63403e15 2993 ansible-core_2.22.0~beta2-1.dsc 349f43a3309da01cfd9c250bb9a0e95df6b2f6175fc35740d2fa869413d5e758 3490815 ansible-core_2.22.0~beta2.orig.tar.gz f4a7358b9705072f2ae70ac2a1f9b505b31eb526ce764857f5bcd3493c7a7391 30548 ansible-core_2.22.0~beta2-1.debian.tar.xz"
+    "00281975640ecf819bea036e9fcd0d6e68110ad031d673f164bf7a081779cc3b 3586 ansible-core_2.22.1-1.dsc 2e3d495a9334806ddaefb4e9e57a2e28c8a380282e2fc96c5bbf46db09aa9183 3500240 ansible-core_2.22.1.orig.tar.gz 04e82f321b56816207ab522d38b0e64b4d60f1d0477686eae66d813d28ba92d7 30988 ansible-core_2.22.1-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/a/ansible-core"
   ],
   "Files": [
-    "3d5d7eb040454530d818757141645d5d 2993 ansible-core_2.22.0~beta2-1.dsc f996994f24d03ad3dde7dad91814c15e 3490815 ansible-core_2.22.0~beta2.orig.tar.gz 64c5a553b3cd23a265a91311b83a3805 30548 ansible-core_2.22.0~beta2-1.debian.tar.xz"
+    "5942db091145dcf72138602e55827909 3586 ansible-core_2.22.1-1.dsc f585bd5998dbe39cddf12842e68eb0c1 3500240 ansible-core_2.22.1.orig.tar.gz fc6ba9e6918d10257620c4f6d5963ac6 30988 ansible-core_2.22.1-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -44,6 +44,9 @@
   "Testsuite": [
     "autopkgtest"
   ],
+  "Testsuite-Triggers": [
+    "acl, apache2-utils, bash, cargo, debconf-utils, equivs, file, gcc, git, gnupg, gzip, iptables, libffi-dev, libfile-fcntllock-perl, libssl-dev, libyaml-dev, locales, lvm2, mount, openssh-client, openssh-server, openssl, pkgconf, python3-apt, python3-cryptography, python3-debian, python3-dev, python3-distlib, python3-jinja2, python3-paramiko, python3-passlib, python3-pexpect, python3-pip, python3-pytest, python3-pytest-forked, python3-pytest-mock, python3-pytest-xdist, python3-pytz, python3-setuptools, python3-systemd, python3-venv, python3-virtualenv, python3-winrm, python3-yaml, rsync, sudo, tar, unzip, zip"
+  ],
   "Uploaders": [
     "Lee Garrett \u003cdebian@rocketjump.eu\u003e"
   ],
@@ -54,6 +57,6 @@
     "https://salsa.debian.org/python-team/packages/ansible-core.git"
   ],
   "Version": [
-    "2.22.0~beta2-1"
+    "2.22.1-1"
   ]
 }

@@ -12,13 +12,13 @@
     "dblatex, dh-dkms (\u003e= 3.0.3-4~), docbook-xsl, doxygen, xsltproc"
   ],
   "Checksums-Sha256": [
-    "2ff06890c0ab6b7af3929943057a58f645671fc1dc642f064c42a27ed88a3601 3672 openafs_1.8.17~pre1-1.dsc c4b287be352fbe6a4ab45d4d8c19e6b9f18580e0ec6abddf9f8461cdfb1f9df3 6791948 openafs_1.8.17~pre1.orig.tar.xz a514171e2989a1eebe08ffb55eb93cc28c98b5b7baa7dd1f278c562c3ae09159 145464 openafs_1.8.17~pre1-1.debian.tar.xz"
+    "5f76bcb950e4e8d4bc7f99f46e3bb3a00a846dc4f5ccc1ee2e18177646ba57a4 3637 openafs_1.8.17-1.dsc fe00ed52dba955c5cd406d77b0ada4806bfcf7a627a73ade4e0d3847403dd6d8 6794848 openafs_1.8.17.orig.tar.xz 8fb15e1b5ba07e83fcd467953efc23b8e7f6077290be76289150d7baa0f9066e 148288 openafs_1.8.17-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/o/openafs"
   ],
   "Files": [
-    "fdd5bea55573d697488cb804d6ac47ea 3672 openafs_1.8.17~pre1-1.dsc fa0608dfa682c542e85ef6ab60e1f06e 6791948 openafs_1.8.17~pre1.orig.tar.xz 8c41eb93e50fca98aa525051df27e96b 145464 openafs_1.8.17~pre1-1.debian.tar.xz"
+    "35c0feaa5cedd21cbec85586ad73d555 3637 openafs_1.8.17-1.dsc 13c165f0cbfbe87b8ab7f993bef57be9 6794848 openafs_1.8.17.orig.tar.xz ee6b3543c7435160e8756c7462ad01cc 148288 openafs_1.8.17-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/debian/openafs.git"
   ],
   "Version": [
-    "1.8.17~pre1-1"
+    "1.8.17-1"
   ]
 }

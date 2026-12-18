@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), libglib2.0-dev, meson, ninja-build"
   ],
   "Checksums-Sha256": [
-    "d3afc86e1dcfc4a21ef986f764a95395f81ea9cc25cbb24a739c7b8f0f8c5233 2006 libslirp_4.9.5-1.dsc 4f59df896cb345ea76d7f68b1e820872feaa9d8255a6761f6bf8a0f2d5144bcd 134635 libslirp_4.9.5.orig.tar.bz2 792136e118aaa22212f88eb6870e2fef6e6086599962808813e4770c4d4cc616 4960 libslirp_4.9.5-1.debian.tar.xz"
+    "5a6626e8f8be64f8a3713683aa63db7e7cc631542f7b825448325aab183970d8 2006 libslirp_4.9.8-1.dsc f801d68e0d296fea5df3bb450e5462f187d0a0c0ed9de9e49e4293007c012d2d 139255 libslirp_4.9.8.orig.tar.bz2 211475664fc70e9d6b6539778f852e2886e8a80dfab1cec58887b0a7a56771e6 5168 libslirp_4.9.8-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/libs/libslirp"
   ],
   "Files": [
-    "4a6954d432f6c781b1ac73693ebdf118 2006 libslirp_4.9.5-1.dsc af338ba41803296f2979037b493f6a67 134635 libslirp_4.9.5.orig.tar.bz2 f57d7e5f374515fbc42945e9c0ce72cb 4960 libslirp_4.9.5-1.debian.tar.xz"
+    "0918f28cbdea7725ab907ae0f8d295c6 2006 libslirp_4.9.8-1.dsc da417e79b1ebedf5071b5dc33cbfbc27 139255 libslirp_4.9.8.orig.tar.bz2 143584f7664dff98fddb1b75aca14ada 5168 libslirp_4.9.8-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -39,7 +39,7 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.7.0"
+    "4.7.4"
   ],
   "Uploaders": [
     "Michael Tokarev \u003cmjt@tls.msk.ru\u003e"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/qemu-team/libslirp.git"
   ],
   "Version": [
-    "4.9.5-1"
+    "4.9.8-1"
   ]
 }

@@ -6,22 +6,31 @@
     "python3-exchange-calendars"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-setuptools, python3-setuptools-scm"
+    "debhelper-compat (= 14), dh-sequence-python3, dh-sequence-single-binary, pybuild-plugin-pyproject, python3-all, python3-setuptools, python3-setuptools-scm"
   ],
   "Build-Depends-Indep": [
     "python3-hypothesis \u003c!nocheck\u003e, python3-korean-lunar-calendar, python3-numpy \u003c!nocheck\u003e, python3-pandas \u003c!nocheck\u003e, python3-pyluach \u003c!nocheck\u003e, python3-pytest \u003c!nocheck\u003e, python3-toolz \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "77e338fe00bc9612fdbb35e64a3ee640db2631cee84736e6c0418a6e17d8bdba 2444 exchange-calendars_4.13.2-2.dsc a7ffd5cd83ff6c1f6a538ea008d557eae64352a5a3cd6da5081621959d15b17d 4099926 exchange-calendars_4.13.2.orig.tar.gz 6ca4396d0a99bcf769bdb7f98fa3043734633d2330b92f08f815df91a43b3c8b 3968 exchange-calendars_4.13.2-2.debian.tar.xz"
+    "05128b006a69a5da4f801641f0a87e7fbf5774db0fa123f0128509270dddad7a 2723 exchange-calendars_4.13.4-1.dsc 288cb1c6aff0f7bdac930f79182a50191f908cdf68ce1d343b4bdef185d70b89 4189882 exchange-calendars_4.13.4.orig.tar.gz 02761d20921acf04e27d36afaad4b73861084c53f09f838da9ccc5865f74e2dd 4004 exchange-calendars_4.13.4-1.debian.tar.xz"
+  ],
+  "Dgit": [
+    "854e52e1b7653ec6a248e5d87684746e534218ee debian archive/debian/4.13.4-1 https://git.dgit.debian.org/exchange-calendars"
   ],
   "Directory": [
     "pool/main/e/exchange-calendars"
   ],
   "Files": [
-    "48abe674dac4e2e4573441d58d0b83f8 2444 exchange-calendars_4.13.2-2.dsc fd5bb5a5764da46f2879100d644c72eb 4099926 exchange-calendars_4.13.2.orig.tar.gz 2a9ee425216896b6407b023aecbe112b 3968 exchange-calendars_4.13.2-2.debian.tar.xz"
+    "afa993add7bd5ac847d2efe40de8b4bd 2723 exchange-calendars_4.13.4-1.dsc 377f428643ac7eb27a6737eaaf405f80 4189882 exchange-calendars_4.13.4.orig.tar.gz 5cf328989451f1cb4d73feda13ce6420 4004 exchange-calendars_4.13.4-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
+  ],
+  "Git-Tag-Info": [
+    "tag=98f563a5dce6e2c546918fde1252b4095106224e fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
+  ],
+  "Git-Tag-Tagger": [
+    "Edward Betts \u003cedward@4angle.com\u003e"
   ],
   "Homepage": [
     "https://github.com/gerrymanoim/exchange_calendars"
@@ -57,6 +66,6 @@
     "https://salsa.debian.org/python-team/packages/exchange-calendars.git"
   ],
   "Version": [
-    "4.13.2-2"
+    "4.13.4-1"
   ]
 }

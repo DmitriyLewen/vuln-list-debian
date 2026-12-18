@@ -6,16 +6,16 @@
     "dxvk, dxvk-wine32, dxvk-wine64, dxvk-wine32-development, dxvk-wine64-development, libdxvk-native-dev, libdxvk-dxgi0, libdxvk-d3d8-0, libdxvk-d3d9-0, libdxvk-d3d10core0, libdxvk-d3d11-0"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), glslang-tools, meson, ninja-build, libsdl2-dev, libsdl3-dev, libwine-dev [amd64 arm64 i386 armhf] \u003c!nowindows\u003e, libvulkan-dev, spirv-headers, gcc-mingw-w64-x86-64-posix [amd64 arm64] \u003c!nowindows\u003e, gcc-mingw-w64-i686-posix [i386 armhf] \u003c!nowindows\u003e, g++-mingw-w64-x86-64-posix [amd64 arm64] \u003c!nowindows\u003e, g++-mingw-w64-i686-posix [i386 armhf] \u003c!nowindows\u003e, rename, llvm, vkd3d-compiler [amd64 arm64 i386]"
+    "debhelper-compat (= 14), glslang-tools, meson, ninja-build, libsdl2-dev, libsdl3-dev, libwine-dev [amd64 arm64 i386 armhf] \u003c!nowindows\u003e, libvulkan-dev, spirv-headers, gcc-mingw-w64-x86-64-posix [amd64 arm64] \u003c!nowindows\u003e, gcc-mingw-w64-i686-posix [i386 armhf] \u003c!nowindows\u003e, g++-mingw-w64-x86-64-posix [amd64 arm64] \u003c!nowindows\u003e, g++-mingw-w64-i686-posix [i386 armhf] \u003c!nowindows\u003e, rename, llvm, vkd3d-compiler [amd64 arm64 i386], hwdata"
   ],
   "Checksums-Sha256": [
-    "5e22b7b29351869731abc593faa47bc5efedce02ee50a30dffd5b8dbecbedba2 3251 dxvk_3.1.1+ds-2.dsc 4f4d7c99eea52244f775a8200bc656fb5f6d0d56c1909f05a440f271c5576231 3421596 dxvk_3.1.1+ds.orig.tar.xz 7b11556c4db977a377a3fe2edbc66ce5ccb637697d95d2de61d340866764c5a9 37080 dxvk_3.1.1+ds-2.debian.tar.xz"
+    "ed69384ce0c11676054833b6cf4f5805b4f4294249a41f464c679577c777ce99 3249 dxvk_3.2.1+ds-1.dsc 4401386862cfd5e28ead0dd1248ce5b4de13ebd0e0cac039ced323afba92d525 3563424 dxvk_3.2.1+ds.orig.tar.xz 2c70d26c436c3b12f95d509556ba518750853958ecff3269101fc196bf2f204e 37264 dxvk_3.2.1+ds-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/d/dxvk"
   ],
   "Files": [
-    "4f11adcacc4567d49777bf5fa49ad5ef 3251 dxvk_3.1.1+ds-2.dsc 123aeb8190d9ceb32b22f472dca3c25a 3421596 dxvk_3.1.1+ds.orig.tar.xz b172678374e76e5065ffddf924de34e4 37080 dxvk_3.1.1+ds-2.debian.tar.xz"
+    "ea4a2047fc774658096b2a851cc82d7d 3249 dxvk_3.2.1+ds-1.dsc 95dffd5f96d3a0022bb5e70e543df69a 3563424 dxvk_3.2.1+ds.orig.tar.xz 32833324afec9229e169ad696957eb6b 37264 dxvk_3.2.1+ds-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -45,7 +45,7 @@
     "autopkgtest"
   ],
   "Testsuite-Triggers": [
-    "build-essential, dpkg-dev, libsdl2-dev, libsdl3-dev, pkgconf, vkd3d-compiler, wine, wine32, wine64, xauth, xvfb"
+    "build-essential, libsdl2-dev, libsdl3-dev, pkgconf, vkd3d-compiler, wine, wine32, wine64, xauth, xvfb"
   ],
   "Vcs-Browser": [
     "https://salsa.debian.org/debian/dxvk"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/debian/dxvk.git"
   ],
   "Version": [
-    "3.1.1+ds-2"
+    "3.2.1+ds-1"
   ]
 }

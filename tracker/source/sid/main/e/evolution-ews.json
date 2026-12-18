@@ -6,16 +6,16 @@
     "evolution-ews, evolution-ews-core"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), cmake, evolution-data-server-dev (\u003e= 3.56.2), evolution-dev (\u003e= 3.56.2), gtk-doc-tools (\u003e= 1.9), intltool (\u003e= 0.35.5), libcamel1.2-dev (\u003e= 3.56.2), libebackend1.2-dev (\u003e= 3.56.2), libebook1.2-dev (\u003e= 3.56.2), libecal2.0-dev (\u003e= 3.56.2), libedata-book1.2-dev (\u003e= 3.56.2), libedata-cal2.0-dev (\u003e= 3.56.2), libedataserver1.2-dev (\u003e= 3.56.2), libglib2.0-dev (\u003e= 2.62), libgtk-3-dev (\u003e= 3.0), libjson-glib-dev, libmspack-dev (\u003e= 0.4), libsoup-3.0-dev, libsqlite3-dev, pkgconf"
+    "debhelper-compat (= 14), architecture-is-little-endian, cmake, evolution-data-server-dev (\u003e= 3.62.2), evolution-dev (\u003e= 3.62.2), gtk-doc-tools (\u003e= 1.9), intltool (\u003e= 0.35.5), libcamel1.2-dev (\u003e= 3.62.2), libebackend1.2-dev (\u003e= 3.62.2), libebook1.2-dev (\u003e= 3.62.2), libecal2.0-dev (\u003e= 3.62.2), libedata-book1.2-dev (\u003e= 3.62.2), libedata-cal2.0-dev (\u003e= 3.62.2), libedataserver1.2-dev (\u003e= 3.62.2), libglib2.0-dev (\u003e= 2.62), libgtk-3-dev (\u003e= 3.0), libjson-glib-dev, libmspack-dev (\u003e= 0.4), libsoup-3.0-dev, libsqlite3-dev, pkgconf"
   ],
   "Checksums-Sha256": [
-    "7168ed25b4cc0f11be90ed754c035af24da325daa1acb70d06127cff5fd463dc 2603 evolution-ews_3.56.2-3.dsc 1eb7eccf94c6b8618d6b45c3202350209db567c489108adc20233c4d19f8f28f 756844 evolution-ews_3.56.2.orig.tar.xz 5330883412e7fe8dd5d7b942357e1c49f0d6e425f4968e7fcfd1664225c887d1 11348 evolution-ews_3.56.2-3.debian.tar.xz"
+    "44d12d447021ba827fba4ac9090d5ed064a3ebf7178ed598bcc135880e46d14a 2313 evolution-ews_3.62.2-1.dsc 34ec9a82518ff91ea352193241e81827b384c75767fcad52a15a1c328e4c21ee 815432 evolution-ews_3.62.2.orig.tar.xz 42e65f16ae3f530d411193b562402e3cf00ac3be143eb10dcb1fd4999f9efc25 10064 evolution-ews_3.62.2-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/e/evolution-ews"
   ],
   "Files": [
-    "f97e22247059181fea000e0ca840be0a 2603 evolution-ews_3.56.2-3.dsc 08c022b1ea336c5728f52b06d0f4e894 756844 evolution-ews_3.56.2.orig.tar.xz 3b9d49ca08467b1ec2ae259932805554 11348 evolution-ews_3.56.2-3.debian.tar.xz"
+    "1f959daaf38c07de17ba283fa6830a33 2313 evolution-ews_3.62.2-1.dsc 520824fd30ed8ab0e5608e4ae97df1c8 815432 evolution-ews_3.62.2.orig.tar.xz de8370c6865f52ba7732636ef3028510 10064 evolution-ews_3.62.2-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -39,7 +39,7 @@
     "gnome"
   ],
   "Standards-Version": [
-    "4.7.2"
+    "4.7.4"
   ],
   "Uploaders": [
     "Amin Bandali \u003cbandali@ubuntu.com\u003e, Iain Lane \u003claney@debian.org\u003e, Jeremy Bícha \u003cjbicha@ubuntu.com\u003e"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/gnome-team/evolution-ews.git"
   ],
   "Version": [
-    "3.56.2-3"
+    "3.62.2-1"
   ]
 }

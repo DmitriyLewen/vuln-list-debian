@@ -9,13 +9,13 @@
     "asciidoctor, cmake, debhelper-compat (= 13), doctest-dev (\u003e= 2.4.6) \u003c!nocheck\u003e, elfutils, libblake3-dev (\u003e= 1.8.2), libexpected-dev (\u003e= 1.1.0), libfmt-dev (\u003e= 8.0.0), libhiredis-dev (\u003e= 0.14.1), libxxhash-dev (\u003e= 0.8.0), libzstd-dev (\u003e= 1.3.4), pandoc"
   ],
   "Checksums-Sha256": [
-    "968334130e8d28701908999fdbefa6372ad35915c0854f36f86835a09776a60b 2096 ccache_4.14.2-1.dsc 0feb2707d9cb48885abb950e5d629e85f57fa79a2439cbbdfa681d6c3dc5f0dc 557384 ccache_4.14.2.orig.tar.xz 02890218d327a0f9a73692dcd1ee50f3e9d63c5286f7189edbbe6ef9f14003db 16460 ccache_4.14.2-1.debian.tar.xz"
+    "735bfba6b78c844c19a801e9d77f15af8b210213db8a892a7af747ca1a002b22 2096 ccache_4.14.4-1.dsc 0f07db5da857f9aec867069799f643c8c44f11318521bfcaeb5633159f57310b 573540 ccache_4.14.4.orig.tar.xz d9f039a7b7529e8ddf2d36fca9d7aa3355f27cf2867517234c92bf8564795c72 16488 ccache_4.14.4-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/c/ccache"
   ],
   "Files": [
-    "dbfa4ce5414b317d3135a0b7cd5276c5 2096 ccache_4.14.2-1.dsc eced2d4f0d00012d56499a4be104e9b8 557384 ccache_4.14.2.orig.tar.xz b7615c31f731a9c5f0c7a374b25845fd 16460 ccache_4.14.2-1.debian.tar.xz"
+    "cbb50c18e27b821ffaab6a79363c1f4c 2096 ccache_4.14.4-1.dsc 2cef6aa25762520bf56863adc278b046 573540 ccache_4.14.4.orig.tar.xz 0d48c9170b447ba004190e97ca8b8c84 16488 ccache_4.14.4-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/debian/ccache.git"
   ],
   "Version": [
-    "4.14.2-1"
+    "4.14.4-1"
   ]
 }

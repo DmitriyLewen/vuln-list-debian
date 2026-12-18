@@ -6,16 +6,16 @@
     "ruby-redis-cluster-client"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 14), gem2deb (\u003e= 1), ruby-redis-client (\u003e= 0.28)"
+    "debhelper-compat (= 14), dh-sequence-single-binary, gem2deb (\u003e= 1), ruby-redis-client (\u003e= 0.28)"
   ],
   "Checksums-Sha256": [
-    "1fef8b1f7d201fb97aa264ddd74a97d7abeba8a7c19ff0205bcac7f1f82ad2f9 2189 ruby-redis-cluster-client_0.17.4-1.dsc 6d5a7e71ff6671d58c57347201dfbbc609a5e27ffa8d3afabdc6561f3b0eebd6 97232 ruby-redis-cluster-client_0.17.4.orig.tar.gz c513c67733aabc61d3b88884313fa513cc1e6685f72f30953fb0ebfaa7dcb015 2580 ruby-redis-cluster-client_0.17.4-1.debian.tar.xz"
+    "042090f0cba40d8aff8681dadd67c7b46f2adfdcc3923610e4af2a069c7fd9f7 2219 ruby-redis-cluster-client_0.18.1-1.dsc 291fb661e542c3e1cc317e58ee921caa8f08f525512238bac6cfbf6f163168b7 100196 ruby-redis-cluster-client_0.18.1.orig.tar.gz ae9c7dc85fc1c38577591cdcb9a13e2322d9a36616816f5790793ac1ba0c0f19 2820 ruby-redis-cluster-client_0.18.1-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/ruby-redis-cluster-client"
   ],
   "Files": [
-    "7c02d4725eca23b6b29afd35c3c40eda 2189 ruby-redis-cluster-client_0.17.4-1.dsc 0e76d36b9f393dd3a3c7914aeb710862 97232 ruby-redis-cluster-client_0.17.4.orig.tar.gz e9fbeed663ee000fdac2547baf763a4e 2580 ruby-redis-cluster-client_0.17.4-1.debian.tar.xz"
+    "09cb74670aa2fc45fccdfeb22093ea8f 2219 ruby-redis-cluster-client_0.18.1-1.dsc 378b7aecc490aeeb7fb91c641e5927b7 100196 ruby-redis-cluster-client_0.18.1.orig.tar.gz f97ffdf6038b48ca0f81584d9cdedfdb 2820 ruby-redis-cluster-client_0.18.1-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/ruby-team/ruby-redis-cluster-client.git"
   ],
   "Version": [
-    "0.17.4-1"
+    "0.18.1-1"
   ]
 }

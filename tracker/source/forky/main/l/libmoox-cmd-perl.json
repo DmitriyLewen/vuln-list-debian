@@ -6,16 +6,16 @@
     "libmoox-cmd-perl"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), libcapture-tiny-perl \u003c!nocheck\u003e, liblist-moreutils-perl \u003c!nocheck\u003e, libmodule-runtime-perl \u003c!nocheck\u003e, libmoo-perl \u003c!nocheck\u003e, libmoox-configfromfile-perl \u003c!nocheck\u003e, libmoox-options-perl \u003c!nocheck\u003e, libpackage-stash-perl \u003c!nocheck\u003e, libparams-util-perl \u003c!nocheck\u003e, libregexp-common-perl \u003c!nocheck\u003e, perl"
+    "debhelper-compat (= 13), libcapture-tiny-perl \u003c!nocheck\u003e, liblist-moreutils-perl \u003c!nocheck\u003e, libmodule-pluggable-perl \u003c!nocheck\u003e, libmodule-runtime-perl \u003c!nocheck\u003e, libmoo-perl \u003c!nocheck\u003e, libmoox-configfromfile-perl \u003c!nocheck\u003e, libmoox-options-perl \u003c!nocheck\u003e, libpackage-stash-perl \u003c!nocheck\u003e, libparams-util-perl \u003c!nocheck\u003e, libregexp-common-perl \u003c!nocheck\u003e, libscalar-list-utils-perl \u003c!nocheck\u003e, libtest-simple-perl \u003c!nocheck\u003e, perl"
   ],
   "Checksums-Sha256": [
-    "6d99d9c994163ae8351ef73598358ea5c6309c5e593608d1bcb5d2cfd457d442 2382 libmoox-cmd-perl_0.017-3.dsc 943ff28daa80897327c7c5fec5a7100cfaac92daf0f9f97c38e3a77d00ae70f5 18536 libmoox-cmd-perl_0.017.orig.tar.gz fb22a9a69998a42b6964ddf4dd4a585778b316baa822e7bba6dff973ebe3780e 4572 libmoox-cmd-perl_0.017-3.debian.tar.xz"
+    "2768d35cf7e7575fdb02cc5ce4d0f07263ccc5de7a570e3c079304cee6e04af9 2594 libmoox-cmd-perl_1.001-1.dsc 70c088240588da7c23226e6295eb17703554e78f1d95796d42fb6d9d9c488e39 84650 libmoox-cmd-perl_1.001.orig.tar.gz ea62d516b56a8bf887bacfd8e6841508df87bbdb57d9d2afb2982a346ceca5c0 4712 libmoox-cmd-perl_1.001-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/libm/libmoox-cmd-perl"
   ],
   "Files": [
-    "20b5f447a7dab6e9c0e13271ae61b85c 2382 libmoox-cmd-perl_0.017-3.dsc 51463dcc80fef5bf827392ddfb8ee3ca 18536 libmoox-cmd-perl_0.017.orig.tar.gz 9ceee0e4c80d5676b7bd87d74cf80ecf 4572 libmoox-cmd-perl_0.017-3.debian.tar.xz"
+    "7d8fa7088473a6b7b0087668a029323f 2594 libmoox-cmd-perl_1.001-1.dsc 7e62a770c6cb1fb12cec6e7074099b1b 84650 libmoox-cmd-perl_1.001.orig.tar.gz de53b1f4cac32cbf1db54546b74a1542 4712 libmoox-cmd-perl_1.001-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -39,7 +39,7 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.7.3"
+    "4.7.4"
   ],
   "Testsuite": [
     "autopkgtest-pkg-perl"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/perl-team/modules/packages/libmoox-cmd-perl.git"
   ],
   "Version": [
-    "0.017-3"
+    "1.001-1"
   ]
 }

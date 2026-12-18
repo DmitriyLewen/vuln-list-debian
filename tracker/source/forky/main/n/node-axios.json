@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), dh-sequence-nodejs, node-builtins, node-error-ex, node-duplexer, node-figures, node-form-data, node-gzip-size, node-json-parse-better-errors, node-pretty-bytes, node-read-pkg, node-rollup-plugin-alias, node-rollup-plugin-babel, node-rollup-plugin-commonjs, node-rollup-plugin-json, node-rollup-plugin-node-resolve, node-rollup-plugin-terser (\u003e= 7.0.2+~cs8.6.4-1~), node-validate-npm-package-license, rollup"
   ],
   "Checksums-Sha256": [
-    "5d11c014f8b72cbfa951125ebaf57b01cd539ef7ddd206f9abaf2b051eea049f 2434 node-axios_1.20.0-1.dsc 35735163cd015642773194346fd468f4653f06e3617da50fee0a860077578250 898869 node-axios_1.20.0.orig.tar.gz 4eb5334082bc8258fe06f181ec2df23b726a074fde2715e524c1f090dacc6e75 9600 node-axios_1.20.0-1.debian.tar.xz"
+    "2a826781304640d8098fd87255658435e5b7630b452c42477e1b1cec5901ea6e 2437 node-axios_1.21.1-1.dsc 2f03e8c377c5bb4830e9b9ece30830c3c2a98baa2b7797eb926f3c241cd4fda9 1709533 node-axios_1.21.1.orig.tar.gz 8c7266a787f97c7434891b5a4bc786f8a8a1485697984a2614e5907adc838d36 9880 node-axios_1.21.1-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/n/node-axios"
   ],
   "Files": [
-    "7a9fa249245055cfc96094cb358363fc 2434 node-axios_1.20.0-1.dsc 6ea60528435bf053241b7b5bdb30c6e8 898869 node-axios_1.20.0.orig.tar.gz 691d39f409233a1a99db7486b89dddbb 9600 node-axios_1.20.0-1.debian.tar.xz"
+    "a2d4b9225cbff56ab57ef083064c6826 2437 node-axios_1.21.1-1.dsc fe3e66ea066af0f218177f705e44daa9 1709533 node-axios_1.21.1.orig.tar.gz f9c6df50b22c7406cba907292e647642 9880 node-axios_1.21.1-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/js-team/node-axios.git"
   ],
   "Version": [
-    "1.20.0-1"
+    "1.21.1-1"
   ]
 }

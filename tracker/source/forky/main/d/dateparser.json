@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), dh-sequence-python3, locales-all \u003c!nocheck\u003e, python3-all, python3-convertdate \u003c!nocheck\u003e, python3-coverage \u003c!nocheck\u003e, python3-dateutil \u003c!nocheck\u003e, python3-fasttext \u003c!nocheck\u003e, python3-langdetect \u003c!nocheck\u003e, python3-parameterized \u003c!nocheck\u003e, python3-parsel \u003c!nocheck\u003e, python3-pytest \u003c!nocheck\u003e, python3-pytz \u003c!nocheck\u003e, python3-regex \u003c!nocheck\u003e, python3-requests \u003c!nocheck\u003e, python3-ruamel.yaml \u003c!nocheck\u003e, python3-setuptools, python3-tzlocal \u003c!nocheck\u003e, tzdata-legacy \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "f8dd76754e803623ab8656d5f00c312a1d7a5fbc0d7e22bda084f0679e185f91 2818 dateparser_1.4.3-1.dsc 67f3f5a14006b778916bc4829f159f3c98be93782f392bb3f06d932433622a83 537617 dateparser_1.4.3.orig.tar.gz d32bdd9e895a506167213cb55ddcf42965796d9bb614203afe0ad2d312336ca7 5892 dateparser_1.4.3-1.debian.tar.xz"
+    "318bbdafad05a35b9229cd35ae8ca46e22177546368bdba6a3518a4bfddb5039 2818 dateparser_1.5.1-1.dsc f5ffccaa73e36dd501ddc064ae34e488943c0ea5abf133dc06a27833df20207d 652283 dateparser_1.5.1.orig.tar.gz e9b0ac702b9a127aac1a2119d99b5ca88f0477d34cc97c2a2afabdce330c655f 5772 dateparser_1.5.1-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/d/dateparser"
   ],
   "Files": [
-    "1552d4b0b97c53859be33e3a352935d5 2818 dateparser_1.4.3-1.dsc 44ba47d2b1ae5f42c6c22604a293a746 537617 dateparser_1.4.3.orig.tar.gz 3fed04f8c872a64dd377b59fb1db4fb7 5892 dateparser_1.4.3-1.debian.tar.xz"
+    "f0aea21620cd6816c2f8305e27916a39 2818 dateparser_1.5.1-1.dsc 5896ba256b28e839ccf5b170db251c75 652283 dateparser_1.5.1.orig.tar.gz 6aeb21159e0cf74bdb23f2a880dbee51 5772 dateparser_1.5.1-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/python-team/packages/dateparser.git"
   ],
   "Version": [
-    "1.4.3-1"
+    "1.5.1-1"
   ]
 }

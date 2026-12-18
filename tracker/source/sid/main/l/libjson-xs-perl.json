@@ -9,16 +9,25 @@
     "debhelper-compat (= 13), libcanary-stability-perl, libcommon-sense-perl \u003c!nocheck\u003e, libtypes-serialiser-perl \u003c!nocheck\u003e, perl-xs-dev, perl:native"
   ],
   "Checksums-Sha256": [
-    "254d65c79e2f5e24ea5a81a6ff34d1cb226ec73d39333012a5e46e14bbb53692 2457 libjson-xs-perl_4.040-1.dsc 8eff1e9f304c5625b59ab7b42258415f6d3e3681c1ddab6b725518a018a7f5e0 87082 libjson-xs-perl_4.040.orig.tar.gz 7b9297998acb4b67adfa232b0d90533e716b6558bcc7c108855896d9ed283baa 5112 libjson-xs-perl_4.040-1.debian.tar.xz"
+    "91e80f10e0ef5e6075e5d654cabce652dc5cb8e96658b3ea05ba16e0c8c39b50 2578 libjson-xs-perl_4.060-1.dsc 07f09b369f64575cb269a7d6572fb253fe747de8fab1dd9c1ba46e5ae19cd2a0 89273 libjson-xs-perl_4.060.orig.tar.gz 3710e2927f18699fd1ef654bc627414d31c37985a36fd6e770a7e1ef26121924 5188 libjson-xs-perl_4.060-1.debian.tar.xz"
+  ],
+  "Dgit": [
+    "6e7bb4527fa67c03ad0daebf05393f7b786989d1 debian archive/debian/4.060-1 https://git.dgit.debian.org/libjson-xs-perl"
   ],
   "Directory": [
     "pool/main/libj/libjson-xs-perl"
   ],
   "Files": [
-    "ecc0ef383506660d71525a21d1e6efa3 2457 libjson-xs-perl_4.040-1.dsc b501fc6cb77a45b530ca1948800956c1 87082 libjson-xs-perl_4.040.orig.tar.gz c12bebdeee65129a27c848ee72fe3d3d 5112 libjson-xs-perl_4.040-1.debian.tar.xz"
+    "5b6f342630cd42591cd579d183533ca0 2578 libjson-xs-perl_4.060-1.dsc 985fbdb6532e8df3dacd1a7b68d5fb8a 89273 libjson-xs-perl_4.060.orig.tar.gz 7782dbb1330de99c73735a8e6ba9f502 5188 libjson-xs-perl_4.060-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
+  ],
+  "Git-Tag-Info": [
+    "tag=ac62aaa42ce905e79fd5206b051c5776446a93f2 fp=d1e1316e93a760a8104d85fabb3a68018649aa06"
+  ],
+  "Git-Tag-Tagger": [
+    "gregor herrmann \u003cgregoa@debian.org\u003e"
   ],
   "Homepage": [
     "https://metacpan.org/release/JSON-XS"
@@ -39,7 +48,7 @@
     "perl"
   ],
   "Standards-Version": [
-    "4.6.0"
+    "4.7.4"
   ],
   "Testsuite": [
     "autopkgtest-pkg-perl"
@@ -54,6 +63,6 @@
     "https://salsa.debian.org/perl-team/modules/packages/libjson-xs-perl.git"
   ],
   "Version": [
-    "4.040-1"
+    "4.060-1"
   ]
 }

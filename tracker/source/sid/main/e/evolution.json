@@ -6,16 +6,16 @@
     "evolution, libevolution, evolution-common, evolution-dev, evolution-plugins, evolution-plugins-experimental, evolution-plugin-bogofilter, evolution-plugin-pstimport, evolution-plugin-spamassassin"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 14), cmake, evolution-data-server-dev (\u003c\u003c 3.57), evolution-data-server-dev (\u003e= 3.56.2), gnome-pkg-tools, gsettings-desktop-schemas-dev, gtk-doc-tools, highlight, intltool, itstool, libatk1.0-dev, libcairo2-dev, libcamel1.2-dev (\u003e= 3.56.2), libcanberra-gtk3-dev, libcmark-dev, libebackend1.2-dev (\u003e= 3.56.2), libebook1.2-dev (\u003e= 3.56.2), libecal2.0-dev (\u003e= 3.56.2), libedataserver1.2-dev (\u003e= 3.56.2), libedataserverui1.2-dev (\u003e= 3.56.2), libenchant-2-dev, libgail-3-dev, libgdk-pixbuf-2.0-dev, libgeocode-glib-dev, libglib2.0-dev, libgnome-autoar-0-dev, libgnome-autoar-gtk-0-dev, libgnome-desktop-3-dev, libgspell-1-dev, libgtk-3-dev, libgweather-4-dev, libical-dev, libice-dev, libldap2-dev, libnotify-dev, libnspr4-dev, libnss3-dev, libpst-dev, libsm-dev, libsoup-3.0-dev, libsqlite3-dev, libtool, libunity-dev [linux-any], libwebkit2gtk-4.1-dev, libxml2-dev, libytnef0-dev, pkgconf, psmisc, shared-mime-info"
+    "debhelper-compat (= 14), architecture-is-little-endian, cmake, evolution-data-server-dev (\u003c\u003c 3.63), evolution-data-server-dev (\u003e= 3.62.2), gnome-pkg-tools, gsettings-desktop-schemas-dev, gtk-doc-tools, highlight, intltool, itstool, libatk1.0-dev, libcairo2-dev, libcamel1.2-dev (\u003e= 3.62.2), libcanberra-gtk3-dev, libcmark-dev, libebackend1.2-dev (\u003e= 3.62.2), libebook1.2-dev (\u003e= 3.62.2), libecal2.0-dev (\u003e= 3.62.2), libedataserver1.2-dev (\u003e= 3.62.2), libedataserverui1.2-dev (\u003e= 3.62.2), libenchant-2-dev, libgail-3-dev, libgdk-pixbuf-2.0-dev, libgeocode-glib-dev, libglib2.0-dev, libgnome-autoar-0-dev, libgnome-desktop-3-dev, libgspell-1-dev, libgtk-3-dev, libgweather-4-dev, libical-dev, libice-dev, libldap2-dev, libnotify-dev, libnspr4-dev, libnss3-dev, libpst-dev, libsm-dev, libsoup-3.0-dev, libsqlite3-dev, libtool, libunity-dev [linux-any], libwebkit2gtk-4.1-dev, libxml2-dev, libytnef0-dev, pkgconf, psmisc, shared-mime-info, xauth \u003c!nocheck\u003e, xvfb \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "9e610e4a4cd61bd1108269860a92f8a759f64011121622c25bc64015232c43a3 3547 evolution_3.56.2-10.dsc 7dfdc9aeb2dab326dabfdc1f8577c4ecc123a12da0012f8c64a726065a3c0b2b 13784172 evolution_3.56.2.orig.tar.xz 4b4ebf07725d165e98ac49d822de630b093b9fa402efe7c141d70a8085989038 42604 evolution_3.56.2-10.debian.tar.xz"
+    "1df68fd68d83c433b72f404dd7847b0f5b89c95295a5fbe6d68b17b72ec6ddce 3261 evolution_3.62.2-1.dsc 7940f3e465574e65ce8e3235a29d53c0e549341e16a6a82174f255e33d18cfa7 14777564 evolution_3.62.2.orig.tar.xz 3f140c46b862cff20e8624e56cabe6c32952c65dd600b9f082a25a78f5687658 42324 evolution_3.62.2-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/e/evolution"
   ],
   "Files": [
-    "2b11bd8ba28009c28af1273bb3cbe44e 3547 evolution_3.56.2-10.dsc ec80bf54d6ae5cb02b903948db6d7a53 13784172 evolution_3.56.2.orig.tar.xz 323ebf28e4a611395b89c938d468b476 42604 evolution_3.56.2-10.debian.tar.xz"
+    "71992c188be6034de61a4f5ee5dd783b 3261 evolution_3.62.2-1.dsc 8e64a8ca7bb7b71a1c4fc605c000f4a1 14777564 evolution_3.62.2.orig.tar.xz 7ee5706ac3e4c5fb9800797ed3ea01f8 42324 evolution_3.62.2-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/gnome-team/evolution.git"
   ],
   "Version": [
-    "3.56.2-10"
+    "3.62.2-1"
   ]
 }

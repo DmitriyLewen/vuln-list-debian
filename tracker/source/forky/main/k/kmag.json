@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), dh-sequence-kf6, cmake (\u003e= 3.16~), extra-cmake-modules (\u003e= 6.3.0~), gettext, libkf6crash-dev (\u003e= 6.3.0~), libkf6doctools-dev (\u003e= 6.3.0~), libkf6i18n-dev (\u003e= 6.3.0~), libkf6kio-dev (\u003e= 6.3.0~), libkf6xmlgui-dev (\u003e= 6.3.0~), libqaccessibilityclient-qt6-dev (\u003e= 0.4~), qt6-base-dev (\u003e= 6.5.0+dfsg~)"
   ],
   "Checksums-Sha256": [
-    "3643ccd776a213faaed630803385b9fa2a346fbccb05e878a59f8708492253d9 2538 kmag_26.08.1-1.dsc 7e6b7d29bbc492b697f22a9a7bd1b707d9cfd7559da46f54f80be096a6bf8f2c 680576 kmag_26.08.1.orig.tar.xz 7f85d9f7add4e155016876926eee0f6e812f3ee94c88e77bac4904866f423fcf 833 kmag_26.08.1.orig.tar.xz.asc f8054ca0b653c57e4671fa6f81f43229847aa57fa287268297e7adba53e770c3 18456 kmag_26.08.1-1.debian.tar.xz"
+    "9d976e4f4d7fddd527c54b51bef54b614bcc4f3d05c59485200afc020ef50437 2538 kmag_26.12.0-1.dsc 27e2150b44a27595fff359d389816fede9a6186c8c7f8e136d6caf610ce69f23 686504 kmag_26.12.0.orig.tar.xz 9a688b702d82d1608b569b0f809e356f4dc331beeaf3b49ca81dcec0a5761c61 833 kmag_26.12.0.orig.tar.xz.asc 6d75270edcb01f1983237cc11e2c475d2317ad4256b64ff19523c8e7bcfd4d67 18484 kmag_26.12.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/k/kmag"
   ],
   "Files": [
-    "a25cbb614c39a16848ca6841586ed368 2538 kmag_26.08.1-1.dsc fce771ab186addccae9ea00664945e0f 680576 kmag_26.08.1.orig.tar.xz 3df6b03d590a650626866329cc3a36d6 833 kmag_26.08.1.orig.tar.xz.asc 3573d0baa4f50b08a190674d1ab5f03d 18456 kmag_26.08.1-1.debian.tar.xz"
+    "bde8b5ffe6ed536ee39373fbbf3e2e47 2538 kmag_26.12.0-1.dsc cdd5ccaeb91f135f67ff41a3dc7addf2 686504 kmag_26.12.0.orig.tar.xz 6ed1e35e59979fdd6e1f8d9a70c7aa37 833 kmag_26.12.0.orig.tar.xz.asc 002f701908bf074c4f0d904b3ab92723 18484 kmag_26.12.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/qt-kde-team/kde/kmag.git"
   ],
   "Version": [
-    "4:26.08.1-1"
+    "4:26.12.0-1"
   ]
 }

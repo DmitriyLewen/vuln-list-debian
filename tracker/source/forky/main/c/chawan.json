@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), pkgconf, nim, libssh2-1-dev, libssl-dev, libbrotli-dev"
   ],
   "Checksums-Sha256": [
-    "4f6834b1697ab8a820cc8cd7f1d10450c6f2e820982cad28afe864d81b3cdf6c 1949 chawan_0.5.1-1.dsc 67a54f10acd2dcda6c62bca825ccaf228f94d04ba9dc85c9369930c58d12ec21 3792124 chawan_0.5.1.orig.tar.gz bb58e0aaacfff76fa38dcf553ecb686458fd650e0dae668f84fca4d048e40204 142772 chawan_0.5.1-1.debian.tar.xz"
+    "01c44be046457303403cafc5e213c0cb9f55479bcec5286a9b2a2eb322efa9f0 1949 chawan_0.5.4-1.dsc 2be3e06668664e981569c22167543e61cd6ed1a3b114dbcbda6679020eb82ef9 3797421 chawan_0.5.4.orig.tar.gz ddc0388cbad65a514d626b6700626c3e092e308fe639d04653bc4f452f62194c 142804 chawan_0.5.4-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/c/chawan"
   ],
   "Files": [
-    "b7ab71f4f50d4a93136957cd0d8aac87 1949 chawan_0.5.1-1.dsc 1ad24ee0368bbae4cdea81ce92e25d1d 3792124 chawan_0.5.1.orig.tar.gz 299fc8c064a4cd1c7ecf7c683b252990 142772 chawan_0.5.1-1.debian.tar.xz"
+    "87e69b08577391a0809029f0d44afe15 1949 chawan_0.5.4-1.dsc 7bb75218a048c505880bfb30a0689429 3797421 chawan_0.5.4.orig.tar.gz e8f7fb65b0d875106ceba942a4830e26 142804 chawan_0.5.4-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/nim-team/chawan.git"
   ],
   "Version": [
-    "0.5.1-1"
+    "0.5.4-1"
   ]
 }

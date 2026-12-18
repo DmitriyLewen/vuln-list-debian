@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), dh-sequence-installsysusers, libjemalloc-dev [linux-any], liblua5.1-dev, liblzf-dev, libssl-dev, libsystemd-dev, lua-bitop-dev, lua-cjson-dev, openssl \u003c!nocheck\u003e, pkgconf, procps \u003c!nocheck\u003e, tcl \u003c!nocheck\u003e, tcl-tls \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "637995b2db343b75ae655fdb458b1f14f9b9b6f913f6144bdb9764b51b2ce2b2 2251 valkey_9.1.2-1.dsc 8e8557da7426a51b4e0fb514a65ef6241dc7c85cb408243af389070abf379cec 4418246 valkey_9.1.2.orig.tar.gz e83701e1f5140721fe85cbe11bfdbf9b4bb841b6d423644977fbfd2ee417a629 17752 valkey_9.1.2-1.debian.tar.xz"
+    "60672e29dbabfa8c7bd33d91ec667f015f3737a3cc70e1bb2d2009c30502cbd5 2226 valkey_9.2.2-1.dsc c203717ab668909dcee827b722b486d8347db31d3accf6169b351e66d22cfc6e 5262036 valkey_9.2.2.orig.tar.gz 25053a33fd4028310232ac8f5e019bc3fa6da6df460ea41c4f9c4029df4808eb 17444 valkey_9.2.2-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/v/valkey"
   ],
   "Files": [
-    "78f2270d238ad42769b1e8ab06c68f02 2251 valkey_9.1.2-1.dsc 2f87e9ed4a98c093d85e2f90474498a7 4418246 valkey_9.1.2.orig.tar.gz a641efebc34cb3f65c19782738c9f5eb 17752 valkey_9.1.2-1.debian.tar.xz"
+    "4629d3fa68384d857cbb93501b155d14 2226 valkey_9.2.2-1.dsc 04f6e3b0c0f3dde64ffcfc3e56f7efed 5262036 valkey_9.2.2.orig.tar.gz c9b404e18f2d8c92309f6617a77bee73 17444 valkey_9.2.2-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/debian/valkey.git"
   ],
   "Version": [
-    "9.1.2-1"
+    "9.2.2-1"
   ]
 }

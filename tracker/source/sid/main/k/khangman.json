@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), dh-sequence-kf6, dh-sequence-qmldeps, cmake (\u003e= 3.16~), extra-cmake-modules (\u003e= 6.3.0~), gettext, libkeduvocdocument-dev (\u003e= 4:24.08~), libkf6completion-dev (\u003e= 6.3.0~), libkf6config-dev (\u003e= 6.3.0~), libkf6coreaddons-dev (\u003e= 6.3.0~), libkf6crash-dev (\u003e= 6.3.0~), libkf6doctools-dev (\u003e= 6.3.0~), libkf6i18n-dev (\u003e= 6.3.0~), libkf6kio-dev (\u003e= 6.3.0~), libkf6newstuff-dev (\u003e= 6.3.0~), libkf6notifications-dev (\u003e= 6.3.0~), qml6-module-org-kde-kirigamiaddons-components, qml6-module-org-kde-kirigamiaddons-delegates, qml6-module-org-kde-kirigamiaddons-formcard, qml6-module-qtmultimedia, qt6-base-dev (\u003e= 6.5.0~), qt6-declarative-dev (\u003e= 6.5.0~), qt6-declarative-private-dev, qt6-svg-dev (\u003e= 6.5.0~)"
   ],
   "Checksums-Sha256": [
-    "f966d134067e4b411b7bff170fe66cd8323b0614dd10bc1df8acdd760d2926e8 2905 khangman_26.08.2-1.dsc 31d5a4d4c59bf12336c27c4175a60327c9caaf7b4596708f421e729e3e916296 7030328 khangman_26.08.2.orig.tar.xz 8a620d54df5f6a001c40989fa3ecf92698c1535b3dfb8a585eca1b15ffedf8aa 833 khangman_26.08.2.orig.tar.xz.asc 274e5fc66c55eb7aa42a575179313a8242859687d3bb479a25e7c29e996da30b 15356 khangman_26.08.2-1.debian.tar.xz"
+    "27343c3e06ff6008436385273cd363d2ebc05cb298e55e80dfad0643cf6ccb5c 2905 khangman_26.12.0-1.dsc 36ca3937ee33e7cc6cbbd3456b5a150abb4c092f22bc4a993aebf6dd59708f94 7038636 khangman_26.12.0.orig.tar.xz 8ec1889509f0223f98ed0c0730e66867e7e01bb7bee3765d72f87134984e9e39 833 khangman_26.12.0.orig.tar.xz.asc 80530eaff7aafa4cfaeb8fdaa936192e050c906cc23e7ca6d28bab71815244a0 15376 khangman_26.12.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/k/khangman"
   ],
   "Files": [
-    "0791d6877ae0f35df2aa4e30fb6c32dc 2905 khangman_26.08.2-1.dsc 54115d8aa3ea21dab963c1ce5503893a 7030328 khangman_26.08.2.orig.tar.xz fb9a5fd741e4af8f1dbfcdd3aedb12b5 833 khangman_26.08.2.orig.tar.xz.asc 62a2ba9efbf2f851b666b7d011c81d6d 15356 khangman_26.08.2-1.debian.tar.xz"
+    "b4f56d3da7b323e190b3dbd024a6fac4 2905 khangman_26.12.0-1.dsc 00db97b06d8bc251c22083ac2bf82e3d 7038636 khangman_26.12.0.orig.tar.xz 2cd4e1f716ce4652042f6c171a0d38dc 833 khangman_26.12.0.orig.tar.xz.asc 187b3a4d0f979895dcdcddfb08a7b561 15376 khangman_26.12.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/qt-kde-team/kde/khangman.git"
   ],
   "Version": [
-    "4:26.08.2-1"
+    "4:26.12.0-1"
   ]
 }

@@ -12,13 +12,13 @@
     "cargo:native \u003c!nocheck\u003e, rustc:native (\u003e= 1.92) \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-glib-sys-0.22+default-dev \u003c!nocheck\u003e, librust-gstreamer-gl-sys-0.25+default-dev \u003c!nocheck\u003e, librust-libc-0.2+default-dev \u003c!nocheck\u003e, librust-system-deps-9+default-dev \u003c!nocheck\u003e, libgstreamer-plugins-base1.0-dev (\u003e= 1.28) \u003c!nocheck\u003e, libgstreamer1.0-dev (\u003e= 1.28) \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "9f3234ab4f4b32f2f268495ba441d1910e943d86722bb02d5e36b23d7993bcef 2738 rust-gstreamer-gl-wayland-sys_0.25.4-1.dsc b9a3cdb454672cc1d50483bec972142bf450c42c1586f199115c0e75b8b35694 40492 rust-gstreamer-gl-wayland-sys_0.25.4.orig.tar.gz ea1371751b6545bc5b6b5cad695952de7dc8ead80c237c7c2290a6ac5e4a681d 3752 rust-gstreamer-gl-wayland-sys_0.25.4-1.debian.tar.xz"
+    "4cc11a04b0cc4b540336d0fb65776126df254433a23d044b81b636560fe680ae 2738 rust-gstreamer-gl-wayland-sys_0.25.4-5.dsc b9a3cdb454672cc1d50483bec972142bf450c42c1586f199115c0e75b8b35694 40492 rust-gstreamer-gl-wayland-sys_0.25.4.orig.tar.gz 1243435dc8d56be3692fee534f4ec22834b5f1292b5883d58980c7d1e1ed1ece 3924 rust-gstreamer-gl-wayland-sys_0.25.4-5.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/rust-gstreamer-gl-wayland-sys"
   ],
   "Files": [
-    "f1d5d7f868e13bae661b1c68315d5099 2738 rust-gstreamer-gl-wayland-sys_0.25.4-1.dsc dae5f4e05ea62a3194386fb782452672 40492 rust-gstreamer-gl-wayland-sys_0.25.4.orig.tar.gz c037ec3b14f9bedd7db51920264c2075 3752 rust-gstreamer-gl-wayland-sys_0.25.4-1.debian.tar.xz"
+    "886ad988f6157be7da4b0159cb719122 2738 rust-gstreamer-gl-wayland-sys_0.25.4-5.dsc dae5f4e05ea62a3194386fb782452672 40492 rust-gstreamer-gl-wayland-sys_0.25.4.orig.tar.gz ad792de1d2ff1afa371bbef6bc6a8a5d 3924 rust-gstreamer-gl-wayland-sys_0.25.4-5.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/rust-team/debcargo-conf.git [src/gstreamer-gl-wayland-sys]"
   ],
   "Version": [
-    "0.25.4-1"
+    "0.25.4-5"
   ]
 }

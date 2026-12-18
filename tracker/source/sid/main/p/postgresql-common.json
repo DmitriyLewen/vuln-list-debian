@@ -9,13 +9,13 @@
     "debhelper-compat (= 13)"
   ],
   "Checksums-Sha256": [
-    "a0d2076b0d198ebb62b890af671fb16776d625aa9b407dd0d0d3fb04184654ca 2383 postgresql-common_293.dsc 492aafb571c64da78730dbc0f4e28f51b4d6c2a2cfe49191c47a3d59758317fc 220172 postgresql-common_293.tar.xz"
+    "067505661b982c4eac1b66721cf31f3b708471a9d74d7e7cb83096d5f5787a72 2383 postgresql-common_297.dsc 993f0abbfdbb92557606b531999807533ceca1880d4f2ef775ad4fde8d03ffd8 220716 postgresql-common_297.tar.xz"
   ],
   "Directory": [
     "pool/main/p/postgresql-common"
   ],
   "Files": [
-    "0e086656f3d419fb564139a0b1534628 2383 postgresql-common_293.dsc 24b474343cb5b79b4a28bcfd331faa03 220172 postgresql-common_293.tar.xz"
+    "3d9bdb3dc4971baf4616023fb12c277e 2383 postgresql-common_297.dsc 6abe39abfb85bc9cefb86234bede0e2e 220716 postgresql-common_297.tar.xz"
   ],
   "Format": [
     "3.0 (native)"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/postgresql/postgresql-common.git"
   ],
   "Version": [
-    "293"
+    "297"
   ]
 }

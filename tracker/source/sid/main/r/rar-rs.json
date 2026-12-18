@@ -1,0 +1,56 @@
+{
+  "Architecture": [
+    "any"
+  ],
+  "Binary": [
+    "rar-rs, unrar-rs"
+  ],
+  "Build-Depends": [
+    "debhelper-compat (= 14), dh-sequence-rust, librust-aes-dev, librust-clap-dev, librust-crc32fast-dev, librust-hmac-dev, librust-libc-dev, librust-sha1-dev, librust-sha2-dev, librust-rand-dev, librust-rayon-dev, librust-tempfile-dev, librust-wide-dev, librust-zeroize-dev"
+  ],
+  "Checksums-Sha256": [
+    "d0c8ed14f1acce1b1105b8fbcba7c92089f7bd5d7ae2da7b69c06e33e3810b24 2032 rar-rs_0.20.0+ds-1.dsc 69fb52e54f447b1fdd60a59160324020df741ec290e7f0aa446451025a461429 1394000 rar-rs_0.20.0+ds.orig.tar.xz 354a6f2085352cd050773e5773944c5e38e7657f63833125c6c5eb2faac8f2c1 12228 rar-rs_0.20.0+ds-1.debian.tar.xz"
+  ],
+  "Directory": [
+    "pool/main/r/rar-rs"
+  ],
+  "Files": [
+    "af36b86cb3316a00f6f5d90287ae7e21 2032 rar-rs_0.20.0+ds-1.dsc b7b3fb55db7da1081102c0b71a61c686 1394000 rar-rs_0.20.0+ds.orig.tar.xz 08137ec861eb9559feaec3f5177c9788 12228 rar-rs_0.20.0+ds-1.debian.tar.xz"
+  ],
+  "Format": [
+    "3.0 (quilt)"
+  ],
+  "Homepage": [
+    "https://github.com/yjdyamv/rar-rs"
+  ],
+  "Maintainer": [
+    "Debian Commons \u003crar-rs@packages.debian.org\u003e"
+  ],
+  "Package": [
+    "rar-rs"
+  ],
+  "Package-List": [
+    "rar-rs deb utils optional arch=any unrar-rs deb utils optional arch=any"
+  ],
+  "Priority": [
+    "optional"
+  ],
+  "Section": [
+    "utils"
+  ],
+  "Standards-Version": [
+    "4.7.4"
+  ],
+  "Uploaders": [
+    "Bastian Germann \u003cbage@debian.org\u003e"
+  ],
+  "Vcs-Browser": [
+    "https://salsa.debian.org/debian/rar-rs"
+  ],
+  "Vcs-Git": [
+    "https://salsa.debian.org/debian/rar-rs.git"
+  ],
+  "Version": [
+    "0.20.0+ds-1"
+  ]
+}

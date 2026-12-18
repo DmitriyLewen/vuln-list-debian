@@ -1,0 +1,33 @@
+{
+  "Header": {
+    "Original": "CVE-2026-XXXX [RUSTSEC-2026-0391]",
+    "ID": "TEMP-0000000-26459D",
+    "Description": "[RUSTSEC-2026-0391]"
+  },
+  "Annotations": [
+    {
+      "Original": "- rust-zstd \u003cunfixed\u003e",
+      "Type": "package",
+      "Package": "rust-zstd",
+      "Kind": "unfixed"
+    },
+    {
+      "Original": "[trixie] - rust-zstd \u003cno-dsa\u003e (Minor issue)",
+      "Type": "package",
+      "Release": "trixie",
+      "Package": "rust-zstd",
+      "Kind": "no-dsa",
+      "Description": "Minor issue"
+    },
+    {
+      "Original": "NOTE: https://rustsec.org/advisories/RUSTSEC-2026-0391.html",
+      "Type": "NOTE",
+      "Description": "https://rustsec.org/advisories/RUSTSEC-2026-0391.html"
+    },
+    {
+      "Original": "NOTE: Fixed by: https://github.com/gyscos/zstd-rs/commit/74ace2dcdca62a2ce0f034895d6079458311e003 (v0.14.3)",
+      "Type": "NOTE",
+      "Description": "Fixed by: https://github.com/gyscos/zstd-rs/commit/74ace2dcdca62a2ce0f034895d6079458311e003 (v0.14.3)"
+    }
+  ]
+}

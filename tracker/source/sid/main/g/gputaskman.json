@@ -1,0 +1,53 @@
+{
+  "Architecture": [
+    "all"
+  ],
+  "Binary": [
+    "gputaskman"
+  ],
+  "Build-Depends": [
+    "debhelper-compat (= 14), dh-sequence-single-binary, dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-uv-build"
+  ],
+  "Checksums-Sha256": [
+    "33e7768eab6e6aedaa2b4213f0457b67e91ea703b1a32a76da25e3cfe41c00d4 1352 gputaskman_0.6.1-1.dsc e43a27471e3136a0df37ea8d85b3bfeb5cf1c48f7d709308ec54f23c13a31083 1409500 gputaskman_0.6.1.orig.tar.xz b0d0c3999aab82ed2c905f9f7f877bff10f3d21d186d4d6207954cc148ed2fc0 1732 gputaskman_0.6.1-1.debian.tar.xz"
+  ],
+  "Directory": [
+    "pool/main/g/gputaskman"
+  ],
+  "Files": [
+    "2ee1d2a58aaa620fca1dc41509701396 1352 gputaskman_0.6.1-1.dsc 67ffd4d0ac1eb853aabbf776ccdba642 1409500 gputaskman_0.6.1.orig.tar.xz 19dc37c3d5f597f3df961d1f61450fd1 1732 gputaskman_0.6.1-1.debian.tar.xz"
+  ],
+  "Format": [
+    "3.0 (quilt)"
+  ],
+  "Homepage": [
+    "https://github.com/shanselman/gputaskman"
+  ],
+  "Maintainer": [
+    "Daniel Baumann \u003cdaniel@debian.org\u003e"
+  ],
+  "Package": [
+    "gputaskman"
+  ],
+  "Package-List": [
+    "gputaskman deb utils optional arch=all"
+  ],
+  "Priority": [
+    "optional"
+  ],
+  "Section": [
+    "utils"
+  ],
+  "Standards-Version": [
+    "4.7.4"
+  ],
+  "Vcs-Browser": [
+    "https://forgejo.debian.net/linux/gputaskman"
+  ],
+  "Vcs-Git": [
+    "https://forgejo.debian.net/linux/gputaskman"
+  ],
+  "Version": [
+    "0.6.1-1"
+  ]
+}

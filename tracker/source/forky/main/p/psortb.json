@@ -1,0 +1,59 @@
+{
+  "Architecture": [
+    "any"
+  ],
+  "Binary": [
+    "psortb"
+  ],
+  "Build-Depends": [
+    "debhelper-compat (= 14), bioperl, libeasel-dev, libhmmer-dev, libmodhmm-dev, libsvm-dev, libsvmloc-dev, ncbi-blast+-legacy, perl-xs-dev, pftools, pkgconf"
+  ],
+  "Checksums-Sha256": [
+    "cabeeb445734d2f8d58fff8b662976f6977377b8223ec60ae63ea3ad691dcf8b 2148 psortb_3.0.6+dfsg-6.dsc ed32aa0240bb03daed228b32614a53c146afba6ca66fd087702315d75e23f751 17036876 psortb_3.0.6+dfsg.orig.tar.xz 28bfcb3961bd86dc475eb5171de5e63c5e45ab5fc41d14e6427b7816a196b4e2 11008 psortb_3.0.6+dfsg-6.debian.tar.xz"
+  ],
+  "Directory": [
+    "pool/main/p/psortb"
+  ],
+  "Files": [
+    "ca8dbd23749cd8e74c82d94d48526b95 2148 psortb_3.0.6+dfsg-6.dsc c4feab06d3031fecac1ab90258550209 17036876 psortb_3.0.6+dfsg.orig.tar.xz 12e619d207a19256b6233d16cf5d1fde 11008 psortb_3.0.6+dfsg-6.debian.tar.xz"
+  ],
+  "Format": [
+    "3.0 (quilt)"
+  ],
+  "Homepage": [
+    "https://www.psort.org/"
+  ],
+  "Maintainer": [
+    "Debian Med Packaging Team \u003cdebian-med-packaging@lists.alioth.debian.org\u003e"
+  ],
+  "Package": [
+    "psortb"
+  ],
+  "Package-List": [
+    "psortb deb science optional arch=any"
+  ],
+  "Priority": [
+    "optional"
+  ],
+  "Section": [
+    "misc"
+  ],
+  "Standards-Version": [
+    "4.7.4"
+  ],
+  "Testsuite": [
+    "autopkgtest-pkg-perl"
+  ],
+  "Uploaders": [
+    "Andreas Tille \u003ctille@debian.org\u003e, Étienne Mollier \u003cemollier@debian.org\u003e"
+  ],
+  "Vcs-Browser": [
+    "https://salsa.debian.org/med-team/psortb"
+  ],
+  "Vcs-Git": [
+    "https://salsa.debian.org/med-team/psortb.git"
+  ],
+  "Version": [
+    "3.0.6+dfsg-6"
+  ]
+}

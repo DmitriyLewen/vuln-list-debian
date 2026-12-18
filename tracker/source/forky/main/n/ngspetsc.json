@@ -1,0 +1,74 @@
+{
+  "Architecture": [
+    "all"
+  ],
+  "Binary": [
+    "python3-ngspetsc, python-ngspetsc-doc"
+  ],
+  "Build-Depends": [
+    "debhelper-compat (= 13), dh-sequence-python3, libpetsc-real-dev, pybuild-plugin-pyproject, python3-setuptools, python3, python3-dolfinx, python3-dolfinx-real \u003c!nocheck\u003e, python3-petsc4py (\u003e= 3.22.1~), python3-poetry-core, python3-mpi4py, python3-netgen, python3-numpy, python3-pytest \u003c!nocheck\u003e, python3-sphinx, python3-sphinx-autoapi \u003c!nodoc\u003e, python3-sphinx-autodoc-typehints \u003c!nodoc\u003e, pandoc \u003c!nodoc\u003e, python3-ipython \u003c!nodoc\u003e, python3-nbsphinx \u003c!nodoc\u003e, python3-sphinx-rtd-theme \u003c!nodoc\u003e"
+  ],
+  "Build-Depends-Indep": [
+    "libjs-mathjax, libjs-requirejs"
+  ],
+  "Checksums-Sha256": [
+    "2293a9a50084f2f9088171de5076030a2c2e5d89ac11a1653e8734d4da86660f 3031 ngspetsc_0.2.1-3.dsc baa85802e1ba0e08e2052ab16313fb988bff7033adc060e0392a2d0563648c49 6749573 ngspetsc_0.2.1.orig.tar.gz af29be7a466554214db14f0e82c7846235f22deae5a67fe8b237ef6249175bfd 7704 ngspetsc_0.2.1-3.debian.tar.xz"
+  ],
+  "Dgit": [
+    "2abc382e5812fac671fce32a96cefcdbc62f34e6 debian archive/debian/0.2.1-3 https://git.dgit.debian.org/ngspetsc"
+  ],
+  "Directory": [
+    "pool/main/n/ngspetsc"
+  ],
+  "Files": [
+    "f03424be3b69be736516461ec9b3dabf 3031 ngspetsc_0.2.1-3.dsc d378ef2bdbfc657357c711ff17b869af 6749573 ngspetsc_0.2.1.orig.tar.gz f50fc90629184904ddb9e4158db41746 7704 ngspetsc_0.2.1-3.debian.tar.xz"
+  ],
+  "Format": [
+    "3.0 (quilt)"
+  ],
+  "Git-Tag-Info": [
+    "tag=af047c17174616b0deb1e34ff2a5ea90667067b7 fp=ac0a4ff12611b6fccf01c111393587d97d86500b"
+  ],
+  "Git-Tag-Tagger": [
+    "Colin Watson \u003ccjwatson@debian.org\u003e"
+  ],
+  "Homepage": [
+    "https://github.com/NGSolve/ngsPETSc"
+  ],
+  "Maintainer": [
+    "Debian Science Maintainers \u003cdebian-science-maintainers@lists.alioth.debian.org\u003e"
+  ],
+  "Package": [
+    "ngspetsc"
+  ],
+  "Package-List": [
+    "python-ngspetsc-doc deb doc optional arch=all python3-ngspetsc deb python optional arch=all"
+  ],
+  "Priority": [
+    "optional"
+  ],
+  "Section": [
+    "misc"
+  ],
+  "Standards-Version": [
+    "4.7.4"
+  ],
+  "Testsuite": [
+    "autopkgtest"
+  ],
+  "Testsuite-Triggers": [
+    "dpkg-dev, libpetsc-complex-dev, libpetsc-real-dev, python3, python3-dolfinx, python3-dolfinx-complex, python3-petsc4py-complex, python3-pytest"
+  ],
+  "Uploaders": [
+    "Drew Parsons \u003cdparsons@debian.org\u003e, Francesco Ballarin \u003cballarin@debian.org\u003e"
+  ],
+  "Vcs-Browser": [
+    "https://salsa.debian.org/science-team/ngsPETSc"
+  ],
+  "Vcs-Git": [
+    "https://salsa.debian.org/science-team/ngsPETSc.git"
+  ],
+  "Version": [
+    "0.2.1-3"
+  ]
+}

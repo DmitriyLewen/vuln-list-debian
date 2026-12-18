@@ -3,19 +3,19 @@
     "any"
   ],
   "Binary": [
-    "postgresql-18-pgvector"
+    "postgresql-19-pgvector"
   ],
   "Build-Depends": [
     "debhelper-compat (= 13), architecture-is-64-bit \u003c!pkg.postgresql.32-bit\u003e, postgresql-all \u003c!nocheck\u003e, postgresql-server-dev-all"
   ],
   "Checksums-Sha256": [
-    "1fb13ac21fa1a21eee32fe7da1cc7aac7c4974bb5872737e90b9fce037883224 2122 pgvector_0.8.7-1.dsc b028949dce65a39818cf2bccd64c0a2abc68262a2079f598b161de9c82c9510e 133050 pgvector_0.8.7.orig.tar.gz 7002b93b0273fefe4a34131134215742e6368975e229a4aa298f262fdaad22a6 4000 pgvector_0.8.7-1.debian.tar.xz"
+    "85486ee2f1756eb83e47ad2456709942ed0aa35c3e599ac108cbf2cdbc0dc99c 2122 pgvector_1.0.0-1.dsc 2c56f43fe6df5d07edd406659821c3ecb75d9185f0d6dba9b1570ab6de7e8066 148821 pgvector_1.0.0.orig.tar.gz 7214ee35554693ed1622e1d4b0c9b2e587801c478dffea5d7f1cbb53e51293f0 3828 pgvector_1.0.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/p/pgvector"
   ],
   "Files": [
-    "dc95ad6792ba35c9c390377510a3b967 2122 pgvector_0.8.7-1.dsc 9dfa966c234070d18bc92d3c3b75d48b 133050 pgvector_0.8.7.orig.tar.gz 5bd895795eacd64f147ee9b5e999c7d7 4000 pgvector_0.8.7-1.debian.tar.xz"
+    "9d065d24924ef58056c45637a150ab14 2122 pgvector_1.0.0-1.dsc fdb4758a8fd162896b0b3715f3db8635 148821 pgvector_1.0.0.orig.tar.gz e5592e9d11a4812d216f705b795b87a7 3828 pgvector_1.0.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -30,7 +30,7 @@
     "pgvector"
   ],
   "Package-List": [
-    "postgresql-18-pgvector deb database optional arch=any"
+    "postgresql-19-pgvector deb database optional arch=any"
   ],
   "Priority": [
     "optional"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/postgresql/pgvector.git"
   ],
   "Version": [
-    "0.8.7-1"
+    "1.0.0-1"
   ]
 }

@@ -1,0 +1,56 @@
+{
+  "Architecture": [
+    "all"
+  ],
+  "Binary": [
+    "puppet-module-aodh"
+  ],
+  "Build-Depends": [
+    "debhelper-compat (= 11), openstack-pkg-tools, python3-all, python3-pbr, python3-setuptools"
+  ],
+  "Checksums-Sha256": [
+    "54409af64b9f7bb26837590f3e16b2e17e587e997de4362b5fa4000711ef626a 2102 puppet-module-aodh_29.0.0-1.dsc 24e02b89c5e43579617b9d278ab1fb17140472624465eea5e4f9198f614638b1 45068 puppet-module-aodh_29.0.0.orig.tar.xz c33d66676af80a363ab7491ca9a2111be3d4345809296cd9408fc732f4e77bb1 3472 puppet-module-aodh_29.0.0-1.debian.tar.xz"
+  ],
+  "Directory": [
+    "pool/main/p/puppet-module-aodh"
+  ],
+  "Files": [
+    "febcd359a64c754f1ffa39e980588353 2102 puppet-module-aodh_29.0.0-1.dsc 3c695cdf03ac836542872f373350a8c3 45068 puppet-module-aodh_29.0.0.orig.tar.xz 346d71979a3c4d7d69e9dc2523534f63 3472 puppet-module-aodh_29.0.0-1.debian.tar.xz"
+  ],
+  "Format": [
+    "3.0 (quilt)"
+  ],
+  "Homepage": [
+    "https://github.com/openstack/puppet-aodh"
+  ],
+  "Maintainer": [
+    "Debian OpenStack \u003cteam+openstack@tracker.debian.org\u003e"
+  ],
+  "Package": [
+    "puppet-module-aodh"
+  ],
+  "Package-List": [
+    "puppet-module-aodh deb admin optional arch=all"
+  ],
+  "Priority": [
+    "optional"
+  ],
+  "Section": [
+    "misc"
+  ],
+  "Standards-Version": [
+    "4.5.0"
+  ],
+  "Uploaders": [
+    "Thomas Goirand \u003czigo@debian.org\u003e"
+  ],
+  "Vcs-Browser": [
+    "https://salsa.debian.org/openstack-team/puppet/puppet-module-aodh"
+  ],
+  "Vcs-Git": [
+    "https://salsa.debian.org/openstack-team/puppet/puppet-module-aodh.git"
+  ],
+  "Version": [
+    "29.0.0-1"
+  ]
+}

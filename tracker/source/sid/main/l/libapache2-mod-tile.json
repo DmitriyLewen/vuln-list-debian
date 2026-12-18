@@ -6,16 +6,16 @@
     "libapache2-mod-tile, renderd"
   ],
   "Build-Depends": [
-    "apache2, apache2-dev, architecture-is-64-bit, cmake, curl, debhelper-compat (= 13), dh-apache2, dh-sequence-apache2, libcairo2-dev, libcurl4-gnutls-dev | libcurl-ssl-dev, libglib2.0-dev, libiniparser-dev, libmapnik-dev (\u003e= 3.1)"
+    "apache2, apache2-dev, architecture-is-64-bit, cmake, curl, debhelper-compat (= 13), dh-apache2, dh-sequence-apache2, dh-sequence-installsysusers, libcairo2-dev, libcurl4-gnutls-dev | libcurl-ssl-dev, libglib2.0-dev, libiniparser-dev, libmapnik-dev (\u003e= 3.1), procps"
   ],
   "Checksums-Sha256": [
-    "fbbd603e488d84ad272181a367deb6a84a4b28167a7ba9366cf16c490a25fadc 2297 libapache2-mod-tile_0.8.1-2.dsc 65488da5e4bb79e8766b1f9fea55cde0e262f7bf726b9d5fc1d2fcedb412492d 1512525 libapache2-mod-tile_0.8.1.orig.tar.gz 2b911164909bab77db6a2243e169bce0783e6d083697899e137b46b1ac1c2c38 9788 libapache2-mod-tile_0.8.1-2.debian.tar.xz"
+    "9bf1573cca0cf40731b38f084de993a409dbb98b5b1c7507babf54cd9db525cd 2334 libapache2-mod-tile_0.9.1-1.dsc a8fa86fec638d1f3a6268d1eddf6154712b539602b3f524aafcceede37809e61 1823921 libapache2-mod-tile_0.9.1.orig.tar.gz 8a6430dbebe2c124e22fea8b39d97c9dacf957488a3bcce39ae183c29f28b6b9 9832 libapache2-mod-tile_0.9.1-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/liba/libapache2-mod-tile"
   ],
   "Files": [
-    "c0f031f012f0516c974ebe82f8ce3ce3 2297 libapache2-mod-tile_0.8.1-2.dsc 187c045792fe244d96eb4f3605f6bd1b 1512525 libapache2-mod-tile_0.8.1.orig.tar.gz 57d3c75db5febbf16c06541ab7a52bd7 9788 libapache2-mod-tile_0.8.1-2.debian.tar.xz"
+    "a19162e5bee6726c75f460a9e0d26e61 2334 libapache2-mod-tile_0.9.1-1.dsc 46063801e9993a3d3093023ffff18922 1823921 libapache2-mod-tile_0.9.1.orig.tar.gz 636aab29167db3f52dc9602866a679db 9832 libapache2-mod-tile_0.9.1-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -39,7 +39,7 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.7.3"
+    "4.7.4"
   ],
   "Uploaders": [
     "Felix Delattre \u003cdebian@centroi.de\u003e"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/debian-gis-team/libapache2-mod-tile.git"
   ],
   "Version": [
-    "0.8.1-2"
+    "0.9.1-1"
   ]
 }

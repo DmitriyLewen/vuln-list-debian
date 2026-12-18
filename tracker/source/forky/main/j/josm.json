@@ -6,16 +6,16 @@
     "josm, josm-l10n"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), default-jdk (\u003e= 2:1.11) | java11-sdk, ant, ant-contrib, gettext, javacc, jmapviewer (\u003e= 2.25), libgettext-ant-tasks-java, libgettext-commons-java (\u003e= 0.9.6), libterm-readkey-perl"
+    "debhelper-compat (= 13), default-jdk (\u003e= 2:1.17) | java17-sdk, ant, ant-contrib, gettext, javacc, jmapviewer (\u003e= 2.25), libgettext-ant-tasks-java, libgettext-commons-java (\u003e= 0.9.6), libterm-readkey-perl"
   ],
   "Checksums-Sha256": [
-    "9432ac14b310c2650e6e754e7dc91e2026e9b756a1db59b01497a222b671d850 2233 josm_0.0.svn19613+dfsg-1.dsc f422e6931148588c00f1f0256aeef1f6c32114afda40dd2f90311c2393e9c085 64630712 josm_0.0.svn19613+dfsg.orig.tar.gz d1d61dc56b3a0ee620e81e12ade714313c054113a43cdacbea8a6d026d5a7630 326968 josm_0.0.svn19613+dfsg-1.debian.tar.xz"
+    "5e82825611def479b23f1763844657dc365966c3de2e63a629292cfe2986741e 2230 josm_0.0.svn19700+dfsg-1.dsc 987370fa107d538ae574c55dd3182fc896c3597f9cebd62c33424fef08945a28 40519999 josm_0.0.svn19700+dfsg.orig.tar.gz 552b83c0faccd33a3d71ea9afe668533fff70c2f757988627e732b45df1b40ac 53620 josm_0.0.svn19700+dfsg-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/j/josm"
   ],
   "Files": [
-    "4e89d33897db58b6af2863f12aaaa395 2233 josm_0.0.svn19613+dfsg-1.dsc bba0ed14594c78ac9e97b3e7f81479bb 64630712 josm_0.0.svn19613+dfsg.orig.tar.gz 2b6bbeaa4fbc560db5bbb4913757a8e9 326968 josm_0.0.svn19613+dfsg-1.debian.tar.xz"
+    "c2e45dffaa0948764bf99bfd93a1352c 2230 josm_0.0.svn19700+dfsg-1.dsc 1200db1609135dadea6490779d846f72 40519999 josm_0.0.svn19700+dfsg.orig.tar.gz fb67ec7588f7acabc85b8f8bfb9cfadb 53620 josm_0.0.svn19700+dfsg-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/debian-gis-team/josm.git"
   ],
   "Version": [
-    "0.0.svn19613+dfsg-1"
+    "0.0.svn19700+dfsg-1"
   ]
 }

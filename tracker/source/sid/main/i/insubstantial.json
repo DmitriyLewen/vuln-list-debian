@@ -6,16 +6,16 @@
     "libflamingo-java, libflamingo-java-doc, liblaf-plugin-java, liblaf-plugin-java-doc, liblaf-widget-java, liblaf-widget-java-doc, substance, substance-doc, substance-flamingo, substance-flamingo-doc, substance-swingx, substance-swingx-doc, libtrident-java, libtrident-java-doc"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 12), default-jdk, default-jdk-doc, gradle, gradle-debian-helper, libasm-java (\u003e= 5.0), libjcip-annotations-java, libswingx-java, libswt-gtk-4-java, maven-repo-helper"
+    "debhelper-compat (= 13), default-jdk, default-jdk-doc, gradle, gradle-debian-helper, libasm-java (\u003e= 5.0), libjcip-annotations-java, libswingx-java (\u003e= 1:1.6.5.1), libswt-gtk-4-java (\u003e= 4.40), maven-repo-helper"
   ],
   "Checksums-Sha256": [
-    "b7567b76addd3498dfc7bf7cb1fb4e4f9a631f77a9600bda1233170578afb285 3061 insubstantial_7.3+dfsg3-6.dsc ee7d653993729da7d14b5de1019934b53e523f3f6c3104fc470d6f35b0c4646d 788212 insubstantial_7.3+dfsg3.orig.tar.xz 0a35131db596fa59193f149da727ebea38fbae69efd18ae4357b4b8b91865871 19836 insubstantial_7.3+dfsg3-6.debian.tar.xz"
+    "73f31915075da6f171140ddf99ed3ecb9ae82dc260073728581c449fff6ecd9f 3082 insubstantial_7.3+dfsg3-8.dsc ee7d653993729da7d14b5de1019934b53e523f3f6c3104fc470d6f35b0c4646d 788212 insubstantial_7.3+dfsg3.orig.tar.xz a301012b9023487c1ce4ed9657a3d6dce48febeb9721680a464074acc89a812f 20184 insubstantial_7.3+dfsg3-8.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/i/insubstantial"
   ],
   "Files": [
-    "288662b7265f2de95f11f712eb492876 3061 insubstantial_7.3+dfsg3-6.dsc ca3cd88c71188379f70521041ba8215f 788212 insubstantial_7.3+dfsg3.orig.tar.xz 79878fab6d8c039b7d32c9ada10f8876 19836 insubstantial_7.3+dfsg3-6.debian.tar.xz"
+    "c2578ecc61d7db1d2948a50ab548ee1a 3082 insubstantial_7.3+dfsg3-8.dsc ca3cd88c71188379f70521041ba8215f 788212 insubstantial_7.3+dfsg3.orig.tar.xz 10a9c399b63f2129a24c97786a90c2b8 20184 insubstantial_7.3+dfsg3-8.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -39,7 +39,7 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.4.0"
+    "4.7.4"
   ],
   "Uploaders": [
     "Felix Natter \u003cfnatter@gmx.net\u003e"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/java-team/insubstantial.git"
   ],
   "Version": [
-    "7.3+dfsg3-6"
+    "7.3+dfsg3-8"
   ]
 }

@@ -12,19 +12,25 @@
     "python3-acme \u003c!nocheck\u003e, python3-aiohttp \u003c!nocheck\u003e, python3-atomicwrites \u003c!nocheck\u003e, python3-attr \u003c!nocheck\u003e, python3-boto3 \u003c!nocheck\u003e, python3-ciso8601 \u003c!nocheck\u003e, python3-cryptography \u003c!nocheck\u003e, python3-freezegun \u003c!nocheck\u003e, python3-icmplib \u003c!nocheck\u003e, python3-jwt \u003c!nocheck\u003e, python3-pycognito \u003c!nocheck\u003e, python3-pytest \u003c!nocheck\u003e, python3-pytest-aiohttp \u003c!nocheck\u003e, python3-pytest-socket \u003c!nocheck\u003e, python3-pytest-timeout \u003c!nocheck\u003e, python3-sentence-stream \u003c!nocheck\u003e, python3-snitun \u003c!nocheck\u003e, python3-syrupy \u003c!nocheck\u003e, python3-voluptuous \u003c!nocheck\u003e, python3-webrtc-models \u003c!nocheck\u003e, python3-xmltodict \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "7e125cc45af9c8abbd4f8f35d83aa647285215fe99122f090c0d04c78cb3fae9 2948 hass-nabucasa_2.2.0-4.dsc 611234927610c8d4a3931e4565f6725960ebee82dc4abfa174efc4cc7e1d9078 108152 hass-nabucasa_2.2.0.orig.tar.xz 5f1f42c2beec40dec7819ab643a0ce9344c1dee8acad710824289a6c4c5ee2e1 6456 hass-nabucasa_2.2.0-4.debian.tar.xz"
+    "c5134d8e8c7ebd189a2b05b209435cea1d18fc45ca02ba11ebe6d7c4a264979b 3083 hass-nabucasa_2.10.0-1.dsc 4f000decf4222fb6a52afda4274d1a1c5717d2659f84ff02c849ec884c1c5019 134980 hass-nabucasa_2.10.0.orig.tar.xz 255e60894c20a314295ca3ce006f2bdde21e4ac826dcbded4d31a08f843c6889 5752 hass-nabucasa_2.10.0-1.debian.tar.xz"
   ],
   "Dgit": [
-    "f4404e1353c28dc62383879b075cadc898f43322 debian archive/debian/2.2.0-4 https://git.dgit.debian.org/hass-nabucasa"
+    "26474b20156e676e1d5145845e05bf693fe30b94 debian archive/debian/2.10.0-1 https://git.dgit.debian.org/hass-nabucasa"
   ],
   "Directory": [
     "pool/main/h/hass-nabucasa"
   ],
   "Files": [
-    "c15351e0e00b1f883b24b656eb8cefe5 2948 hass-nabucasa_2.2.0-4.dsc d3646ba8a95760025e54d6fe083689fa 108152 hass-nabucasa_2.2.0.orig.tar.xz 7d52f96fcaf15ec445eb267988a2f263 6456 hass-nabucasa_2.2.0-4.debian.tar.xz"
+    "eb1451344bf294919a4c96b49c7d6738 3083 hass-nabucasa_2.10.0-1.dsc 605007c2c1de746651e830042119ad0e 134980 hass-nabucasa_2.10.0.orig.tar.xz b4002247d3acaea0eaf195224b83d63f 5752 hass-nabucasa_2.10.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
+  ],
+  "Git-Tag-Info": [
+    "tag=fe8b86642892c208f8aa557644801f69e7c81798 fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
+  ],
+  "Git-Tag-Tagger": [
+    "Edward Betts \u003cedward@4angle.com\u003e"
   ],
   "Homepage": [
     "https://github.com/NabuCasa/hass-nabucasa"
@@ -60,6 +66,6 @@
     "https://salsa.debian.org/homeassistant-team/deps/hass-nabucasa.git"
   ],
   "Version": [
-    "2.2.0-4"
+    "2.10.0-1"
   ]
 }

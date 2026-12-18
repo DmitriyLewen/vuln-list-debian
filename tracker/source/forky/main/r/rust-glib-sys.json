@@ -9,16 +9,16 @@
     "debhelper-compat (= 13), dh-sequence-cargo"
   ],
   "Build-Depends-Arch": [
-    "cargo:native \u003c!nocheck\u003e, rustc:native (\u003e= 1.92) \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-libc-0.2+default-dev \u003c!nocheck\u003e, librust-system-deps-7+default-dev \u003c!nocheck\u003e, libglib2.0-dev (\u003e= 2.89.4) \u003c!nocheck\u003e, gir-rust-code-generator (\u003e= 0.22), gir1.2-glib-2.0-dev (\u003e= 2.89.4), gobject-introspection (\u003e= 1.86.0-3~), xmlstarlet"
+    "cargo:native \u003c!nocheck\u003e, rustc:native (\u003e= 1.92) \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-libc-0.2+default-dev \u003c!nocheck\u003e, librust-system-deps-9+default-dev \u003c!nocheck\u003e, libglib2.0-dev (\u003e= 2.90) \u003c!nocheck\u003e, gir-rust-code-generator (\u003e= 0.22), gir1.2-glib-2.0-dev (\u003e= 2.90), gobject-introspection (\u003e= 1.86.0-3~), xmlstarlet"
   ],
   "Checksums-Sha256": [
-    "27d0ad48f72ed47ba6ebfd8862fdcc2fbf1cc1770a49007de9fa39292ba726c2 2508 rust-glib-sys_0.22.9-1.dsc 99b38907e67e40dec9b60f858bcada952598719cb512a13eb13d6cdcd16f8295 66967 rust-glib-sys_0.22.9.orig.tar.gz 4cc7ed4c188ef5c14e4e938650d4c75043f4dd3777d402f68c0c37b770e719c7 5480 rust-glib-sys_0.22.9-1.debian.tar.xz"
+    "d55280d8c7440b9c81e679b069b69d495f5e7507f4e923a4c68588b416d374a0 2511 rust-glib-sys_0.22.11-1.dsc 8b01e8b94529c2698b98f765b887f1e001b76195c1e25d1139aa9336019e745d 67054 rust-glib-sys_0.22.11.orig.tar.gz e22644b02703c17c0b10ef9c046a3a704302e511d3d989815cabc31557e44241 5692 rust-glib-sys_0.22.11-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/rust-glib-sys"
   ],
   "Files": [
-    "4672683ac7c10a39fdd7295fff17b8aa 2508 rust-glib-sys_0.22.9-1.dsc 2e2041a8894985df9ebe3fd959ce10b7 66967 rust-glib-sys_0.22.9.orig.tar.gz 207f4064b77e66e4941543b40833b4f7 5480 rust-glib-sys_0.22.9-1.debian.tar.xz"
+    "603312e074107ee86ffe4a29dc00c9eb 2511 rust-glib-sys_0.22.11-1.dsc 43822c576bd2aa702db323fda45582c3 67054 rust-glib-sys_0.22.11.orig.tar.gz 20eaceb0784e48be23ba3d91c709eb79 5692 rust-glib-sys_0.22.11-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/rust-team/debcargo-conf.git [src/glib-sys]"
   ],
   "Version": [
-    "0.22.9-1"
+    "0.22.11-1"
   ]
 }

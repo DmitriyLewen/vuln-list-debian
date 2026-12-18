@@ -6,16 +6,16 @@
     "librust-rustemo-dev"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 14), dh-sequence-rust, dh-sequence-single-binary, librust-clap-4-dev, librust-codesnake-0.3-dev, librust-convert-case-0.11-dev, librust-fancy-regex-dev (\u003c\u003c 0.14), librust-itertools-0.14-dev, librust-once-cell-1-dev, librust-petgraph-0.6-dev, librust-prettyplease-0.2-dev, librust-proc-macro2-1-dev, librust-quote-1-dev, librust-regex-1-dev, librust-serial-test-3-dev, librust-syn-2-dev, librust-thiserror-2-dev, librust-unicode-width-0.2-dev, librust-yansi-1-dev"
+    "debhelper-compat (= 14), dh-sequence-rust, dh-sequence-single-binary, librust-clap-4-dev, librust-codesnake-0.3-dev, librust-convert-case-0.11-dev, librust-fancy-regex-dev (\u003c\u003c 0.14), librust-itertools-0.14-dev, librust-once-cell-1-dev, librust-petgraph-dev (\u003c\u003c 0.9), librust-prettyplease-0.3-dev, librust-proc-macro2-1-dev, librust-quote-1-dev, librust-regex-1-dev, librust-serial-test-4-dev, librust-syn-3-dev, librust-thiserror-2-dev, librust-unicode-width-0.2-dev, librust-yansi-1-dev"
   ],
   "Checksums-Sha256": [
-    "bbb815475ae9e8e1b8b2982950b47243aeda22625ccdf3410ea9f8ae08a04b6f 2430 rust-rustemo_0.9.1+ds-4.dsc 5d655b1683f3589ba057555ffcb58038432c63be32e0af7dcf6f3d636b9cfad8 639160 rust-rustemo_0.9.1+ds.orig.tar.xz 1eab259b679036a7ccc9c6c9ea32543f41ec668b011aac6869e3ada1fcfde2b3 9248 rust-rustemo_0.9.1+ds-4.debian.tar.xz"
+    "d28170645b0d1b91c12ba5191c3c8e5c6d5c69e543c4918872051fd818b3099d 2435 rust-rustemo_0.9.1+ds-7.dsc 5d655b1683f3589ba057555ffcb58038432c63be32e0af7dcf6f3d636b9cfad8 639160 rust-rustemo_0.9.1+ds.orig.tar.xz 36aa8ba7f011fdc43798af804bba01ee8acf5b60f5172cedb46582395b230ad2 9628 rust-rustemo_0.9.1+ds-7.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/rust-rustemo"
   ],
   "Files": [
-    "2cf278970d945c788d8f351101e37ff8 2430 rust-rustemo_0.9.1+ds-4.dsc bd217a0ae2ebbb34c2d0ed94effc7d63 639160 rust-rustemo_0.9.1+ds.orig.tar.xz 675e049291e1f83fca760dcca52af928 9248 rust-rustemo_0.9.1+ds-4.debian.tar.xz"
+    "9b538f8b8f939d2f4405b23e17d0cd39 2435 rust-rustemo_0.9.1+ds-7.dsc bd217a0ae2ebbb34c2d0ed94effc7d63 639160 rust-rustemo_0.9.1+ds.orig.tar.xz 02a97d9372fd394f0df42b51f7c60b4d 9628 rust-rustemo_0.9.1+ds-7.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/debian/rust-rustemo.git"
   ],
   "Version": [
-    "0.9.1+ds-4"
+    "0.9.1+ds-7"
   ]
 }

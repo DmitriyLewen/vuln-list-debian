@@ -1,0 +1,59 @@
+{
+  "Architecture": [
+    "any"
+  ],
+  "Binary": [
+    "ircd-hybrid, hybrid-dev"
+  ],
+  "Build-Conflicts": [
+    "autoconf2.13"
+  ],
+  "Build-Depends": [
+    "debhelper-compat (= 13), dh-sequence-zz-debputy-rrr, docbook-to-man, flex, bison, automake, libltdl-dev, libgnutls28-dev, libcrypt-dev, libjansson-dev"
+  ],
+  "Checksums-Sha256": [
+    "8fdf34b63805033c2c52a40e36fb666b102aceaad2398abe1570834cae8d812a 2158 ircd-hybrid_8.2.47+dfsg.1-2.dsc d1683fa25a0e596ecbaa43beed937e8851c5456e6312a0c83b16b518a800eef6 1036356 ircd-hybrid_8.2.47+dfsg.1.orig.tar.gz 2be6541c6ebfabb3e83de4d6c4634397ef15dd6ca73bb5ddb6ab90e503b1308c 56432 ircd-hybrid_8.2.47+dfsg.1-2.debian.tar.xz"
+  ],
+  "Directory": [
+    "pool/main/i/ircd-hybrid"
+  ],
+  "Files": [
+    "9f8218e1356656582a74f1c1e435fe54 2158 ircd-hybrid_8.2.47+dfsg.1-2.dsc 2e95ceb1c1018d689c8426f4de867763 1036356 ircd-hybrid_8.2.47+dfsg.1.orig.tar.gz b5d766f56c1a1c44a456338877eae2c2 56432 ircd-hybrid_8.2.47+dfsg.1-2.debian.tar.xz"
+  ],
+  "Format": [
+    "3.0 (quilt)"
+  ],
+  "Homepage": [
+    "https://www.ircd-hybrid.org/"
+  ],
+  "Maintainer": [
+    "Dominic Hargreaves \u003cdom@earth.li\u003e"
+  ],
+  "Package": [
+    "ircd-hybrid"
+  ],
+  "Package-List": [
+    "hybrid-dev deb devel optional arch=any ircd-hybrid deb net optional arch=any"
+  ],
+  "Priority": [
+    "optional"
+  ],
+  "Section": [
+    "net"
+  ],
+  "Standards-Version": [
+    "4.7.2"
+  ],
+  "Testsuite": [
+    "autopkgtest"
+  ],
+  "Vcs-Browser": [
+    "https://salsa.debian.org/dom/ircd-hybrid"
+  ],
+  "Vcs-Git": [
+    "https://salsa.debian.org/dom/ircd-hybrid.git"
+  ],
+  "Version": [
+    "1:8.2.47+dfsg.1-2"
+  ]
+}

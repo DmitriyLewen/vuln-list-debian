@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), esbuild, nodejs"
   ],
   "Checksums-Sha256": [
-    "5103c9497e8868529bc0843478e4331f2feb1820b877b9d79180cf0408a47ce8 2305 cockpit-podman_133-1.dsc 7b73ff19ec849d11841a35d77631ec25e0451047bd52b7475dcc6bb7dd6314a6 39554396 cockpit-podman_133.orig-node.tar.xz 099c78e7529add66b277c2ff877261f36dac4e57d088b265d2b721ccabbe342c 1118240 cockpit-podman_133.orig.tar.xz c972834353c1f8b0acb1c9b526a7f8860875e7b8bcde5d841181badad46a2e27 10824 cockpit-podman_133-1.debian.tar.xz"
+    "960546d9a1642b0e3655aa7f59265106ba8b8d507867f96770081634bc4f68e6 2305 cockpit-podman_135-1.dsc 6c28dda538f1dee0169b320a500b1898ecad29dbbf26afc4609d787eb79e14a1 37271432 cockpit-podman_135.orig-node.tar.xz f2b288eceec8921f504bfb89b7cc1164cd04a1d6f8a05f0030633e83a6ed336d 1143768 cockpit-podman_135.orig.tar.xz 16caa1bb54c2e7bdc285bdf6e5139f2d69fb28c3b73252ed8ea941f2a47cc94d 10496 cockpit-podman_135-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/c/cockpit-podman"
   ],
   "Files": [
-    "487ca08537b6fa781d20cfd3340ca4cf 2305 cockpit-podman_133-1.dsc 7f1f66559fc2a0fc27870eef3efae6b4 39554396 cockpit-podman_133.orig-node.tar.xz c577e7823128331652e75a4ffd4f8688 1118240 cockpit-podman_133.orig.tar.xz 9c1d3b53e8fd399c05d8b81fe095506b 10824 cockpit-podman_133-1.debian.tar.xz"
+    "6a4761ee89367a24ef5b8e54e3bb3aa9 2305 cockpit-podman_135-1.dsc 6a3a3a2b610437ad6eb295c6ddb499c6 37271432 cockpit-podman_135.orig-node.tar.xz 00595b94dd3d6c829673b0c9918a4a47 1143768 cockpit-podman_135.orig.tar.xz 42197e9f54015ef4469e132bd0eda1f8 10496 cockpit-podman_135-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/debian/cockpit-podman.git"
   ],
   "Version": [
-    "133-1"
+    "135-1"
   ]
 }

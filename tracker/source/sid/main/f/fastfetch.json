@@ -9,13 +9,13 @@
     "cmake, debhelper-compat (= 13), directx-headers-dev, libchafa-dev, libdbus-1-dev, libdconf-dev, libddcutil-dev [!hurd-any], libdrm-dev, libegl-dev, libelf-dev, libglx-dev, libmagickcore-dev, libpulse-dev, librpm-dev, libsqlite3-dev, libvulkan-dev, libwayland-dev [!hurd-any], libxcb-randr0-dev, libxfconf-0-dev, libxrandr-dev, libyyjson-dev, ocl-icd-opencl-dev, pkgconf"
   ],
   "Checksums-Sha256": [
-    "9530b249e3259498687296c7ff86ac12ff943054824299b2586f8c80a777cb19 2369 fastfetch_2.69.0+dfsg-1.dsc 28e4f9f1fc9a9ea8cc4a55e3c8ec76bfdf904c52c6d582c4c36de6a1cecb6b1e 1318520 fastfetch_2.69.0+dfsg.orig.tar.xz dc0a69d73c4fe15359c72c2b239090010c0706653e09dc5850551fa3acaf798a 10240 fastfetch_2.69.0+dfsg-1.debian.tar.xz"
+    "8707d51d5fb735a057f2b8fb718975b48ddd1adbf5a46baced8ac7328b997611 2369 fastfetch_2.71.0+dfsg-1.dsc d26ab3a63c54c0e3cafc0e157513180a3ab307b2e7f10fdf4b3446c64cd69406 1416620 fastfetch_2.71.0+dfsg.orig.tar.xz e60c8c246412e20642aa46ac7b5bcce048856f4f9d05f0461ec9b1e383b6291c 10532 fastfetch_2.71.0+dfsg-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/f/fastfetch"
   ],
   "Files": [
-    "2ee16d55f81301c954a4526f2fc713ab 2369 fastfetch_2.69.0+dfsg-1.dsc 24d3e0a5c620bf67a43ac3eb89852408 1318520 fastfetch_2.69.0+dfsg.orig.tar.xz 14c69e088d638f1aa06c395cd1709f36 10240 fastfetch_2.69.0+dfsg-1.debian.tar.xz"
+    "93e41108beb6e17a878397570e8e4df5 2369 fastfetch_2.71.0+dfsg-1.dsc b7ec3f226ac786507c5beff45dff42c9 1416620 fastfetch_2.71.0+dfsg.orig.tar.xz d6790e12d729ca746a07770f15e8573f 10532 fastfetch_2.71.0+dfsg-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/debian/fastfetch.git"
   ],
   "Version": [
-    "2.69.0+dfsg-1"
+    "2.71.0+dfsg-1"
   ]
 }

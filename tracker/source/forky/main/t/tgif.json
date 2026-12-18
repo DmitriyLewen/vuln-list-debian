@@ -6,16 +6,16 @@
     "tgif"
   ],
   "Build-Depends": [
-    "debhelper, debhelper-compat (= 13), dh-exec, xutils-dev, libxt-dev, libxext-dev, libz-dev, libxmu-dev, libidn-dev"
+    "debhelper, debhelper-compat (= 13), dh-exec, dh-sequence-cruft, libidn-dev, libxext-dev, libxmu-dev, libxt-dev, libz-dev, xutils-dev"
   ],
   "Checksums-Sha256": [
-    "0c674304965771c8c30e628ae90fa5badc0897d26e116f3a213ae7903cc12c80 2036 tgif_4.2.5-6.dsc 2f24e9fecafae6e671739bd80691a06c9d032bdd1973ca164823e72ab1c567ba 3093619 tgif_4.2.5.orig.tar.gz e65ce95f07304b2edda0cf4d1ed03d5c08f696dc23fbf36640b51e6786143dcb 238176 tgif_4.2.5-6.debian.tar.xz"
+    "c1bd8e76858fdd59fcca9c8a5e75515578cc696dc35a7dc61536d5718ea01a1c 2031 tgif_4.2.5-8.dsc 2f24e9fecafae6e671739bd80691a06c9d032bdd1973ca164823e72ab1c567ba 3093619 tgif_4.2.5.orig.tar.gz e6c1969402ff6537ecd229056591cdafc8cd791656128d379104f86f86b3becd 240476 tgif_4.2.5-8.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/t/tgif"
   ],
   "Files": [
-    "c7317a460db0f64c99f7b6b4c2e174e3 2036 tgif_4.2.5-6.dsc a622240ce2377f15b6d8261e4c49b8f6 3093619 tgif_4.2.5.orig.tar.gz 2e447d03c4712cfc90795901311b98dd 238176 tgif_4.2.5-6.debian.tar.xz"
+    "cc51da84f349f28beaa8d42766f518e9 2031 tgif_4.2.5-8.dsc a622240ce2377f15b6d8261e4c49b8f6 3093619 tgif_4.2.5.orig.tar.gz 43a76ebeeb80ee8c1ad691955613c483 240476 tgif_4.2.5-8.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -39,7 +39,7 @@
     "graphics"
   ],
   "Standards-Version": [
-    "4.7.2"
+    "4.7.4"
   ],
   "Uploaders": [
     "Carlo Segre \u003csegre@debian.org\u003e, Andreas Tille \u003ctille@debian.org\u003e"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/salvage-team/tgif.git"
   ],
   "Version": [
-    "1:4.2.5-6"
+    "1:4.2.5-8"
   ]
 }

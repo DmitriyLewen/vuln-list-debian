@@ -6,16 +6,16 @@
     "spip"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 14), dh-apache2, cssmin, minify, php-algo26-idna-convert, php-symfony-dependency-injection, php-symfony-deprecation-contracts, php-symfony-filesystem, phpab, pkg-php-tools, uglifyjs"
+    "debhelper-compat (= 14), dh-sequence-apache2, cssmin, minify, php-algo26-idna-convert, php-symfony-dependency-injection, php-symfony-deprecation-contracts, php-symfony-filesystem, phpab, pkg-php-tools, uglifyjs"
   ],
   "Checksums-Sha256": [
-    "e162c4c9106786ca7ddff9bf3f813b3bca4db689d8fe2bdf2e5a6bec2fae2ea2 1668 spip_4.4.28+dfsg-1.dsc 0c3f917c12dc8d967b3b92cf85d4d4d19df45c7f089e6fd10320b23b0c24bf28 5551084 spip_4.4.28+dfsg.orig.tar.xz 72646173d3f3264d85b25ba747a6f4336667d36ba56ade9bf4a86b9dc9c56eba 88916 spip_4.4.28+dfsg-1.debian.tar.xz"
+    "5180b1e2395a053fc88b9625cbfd74b10659b636289472c58af2591a54eee2fd 1677 spip_4.4.33+dfsg-1.dsc ee1d585f87d9fbddf580c8421224e4cc65fab8c0866151b7dc69465d7bddaa22 5574816 spip_4.4.33+dfsg.orig.tar.xz 8156344ed9cfd4d80aa9202f8d368542e060a60b0d596b37b5436eaa51daaa42 89168 spip_4.4.33+dfsg-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/s/spip"
   ],
   "Files": [
-    "04341856f366a758b59e30e00d5a4f43 1668 spip_4.4.28+dfsg-1.dsc f60b37462d6c5cbd10fa3ea6c2b31b39 5551084 spip_4.4.28+dfsg.orig.tar.xz 9c77e36f4cbdeeb0604dbe4c5aa56074 88916 spip_4.4.28+dfsg-1.debian.tar.xz"
+    "a948f134a9a472b613df9992e08675d3 1677 spip_4.4.33+dfsg-1.dsc a5530727b42f8191b2ab5af0d73d9c1c 5574816 spip_4.4.33+dfsg.orig.tar.xz e2cfac3bd7340a1e358b3ee59e9d40f4 89168 spip_4.4.33+dfsg-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -48,6 +48,6 @@
     "https://salsa.debian.org/debian/spip.git"
   ],
   "Version": [
-    "4.4.28+dfsg-1"
+    "4.4.33+dfsg-1"
   ]
 }

@@ -12,22 +12,22 @@
     "python3-pydantic \u003c!nocheck\u003e, python3-pytest \u003c!nocheck\u003e, python3-pytest-socket \u003c!nocheck\u003e, python3-requests \u003c!nocheck\u003e, python3-responses \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "18462ec5042c87dfc50acc846d9ed97bf8598d80700af25015d4126d369b4b6a 2552 python-tado_0.19.3-1.dsc bada49f15720a9e3f070e1e20340efd5f97bca409059101ccd673cdc2ff4b514 158652 python-tado_0.19.3.orig.tar.xz 615ff1e088ab7c1dcec65c0124d34e932c9e0aced4abf95ae23d33cb6e254918 2728 python-tado_0.19.3-1.debian.tar.xz"
+    "5f51a18676799710b3ddc41b38b773ee5efe3d4217d1ed3cf3e9eb25972b87a9 2576 python-tado_1.0.1~rc4-1.dsc d15126a1740eff3c8929a828b46b5e9bfcfa04cf2eccb5034f457932e93921fa 214528 python-tado_1.0.1~rc4.orig.tar.xz 60e831667d2f2d11cc044cb8125d238744e9f708c5448a4c8f92ce11eed02bc3 2864 python-tado_1.0.1~rc4-1.debian.tar.xz"
   ],
   "Dgit": [
-    "a736e0782b38ee57e800389d1c268f39258aa547 debian archive/debian/0.19.3-1 https://git.dgit.debian.org/python-tado"
+    "dd89083179f78d7fd704a67385c620130d86f9a7 debian archive/debian/1.0.1_rc4-1 https://git.dgit.debian.org/python-tado"
   ],
   "Directory": [
     "pool/main/p/python-tado"
   ],
   "Files": [
-    "8ac2dc7b8d4bf9b3341b9c5c71fc465e 2552 python-tado_0.19.3-1.dsc b5754e2e9c0849d55dbefa2a81ec02db 158652 python-tado_0.19.3.orig.tar.xz 800f46ae8a0b846efb2ec4a71161689d 2728 python-tado_0.19.3-1.debian.tar.xz"
+    "0c41d33b50662b9d4a0aafa7707e1375 2576 python-tado_1.0.1~rc4-1.dsc 47120117a6c0296a850950a5b9a0fffd 214528 python-tado_1.0.1~rc4.orig.tar.xz 8d8b94e681eee3ec8077aafe41ada03b 2864 python-tado_1.0.1~rc4-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Git-Tag-Info": [
-    "tag=716bb1111e036c033b015070a4ea5ee69f52f43e fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
+    "tag=be9ae6b140c10b4216732edbc27a61a43f552817 fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
   ],
   "Git-Tag-Tagger": [
     "Edward Betts \u003cedward@4angle.com\u003e"
@@ -66,6 +66,6 @@
     "https://salsa.debian.org/homeassistant-team/deps/python-tado.git"
   ],
   "Version": [
-    "0.19.3-1"
+    "1.0.1~rc4-1"
   ]
 }

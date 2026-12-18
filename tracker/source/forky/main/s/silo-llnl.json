@@ -6,16 +6,16 @@
     "libsilo-dev, libsiloh5-412, libsilo-bin, python3-silo"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 14), cmake, pkgconf, dh-sequence-python3, libreadline-dev, libhdf5-mpi-dev | libhdf5-dev, zlib1g-dev, libaec-dev, libfpzip-dev [!i386 !armel !armhf !mipsel !hurd-i386 !hppa !powerpc !x32], python3-all-dev, libpython3-all-dev, gfortran | fortran-compiler, chrpath, mpi-default-dev, autoconf-archive, qtbase5-dev, qtchooser"
+    "debhelper-compat (= 14), cmake, pkgconf, dh-sequence-python3, libreadline-dev, libhdf5-mpi-dev | libhdf5-dev, zlib1g-dev, libaec-dev, libfpzip-dev [!i386 !armel !armhf !mipsel !hurd-i386 !hppa !powerpc !x32], libzfp-dev, python3-all-dev, libpython3-all-dev, gfortran | fortran-compiler, mpi-default-dev, qt6-base-dev, qtchooser"
   ],
   "Checksums-Sha256": [
-    "ea4d6391a2b1a1f30d013faf0af5133dd1a7a65f01751fdb6ed559f5c40b4ba9 2523 silo-llnl_4.12.2~pre1-1.dsc a123fcdd1901246e16ca5ba359e87876d64c58b4d31db419ae99ebff75bc6de8 9843088 silo-llnl_4.12.2~pre1.orig.tar.xz bfcd2fc17a3cb9eaa0cc7a6acb5550ac6ddac126fae691b159f7e7dc55b18ef0 12144 silo-llnl_4.12.2~pre1-1.debian.tar.xz"
+    "88b038e5d287ee05f1b6403ce29cf9906501580dbcc96a8d57f79c2ecca881f9 2523 silo-llnl_4.12.2+dfsg.1-2.dsc 614e871f9a56c717c1c8cdddee4dd511be9c89362fa046eaed93ddaabee2b639 9892292 silo-llnl_4.12.2+dfsg.1.orig.tar.xz eff9712c54a8335d21aacb3b140eaa207c8d865e72cb74aed4f7c2a33cfcca5d 11452 silo-llnl_4.12.2+dfsg.1-2.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/s/silo-llnl"
   ],
   "Files": [
-    "ac57c93a7287a5a70722d6e032ffc88e 2523 silo-llnl_4.12.2~pre1-1.dsc 1bd63cdcdd80ea6af239b212bd9d1e0c 9843088 silo-llnl_4.12.2~pre1.orig.tar.xz 7fe55bda109541a067006297c6280680 12144 silo-llnl_4.12.2~pre1-1.debian.tar.xz"
+    "37d049999b856ac6f31913d1b099382d 2523 silo-llnl_4.12.2+dfsg.1-2.dsc a05100843bc6433f7780be538738b061 9892292 silo-llnl_4.12.2+dfsg.1.orig.tar.xz 02dfd005734e08e0c02ccff7ef7bb8f2 11452 silo-llnl_4.12.2+dfsg.1-2.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/science-team/silo-llnl.git -b  debian/latest"
   ],
   "Version": [
-    "4.12.2~pre1-1"
+    "4.12.2+dfsg.1-2"
   ]
 }

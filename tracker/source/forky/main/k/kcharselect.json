@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), dh-sequence-kf6, cmake (\u003e= 3.16~), extra-cmake-modules (\u003e= 6.6.0~), libkf6bookmarks-dev (\u003e= 6.6.0~), libkf6configwidgets-dev, libkf6coreaddons-dev (\u003e= 6.6.0~), libkf6crash-dev (\u003e= 6.6.0~), libkf6doctools-dev (\u003e= 6.6.0~), libkf6i18n-dev (\u003e= 6.6.0~), libkf6iconthemes-dev, libkf6widgetsaddons-dev (\u003e= 6.6.0~), libkf6xmlgui-dev (\u003e= 6.6.0~), qt6-base-dev (\u003e= 6.7.0~)"
   ],
   "Checksums-Sha256": [
-    "89cda167c78001042d770d165c5d741cdfd7c294c9b93ed61fb41c0865ee0eed 2654 kcharselect_26.08.1-1.dsc fbc0a7f9ffaac49f1f2069d01d47e31a5eede9932e1324374465bf58c727a896 478656 kcharselect_26.08.1.orig.tar.xz 28494628c0bdb2eeb8cc83a3a74d76922d6bdd9c158bf23396a13e59c470f66d 833 kcharselect_26.08.1.orig.tar.xz.asc 787dad9a6fbab8a23ded4a1ee867400bcbe43c45bc44a0b676a34f832bc4d891 20624 kcharselect_26.08.1-1.debian.tar.xz"
+    "0416dd8d671a7cf75f55f469c65ec44f256ecc25faf398007f10955910f97601 2654 kcharselect_26.08.3-1.dsc b7295c2869507f5be79b988434533a390f110a1794380c63887612bcbd50a6e9 479376 kcharselect_26.08.3.orig.tar.xz 8aea9ddc2ab49535fe5d44f353df4dc215b899dd0ddc606f09af2fdd86b89e9f 833 kcharselect_26.08.3.orig.tar.xz.asc 30278dc12618227496869a77424dc3bfb9968a0ccb075407b17a18ced227422f 20644 kcharselect_26.08.3-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/k/kcharselect"
   ],
   "Files": [
-    "97ac3623362ba6cb5014e8cb00dd3f5e 2654 kcharselect_26.08.1-1.dsc df2c1cce9b040950710a2fb940d83c58 478656 kcharselect_26.08.1.orig.tar.xz e9e8c8f37feee0f74bd5033c9e01a409 833 kcharselect_26.08.1.orig.tar.xz.asc ca3fe71e1b43967148f3cda0a3eff64d 20624 kcharselect_26.08.1-1.debian.tar.xz"
+    "2de192ff6aea863799c2eeebc3e6d04d 2654 kcharselect_26.08.3-1.dsc 221da0f5b871b00faf24b53e940b98e1 479376 kcharselect_26.08.3.orig.tar.xz 6cb1d7e0f13ae95f7892bb5a68b2e293 833 kcharselect_26.08.3.orig.tar.xz.asc e1adf3e783dd8fdf3babf643e8b83b3e 20644 kcharselect_26.08.3-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/qt-kde-team/kde/kcharselect.git"
   ],
   "Version": [
-    "4:26.08.1-1"
+    "4:26.08.3-1"
   ]
 }

@@ -6,16 +6,16 @@
     "qmapshack"
   ],
   "Build-Depends": [
-    "cmake, debhelper-compat (= 13), git, libgdal-dev (\u003e= 1.10.1-0~), libjpeg-dev, libproj-dev, libroutino-dev (\u003e= 3.1), pkgconf, qt6-5compat-dev, qt6-base-dev, qt6-declarative-dev, qt6-svg-dev, qt6-tools-dev, qt6-webengine-dev"
+    "cmake, debhelper-compat (= 13), git, libgdal-dev (\u003e= 1.10.1-0~), libjpeg-dev, libproj-dev, libroutino-dev (\u003e= 3.1), pkgconf, python3, qt6-5compat-dev, qt6-base-dev, qt6-declarative-dev, qt6-svg-dev, qt6-tools-dev, qt6-webengine-dev"
   ],
   "Checksums-Sha256": [
-    "1c4270fa165627e93712dae121b4937d25999fb69cb89058edbdc24eecbf2e8f 2512 qmapshack_1.21.1+ds-1.dsc 8ae7c42c936a8fd18ef0954779b17981f712b8507bb77af6ccc805b84565b493 2018172 qmapshack_1.21.1+ds.orig-dependencies.tar.xz 641f5636694a7176eace7be78a14fa5feaef26194f05315eaeaa27e96304caad 50766696 qmapshack_1.21.1+ds.orig.tar.xz 95d407d81425bed89ef2ff51b8aa702733e29e03cade11b6992f216ba183517c 13048 qmapshack_1.21.1+ds-1.debian.tar.xz"
+    "7ebbc1c73ecf571f807d991e53343b094ccfc79cc9bf52350f4db4a9f7a00650 2521 qmapshack_1.23.0+ds-1.dsc d471f548de7d16a0342951de8b321bafab323910368d30c791b74e49760665e3 2018024 qmapshack_1.23.0+ds.orig-dependencies.tar.xz 1281e5e459d97660a9aa5f3afead974cb8018d0e6731a88d66ab1d912be227fe 98874004 qmapshack_1.23.0+ds.orig.tar.xz 24057357d036d227f5ae0fd1c4ac0b9e87102b16a6cbddd0d30fbdd8dc45384e 15528 qmapshack_1.23.0+ds-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/q/qmapshack"
   ],
   "Files": [
-    "d2045bb74550b8510ed2c3fe8bfa8afe 2512 qmapshack_1.21.1+ds-1.dsc 791c124f0d9cf40758e72983a3c2d161 2018172 qmapshack_1.21.1+ds.orig-dependencies.tar.xz 35351e3db1a0522ad2f98da7fa907f6b 50766696 qmapshack_1.21.1+ds.orig.tar.xz 9a2a63049a961bbd7d9580b46d4a06a0 13048 qmapshack_1.21.1+ds-1.debian.tar.xz"
+    "134a02323ed8d46ab8218c74cbb1659c 2521 qmapshack_1.23.0+ds-1.dsc d76b09052b3e3dea8572553d29bcb718 2018024 qmapshack_1.23.0+ds.orig-dependencies.tar.xz bed5d6b16b2c666d4294b801839c28bc 98874004 qmapshack_1.23.0+ds.orig.tar.xz c26c2524b8308d6dcf4972efc050c7b7 15528 qmapshack_1.23.0+ds-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/debian-gis-team/qmapshack.git"
   ],
   "Version": [
-    "1.21.1+ds-1"
+    "1.23.0+ds-1"
   ]
 }

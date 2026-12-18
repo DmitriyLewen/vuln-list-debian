@@ -1,0 +1,65 @@
+{
+  "Architecture": [
+    "any"
+  ],
+  "Binary": [
+    "librust-binwalk-dev, binwalk3"
+  ],
+  "Build-Depends": [
+    "debhelper-compat (= 13), dh-sequence-cargo"
+  ],
+  "Build-Depends-Arch": [
+    "cargo:native, rustc:native, libstd-rust-dev, librust-aho-corasick-1+default-dev (\u003e= 1.1.3), librust-base64+default-dev (\u003c\u003c 0.24), librust-base64+default-dev (\u003e= 0.22), librust-bzip2+default-dev (\u003c\u003c 0.7), librust-bzip2+default-dev (\u003e= 0.4.4), librust-chrono-0.4+default-dev (\u003e= 0.4.38), librust-clap-4+default-dev (\u003e= 4.5.16), librust-clap-4+derive-dev (\u003e= 4.5.16), librust-colored-3+default-dev, librust-crc32-v2-0.2+default-dev, librust-crc32c-0.6+default-dev (\u003e= 0.6.8), librust-entropy-0.4+default-dev (\u003e= 0.4.2), librust-env-logger-0.11+default-dev (\u003e= 0.11.5), librust-flate2-1+default-dev (\u003e= 1.0.34), librust-log-0.4+default-dev (\u003e= 0.4.22), librust-plotters-0.3+default-dev (\u003e= 0.3.6), librust-serde-1+default-dev, librust-serde-1+derive-dev, librust-serde-json-1+default-dev, librust-termsize-0.1+default-dev, librust-threadpool-1+default-dev (\u003e= 1.8.1), librust-uuid-1+default-dev (\u003e= 1.10.0), librust-uuid-1+fast-rng-dev (\u003e= 1.10.0), librust-uuid-1+macro-diagnostics-dev (\u003e= 1.10.0), librust-uuid-1+v4-dev (\u003e= 1.10.0), librust-walkdir-2+default-dev (\u003e= 2.5.0), librust-xxhash-rust-0.8+default-dev (\u003e= 0.8.12), librust-xxhash-rust-0.8+xxh32-dev (\u003e= 0.8.12), librust-xz2-0.1+default-dev (\u003e= 0.1.7)"
+  ],
+  "Checksums-Sha256": [
+    "b62799e33f2214f210a836e79bd0cf48fb2b50b6f3396f578085dff78788b2af 3450 rust-binwalk_3.1.0+ds-2.dsc c8dee893418e6a7ee1ef135929871ca6302f2fc40fbed669beb8de105c610c41 564119 rust-binwalk_3.1.0+ds.orig.tar.gz 85672610f729ea43d71ae6c10e18ed5edf6a6a18e82e1794503772d944b3369e 66184 rust-binwalk_3.1.0+ds-2.debian.tar.xz"
+  ],
+  "Directory": [
+    "pool/main/r/rust-binwalk"
+  ],
+  "Files": [
+    "7ec41a4d1d650214966742a50f68057a 3450 rust-binwalk_3.1.0+ds-2.dsc 5a0f6afcddad521ab6fd31b190c5bef8 564119 rust-binwalk_3.1.0+ds.orig.tar.gz f3818115431e3c98ca3dd3bdcef1c41c 66184 rust-binwalk_3.1.0+ds-2.debian.tar.xz"
+  ],
+  "Format": [
+    "3.0 (quilt)"
+  ],
+  "Homepage": [
+    "https://github.com/ReFirmLabs/binwalk"
+  ],
+  "Maintainer": [
+    "Debian Rust Maintainers \u003cpkg-rust-maintainers@alioth-lists.debian.net\u003e"
+  ],
+  "Package": [
+    "rust-binwalk"
+  ],
+  "Package-List": [
+    "binwalk3 deb devel optional arch=any librust-binwalk-dev deb rust optional arch=any"
+  ],
+  "Priority": [
+    "optional"
+  ],
+  "Section": [
+    "devel"
+  ],
+  "Standards-Version": [
+    "4.7.4"
+  ],
+  "Testsuite": [
+    "autopkgtest"
+  ],
+  "Testsuite-Triggers": [
+    "dh-cargo, rustc"
+  ],
+  "Uploaders": [
+    "Fukui Daichi \u003ca.dog.will.talk@akane.waseda.jp\u003e, Gianfranco Costamagna \u003clocutusofborg@debian.org\u003e"
+  ],
+  "Vcs-Browser": [
+    "https://salsa.debian.org/rust-team/debcargo-conf/tree/master/src/binwalk"
+  ],
+  "Vcs-Git": [
+    "https://salsa.debian.org/rust-team/debcargo-conf.git [src/binwalk]"
+  ],
+  "Version": [
+    "3.1.0+ds-2"
+  ]
+}

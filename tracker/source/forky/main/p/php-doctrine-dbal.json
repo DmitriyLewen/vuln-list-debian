@@ -6,16 +6,16 @@
     "php-doctrine-dbal"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 14), dh-sequence-phpcomposer, php-doctrine-deprecations \u003c!nocheck\u003e, php-fig-log-test \u003c!nocheck\u003e, php-mysql \u003c!nocheck\u003e, php-sqlite3 \u003c!nocheck\u003e, php-symfony-cache \u003c!nocheck\u003e, php-symfony-console \u003c!nocheck\u003e, phpab, phpunit \u003c!nocheck\u003e"
+    "debhelper-compat (= 14), dh-sequence-phpcomposer, php-bcmath \u003c!nocheck\u003e, php-doctrine-deprecations \u003c!nocheck\u003e, php-fig-log-test \u003c!nocheck\u003e, php-mysql \u003c!nocheck\u003e, php-pgsql \u003c!nocheck\u003e, php-sqlite3 \u003c!nocheck\u003e, php-symfony-cache \u003c!nocheck\u003e, php-symfony-console \u003c!nocheck\u003e, php-symfony-service-contracts \u003c!nocheck\u003e, phpab, phpunit \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "c37f9d401e0c00ac16950948b86ef82e8c90ee23f890c83cd08309c059a90abe 2127 php-doctrine-dbal_4.5.0+dfsg-1.dsc e2089e5d055e99cd9bd25e01886fd8a6d7a007420a02d6ed8bb9a1565a46dbf2 335432 php-doctrine-dbal_4.5.0+dfsg.orig.tar.xz 2174af7a5e0999a1c1e3a6990babbc37d985018d617312574bba38f9b358c076 60180 php-doctrine-dbal_4.5.0+dfsg-1.debian.tar.xz"
+    "b543d96a765a7e58733ace7ec3df5684122299a21ec26fcd550751a681c0b448 2268 php-doctrine-dbal_4.6.0+dfsg-1.dsc d93edec9eccadd9d94d06942aa2656a545c025ddd4dffd700cb4e3e4558a3796 349816 php-doctrine-dbal_4.6.0+dfsg.orig.tar.xz 55d22da290d56872160929a64be0e033ea6d6b6d5596e58b6b4454c7389e933e 61228 php-doctrine-dbal_4.6.0+dfsg-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/p/php-doctrine-dbal"
   ],
   "Files": [
-    "5167756b1fb2e6ca36e8e82220b7bbf5 2127 php-doctrine-dbal_4.5.0+dfsg-1.dsc 2cbd2726019a505a891d4bc89dc3de6e 335432 php-doctrine-dbal_4.5.0+dfsg.orig.tar.xz e6b112e571f8f8a14eb745e709639f2a 60180 php-doctrine-dbal_4.5.0+dfsg-1.debian.tar.xz"
+    "985ca2fe286fa808e94cd0ff4709f9e8 2268 php-doctrine-dbal_4.6.0+dfsg-1.dsc 8a34fdea6ba4cbaf4e167f524fc12928 349816 php-doctrine-dbal_4.6.0+dfsg.orig.tar.xz a162135169fed4481c56f51bbc01ac71 61228 php-doctrine-dbal_4.6.0+dfsg-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -45,7 +45,7 @@
     "autopkgtest"
   ],
   "Testsuite-Triggers": [
-    "php-fig-log-test, php-mysql, php-sqlite3, php-symfony-cache, php-symfony-console, phpab, phpunit, pkg-php-tools"
+    "php-bcmath, php-fig-log-test, php-mysql, php-pgsql, php-sqlite3, php-symfony-cache, php-symfony-console, php-symfony-service-contracts, phpab, phpunit, pkg-php-tools"
   ],
   "Uploaders": [
     "David Prévot \u003ctaffit@debian.org\u003e"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/php-team/pear/php-doctrine-dbal.git"
   ],
   "Version": [
-    "4.5.0+dfsg-1"
+    "4.6.0+dfsg-1"
   ]
 }

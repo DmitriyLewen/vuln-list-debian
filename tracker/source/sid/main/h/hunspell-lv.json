@@ -3,19 +3,19 @@
     "all"
   ],
   "Binary": [
-    "hunspell-lv, hyphen-lv"
+    "hunspell-lv, hyphen-lv, aspell-lv"
   ],
   "Build-Depends": [
-    "dictionaries-common-dev (\u003e= 1.29.3), qt6-webengine-dev-tools, debhelper-compat (= 13)"
+    "aspell, dictionaries-common-dev (\u003e= 1.29.3), qt6-webengine-dev-tools, python3, debhelper-compat (= 14)"
   ],
   "Checksums-Sha256": [
-    "1bd5de06535e29869aeb5622a2861bd4b7128d36b5f9a006a160105811b88d94 2043 hunspell-lv_1.5.0-1.dsc c6abfe2f2d4d0f9fe549a0860425c97507568d4d8a48c4307a0388562ec54c21 314168 hunspell-lv_1.5.0.orig.tar.xz 96765687d0cbe1e9ffe1bff445f74df04bf5d4e055236b49811438f9e337f2f2 3384 hunspell-lv_1.5.0-1.debian.tar.xz"
+    "1b59d3269e71608dd1471f4ad6735c28efbf91b9112ce726c02c8921a119ed91 2198 hunspell-lv_1.7.0-2.dsc a5c7c1f0691bc58a299ae5ae777aabaa15c6d3c5e6474342ab8bdb53cff62c2b 427760 hunspell-lv_1.7.0.orig.tar.xz 6622f05085ffab7972332bbb45fdef1e6e4b227c786f11ea17fac6509082071d 7696 hunspell-lv_1.7.0-2.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/h/hunspell-lv"
   ],
   "Files": [
-    "182887e6a0fcc5f12a2f52bf6189d76c 2043 hunspell-lv_1.5.0-1.dsc abaad876b7f8afe29e5095d6b8c7f58d 314168 hunspell-lv_1.5.0.orig.tar.xz 5e8e4ee812d9b696828c4438f21d784e 3384 hunspell-lv_1.5.0-1.debian.tar.xz"
+    "be1b2cdc17aa81b6eb2d8a10c3f2c725 2198 hunspell-lv_1.7.0-2.dsc e921f690135187facf7d4a9255b46fd3 427760 hunspell-lv_1.7.0.orig.tar.xz 617ea3bcff4be38f3ad05d5e1eeebd9f 7696 hunspell-lv_1.7.0-2.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -30,7 +30,7 @@
     "hunspell-lv"
   ],
   "Package-List": [
-    "hunspell-lv deb text optional arch=all hyphen-lv deb text optional arch=all"
+    "aspell-lv deb text optional arch=all hunspell-lv deb text optional arch=all hyphen-lv deb text optional arch=all"
   ],
   "Priority": [
     "extra"
@@ -39,7 +39,13 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.7.3"
+    "4.7.4"
+  ],
+  "Testsuite": [
+    "autopkgtest"
+  ],
+  "Testsuite-Triggers": [
+    "aspell, hunspell"
   ],
   "Uploaders": [
     "Agustin Martin Domingo \u003cagmartin@debian.org\u003e"
@@ -51,6 +57,6 @@
     "https://salsa.debian.org/debian/hunspell-lv.git"
   ],
   "Version": [
-    "1.5.0-1"
+    "1.7.0-2"
   ]
 }

@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), dh-sequence-kf6, dh-sequence-qmldeps, cmake (\u003e= 3.16~), extra-cmake-modules (\u003e= 6.5.0~), kirigami-addons-dev (\u003e= 0.11~), libkf6config-dev (\u003e= 6.5.0~), libkf6coreaddons-dev (\u003e= 6.5.0~), libkf6i18n-dev (\u003e= 6.5.0~), libkf6kio-dev (\u003e= 6.5.0~), pkg-kde-tools, qt6-base-dev (\u003e= 6.5.0~), qt6-declarative-dev (\u003e= 6.5.0~), qt6-multimedia-dev (\u003e= 6.5.0~), qt6-svg-dev (\u003e= 6.5.0~)"
   ],
   "Checksums-Sha256": [
-    "ffc48e56e2dafce46c9e073015081dbe1f171f8ac786965d3c6521bb66bca83c 2636 krecorder_26.08.2-1.dsc 36bd1ee2d6cd27b65e50fe0cd29d8a1ca7bc7d06e186a7625c64b6d24a8b2f79 249044 krecorder_26.08.2.orig.tar.xz bfe1376ba3babaa50276a6d095e504647220e91617cc75951c9f89b462639d1d 833 krecorder_26.08.2.orig.tar.xz.asc 7b023013c04f95215315945ee88c7191709af82dced7a74ab44833778c89f5aa 10824 krecorder_26.08.2-1.debian.tar.xz"
+    "3eadb4d235338ef07ea77060acd80f696703b80139941b7a915801c49b007525 2636 krecorder_26.12.0-1.dsc 30dcb972cb47cdea4b96e6b935faed3e2c36ade8fd7321a7abbcc7d326494d34 249780 krecorder_26.12.0.orig.tar.xz 6e72f1ea5d0758212f4dc19e7ac600d253b58fc70aa39baf57b631fd1d5e08d6 833 krecorder_26.12.0.orig.tar.xz.asc 28d03c4b1531fcc058c6bcf61690d834e5501a93220177e26e145cb4e72217fe 10840 krecorder_26.12.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/k/krecorder"
   ],
   "Files": [
-    "f3dcbbd56ffe941c269d612dbafe898c 2636 krecorder_26.08.2-1.dsc 541b981a874d6fa31953fa48450069aa 249044 krecorder_26.08.2.orig.tar.xz defbff8e70dddea220608f5d662eec3c 833 krecorder_26.08.2.orig.tar.xz.asc 21e64cb64d7e49571aacd1651c8b71b4 10824 krecorder_26.08.2-1.debian.tar.xz"
+    "7194a8f053c703b03e853069ecfe7428 2636 krecorder_26.12.0-1.dsc 17454913434747414d9a5e0bd3ef65d9 249780 krecorder_26.12.0.orig.tar.xz 7efae5fb48896de3791ec43049097352 833 krecorder_26.12.0.orig.tar.xz.asc 65666fed1ec668e4ae82a648bd49c4b5 10840 krecorder_26.12.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/qt-kde-team/kde/krecorder.git"
   ],
   "Version": [
-    "26.08.2-1"
+    "26.12.0-1"
   ]
 }

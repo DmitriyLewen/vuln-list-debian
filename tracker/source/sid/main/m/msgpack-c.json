@@ -12,22 +12,22 @@
     "doxygen \u003c!nodoc\u003e, doxygen-latex \u003c!nodoc\u003e, graphviz \u003c!nodoc\u003e, jdupes \u003c!nodoc\u003e"
   ],
   "Checksums-Sha256": [
-    "f0fe98f959eb0b250b0d1e37e88b84fb852887d791e129ac451c29711d816ad0 2518 msgpack-c_7.0.2-1.dsc 9140bea1d8e7242645be05224992cf61734840bb456cf3d9dbdae2841492bbdc 58524 msgpack-c_7.0.2.orig.tar.xz 531e2656cdcfe57bceae84e16e674d979ed0567778d83c19b1af8f9a1c88e47d 8112 msgpack-c_7.0.2-1.debian.tar.xz"
+    "42ec6ea4877867c94511cb4472d63b0e0fd1e05a3f7f91b25dff19a6bf0140e2 2518 msgpack-c_7.0.2-3.dsc 9140bea1d8e7242645be05224992cf61734840bb456cf3d9dbdae2841492bbdc 58524 msgpack-c_7.0.2.orig.tar.xz 723edbbd1bf438838de592f533260086ca82dcba187793e3c5e48bd0a9346323 9380 msgpack-c_7.0.2-3.debian.tar.xz"
   ],
   "Dgit": [
-    "0d93fe9a82a306ab08dc83cfb132bd141dc4d053 debian archive/debian/7.0.2-1 https://git.dgit.debian.org/msgpack-c"
+    "3c0b6b5d99bfe6419c7ace44fc75245fb4cf2ad7 debian archive/debian/7.0.2-3 https://git.dgit.debian.org/msgpack-c"
   ],
   "Directory": [
     "pool/main/m/msgpack-c"
   ],
   "Files": [
-    "8783140c4b66882e11b119ae17b3a735 2518 msgpack-c_7.0.2-1.dsc 6e1e7f2cc124eace765261cbc670c989 58524 msgpack-c_7.0.2.orig.tar.xz 3eb479f82ca519490f01e3f04a22f4a1 8112 msgpack-c_7.0.2-1.debian.tar.xz"
+    "70950f93ffa74476ce9531cff485d7e2 2518 msgpack-c_7.0.2-3.dsc 6e1e7f2cc124eace765261cbc670c989 58524 msgpack-c_7.0.2.orig.tar.xz 1fcd38a3c19208e1fb48d64d4c6fbaf0 9380 msgpack-c_7.0.2-3.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Git-Tag-Info": [
-    "tag=c2656ba78d516be28ba3f6e45af3fb21313e82c7 fp=91bfbf4d6956bd5df7b72d23dfe691ae331ba3db"
+    "tag=2ab4247b99e7a2950291c45eddac0bbce99a1a5a fp=91bfbf4d6956bd5df7b72d23dfe691ae331ba3db"
   ],
   "Git-Tag-Tagger": [
     "James McCoy \u003cjamessan@debian.org\u003e"
@@ -66,6 +66,6 @@
     "https://salsa.debian.org/debian/msgpack-c.git"
   ],
   "Version": [
-    "7.0.2-1"
+    "7.0.2-3"
   ]
 }

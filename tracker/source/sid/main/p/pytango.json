@@ -12,22 +12,22 @@
     "dh-sequence-sphinxdoc \u003c!nodoc\u003e, graphviz \u003c!nodoc\u003e, python3-sphinx \u003c!nodoc\u003e, python3-sphinx-rtd-theme \u003c!nodoc\u003e, sphinx-common \u003c!nodoc\u003e"
   ],
   "Checksums-Sha256": [
-    "25881e659475a1387f48aef3c2dbbec184f47d63472f8bafb945ee69d8b3f591 3825 pytango_10.3.1-2.dsc b8510915e4f859b2b9775b23641ab2e2d56933c9e20d89f1323ee0d55c3cf047 2832585 pytango_10.3.1.orig.tar.gz d2d3a9e48316bac77b91b75ab295844101f87a9c8a952701b7c873257d54eff8 14752 pytango_10.3.1-2.debian.tar.xz"
+    "1b303b3a45b6d9eaa1f5ceaf5922ac8830dd0ba3f28b140f8317fbe5044ea860 3825 pytango_10.3.3-1.dsc 5d1a2103f1b66cb25ba17eb7d583f7fc965239f7fae17202d78449d3a2220adf 2884089 pytango_10.3.3.orig.tar.gz 1385f6c0e4e52f7319eb342128ec453e23da6e4e639779d9434753a9cecff3d4 14832 pytango_10.3.3-1.debian.tar.xz"
   ],
   "Dgit": [
-    "6e927ebbb7ec9711e01a37d056488fab65697155 debian archive/debian/10.3.1-2 https://git.dgit.debian.org/pytango"
+    "fd49f9f23827d480ee0d6115a98e5ba82a7f45fa debian archive/debian/10.3.3-1 https://git.dgit.debian.org/pytango"
   ],
   "Directory": [
     "pool/main/p/pytango"
   ],
   "Files": [
-    "2cddf69e98c184d8dfb2d40e1d62aa1d 3825 pytango_10.3.1-2.dsc 833f725d902b54998764e72370903cf5 2832585 pytango_10.3.1.orig.tar.gz 1afbbcb52c8da271f16bf75be61332b3 14752 pytango_10.3.1-2.debian.tar.xz"
+    "7e29b867e62ab327181a9dbbdcf1faaa 3825 pytango_10.3.3-1.dsc 6be8be89ae9dfb00525419fe9b7d0a14 2884089 pytango_10.3.3.orig.tar.gz 166f2ac6bd1a24e40c12cbf82e4d4c59 14832 pytango_10.3.3-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Git-Tag-Info": [
-    "tag=8d6bfc6b2eb611cf1df087246ad4ece595d3d08c fp=ac0a4ff12611b6fccf01c111393587d97d86500b"
+    "tag=15f2fadfdac295d4a096d6ed9c8438e61a40396e fp=ac0a4ff12611b6fccf01c111393587d97d86500b"
   ],
   "Git-Tag-Tagger": [
     "Colin Watson \u003ccjwatson@debian.org\u003e"
@@ -69,6 +69,6 @@
     "https://salsa.debian.org/science-team/pytango.git"
   ],
   "Version": [
-    "10.3.1-2"
+    "10.3.3-1"
   ]
 }

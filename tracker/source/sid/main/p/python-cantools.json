@@ -12,13 +12,13 @@
     "dh-sequence-sphinxdoc \u003c!nodoc\u003e, python3-doc \u003c!nodoc\u003e, python3-sphinx \u003c!nodoc\u003e, python3-sphinx-rtd-theme \u003c!nodoc\u003e"
   ],
   "Checksums-Sha256": [
-    "9fae117d2076de0a0949da9cb13770b9a1f307b11c83a3a3c5d691d0ffd687bf 2115 python-cantools_45.1.2+ds-1.dsc 6c0cc2e780ccd9e6b2254c8ff55e2bacba9f988780a6ec2d1ff8441381fe26a6 806140 python-cantools_45.1.2+ds.orig.tar.xz e665a8515fb0d515ea5333d52e271be9b9db676345b1e7e9b686fb78af52f1c4 4912 python-cantools_45.1.2+ds-1.debian.tar.xz"
+    "5d9ac41fd3ec3dd0b802ef94972eb6d806ffd9b75757a040c8024f28e11cc1f3 2109 python-cantools_46.0.0+ds-1.dsc c429a3d37f1a7527dc80eb77b8a010ead3056367a1b402261720f088e0d24291 834416 python-cantools_46.0.0+ds.orig.tar.xz 7cf74950484141e06442a2700fbfd69716c348d6e41e9661054aa85413dbae70 5312 python-cantools_46.0.0+ds-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/p/python-cantools"
   ],
   "Files": [
-    "58083c5f2d74a20ed97b20bd327c9b72 2115 python-cantools_45.1.2+ds-1.dsc 03e4b95b8b8c5128b9cb53c29724b4be 806140 python-cantools_45.1.2+ds.orig.tar.xz 3219ca9f9a368562500a445b312f5da1 4912 python-cantools_45.1.2+ds-1.debian.tar.xz"
+    "4ebb27dd405f1a2f4169b9832d96a2a6 2109 python-cantools_46.0.0+ds-1.dsc 21a739e9763c41a16d4b265105868524 834416 python-cantools_46.0.0+ds.orig.tar.xz 1c874855b9e185162a51075e80fbd681 5312 python-cantools_46.0.0+ds-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -48,7 +48,7 @@
     "autopkgtest-pkg-pybuild"
   ],
   "Uploaders": [
-    "Alexandre Detiste \u003ctchet@debian.org\u003e, Carl Keinath \u003ccarl.keinath@gmail.com\u003e"
+    "Alexandre Detiste \u003ctchet@debian.org\u003e, Carl Keinath \u003ccarlo@debian.org\u003e"
   ],
   "Vcs-Browser": [
     "https://salsa.debian.org/python-team/packages/python-cantools"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/python-team/packages/python-cantools.git"
   ],
   "Version": [
-    "45.1.2+ds-1"
+    "46.0.0+ds-1"
   ]
 }

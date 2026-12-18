@@ -6,16 +6,16 @@
     "zimfw"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), zsh, ruby, shellcheck"
+    "debhelper-compat (= 13), zsh, ruby, bats \u003c!nocheck\u003e, bats-assert \u003c!nocheck\u003e, bats-file \u003c!nocheck\u003e, bats-support \u003c!nocheck\u003e, git \u003c!nocheck\u003e, shellcheck \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "1b9732ed5c05cfd892455c478044e52d702d62afc295f69f4aa02238ac5a66d5 1959 zimfw_1.20.0-2.dsc 8ae7787c06a86d161218d0b705155a1a602ac0279809563793098ecca1632374 44677 zimfw_1.20.0.orig.tar.gz 40d0e7592e804e79c56987ee611ad9c0e0353735c64943eade1950e19504f1c2 4512 zimfw_1.20.0-2.debian.tar.xz"
+    "e6d5dec6466762840c410e42f9e805ebd57bbdf676bad1b5a1616fa089247508 2057 zimfw_1.21.1-1.dsc 9f07f6a20adb958acd85b94bdc28895f17dc6773cf95fbc841fabd23eddbcb83 50133 zimfw_1.21.1.orig.tar.gz 25b04aff3ffd7605c0aaa15e6622021ff35ea65407ae7aa9b17227b13d57f9f3 4008 zimfw_1.21.1-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/z/zimfw"
   ],
   "Files": [
-    "3b191b266109fd249ed9c1f7190b3345 1959 zimfw_1.20.0-2.dsc 82633424c7d483e0fd6023c771a60e70 44677 zimfw_1.20.0.orig.tar.gz 261f2840140668965db1762820b4061c 4512 zimfw_1.20.0-2.debian.tar.xz"
+    "b04503fddc2acdc5a12d0ed66f9a2488 2057 zimfw_1.21.1-1.dsc 6630278cf3033b57e4d6293fb61435e6 50133 zimfw_1.21.1.orig.tar.gz b2e6308a0b34d80c2b5e63ebb445ebd1 4008 zimfw_1.21.1-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -45,7 +45,7 @@
     "autopkgtest"
   ],
   "Testsuite-Triggers": [
-    "bats, bats-assert, bats-file, bats-support, ca-certificates, curl, git"
+    "bats, bats-assert, bats-file, bats-support, git, ruby"
   ],
   "Vcs-Browser": [
     "https://salsa.debian.org/debian/zimfw"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/debian/zimfw.git"
   ],
   "Version": [
-    "1.20.0-2"
+    "1.21.1-1"
   ]
 }

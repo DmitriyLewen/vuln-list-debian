@@ -12,13 +12,13 @@
     "graphviz, pandoc"
   ],
   "Checksums-Sha256": [
-    "f43c2e0d73ca9a2070e162e68a0ceb2c3919a812bb6bfb472b01691d2cab6bbf 4934 openjdk-17_17.0.21.0.3+1-1.dsc 3fb8083be7e0062b97d78eaff64e886d2b8d353565c68de518deeb4e23468da2 617052 openjdk-17_17.0.21.0.3+1.orig-googletest.tar.xz 3f75f113576e73cbcb62f953bf60ec6361f56755bd67d2cde71ebf4e8d45ce5b 64769884 openjdk-17_17.0.21.0.3+1.orig.tar.xz 33c936179970d5fe957c248efc47be1fc8597096637878f57c10cbd93a05e672 232084 openjdk-17_17.0.21.0.3+1-1.debian.tar.xz"
+    "2ad99d92cd247621af57cd082ed68767c418026520056b7bb2ed92e8e7ee7764 4914 openjdk-17_17.0.22~5ea-1.dsc 94695f01012f939e8eeb51f839dd11323a57a6bb70dee8a34c7a7a1cddf00905 615644 openjdk-17_17.0.22~5ea.orig-googletest.tar.xz 9cf4b43dc55d39811d49ef8b18cc8c529b6c95129b28f32e80cecf0decade6ae 62686132 openjdk-17_17.0.22~5ea.orig.tar.xz 524fc2253284ee745a3033bff7c2b71efeea99e7d0caa83c1425ed0d93d6e704 236152 openjdk-17_17.0.22~5ea-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/o/openjdk-17"
   ],
   "Files": [
-    "6460d0c1216a1ef521211629d1573a3c 4934 openjdk-17_17.0.21.0.3+1-1.dsc 4b909d6112ee74896d924c6e235de6e6 617052 openjdk-17_17.0.21.0.3+1.orig-googletest.tar.xz eb36027a7c7ccf44c58313f5da4bfb2a 64769884 openjdk-17_17.0.21.0.3+1.orig.tar.xz 17501b869724f34058ad2e70a95679d8 232084 openjdk-17_17.0.21.0.3+1-1.debian.tar.xz"
+    "d1f4842d239716bf69e5db7d5e91223c 4914 openjdk-17_17.0.22~5ea-1.dsc b691bf35915e21efb8a5d26be6ac88a2 615644 openjdk-17_17.0.22~5ea.orig-googletest.tar.xz 153f58b61d751874a7e18b8fa68096e8 62686132 openjdk-17_17.0.22~5ea.orig.tar.xz 624845003b89a4ceed5c8ed2341f59d8 236152 openjdk-17_17.0.22~5ea-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/openjdk-team/openjdk.git -b openjdk-17"
   ],
   "Version": [
-    "17.0.21.0.3+1-1"
+    "17.0.22~5ea-1"
   ]
 }

@@ -9,25 +9,16 @@
     "debhelper-compat (= 14), dh-golang, golang-any, golang-github-fatih-color-dev"
   ],
   "Checksums-Sha256": [
-    "1574d400b0df9c25539e51dc695d68ac83f4c712bb00f4d152a68c45a9eedd46 2555 golang-github-varlink-go_0.4.0-3.dsc 95741d1d9516adddf87b45d5329c28e2a6ebccb99b5d6bb3dfebac41d60784c5 24664 golang-github-varlink-go_0.4.0.orig.tar.xz 765287386cb9a59ccd1eeacf652b6dba7fb31448d1f939192d2ec3d49da565ba 2576 golang-github-varlink-go_0.4.0-3.debian.tar.xz"
-  ],
-  "Dgit": [
-    "d2070567b02b0033e755a4fa4920d050667f6d16 debian archive/debian/0.4.0-3 https://git.dgit.debian.org/golang-github-varlink-go"
+    "7f383d52d3ec196e10a09b33b7c99f3dbd57e52d27bedc34299456f12cf45446 2063 golang-github-varlink-go_0.4.0+git20261015.c935be0-2.dsc 70be5955cac68b74acb8506e188b4e87e4fa77d0930b67d4e6ee137e40a984a2 40888 golang-github-varlink-go_0.4.0+git20261015.c935be0.orig.tar.xz 9ff449a64b4ac7db0017d0905374a2ef34b7f4d249f9938960ae0ba764ee579c 3652 golang-github-varlink-go_0.4.0+git20261015.c935be0-2.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/g/golang-github-varlink-go"
   ],
   "Files": [
-    "145d492f803aeee23f12763a27037140 2555 golang-github-varlink-go_0.4.0-3.dsc ff01eee2cf275e497ce0b105238bf10e 24664 golang-github-varlink-go_0.4.0.orig.tar.xz 10a3813e91c7da417b383181af7411c4 2576 golang-github-varlink-go_0.4.0-3.debian.tar.xz"
+    "e29793bf03b9fb2dc3be90c694f35370 2063 golang-github-varlink-go_0.4.0+git20261015.c935be0-2.dsc 743fcbd3a85af2dae92eb80b18f83afb 40888 golang-github-varlink-go_0.4.0+git20261015.c935be0.orig.tar.xz 9f13de3d11c6bc4ab37dca7614d8e41b 3652 golang-github-varlink-go_0.4.0+git20261015.c935be0-2.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
-  ],
-  "Git-Tag-Info": [
-    "tag=856e2a1f7ebec4de5a2d02d8fd601607870fbc47 fp=a3cc9c870b9d310abad4cf2f51722b08fe4745a2"
-  ],
-  "Git-Tag-Tagger": [
-    "Simon Josefsson \u003csimon@josefsson.org\u003e"
   ],
   "Go-Import-Path": [
     "github.com/varlink/go"
@@ -66,6 +57,6 @@
     "https://salsa.debian.org/go-team/packages/golang-github-varlink-go.git"
   ],
   "Version": [
-    "0.4.0-3"
+    "0.4.0+git20261015.c935be0-2"
   ]
 }

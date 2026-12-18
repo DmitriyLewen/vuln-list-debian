@@ -1,0 +1,17 @@
+{
+  "Header": {
+    "Original": "CVE-2026-XXXX [root-run logrotate postrotate follows symlinks, allows _gvm to chown arbitrary files]",
+    "ID": "TEMP-1153366-BA74FD",
+    "Description": "[root-run logrotate postrotate follows symlinks, allows _gvm to chown arbitrary files]"
+  },
+  "Annotations": [
+    {
+      "Original": "- gsad 25.2.0-3 (bug #1153366)",
+      "Type": "package",
+      "Package": "gsad",
+      "Kind": "fixed",
+      "Version": "25.2.0-3",
+      "BugNo": 1153366
+    }
+  ]
+}

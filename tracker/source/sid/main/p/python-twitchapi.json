@@ -6,22 +6,31 @@
     "python3-twitchapi"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-setuptools"
+    "debhelper-compat (= 14), dh-sequence-python3, dh-sequence-single-binary, pybuild-plugin-pyproject, python3-all, python3-setuptools"
   ],
   "Build-Depends-Indep": [
     "python3-aiohttp \u003c!nocheck\u003e, python3-dateutil \u003c!nocheck\u003e, python3-enum-tools \u003c!nocheck\u003e, python3-typing-extensions \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "6ad0e25431b0c517bdf648036e69cff098b167f9b4310140ea1373939a55cdaa 2252 python-twitchapi_4.5.0-1.dsc 78fafba7b8040dc9bcd9b8afae0bbd398bf8d7853a28445fedf0222fc3dccdb5 1336694 python-twitchapi_4.5.0.orig.tar.gz 4e3977f3f50b18c052d6b224d211a8943528a966f51b8c69de6be0e091caf798 2440 python-twitchapi_4.5.0-1.debian.tar.xz"
+    "bec68bb302c2987d8d4f3b539f78ff5e5e69516310df0d2ffd7804f82a5809cf 2551 python-twitchapi_4.6.1-1.dsc 4db9053443103259fe839a121cf1c3a3b67f34ebb72c0cb5217b98a52b75c7c9 1153520 python-twitchapi_4.6.1.orig.tar.xz bc20355cf6de73ef1584c5e28883fb708c627fc2cd70c7e3a813c95736f30edd 2560 python-twitchapi_4.6.1-1.debian.tar.xz"
+  ],
+  "Dgit": [
+    "97db060ff9ba5d59b0cc226da1b3c561e90cc17d debian archive/debian/4.6.1-1 https://git.dgit.debian.org/python-twitchapi"
   ],
   "Directory": [
     "pool/main/p/python-twitchapi"
   ],
   "Files": [
-    "5a56c37dab69ce7a62691d02af08e227 2252 python-twitchapi_4.5.0-1.dsc 48155ea3f7ea65fc821bb83b796b9af6 1336694 python-twitchapi_4.5.0.orig.tar.gz d404aeb10f4b60a494b6128ed5a9076f 2440 python-twitchapi_4.5.0-1.debian.tar.xz"
+    "776d0aace62d5181d65938156798cce8 2551 python-twitchapi_4.6.1-1.dsc fe2936550e3c7d94e128f7adee50ae99 1153520 python-twitchapi_4.6.1.orig.tar.xz c6c215ed464f9b8239d68b8ab1a205ae 2560 python-twitchapi_4.6.1-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
+  ],
+  "Git-Tag-Info": [
+    "tag=6de0b787975a088c665efeb0a4f1b190a138afc6 fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
+  ],
+  "Git-Tag-Tagger": [
+    "Edward Betts \u003cedward@4angle.com\u003e"
   ],
   "Homepage": [
     "https://github.com/Teekeks/pyTwitchAPI"
@@ -42,10 +51,10 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.7.2"
+    "4.7.4"
   ],
   "Uploaders": [
-    "Edward Betts \u003cedward@4angle.com\u003e,"
+    "Edward Betts \u003cedward@4angle.com\u003e"
   ],
   "Vcs-Browser": [
     "https://salsa.debian.org/homeassistant-team/deps/python-twitchapi"
@@ -54,6 +63,6 @@
     "https://salsa.debian.org/homeassistant-team/deps/python-twitchapi.git"
   ],
   "Version": [
-    "4.5.0-1"
+    "4.6.1-1"
   ]
 }

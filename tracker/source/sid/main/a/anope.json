@@ -6,16 +6,16 @@
     "anope"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), cmake, default-libmysqlclient-dev, libldap2-dev, libpcre2-dev, libgnutls28-dev, libsqlite3-dev, dh-apparmor"
+    "debhelper-compat (= 13), cmake, libmariadb-dev-compat, libldap2-dev, libpcre2-dev, libgnutls28-dev, libsqlite3-dev, dh-apparmor, dh-sequence-zz-debputy-rrr"
   ],
   "Checksums-Sha256": [
-    "9bdc43e3d19a03ebe066e4c531a5dfafa300bc55009e4f6f242d6857293cb22a 1898 anope_2.0.17-1.1.dsc 8b2992a80463cd80e56c146182e9cede9c30a1cc5cf65d14acb8b44f52b84059 1655324 anope_2.0.17.orig.tar.gz 647b6e8bd90ead24ed1debc610f53276f4adbe13f74d96c10eb894b995db724a 44656 anope_2.0.17-1.1.debian.tar.xz"
+    "072913998d50e5aaca32f5d6e8d48127a5d14317b4176621c92f46b79f43c574 1989 anope_2.0.21-2.dsc 0482efd83edf61c132acdb689742bbfcc0ff1bb8c51dc424f32e2b9098b185fe 1662681 anope_2.0.21.orig.tar.gz 891117e992b9de7ae091a1fc55c090a011034cc23fb24a280b383232fd93b344 46916 anope_2.0.21-2.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/a/anope"
   ],
   "Files": [
-    "ad191b81105b8d01ba774cb18ea9547a 1898 anope_2.0.17-1.1.dsc d24d2449c251b2804a4e93585f7be0d9 1655324 anope_2.0.17.orig.tar.gz 6bd66049994b29f7256ca8ff645c1481 44656 anope_2.0.17-1.1.debian.tar.xz"
+    "715989e26eb9ce804444a711815ea0c3 1989 anope_2.0.21-2.dsc b490a64bd315a9469f0b957440088d09 1662681 anope_2.0.21.orig.tar.gz 00e800befe788a5d1669833eaed1a4f3 46916 anope_2.0.21-2.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -41,6 +41,12 @@
   "Standards-Version": [
     "4.7.2"
   ],
+  "Testsuite": [
+    "autopkgtest"
+  ],
+  "Testsuite-Triggers": [
+    "ircd-hybrid"
+  ],
   "Vcs-Browser": [
     "https://salsa.debian.org/dom/anope"
   ],
@@ -48,6 +54,6 @@
     "https://salsa.debian.org/dom/anope.git"
   ],
   "Version": [
-    "2.0.17-1.1"
+    "2.0.21-2"
   ]
 }

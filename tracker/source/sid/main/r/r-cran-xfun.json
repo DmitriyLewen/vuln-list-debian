@@ -9,13 +9,13 @@
     "debhelper-compat (= 14), dh-r, r-base-dev"
   ],
   "Checksums-Sha256": [
-    "2ee6fe74c6adaf1ac7f43116a2d980c433b474ff5e65099623bfde8adab34591 2314 r-cran-xfun_0.61+dfsg-1.dsc a12507f4a782c61a09c9bbcff2f9366ba3df6214a6d003754a3777577cdd2e37 143020 r-cran-xfun_0.61+dfsg.orig.tar.xz 8eac77336aa24a3ff25ff0b53bfc1293b69d91f39489871cd2d6fdc98aef72f2 3756 r-cran-xfun_0.61+dfsg-1.debian.tar.xz"
+    "28d9c0180dc528c5266a1c9f834a54a59338b3eeb7f5f28459ac4032ff371ee9 2272 r-cran-xfun_0.63-1.dsc 2e9673f8060ee6b6138ac8c8d2367bb2d510d4b6175777281d9cb2537eda9d66 221818 r-cran-xfun_0.63.orig.tar.gz 53f6e7279a2e069c92ed338da34e6d83fc1d1e8e5b6457ed872d2097db26ed7e 3760 r-cran-xfun_0.63-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/r-cran-xfun"
   ],
   "Files": [
-    "4f3d12871c6534ab0c1aeafbc5dbc22e 2314 r-cran-xfun_0.61+dfsg-1.dsc a68af75466047c5ef85a56967502770e 143020 r-cran-xfun_0.61+dfsg.orig.tar.xz 4660a37338ae7ee8b67ba3bd3df00d93 3756 r-cran-xfun_0.61+dfsg-1.debian.tar.xz"
+    "1f61df754f5d020ca95274d379437a37 2272 r-cran-xfun_0.63-1.dsc 7cd98bde947d959ebede747698411d85 221818 r-cran-xfun_0.63.orig.tar.gz 53ab5841777978507375f318a356038a 3760 r-cran-xfun_0.63-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -45,7 +45,7 @@
     "autopkgtest, autopkgtest-pkg-r"
   ],
   "Testsuite-Triggers": [
-    "r-cran-codetools, r-cran-commonmark, r-cran-curl, r-cran-data.table, r-cran-jsonlite, r-cran-knitr, r-cran-litedown, r-cran-magick, r-cran-mime, r-cran-remotes, r-cran-rstudioapi, r-cran-testit, r-cran-tinytex, r-cran-xml2, r-cran-yaml"
+    "r-cran-codetools, r-cran-curl, r-cran-data.table, r-cran-jsonlite, r-cran-knitr, r-cran-litedown, r-cran-magick, r-cran-mime, r-cran-pak, r-cran-remotes, r-cran-rstudioapi, r-cran-testit, r-cran-tinytex, r-cran-xml2, r-cran-yaml"
   ],
   "Uploaders": [
     "Andreas Tille \u003ctille@debian.org\u003e"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/r-pkg-team/r-cran-xfun.git"
   ],
   "Version": [
-    "0.61+dfsg-1"
+    "0.63-1"
   ]
 }

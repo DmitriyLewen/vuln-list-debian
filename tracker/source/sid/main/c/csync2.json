@@ -6,16 +6,16 @@
     "csync2"
   ],
   "Build-Depends": [
-    "automake, bison, debhelper-compat (= 13), dh-exec, flex, libgnutls28-dev, libmariadb-dev-compat, libpq-dev, librsync-dev, libsqlite3-dev, pkgconf"
+    "automake, bison, debhelper-compat (= 14), dh-exec, dh-sequence-single-binary, flex, libgnutls28-dev, libmariadb-dev-compat, libpq-dev, librsync-dev, libsqlite3-dev, pkgconf"
   ],
   "Checksums-Sha256": [
-    "5c68732c175050985351243de7decda7752c2f8dfddb8f64ef9e3272dbe0a99d 2256 csync2_2.0-42-g83b3644-7.dsc 89319ae251d7152818ec65886685098da686dfbe6dc2f069c1f816079b2a920c 111484 csync2_2.0-42-g83b3644.orig.tar.gz abb32c382711ec4040bd2635eac22563d7ab1a950b2e0ec263d85b41b85b0221 10516 csync2_2.0-42-g83b3644-7.debian.tar.xz"
+    "23021d88b93af3ac46fa868bf10382c96308c8385daa7764e08abef4c5caf97d 2283 csync2_2.0-53-g253bfc4-1.dsc 6244001302b8cfbc834454c9ff757574ae444df3cc9e4ae7fe0d6f768cdbb75d 117871 csync2_2.0-53-g253bfc4.orig.tar.gz 9aa8f1c183b72f0d70b301d8b39214aebcb4820b9587b254603189ffa72e5766 12052 csync2_2.0-53-g253bfc4-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/c/csync2"
   ],
   "Files": [
-    "7040f4b84ff4ec434961c5b073ec2426 2256 csync2_2.0-42-g83b3644-7.dsc 49e141521517903ab77c0456c3bd7028 111484 csync2_2.0-42-g83b3644.orig.tar.gz 6819a235b0fffc381af6b0b862ad3905 10516 csync2_2.0-42-g83b3644-7.debian.tar.xz"
+    "30391eb19e50260d4c54789306d8c837 2283 csync2_2.0-53-g253bfc4-1.dsc 525bf92e571d4156cf2f6739506d3004 117871 csync2_2.0-53-g253bfc4.orig.tar.gz 9add4d296f2641e5dde3a3b7588cd4d5 12052 csync2_2.0-53-g253bfc4-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/ha-team/csync2.git"
   ],
   "Version": [
-    "2.0-42-g83b3644-7"
+    "2.0-53-g253bfc4-1"
   ]
 }

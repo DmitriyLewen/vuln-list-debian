@@ -12,13 +12,13 @@
     "doxygen, fig2dev, ghostscript, graphviz, texlive-latex-base, texlive-latex-extra, texlive-science"
   ],
   "Checksums-Sha256": [
-    "2e8d522e95d5b20b87ec56212f75275e6e1729198602e413fd29c5c24f5f1166 2386 g2o_0~20230806-6.dsc 52acdc696d6d8d3e2679cf99c33545c082fe266b544108665f1042d9cc77ae96 713348 g2o_0~20230806.orig.tar.xz 9e9cd8a6923e0ed80ae7a9a596c889e1ed5bcad2ab96f23af6826c573542561c 12400 g2o_0~20230806-6.debian.tar.xz"
+    "c7a5e3058d3cc7b91b8c6fd5243b518d3d061382a3287cedb13f14fa26f04f66 1816 g2o_0~20241228+dfsg-2.dsc 5c745fdaeb51d5c04e6ce066a5cbadecdfbceeb4fededf6c667f591b96515117 706612 g2o_0~20241228+dfsg.orig.tar.xz 60fbcc1bfc451e531ace61ed727cd8c57e45112aef4316cf07bb3ff98962f3c5 10756 g2o_0~20241228+dfsg-2.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/g/g2o"
   ],
   "Files": [
-    "dd12d11509985793284d5d0f3e3680e1 2386 g2o_0~20230806-6.dsc 708477e28a1cb0119c313fdb96b42858 713348 g2o_0~20230806.orig.tar.xz 449cbbe47dd94bb122e1f6c5cd9afff5 12400 g2o_0~20230806-6.debian.tar.xz"
+    "a976016d4f62140687bd91bf5fa8efbc 1816 g2o_0~20241228+dfsg-2.dsc e26c9c18792fb6ff2d04c278811c4530 706612 g2o_0~20241228+dfsg.orig.tar.xz f11329ace7190900f4d6b515134c3f7a 10756 g2o_0~20241228+dfsg-2.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/science-team/g2o.git"
   ],
   "Version": [
-    "0~20230806-6"
+    "0~20241228+dfsg-2"
   ]
 }

@@ -6,16 +6,16 @@
     "pngcrush"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), libpng-dev, zlib1g-dev"
+    "debhelper-compat (= 14), dh-sequence-single-binary, libpng-dev, zlib1g-dev"
   ],
   "Checksums-Sha256": [
-    "6ad2eab9e15066dbe8d30c16cf9c2777dedb76e7cf21d9fe4015769d7f7a187b 2016 pngcrush_1.8.13-5.dsc 3b4eac8c5c69fe0894ad63534acedf6375b420f7038f7fc003346dd352618350 66104 pngcrush_1.8.13.orig.tar.xz d161b624c0ddfe751160efe8664759949b3da98aa8827fec7efcd3ba95d16adf 14260 pngcrush_1.8.13-5.debian.tar.xz"
+    "e2eab4e2372e23b76cd3cd50b410abb505f0b70ae284fbca042039c47ae209f8 2044 pngcrush_1.8.13-7.dsc 3b4eac8c5c69fe0894ad63534acedf6375b420f7038f7fc003346dd352618350 66104 pngcrush_1.8.13.orig.tar.xz 0239ac447a4074384441bb5864c3f80503ce9b4b04477a95d426268c3d05c3be 14348 pngcrush_1.8.13-7.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/p/pngcrush"
   ],
   "Files": [
-    "773551d78dfa791be439bccf806d9e64 2016 pngcrush_1.8.13-5.dsc 3ef6abefa978dc021bd3dd41c602e822 66104 pngcrush_1.8.13.orig.tar.xz fdff2cd5292a024c4c87b368291fa1e2 14260 pngcrush_1.8.13-5.debian.tar.xz"
+    "939421f1536518d0fa3b92d81dc6be70 2044 pngcrush_1.8.13-7.dsc 3ef6abefa978dc021bd3dd41c602e822 66104 pngcrush_1.8.13.orig.tar.xz bb62f9333699ef3af2a243994960015d 14348 pngcrush_1.8.13-7.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -30,7 +30,7 @@
     "pngcrush"
   ],
   "Package-List": [
-    "pngcrush deb graphics unknown arch=any"
+    "pngcrush deb graphics optional arch=any"
   ],
   "Priority": [
     "optional"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/debian-phototools-team/pngcrush.git"
   ],
   "Version": [
-    "1.8.13-5"
+    "1.8.13-7"
   ]
 }

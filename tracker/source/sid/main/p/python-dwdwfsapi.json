@@ -6,22 +6,31 @@
     "python3-dwdwfsapi"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-hatchling"
+    "debhelper-compat (= 14), dh-sequence-python3, dh-sequence-single-binary, pybuild-plugin-pyproject, python3-all, python3-hatchling"
   ],
   "Build-Depends-Indep": [
     "python3-pytest \u003c!nocheck\u003e, python3-requests \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "0fcf582e8e331badc6006d72c3cdaed2a716299f3f85f714268e5b5d1d021d52 2234 python-dwdwfsapi_1.1.0-2.dsc ab7ca3cf0a0d8c9afdc5f88de86f573177dfcb53ce9d992977654f7b048c1775 92568 python-dwdwfsapi_1.1.0.orig.tar.xz 943c1a77877c1c10582fffb1693756d970659de3903238ad746e8cd919555351 2576 python-dwdwfsapi_1.1.0-2.debian.tar.xz"
+    "57910f2c9db6e0985eed43d5fe7d4c57bfc2b818e9d08677118b9c915fce97eb 2513 python-dwdwfsapi_1.2.1-1.dsc cd4eab46894f5d1adffa396da1c85d0d55caa96bacb16ff074157c8ede4fc5fa 148640 python-dwdwfsapi_1.2.1.orig.tar.xz 9cd6246547156256d7928f996d736ca51045f485ce209bb2d38da7c56efdade9 2704 python-dwdwfsapi_1.2.1-1.debian.tar.xz"
+  ],
+  "Dgit": [
+    "0d9153a49c67b8b357ffc7f001c682bc44778768 debian archive/debian/1.2.1-1 https://git.dgit.debian.org/python-dwdwfsapi"
   ],
   "Directory": [
     "pool/main/p/python-dwdwfsapi"
   ],
   "Files": [
-    "6954702bf32654daddc2665be00a12b7 2234 python-dwdwfsapi_1.1.0-2.dsc 714c734d9bd682f887fbdf892948c7d9 92568 python-dwdwfsapi_1.1.0.orig.tar.xz 3926cef02f02afc583518f9e713ec6a6 2576 python-dwdwfsapi_1.1.0-2.debian.tar.xz"
+    "9d50be30c1d5e96f59cace2f67b3040b 2513 python-dwdwfsapi_1.2.1-1.dsc 853300f823dacc0ae81f6727bc9353a0 148640 python-dwdwfsapi_1.2.1.orig.tar.xz 355b73584ca31e10171f016e8d1a4b8d 2704 python-dwdwfsapi_1.2.1-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
+  ],
+  "Git-Tag-Info": [
+    "tag=05cd723c0d539524eb7e227cf08efebb6b839f24 fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
+  ],
+  "Git-Tag-Tagger": [
+    "Edward Betts \u003cedward@4angle.com\u003e"
   ],
   "Homepage": [
     "https://github.com/stephan192/dwdwfsapi"
@@ -57,6 +66,6 @@
     "https://salsa.debian.org/homeassistant-team/deps/python-dwdwfsapi.git"
   ],
   "Version": [
-    "1.1.0-2"
+    "1.2.1-1"
   ]
 }

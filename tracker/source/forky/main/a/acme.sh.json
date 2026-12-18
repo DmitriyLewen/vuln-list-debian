@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), dh-sequence-cruft, bash-completion, dh-sequence-bash-completion, help2man"
   ],
   "Checksums-Sha256": [
-    "0533df06e2e72970df859308a718afe1058df400a2d410702507c200d791c48f 2418 acme.sh_3.1.5+~cs0.0.20260919-1.dsc 3f7371b69f30973371f51f8cd9b5085021666eda4daa6743c91f733cae32425b 175722 acme.sh_3.1.5+~cs0.0.20260919.orig-wiki.tar.gz 5c7a290bc751739d499930ef0bc07e7423d22872529bee0d9636752b1934f2a6 488081 acme.sh_3.1.5+~cs0.0.20260919.orig.tar.gz a53907da872e0fb88fa019cacdee32512328cc5a6c72b3988d58e03b059a65a9 3812 acme.sh_3.1.5+~cs0.0.20260919-1.debian.tar.xz"
+    "64a5209b69b52e327e0a5af8e113f8a9470240c9a500a21d79319b4582ed0512 2958 acme.sh_3.1.8+~0.0.f76fbac+~0.0.7aff584-1.dsc 2038e905564fd4a5d2380271f6f72b4446890f2b56110909103b7fad71753391 68926 acme.sh_3.1.8+~0.0.f76fbac+~0.0.7aff584.orig-acmetest.tar.gz 0d3a0ad9a2b5abb3fbd4b299bc50f763f52f5f370aae7c54ba937c4363d11941 190115 acme.sh_3.1.8+~0.0.f76fbac+~0.0.7aff584.orig-wiki.tar.gz 0a8a013027a5ed32da8aa7efb9b7579f7ea02f354291cdf0127983a93ec125cf 551576 acme.sh_3.1.8+~0.0.f76fbac+~0.0.7aff584.orig.tar.gz 52dee1d83eb165cf6c40506c90211c4b4c2fd8ca33d5c3a4e65c073f5f6b37de 5220 acme.sh_3.1.8+~0.0.f76fbac+~0.0.7aff584-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/a/acme.sh"
   ],
   "Files": [
-    "373b6bc02acefd29aae832fce223edc4 2418 acme.sh_3.1.5+~cs0.0.20260919-1.dsc a18f951479412ef0d69958349742a403 175722 acme.sh_3.1.5+~cs0.0.20260919.orig-wiki.tar.gz f41b59fcb41749411b2c26063d970d88 488081 acme.sh_3.1.5+~cs0.0.20260919.orig.tar.gz 2376cb11434ae5b827fe86e9dea5889c 3812 acme.sh_3.1.5+~cs0.0.20260919-1.debian.tar.xz"
+    "b5e71e67d9bf1fa4c7b9f03ac4ee5793 2958 acme.sh_3.1.8+~0.0.f76fbac+~0.0.7aff584-1.dsc 8a6580f7ed9d1a0ffcd8b74528c172be 68926 acme.sh_3.1.8+~0.0.f76fbac+~0.0.7aff584.orig-acmetest.tar.gz 33f3d0baa3874b99963ffeda6c357569 190115 acme.sh_3.1.8+~0.0.f76fbac+~0.0.7aff584.orig-wiki.tar.gz cca2858ac47b99e7653a67808003a5c3 551576 acme.sh_3.1.8+~0.0.f76fbac+~0.0.7aff584.orig.tar.gz dce946c1fb1dde16b01303286d66f863 5220 acme.sh_3.1.8+~0.0.f76fbac+~0.0.7aff584-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -41,6 +41,12 @@
   "Standards-Version": [
     "4.7.4"
   ],
+  "Testsuite": [
+    "autopkgtest"
+  ],
+  "Testsuite-Triggers": [
+    "cron, curl, iproute2, net-tools, openssl, socat, wget"
+  ],
   "Uploaders": [
     "Jérémy Lal \u003ckapouer@melix.org\u003e"
   ],
@@ -51,6 +57,6 @@
     "https://salsa.debian.org/letsencrypt-team/acme.sh.git"
   ],
   "Version": [
-    "3.1.5+~cs0.0.20260919-1"
+    "3.1.8+~0.0.f76fbac+~0.0.7aff584-1"
   ]
 }

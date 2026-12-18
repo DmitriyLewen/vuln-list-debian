@@ -3,19 +3,19 @@
     "any"
   ],
   "Binary": [
-    "postgresql-18-pgq3"
+    "postgresql-19-pgq3"
   ],
   "Build-Depends": [
     "debhelper-compat (= 13), architecture-is-64-bit \u003c!pkg.postgresql.32-bit\u003e, naturaldocs, postgresql-all \u003c!nocheck\u003e, postgresql-server-dev-all (\u003e= 217~), python3"
   ],
   "Checksums-Sha256": [
-    "751910e1aadaf2692079b59dba183bc565a3c9e7ac9a0edc3409b23b523f85a2 2086 pgq_3.5.1-2.dsc 0022098a36a8944f4a495e1f070bd69eb769f7e8f44596893aac9a2ba765d041 73860 pgq_3.5.1.orig.tar.gz 9363969be84061125c9f3c7e486628598f6e215ca4a0b1b146f5bf72cdafcae4 2988 pgq_3.5.1-2.debian.tar.xz"
+    "8514e5f96d242674aa5a3d63e007e929082d47e73b60a4ff200feacacedd038f 2084 pgq_3.5.3-1.dsc a1dd99daf511fe6c3ff464cee3735a8a2311f544e02dacee468f53211efd20c9 74252 pgq_3.5.3.orig.tar.gz 2d01a4e340def150e462c02dbfbc6a14097238f5eeeb49e4f55685733803b271 3140 pgq_3.5.3-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/p/pgq"
   ],
   "Files": [
-    "024a61d0431f7f35801b59684810b5a9 2086 pgq_3.5.1-2.dsc f4f1b26e4241450dbec8a26f49f26a8d 73860 pgq_3.5.1.orig.tar.gz fbca6f97217d1bdbfe2e0f67d618b8fe 2988 pgq_3.5.1-2.debian.tar.xz"
+    "7db3f9c29a89e52664af0c0f3408e0a0 2084 pgq_3.5.3-1.dsc d4a8699957486f6d750a707008d43154 74252 pgq_3.5.3.orig.tar.gz cfa58b5d7e95a0e4fe3bc73fa54f99d7 3140 pgq_3.5.3-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -30,7 +30,7 @@
     "pgq"
   ],
   "Package-List": [
-    "postgresql-18-pgq3 deb database optional arch=any"
+    "postgresql-19-pgq3 deb database optional arch=any"
   ],
   "Priority": [
     "extra"
@@ -39,7 +39,7 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.7.2"
+    "4.7.4"
   ],
   "Testsuite": [
     "autopkgtest"
@@ -48,7 +48,7 @@
     "postgresql-common-dev, python3"
   ],
   "Uploaders": [
-    "Tomasz Rybak \u003cserpent@debian.org\u003e,"
+    "Tomasz Rybak \u003cserpent@debian.org\u003e"
   ],
   "Vcs-Browser": [
     "https://salsa.debian.org/postgresql/pgq"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/postgresql/pgq.git"
   ],
   "Version": [
-    "3.5.1-2"
+    "3.5.3-1"
   ]
 }

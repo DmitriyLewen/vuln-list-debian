@@ -3,19 +3,19 @@
     "any"
   ],
   "Binary": [
-    "libsmb2-6, libsmb2-dev"
+    "libsmb2-7, libsmb2-dev, smb2-tools"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), cmake, libkrb5-dev"
+    "debhelper-compat (= 14), cmake, libkrb5-dev"
   ],
   "Checksums-Sha256": [
-    "98b1da9f537d4c61491fd1654c478d6848e46b3a60b6dc80cfe613a309ed437d 2044 libsmb2_6.2+dfsg-4.dsc 5fa97ecb099d0cebcf7ba6b0a5e3f84d89eb66aeed7e71111e6dee22699d031b 278334 libsmb2_6.2+dfsg.orig.tar.gz ce71bfe4380104fc13d56c9f5cd2391a7418a147955cb5d17d159184b13a70bf 19168 libsmb2_6.2+dfsg-4.debian.tar.xz"
+    "caa635120ef6fe278c4c9e00dca031220a77c0d7b37420aa4edc6f513b831438 2110 libsmb2_7.0.0+dfsg-2.dsc 9bdc4ca2d030a6669c0ab2211210ebd1562c7d5b71e0cdcd73ec66b8bca63eed 271212 libsmb2_7.0.0+dfsg.orig.tar.xz 10863d76be58bb52ac175f94d31f1aa83d21109a36c06a1b6794cad0bdd5e429 13044 libsmb2_7.0.0+dfsg-2.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/libs/libsmb2"
   ],
   "Files": [
-    "65bc2ab238196e98c222c650e848f29a 2044 libsmb2_6.2+dfsg-4.dsc 986b303ec392e2801995421edef0cffc 278334 libsmb2_6.2+dfsg.orig.tar.gz 7e359189e2385796a0f8330e72239bf5 19168 libsmb2_6.2+dfsg-4.debian.tar.xz"
+    "79d78c34e6561d4a4256eff29f646a54 2110 libsmb2_7.0.0+dfsg-2.dsc dfc4c9498df52ff915a152d7d13fda96 271212 libsmb2_7.0.0+dfsg.orig.tar.xz 1a8699393412bb44431383d5d935ce90 13044 libsmb2_7.0.0+dfsg-2.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -30,7 +30,7 @@
     "libsmb2"
   ],
   "Package-List": [
-    "libsmb2-6 deb libs optional arch=any libsmb2-dev deb libdevel optional arch=any"
+    "libsmb2-7 deb libs optional arch=any libsmb2-dev deb libdevel optional arch=any smb2-tools deb utils optional arch=any"
   ],
   "Priority": [
     "optional"
@@ -42,7 +42,7 @@
     "4.7.4"
   ],
   "Uploaders": [
-    "Matheus Polkorny \u003cmpolkorny@gmail.com\u003e"
+    "Matheus Polkorny \u003cpolkorny@debian.org\u003e"
   ],
   "Vcs-Browser": [
     "https://salsa.debian.org/pkg-security-team/libsmb2"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/pkg-security-team/libsmb2.git"
   ],
   "Version": [
-    "6.2+dfsg-4"
+    "7.0.0+dfsg-2"
   ]
 }

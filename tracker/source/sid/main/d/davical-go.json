@@ -1,0 +1,65 @@
+{
+  "Architecture": [
+    "any"
+  ],
+  "Binary": [
+    "davical-go"
+  ],
+  "Build-Depends": [
+    "debhelper-compat (= 13), dh-golang (\u003e= 1.66~), dh-sequence-golang, dpkg-build-api (= 1), golang-any (\u003e= 2:1.27~), golang-github-google-uuid-dev, golang-github-jackc-pgx-v5-dev, golang-github-segmentio-ksuid-dev, golang-github-teambition-rrule-go-dev, golang-golang-x-crypto-dev, golang-go.yaml-yaml-v4-dev, golang-github-go-ldap-ldap-dev"
+  ],
+  "Checksums-Sha256": [
+    "65f209d555d581ef113043dc14d7023aeffd5e139c07d8772678f1989e3e8ea8 2432 davical-go_1.0.6-1.dsc fd670e7c0342c6e8cd6f4ccca96c4f70f0360b40e81b62c60e9575d701b756b5 2076716 davical-go_1.0.6.orig.tar.gz 5f64e4263dddd343ff2838713862008bcce2aaa10432598458aff63b7f7232c5 7700 davical-go_1.0.6-1.debian.tar.xz"
+  ],
+  "Dgit": [
+    "78136649a82afa80b9a98d97d6436bf19b9e798e debian archive/debian/1.0.6-1 https://git.dgit.debian.org/davical-go"
+  ],
+  "Directory": [
+    "pool/main/d/davical-go"
+  ],
+  "Files": [
+    "6f14b35c04c62600073e5fd8076277a2 2432 davical-go_1.0.6-1.dsc 938dfb2b012536a37ffaf0d4d3764edc 2076716 davical-go_1.0.6.orig.tar.gz f8e3a4dd0e143192f6c07e465d7a975c 7700 davical-go_1.0.6-1.debian.tar.xz"
+  ],
+  "Format": [
+    "3.0 (quilt)"
+  ],
+  "Go-Import-Path": [
+    "gitlab.com/davical-project/davical-go"
+  ],
+  "Homepage": [
+    "https://davical.org"
+  ],
+  "Maintainer": [
+    "Debian Go Packaging Team \u003cteam+pkg-go@tracker.debian.org\u003e"
+  ],
+  "Package": [
+    "davical-go"
+  ],
+  "Package-List": [
+    "davical-go deb web optional arch=any"
+  ],
+  "Priority": [
+    "optional"
+  ],
+  "Section": [
+    "web"
+  ],
+  "Standards-Version": [
+    "4.7.4"
+  ],
+  "Testsuite": [
+    "autopkgtest-pkg-go"
+  ],
+  "Uploaders": [
+    "Andrew McMillan \u003cawm@debian.org\u003e"
+  ],
+  "Vcs-Browser": [
+    "https://salsa.debian.org/go-team/packages/davical-go"
+  ],
+  "Vcs-Git": [
+    "https://salsa.debian.org/go-team/packages/davical-go.git"
+  ],
+  "Version": [
+    "1.0.6-1"
+  ]
+}

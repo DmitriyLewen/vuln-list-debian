@@ -6,16 +6,16 @@
     "boulder-game"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), libsdl2-dev, libstb-dev"
+    "debhelper-compat (= 14), dh-sequence-single-binary, libsdl3-dev, libstb-dev"
   ],
   "Checksums-Sha256": [
-    "73d39dd9df73c5dfff2d27c29a8c8fbba2d9a5d650a00ab634da3ab4e2e4e812 1994 boulder-game_1.02+ds-2.dsc b3b26a62f156762b6d61c5383bd43003455ab07f011f01b1db4b074ba852fe21 3140144 boulder-game_1.02+ds.orig.tar.xz 61d07727b3e971421aa6bca202295cc4c92efc821aa1650d49efcc3684d01be8 12256 boulder-game_1.02+ds-2.debian.tar.xz"
+    "831b88e431a45cb131f98e7c683661455181444c023ae159837564afc55aab00 2000 boulder-game_2.01-1.dsc 0a99f0226a62e1bf8ae50375c22f4a2ee65565d8886a5256b58e79b99aaabc61 3797832 boulder-game_2.01.orig.tar.gz f16d9854df5f7119311c40370102afe0558c502e2349e5b45cd11ba6ba0599dc 12320 boulder-game_2.01-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/b/boulder-game"
   ],
   "Files": [
-    "c9c4cea52feee08659beeded25156fcb 1994 boulder-game_1.02+ds-2.dsc f94d58840542ad43f3f5e82117f947a1 3140144 boulder-game_1.02+ds.orig.tar.xz 0679130145af85c13f929d05112d00e9 12256 boulder-game_1.02+ds-2.debian.tar.xz"
+    "fb0850d3b3d35e76eee637a4f592c028 2000 boulder-game_2.01-1.dsc b8d1428df0553328582300be2b58fb6c 3797832 boulder-game_2.01.orig.tar.gz c6d3bd49f08baa2105f2e3df82777d53 12320 boulder-game_2.01-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -39,7 +39,7 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.7.2"
+    "4.7.4"
   ],
   "Uploaders": [
     "Andreas Rönnquist \u003cgusnan@debian.org\u003e"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/games-team/boulder-game.git"
   ],
   "Version": [
-    "1.02+ds-2"
+    "2.01-1"
   ]
 }

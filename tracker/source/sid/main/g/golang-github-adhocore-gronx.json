@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), dh-sequence-golang, golang-any"
   ],
   "Checksums-Sha256": [
-    "6020506843c6403cd5b6961ef6d98212c4b595ced01cd4af220fecc424719bd3 2274 golang-github-adhocore-gronx_1.20.5-1.dsc 2d12e8bbaf44c791c700ed35ba8c3bd2931b24c6cc84fca538267323c36adb08 35277 golang-github-adhocore-gronx_1.20.5.orig.tar.gz c1aca4c9eb57a2c84e41ffe08032852e8768c278222e81e473b477b76b8119e0 3308 golang-github-adhocore-gronx_1.20.5-1.debian.tar.xz"
+    "85bd68d32b96c81122ae9ed1b9c0069367277a59c0ccdc759dd2c2ffc202f6f6 2274 golang-github-adhocore-gronx_1.20.8-1.dsc b35f63ed587f475c25a36ad9d47ec5a55ed2d1bf36b83857727a62f275ab87a3 38218 golang-github-adhocore-gronx_1.20.8.orig.tar.gz 11473854b33f123cbb0efbb83e1ae7442d8654c1e48663fbe1731eb91af95343 3348 golang-github-adhocore-gronx_1.20.8-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/g/golang-github-adhocore-gronx"
   ],
   "Files": [
-    "64df89f4e9555e9fa77eda562f6ed6b5 2274 golang-github-adhocore-gronx_1.20.5-1.dsc 3d848e9b3a841241233dbedc2245dd80 35277 golang-github-adhocore-gronx_1.20.5.orig.tar.gz 373ff9664c6d78b1c621de0c23428f19 3308 golang-github-adhocore-gronx_1.20.5-1.debian.tar.xz"
+    "ffbb91e1b2cb7a6741cda8558244a068 2274 golang-github-adhocore-gronx_1.20.8-1.dsc 70ad27d2c89b3b85a8cf50b5ab7913d4 38218 golang-github-adhocore-gronx_1.20.8.orig.tar.gz 4ef8e236e65d73152f547d4fda3d6737 3348 golang-github-adhocore-gronx_1.20.8-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/go-team/packages/golang-github-adhocore-gronx.git"
   ],
   "Version": [
-    "1.20.5-1"
+    "1.20.8-1"
   ]
 }

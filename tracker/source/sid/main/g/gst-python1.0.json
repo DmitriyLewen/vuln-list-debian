@@ -6,16 +6,16 @@
     "python3-gst-1.0, gstreamer1.0-python3-plugin-loader"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-sequence-python3, meson (\u003e= 1.4.0), pkgconf, libgstreamer1.0-dev (\u003e= 1.28.0), libgstreamer-plugins-base1.0-dev (\u003e= 1.28.0), libgstreamer-plugins-bad1.0-dev (\u003e= 1.28.0), libgstrtspserver-1.0-dev (\u003e= 1.28.0), gir1.2-gstreamer-1.0 (\u003e= 1.28.0), gir1.2-gst-plugins-base-1.0 (\u003e= 1.28.0), python3-gi, python-gi-dev, python3-all-dev"
+    "debhelper-compat (= 13), dh-sequence-python3, meson (\u003e= 1.4.0), pkgconf, libgstreamer1.0-dev (\u003e= 1.28.9), libgstreamer-plugins-base1.0-dev (\u003e= 1.28.9), libgstreamer-plugins-bad1.0-dev (\u003e= 1.28.9), libgstrtspserver-1.0-dev (\u003e= 1.28.9), gir1.2-gstreamer-1.0 (\u003e= 1.28.9), gir1.2-gst-plugins-base-1.0 (\u003e= 1.28.9), python3-gi, python-gi-dev, python3-all-dev"
   ],
   "Checksums-Sha256": [
-    "419a5a9fb85b88d01ed290e401187901c273847cd397ec35a985d10d74a3a446 2756 gst-python1.0_1.28.8-1.dsc 6e0d8dd920234b9feeb86003d8f43c1996491f9d8190882329bf56f60a70206e 157884 gst-python1.0_1.28.8.orig.tar.xz 4ca62f51b76c1af878802c3072eccde1384690cf007238a02ab346f686654c60 833 gst-python1.0_1.28.8.orig.tar.xz.asc 4b8dbbd5c7196894ee948925851697c45fca56f897aa2d295c6967b72461fc91 11368 gst-python1.0_1.28.8-1.debian.tar.xz"
+    "19299e97573cfc74927dbc85e4365aee7cade0f1179283e6272503a324f3a9d6 2766 gst-python1.0_1.28.10-1.dsc d38f4cce390e0d4edb756277b99e4ff152c289ef7e99f9e0306021050e33bc6a 166824 gst-python1.0_1.28.10.orig.tar.xz 1daa53d361c28007be40ceead43589c96778d3d45a02ee142dd45987747cef41 833 gst-python1.0_1.28.10.orig.tar.xz.asc c2b2a0654d53e1251955bad159c17f38240d3df11c177129e3e3f75b8d18245e 11452 gst-python1.0_1.28.10-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/g/gst-python1.0"
   ],
   "Files": [
-    "0533a87da95a57a2bf7ab6bcf6a1da6c 2756 gst-python1.0_1.28.8-1.dsc 55159551b28a8339420d73346515e8d8 157884 gst-python1.0_1.28.8.orig.tar.xz b7b1aa13784883095159084739e7cec6 833 gst-python1.0_1.28.8.orig.tar.xz.asc 5874a416338823d423034e2b415bc41a 11368 gst-python1.0_1.28.8-1.debian.tar.xz"
+    "42c0f614ddc9933b20e5346c0461dc3f 2766 gst-python1.0_1.28.10-1.dsc 1f901b5ec2cba7889a874d30ea5f66e2 166824 gst-python1.0_1.28.10.orig.tar.xz 8160cb12c7d2b8810ff57dde8f1cfa2d 833 gst-python1.0_1.28.10.orig.tar.xz.asc 3f49cc35fc348a446d7bae5c2b3496df 11452 gst-python1.0_1.28.10-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/gstreamer-team/gst-python1.0.git"
   ],
   "Version": [
-    "1.28.8-1"
+    "1.28.10-1"
   ]
 }

@@ -1,0 +1,56 @@
+{
+  "Architecture": [
+    "any all"
+  ],
+  "Binary": [
+    "intenseflow, wolf4sdl"
+  ],
+  "Build-Depends": [
+    "debhelper-compat (= 14), cmake, libsdl3-dev"
+  ],
+  "Checksums-Sha256": [
+    "ce3b72586939e072698dcb6dcf486dd071fc60a3359243a02e8cc5319ff0df94 2083 intenseflow_20261214-1.dsc 4b2cf9389b4abf02d3df3834369fa32c13cb8d7ff11fc9d46233b6d1ee8ac393 342440 intenseflow_20261214.orig.tar.gz a6cf466863fb10de8a95faeb92d312bf434ed5212c0c08f35351cc1cb1e9e42a 6684 intenseflow_20261214-1.debian.tar.xz"
+  ],
+  "Directory": [
+    "pool/contrib/i/intenseflow"
+  ],
+  "Files": [
+    "a54edbb474751ec3df15ee403d4cd027 2083 intenseflow_20261214-1.dsc 265b80b1d778183942d020ea42653e10 342440 intenseflow_20261214.orig.tar.gz 8b599645064a6b305405b0a1e08a34e2 6684 intenseflow_20261214-1.debian.tar.xz"
+  ],
+  "Format": [
+    "3.0 (quilt)"
+  ],
+  "Homepage": [
+    "https://github.com/fabiangreffrath/intenseflow"
+  ],
+  "Maintainer": [
+    "Debian Games Team \u003cpkg-games-devel@lists.alioth.debian.org\u003e"
+  ],
+  "Package": [
+    "intenseflow"
+  ],
+  "Package-List": [
+    "intenseflow deb contrib/games optional arch=any wolf4sdl deb contrib/games optional arch=all"
+  ],
+  "Priority": [
+    "optional"
+  ],
+  "Section": [
+    "contrib/games"
+  ],
+  "Standards-Version": [
+    "4.7.4"
+  ],
+  "Uploaders": [
+    "Fabian Greffrath \u003cfabian@debian.org\u003e"
+  ],
+  "Vcs-Browser": [
+    "https://salsa.debian.org/games-team/intenseflow"
+  ],
+  "Vcs-Git": [
+    "https://salsa.debian.org/games-team/intenseflow.git"
+  ],
+  "Version": [
+    "20261214-1"
+  ]
+}

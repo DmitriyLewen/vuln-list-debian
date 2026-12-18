@@ -6,19 +6,19 @@
     "erlang-cowlib, erlang-cowlib-doc"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), erlang-dev, erlang-eunit"
+    "debhelper-compat (= 14), erlang-dev (\u003e= 1:27), erlang-eunit"
   ],
   "Build-Depends-Indep": [
     "erlang-asciideck (\u003e= 0.2)"
   ],
   "Checksums-Sha256": [
-    "5712ba9f633a90f54409506d2a74256b46a8f4ace0b2b1fcc3b126f348d04aa1 2137 erlang-cowlib_2.21.0-1.dsc f1c13e8c70a015249cae96d42809ed051765d9725c513e4268014b8dfca0e21e 223398 erlang-cowlib_2.21.0.orig.tar.gz 55c240313c83105e35a7d609ca34e74a3e52fc5b68c83b3e49dab404d87af3fc 3356 erlang-cowlib_2.21.0-1.debian.tar.xz"
+    "d0d1a512f2ea7a0f935d27738c317b118fc3601e5bc1d0eab936761c8b1365ea 2147 erlang-cowlib_2.23.0-1.dsc bca7311bc063b1fcbdf6242a3566eea23e8039d3f91ad634e91183ed653baa8a 246803 erlang-cowlib_2.23.0.orig.tar.gz 498964672a86f6f1db3bae4d67c1ba53ff64f98f1d998ddd6f21870b1121ed12 3468 erlang-cowlib_2.23.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/e/erlang-cowlib"
   ],
   "Files": [
-    "285756f6ff930c1b3bfb323cc00cbcf8 2137 erlang-cowlib_2.21.0-1.dsc 242f8d929b5e35c48dff6b0e31c68e57 223398 erlang-cowlib_2.21.0.orig.tar.gz a3e281e636c0171726f9af8ff7ccfcff 3356 erlang-cowlib_2.21.0-1.debian.tar.xz"
+    "5aff658294bd208f4604d6171667b72e 2147 erlang-cowlib_2.23.0-1.dsc f036ef5904e0c258ebba494d107317e4 246803 erlang-cowlib_2.23.0.orig.tar.gz d42d2762a07aad68b10fe8e1e2fe0f54 3468 erlang-cowlib_2.23.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/erlang-team/packages/erlang-cowlib.git"
   ],
   "Version": [
-    "2.21.0-1"
+    "2.23.0-1"
   ]
 }

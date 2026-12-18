@@ -6,22 +6,22 @@
     "rubocop"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 14), gem2deb (\u003e= 1), git, pry, rake, ruby, ruby-json, ruby-language-server-protocol, ruby-lint-roller, ruby-mcp (\u003e= 1.0), ruby-memory-profiler, ruby-parallel, ruby-progressbar, ruby-rainbow, ruby-regexp-parser (\u003c\u003c 3.0), ruby-regexp-parser (\u003e= 1.8), ruby-rspec, ruby-rubocop-ast (\u003c\u003c 2.0), ruby-rubocop-ast (\u003e= 1.49.0), ruby-ruby-lsp, ruby-simplecov, ruby-stackprof, ruby-unicode-display-width (\u003e= 2.4.0), ruby-webmock, ruby-whitequark-parser (\u003e= 3.1.2.1), yard"
+    "debhelper-compat (= 14), dh-sequence-single-binary, gem2deb (\u003e= 1), git, pry, rake, ruby, ruby-json (\u003e= 2.3), ruby-language-server-protocol (\u003e= 3.17.0.2), ruby-lint-roller (\u003e= 1.1.0), ruby-mcp (\u003e= 1.0), ruby-memory-profiler, ruby-parallel (\u003e= 1.10), ruby-progressbar (\u003e= 1.7), ruby-rainbow (\u003e= 2.2.2), ruby-regexp-parser (\u003c\u003c 3.0), ruby-regexp-parser (\u003e= 2.11.3), ruby-rspec, ruby-rubocop-ast (\u003c\u003c 2.0), ruby-rubocop-ast (\u003e= 1.54.0), ruby-ruby-lsp, ruby-simplecov, ruby-stackprof, ruby-unicode-display-width (\u003e= 2.4.0), ruby-webmock, ruby-whitequark-parser (\u003e= 3.3.0.2), yard"
   ],
   "Checksums-Sha256": [
-    "d8d83cc9bb945a109e6dc693b4788b409cd01027d3eba7ee67c207f86bb5416e 2514 rubocop_1.91.0+dfsg-2.dsc b0e0fa388d7ed02c2ea71a8caf9c1f469a1fe7866228e2e7f2e0bd795e1ae2a9 1558304 rubocop_1.91.0+dfsg.orig.tar.xz 32f568cd58f386e0f790daa96bc8a825fcfb9466e8f492edfa14a8c8c02b851e 12724 rubocop_1.91.0+dfsg-2.debian.tar.xz"
+    "a3025eda44ccf7ffe81ddfc47269812245dc31a94831718a09ad98ccaf52ee5d 2605 rubocop_1.93.0+dfsg-1.dsc 9662b9256d8bd10240334e88b4345ab0b8e2be5b28b527d65a2d37a12bb26648 1734868 rubocop_1.93.0+dfsg.orig.tar.xz c840abe9b8220acb61ff426c01cfa09a650a32bd603d2ae4b9e60cabea3a2be8 16560 rubocop_1.93.0+dfsg-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/rubocop"
   ],
   "Files": [
-    "a7478f7069022b44b98aa557e8a2a809 2514 rubocop_1.91.0+dfsg-2.dsc 23ad62d09afe61bfaba1eca45f887dd6 1558304 rubocop_1.91.0+dfsg.orig.tar.xz 11637f7e77c7c83dea27bb214a88f51c 12724 rubocop_1.91.0+dfsg-2.debian.tar.xz"
+    "298d71807c66f33e2d165aa47d84fcfc 2605 rubocop_1.93.0+dfsg-1.dsc aeaa6c606b653a62f8620761922226fb 1734868 rubocop_1.93.0+dfsg.orig.tar.xz f9d4f9367a84f9aa63bd20ea4ff31bcd 16560 rubocop_1.93.0+dfsg-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Homepage": [
-    "https://github.com/rubocop-hq/rubocop"
+    "https://github.com/rubocop/rubocop"
   ],
   "Maintainer": [
     "Debian Ruby Team \u003cpkg-ruby-extras-maintainers@lists.alioth.debian.org\u003e"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/ruby-team/rubocop.git"
   ],
   "Version": [
-    "1.91.0+dfsg-2"
+    "1.93.0+dfsg-1"
   ]
 }

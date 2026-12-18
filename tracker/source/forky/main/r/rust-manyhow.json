@@ -9,16 +9,16 @@
     "debhelper-compat (= 13), dh-sequence-cargo"
   ],
   "Build-Depends-Arch": [
-    "cargo:native \u003c!nocheck\u003e, rustc:native \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-manyhow-macros-0.11+default-dev (\u003e= 0.11.4) \u003c!nocheck\u003e, librust-proc-macro2-1+default-dev (\u003e= 1.0.60) \u003c!nocheck\u003e, librust-quote-1+default-dev \u003c!nocheck\u003e, librust-syn-2+parsing-dev \u003c!nocheck\u003e, librust-syn-2+printing-dev \u003c!nocheck\u003e"
+    "cargo:native \u003c!nocheck\u003e, rustc:native \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-manyhow-macros-0.14+default-dev (\u003e= 0.14.1) \u003c!nocheck\u003e, librust-proc-macro2-1+default-dev (\u003e= 1.0.60) \u003c!nocheck\u003e, librust-quote-1+default-dev \u003c!nocheck\u003e, librust-syn-3+parsing-dev \u003c!nocheck\u003e, librust-syn-3+printing-dev \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "e2f58847e2125b60b00286c6a32ae37abc50ea83a66b7c7e8fe5c05a8be5d42f 2607 rust-manyhow_0.11.4-2.dsc b33efb3ca6d3b07393750d4030418d594ab1139cee518f0dc88db70fec873587 22658 rust-manyhow_0.11.4.orig.tar.gz 0b5aa5600b5df6617ef007e6f1c94df5c6ad9441f6f409d39412392a9244a90e 3340 rust-manyhow_0.11.4-2.debian.tar.xz"
+    "512cc1b69b4e8c45c716de481a33b293fea6bfc00a83bb0c729e9c719d40b219 2607 rust-manyhow_0.14.1-1.dsc f1704b073316272a6785b70599f91f73b49022c2e290b065591ee6b9109ed8c7 24032 rust-manyhow_0.14.1.orig.tar.gz b9e695b6d906c0afdfe174e7accd0b830668a120781b35d08df787fca160da69 3092 rust-manyhow_0.14.1-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/rust-manyhow"
   ],
   "Files": [
-    "a3b7fd9091ad38f55c0a622abbc45bca 2607 rust-manyhow_0.11.4-2.dsc b97f1ab8001ae8aa50430610ca030048 22658 rust-manyhow_0.11.4.orig.tar.gz 9f6a22727fd8b3c44f1162c037c1ae50 3340 rust-manyhow_0.11.4-2.debian.tar.xz"
+    "b168f124291fbc1766843fe2a3e39727 2607 rust-manyhow_0.14.1-1.dsc e711faa82618ba617e7648d361f5296f 24032 rust-manyhow_0.14.1.orig.tar.gz 4f62a164c9dfcba7519d6f197f3d45c8 3092 rust-manyhow_0.14.1-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -48,7 +48,7 @@
     "autopkgtest"
   ],
   "Testsuite-Triggers": [
-    "dh-cargo, librust-proc-macro-utils-0.10+default-dev, librust-proc-macro2-1+default-dev, librust-proc-macro2-1+span-locations-dev, librust-syn-2+default-dev, librust-syn-2+full-dev, rustc"
+    "dh-cargo, librust-proc-macro-utils-0.10+default-dev, librust-proc-macro2-1+default-dev, librust-proc-macro2-1+span-locations-dev, librust-syn-3+default-dev, librust-syn-3+full-dev, rustc"
   ],
   "Uploaders": [
     "Alexander Kjäll \u003calexander.kjall@gmail.com\u003e"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/rust-team/debcargo-conf.git [src/manyhow]"
   ],
   "Version": [
-    "0.11.4-2"
+    "0.14.1-1"
   ]
 }

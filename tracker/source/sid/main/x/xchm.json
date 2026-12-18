@@ -6,16 +6,16 @@
     "xchm"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), libchm-dev, libwxgtk3.2-dev"
+    "debhelper-compat (= 14), libchm-dev, libmspack-dev, libwxgtk3.2-dev"
   ],
   "Checksums-Sha256": [
-    "40b2e8228cd65b5c5b03da2aa8ce1ba7083c991a62b05afd6802747a740ce8e9 1796 xchm_1.39-1.dsc ce8f9df51ec118ad4713c73c665da5831fe7654732a519c0fd77eb30152aa167 650337 xchm_1.39.orig.tar.gz 28ec6c4fba593582cc41fbcb94bad8ce35ace46868334476e431b054d8e00051 6760 xchm_1.39-1.debian.tar.xz"
+    "95dd56f21afcecc5e265284364df8f3b91cbe0880e6b15e726bbc182aa3ef436 1811 xchm_1.50-1.dsc 873853bfd8e428f9a99fcd3dc985c4168fcf0aa660562f0f77d5e1607a9019f0 630892 xchm_1.50.orig.tar.gz fc7bc8692d65114d30b9b4ab1445dd77bde7f10282e8adb38afa3f41ac240dcd 6824 xchm_1.50-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/x/xchm"
   ],
   "Files": [
-    "0ca8a83ae25935ac2a4c1266e1a225bd 1796 xchm_1.39-1.dsc 77dc8734fe04c37dfd27f3cc29bf9f22 650337 xchm_1.39.orig.tar.gz 6a5be3116bf51261bf938fa18ac67438 6760 xchm_1.39-1.debian.tar.xz"
+    "bb721d820e50be5945d36f95164268de 1811 xchm_1.50-1.dsc 5434bbed364ca948e6ebd419ebdbb23b 630892 xchm_1.50.orig.tar.gz e898156f4189b286eee0f7ec8acea73c 6824 xchm_1.50-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -48,6 +48,6 @@
     "https://salsa.debian.org/debian/xchm.git"
   ],
   "Version": [
-    "2:1.39-1"
+    "2:1.50-1"
   ]
 }

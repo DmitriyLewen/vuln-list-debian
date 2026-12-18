@@ -6,16 +6,16 @@
     "xtail"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13)"
+    "debhelper-compat (= 14), dh-sequence-single-binary"
   ],
   "Checksums-Sha256": [
-    "075aa8784d91582abff9fcdbfb7c7f0a5c706539e7de33367c3a3d123dce06f1 1797 xtail_2.1-12.dsc 75184926dffd89e9405769b24f01c8ed3b25d3c4a8eac60271fc5bb11f6c2d53 26769 xtail_2.1.orig.tar.gz 2da612d5db0348c9aeb9886ab1300dcf0d5aae10de48c63aa24d5ad3eedc9bf7 8152 xtail_2.1-12.debian.tar.xz"
+    "d4e072e32cc53e944edb9882bc50afe8c79b36b12f1b2c4c5c9a04d932e737a3 1824 xtail_2.1-14.dsc 75184926dffd89e9405769b24f01c8ed3b25d3c4a8eac60271fc5bb11f6c2d53 26769 xtail_2.1.orig.tar.gz 43a0ff530b8c6616efe8a70d82e9fd3696a1b8e81936bda19da0bb79adc8943d 8400 xtail_2.1-14.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/x/xtail"
   ],
   "Files": [
-    "952bbd4c91fa05db2d0e021cc285a821 1797 xtail_2.1-12.dsc 2e4717c591a2cbbd4aeb63d00c87a0cb 26769 xtail_2.1.orig.tar.gz cb35e135056369a981fece7ca8ed3fe3 8152 xtail_2.1-12.debian.tar.xz"
+    "a4679d1e1e8d0467843402e1c1503771 1824 xtail_2.1-14.dsc 2e4717c591a2cbbd4aeb63d00c87a0cb 26769 xtail_2.1.orig.tar.gz 8f3686143eab412b0552b3e538ef0587 8400 xtail_2.1-14.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -39,7 +39,7 @@
     "utils"
   ],
   "Standards-Version": [
-    "4.7.2"
+    "4.7.4"
   ],
   "Testsuite": [
     "autopkgtest"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/debian/xtail.git"
   ],
   "Version": [
-    "2.1-12"
+    "2.1-14"
   ]
 }

@@ -6,16 +6,16 @@
     "tox-ini-fmt"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 14), dh-sequence-python3, dh-sequence-single-binary, pybuild-plugin-pyproject, python3-all, python3-hatch-fancy-pypi-readme, python3-hatch-vcs, python3-hatchling"
+    "debhelper-compat (= 14), dh-sequence-python3, dh-sequence-single-binary, pybuild-plugin-pyproject, python3-all, python3-hatch-fancy-pypi-readme, python3-hatch-vcs, python3-hatchling, python3-python-sbom"
   ],
   "Checksums-Sha256": [
-    "be6865bfed4d3fe3712700313872b350cf47a4c408c26b933c4d733fea0afed9 1411 tox-ini-fmt_1.10.1-1.dsc f9632bec964b9199754d85fe01baf6e3ae1c56da9e621c723e37bec84ad0e969 40736 tox-ini-fmt_1.10.1.orig.tar.xz 5740187b1ab77fc633c506be2f148e98373b3276fe045d9e7498942e7baaca70 1912 tox-ini-fmt_1.10.1-1.debian.tar.xz"
+    "448b5d7167d2771495ff55492b6a3e285cbd4b8ee11c00bd56ed24963bdd295e 1432 tox-ini-fmt_1.11.0-1.dsc 667f18d71623b6e5eeb88cc551cf2fe2c6abeea61b9f208cc69098c60d2d4fde 51412 tox-ini-fmt_1.11.0.orig.tar.xz 40619586acf5d1cd1eba478354363aea177fddd47d7a9cb50d6cc5f463d8b4f6 2064 tox-ini-fmt_1.11.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/t/tox-ini-fmt"
   ],
   "Files": [
-    "3453f42c268c229a59ca23e012c3e672 1411 tox-ini-fmt_1.10.1-1.dsc 948705103a3b5d5d29cc483982c39b49 40736 tox-ini-fmt_1.10.1.orig.tar.xz cc56224922332c9ba470a92ce2ca5a02 1912 tox-ini-fmt_1.10.1-1.debian.tar.xz"
+    "c05ae9a5ea47d460c2423e18ae4a254c 1432 tox-ini-fmt_1.11.0-1.dsc 987e249e4261fdb0484038b9a62d58e3 51412 tox-ini-fmt_1.11.0.orig.tar.xz 268e51b55491721bc81608912564a478 2064 tox-ini-fmt_1.11.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -48,6 +48,6 @@
     "https://forgejo.debian.net/git/tox-ini-fmt"
   ],
   "Version": [
-    "1.10.1-1"
+    "1.11.0-1"
   ]
 }

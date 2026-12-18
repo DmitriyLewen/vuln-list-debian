@@ -12,13 +12,13 @@
     "golang-any"
   ],
   "Checksums-Sha256": [
-    "775e511a60cceef4ad45c7ab5c2bd7cb44821d2184b33ea380690b7b87d8856e 2596 audit_4.2.1-1.dsc 42876d195ee2ded19e5f72d7664096eee314928aa36ad346719ba5b25818fc84 756167 audit_4.2.1.orig.tar.gz c307cd6c16d45e53c5760de982446c614e9064a397b5345b4e14fa1a75cac8cf 20112 audit_4.2.1-1.debian.tar.xz"
+    "2003c0c0dc743f5a8c3b461ad599ae673d52b93e312c037679f469df5400ff70 2596 audit_4.2.2-1.dsc b9bd1f374fb9c1413a0f2e8638d7dfb1e4287963ad60edacabcd5dc084248554 789359 audit_4.2.2.orig.tar.gz 3983fcafda43a40dd27f9d625fea79a73a742b6b8062b2d27c49b22c485956ab 25124 audit_4.2.2-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/a/audit"
   ],
   "Files": [
-    "79f37421db5207425b74dbb70f5fccd7 2596 audit_4.2.1-1.dsc 6f61e4f4557da6890afc319b7c9168a8 756167 audit_4.2.1.orig.tar.gz 28cc7384ff8abc6c0a67c4728b8c8319 20112 audit_4.2.1-1.debian.tar.xz"
+    "aa6aa10a2b0d6cb15870dc5332fbaedb 2596 audit_4.2.2-1.dsc 08dfafa71f7a02c024596cb4ac7adf63 789359 audit_4.2.2.orig.tar.gz abb991c9abc93a19db5a8d1d8d8d7ab4 25124 audit_4.2.2-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/debian/audit.git"
   ],
   "Version": [
-    "1:4.2.1-1"
+    "1:4.2.2-1"
   ]
 }

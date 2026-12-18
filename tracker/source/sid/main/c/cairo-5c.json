@@ -6,16 +6,16 @@
     "cairo-5c, libcairo-5c-dev, libcairo-5c0"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), libcairo2-dev, librsvg2-dev, libx11-dev (\u003e= 2:1.4.99.901), libfreetype-dev, nickle (\u003e= 2.110), ttf-bitstream-vera \u003c!nocheck\u003e, meson, ninja-build"
+    "debhelper-compat (= 13), libcairo2-dev, librsvg2-dev, libx11-dev (\u003e= 2:1.4.99.901), libfreetype-dev, nickle (\u003e= 2.118), ttf-bitstream-vera \u003c!nocheck\u003e, meson, ninja-build"
   ],
   "Checksums-Sha256": [
-    "44df3bdd7401d2257d2f7d398ad918f3c830c1769232413fbc61e235352da3ee 1726 cairo-5c_1.28.dsc 8538b5fa16115137b76fb35340f6bb1631194ec5a7e88d306b2cda972a0b171e 103904 cairo-5c_1.28.tar.xz"
+    "80bfb182cc5c30ae2b2cfbbcd759f10bcfed3655f180086caa574b46120f4d02 1726 cairo-5c_1.36.dsc 8543e54adf0f9630636d866e67226e2dfec754317c31451bc15529384f6da94a 103988 cairo-5c_1.36.tar.xz"
   ],
   "Directory": [
     "pool/main/c/cairo-5c"
   ],
   "Files": [
-    "c501e69b8678aa19b8a9428e0d1afb07 1726 cairo-5c_1.28.dsc 92671e9372551c77ef7499676d0d1080 103904 cairo-5c_1.28.tar.xz"
+    "212a4b3f37097451a0341aae878b69ac 1726 cairo-5c_1.36.dsc bbf3415544a83e508ca00f5685c634c4 103988 cairo-5c_1.36.tar.xz"
   ],
   "Format": [
     "3.0 (native)"
@@ -45,6 +45,6 @@
     "ttf-bitstream-vera"
   ],
   "Version": [
-    "1.28"
+    "1.36"
   ]
 }

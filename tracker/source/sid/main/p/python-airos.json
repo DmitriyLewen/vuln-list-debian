@@ -12,22 +12,22 @@
     "python3-aiofiles \u003c!nocheck\u003e, python3-aiohttp \u003c!nocheck\u003e, python3-aioresponses \u003c!nocheck\u003e, python3-mashumaro \u003c!nocheck\u003e, python3-pydantic \u003c!nocheck\u003e, python3-pytest \u003c!nocheck\u003e, python3-pytest-asyncio \u003c!nocheck\u003e, python3-pytest-cov \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "ef2d500ee55060af6e1a8f17be044abece6dca8b6cbffff10661d44b2ee832b1 2659 python-airos_0.6.13-1.dsc 7aaf7cd1f7df425d59b75291f685c1a7840754609267e20c3be89d7d6196a62c 66292 python-airos_0.6.13.orig.tar.xz c9cb1e9da8ef04a492ea7f1d6e3870f31ddddd1bead94b23b1a8e09e6a737c24 2664 python-airos_0.6.13-1.debian.tar.xz"
+    "2ada615df4e6c033055c7510f2dc4c7e809c703cdfbc6c83174c4be3de459277 2651 python-airos_0.7.0-1.dsc ffa64d76bc056ee11778f84303085da176fa85e1d287655ff0c83f18529781a3 79148 python-airos_0.7.0.orig.tar.xz a7ec2a27a4ce773b4f5c8fac1c48533e6e27c9ef7e4d006c4a49ef59b3f21bb8 2712 python-airos_0.7.0-1.debian.tar.xz"
   ],
   "Dgit": [
-    "6bd02e599934e60419a78457f7a2557d25669843 debian archive/debian/0.6.13-1 https://git.dgit.debian.org/python-airos"
+    "c5cb2919470b2c57b428fc87b0388f2f24924511 debian archive/debian/0.7.0-1 https://git.dgit.debian.org/python-airos"
   ],
   "Directory": [
     "pool/main/p/python-airos"
   ],
   "Files": [
-    "c23655172e45a27d0254b74f269d33fe 2659 python-airos_0.6.13-1.dsc f0c785c4d92d602138f0c8dd170db147 66292 python-airos_0.6.13.orig.tar.xz 5efeac377480f606ae8431a6468c4aab 2664 python-airos_0.6.13-1.debian.tar.xz"
+    "8e5f7732b6f0471980a7705f72dbbcda 2651 python-airos_0.7.0-1.dsc 181687a58f5008346283da3fa3c24646 79148 python-airos_0.7.0.orig.tar.xz eb516c4e32707e1e0c32dae46f6a91da 2712 python-airos_0.7.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Git-Tag-Info": [
-    "tag=010b20261f4680c71bbedd59ec8d09b8b468b471 fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
+    "tag=5bc1413a882117d2e131e618a73604051693e2da fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
   ],
   "Git-Tag-Tagger": [
     "Edward Betts \u003cedward@4angle.com\u003e"
@@ -66,6 +66,6 @@
     "https://salsa.debian.org/homeassistant-team/deps/python-airos.git"
   ],
   "Version": [
-    "0.6.13-1"
+    "0.7.0-1"
   ]
 }

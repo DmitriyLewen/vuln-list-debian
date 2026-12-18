@@ -1,0 +1,56 @@
+{
+  "Architecture": [
+    "all"
+  ],
+  "Binary": [
+    "puppet-module-ovn"
+  ],
+  "Build-Depends": [
+    "debhelper-compat (= 11), openstack-pkg-tools, python3-all, python3-pbr, python3-setuptools"
+  ],
+  "Checksums-Sha256": [
+    "17fe2846df2bea1f17c49c5c9bcdf89b4364edb7bb7ca0c555da5a6827176f91 2090 puppet-module-ovn_29.0.0-1.dsc ec010ebc808c0c174a3ecba2fcb635ec0d6a3589f5d901ec3f650fcca13963ad 21036 puppet-module-ovn_29.0.0.orig.tar.xz d696bbe6ca5610af0494dedf6055fd9afd009d336e80e78ec051e5ac5d8a18ef 4492 puppet-module-ovn_29.0.0-1.debian.tar.xz"
+  ],
+  "Directory": [
+    "pool/main/p/puppet-module-ovn"
+  ],
+  "Files": [
+    "e13ddfc07521813b5b2df7e041de0e1a 2090 puppet-module-ovn_29.0.0-1.dsc 75f436e35c123dc0029ee941b30636e8 21036 puppet-module-ovn_29.0.0.orig.tar.xz 655e68d6dc417851e35643fa208654ef 4492 puppet-module-ovn_29.0.0-1.debian.tar.xz"
+  ],
+  "Format": [
+    "3.0 (quilt)"
+  ],
+  "Homepage": [
+    "https://github.com/openstack/puppet-ovn"
+  ],
+  "Maintainer": [
+    "Debian OpenStack \u003cteam+openstack@tracker.debian.org\u003e"
+  ],
+  "Package": [
+    "puppet-module-ovn"
+  ],
+  "Package-List": [
+    "puppet-module-ovn deb admin optional arch=all"
+  ],
+  "Priority": [
+    "extra"
+  ],
+  "Section": [
+    "misc"
+  ],
+  "Standards-Version": [
+    "4.5.0"
+  ],
+  "Uploaders": [
+    "Thomas Goirand \u003czigo@debian.org\u003e"
+  ],
+  "Vcs-Browser": [
+    "https://salsa.debian.org/openstack-team/puppet/puppet-module-ovn"
+  ],
+  "Vcs-Git": [
+    "https://salsa.debian.org/openstack-team/puppet/puppet-module-ovn.git"
+  ],
+  "Version": [
+    "29.0.0-1"
+  ]
+}

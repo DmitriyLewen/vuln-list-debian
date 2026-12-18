@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), libice-dev, libsm-dev, libx11-dev, libxau-dev, libxdmcp-dev, autoconf"
   ],
   "Checksums-Sha256": [
-    "3a4cb8ef48c5bf55a3209a4010d66f46817cdda93c98f38b90cfa44bdbedd1e9 1935 gifsicle_1.98-1.dsc c31cb24b4757dd83325304aa8b7190cbe4115a2e17620bac003c4add49832bd3 529796 gifsicle_1.98.orig.tar.gz 10f525f01a09118a4c1010403d747645c7ce5742f5d0e91caa0f15e70ac15f94 6192 gifsicle_1.98-1.debian.tar.xz"
+    "4c373c39cb313aaad270ae0961cd98ed21e3364b8be3a62ea8fb482f544cd772 1942 gifsicle_1.100-1.dsc c20251dd4236bc0743540ec105b75912ecde38cb0a64917a60a79ec2eee8933b 552184 gifsicle_1.100.orig.tar.gz 3b860fec701b0561f2b1db8d299e3fc0747b0281006a7a8c30a72cde1f314c52 6200 gifsicle_1.100-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/g/gifsicle"
   ],
   "Files": [
-    "17c1f292cd42164bb5b067a3213dd2a3 1935 gifsicle_1.98-1.dsc 783b6957730a4a3890d7ee83ee5bc2cc 529796 gifsicle_1.98.orig.tar.gz 035d07ddc30d7e5bcc0a8aea56e17632 6192 gifsicle_1.98-1.debian.tar.xz"
+    "92ac48b02c8521166948b031f2ab94ee 1942 gifsicle_1.100-1.dsc 0396ca53c58e9f2a94f7701a1caa1e08 552184 gifsicle_1.100.orig.tar.gz 7adb2753f1926b2e1355d47f94a613ed 6200 gifsicle_1.100-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/debian/gifsicle.git"
   ],
   "Version": [
-    "1.98-1"
+    "1.100-1"
   ]
 }

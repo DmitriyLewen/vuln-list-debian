@@ -6,16 +6,16 @@
     "librelp0, librelp-dev"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 14), autoconf-archive, libgnutls28-dev (\u003e= 2.10.0), libssl-dev, pkgconf, procps \u003c!nocheck\u003e, python3 \u003c!nocheck\u003e"
+    "debhelper-compat (= 14), autoconf-archive, libgnutls28-dev, libssl-dev, pkgconf, procps \u003c!nocheck\u003e, python3 \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "abb946055c991f9d092a03374eb6cc623210637bbe4c59b47d1059ed90877e32 1980 librelp_1.13.0-1.dsc 58e976e31795d7309cf2d9f37fdc93522daa4a322f5012d7879fed9ebfa40068 570276 librelp_1.13.0.orig.tar.gz 92a5822acfc71479eed2e7271e3f5b9582c4ab929e2291fa5ed3c795b73ad65d 5484 librelp_1.13.0-1.debian.tar.xz"
+    "f5a0cf7a5ef5c185ce0f303437a414e5b663d0b0b2318577c6ff421df2002747 1961 librelp_2.0.0-1.dsc 08441ec55fcaf98786cc7c74d8de3d537f8fc6e53ad4f1ad492b5f869bee2e1b 595259 librelp_2.0.0.orig.tar.gz ad1dc628e39159dd4b4f5f24b8e8feed4bb1c6571fa9196c34fc8416b859c70a 5744 librelp_2.0.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/libr/librelp"
   ],
   "Files": [
-    "eed906fe52a10d50329dfdc2ce215071 1980 librelp_1.13.0-1.dsc 6cca1586367a1b51f17e34302c8aa92f 570276 librelp_1.13.0.orig.tar.gz 268854037638130a78d4c839bf30e17a 5484 librelp_1.13.0-1.debian.tar.xz"
+    "e7af4da7bf6b6d2cf4ad4aa8b9cc4445 1961 librelp_2.0.0-1.dsc f1d546dda0ca30b0f2e37d602bf491a4 595259 librelp_2.0.0.orig.tar.gz 49408e953bccd57f6fe0daa71ba5163a 5744 librelp_2.0.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -48,6 +48,6 @@
     "https://salsa.debian.org/debian/librelp.git"
   ],
   "Version": [
-    "1.13.0-1"
+    "2.0.0-1"
   ]
 }

@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), libtool, architecture-is-little-endian, gettext, libext2fs-dev, xfslibs-dev, ntfs-3g-dev, libncurses-dev, nilfs-tools, libblkid-dev, pkgconf, xsltproc, docbook-xsl, libssl-dev, zlib1g-dev, libzstd-dev, libmount-dev, libxxhash-dev, liburcu-dev, libisal-dev [amd64 arm64 ppc64el riscv64 s390x]"
   ],
   "Checksums-Sha256": [
-    "2c314803b373ca1cf6e9d0a8080a75a272893d5cb34275c4620c757e6562d9a7 2275 partclone_0.3.49-1.dsc 0435029398e4a128c27b2831787127079672063899732909ac09b2af9401d744 1170288 partclone_0.3.49.orig.tar.xz f0411bcec22ad60e6b81565dadb4335b51030f169566d423573269963d6aa5a3 9076 partclone_0.3.49-1.debian.tar.xz"
+    "5c3ea1565d61c6acb8de1b62becde12dbbcdbf62849e7cfa50c2462c7c20f90f 2275 partclone_0.3.56-1.dsc eb405ff4ef5d2f86fb185c70faca124c57cf96008150fa76792c7431d4e6dc2d 1243384 partclone_0.3.56.orig.tar.xz d3ab90adf5dbebf01fb3e8687d88f18838c4dd2a7af93e47d7dadd763dbd7844 9124 partclone_0.3.56-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/p/partclone"
   ],
   "Files": [
-    "63b1449dbf5929d835476c23855a97b9 2275 partclone_0.3.49-1.dsc 8f332babca499300e8e2dcbcacf9daa4 1170288 partclone_0.3.49.orig.tar.xz 91bb3c3c433a65b532fb0ddbc3b6372c 9076 partclone_0.3.49-1.debian.tar.xz"
+    "6f45aa0ba97be0ad466f889b1f84cd6c 2275 partclone_0.3.56-1.dsc d2f61964becd29371995db0200cc0221 1243384 partclone_0.3.56.orig.tar.xz df90344329967a15ebbec7fcd2e9abc5 9124 partclone_0.3.56-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/georgesk/partclone.git"
   ],
   "Version": [
-    "0.3.49-1"
+    "0.3.56-1"
   ]
 }

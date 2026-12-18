@@ -6,16 +6,16 @@
     "neovim-bufferline"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-sequence-vim-addon"
+    "debhelper-compat (= 14), dh-sequence-vim-addon"
   ],
   "Checksums-Sha256": [
-    "1adfdfd13cb5edb4b395bd851f5a49d04ae2d8540ace409c32990efddd91f715 2017 neovim-bufferline_4.9.1-1.dsc dd70160024a439f9092506ff6c5b0ff5bf29760b00208be7507c6214c8c0efb1 85409 neovim-bufferline_4.9.1.orig.tar.gz 1f69c65d137bb134735ae2f173c7c9b062492721ca2607272802d308e2bb907d 1616 neovim-bufferline_4.9.1-1.debian.tar.xz"
+    "5fc8c290076c37f7a4bf799f8f3d4a4f767dc4c245e5ce45ff364e5adc3d2ca3 2017 neovim-bufferline_4.9.1-3.dsc dd70160024a439f9092506ff6c5b0ff5bf29760b00208be7507c6214c8c0efb1 85409 neovim-bufferline_4.9.1.orig.tar.gz 5ad75d5b4ef5d67964686d0a050b6383bc2124a4ec651827cc6bb2ae0c19c5f5 1788 neovim-bufferline_4.9.1-3.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/n/neovim-bufferline"
   ],
   "Files": [
-    "a11d87b8e980e4511ed57bd5c63165d9 2017 neovim-bufferline_4.9.1-1.dsc c92521414a21529cb25f25bb672609fa 85409 neovim-bufferline_4.9.1.orig.tar.gz 9ec9d818c6dc58e4c38b22455a1c104d 1616 neovim-bufferline_4.9.1-1.debian.tar.xz"
+    "a2ea3390d1a7a5c0bc379bf2838f2d5b 2017 neovim-bufferline_4.9.1-3.dsc c92521414a21529cb25f25bb672609fa 85409 neovim-bufferline_4.9.1.orig.tar.gz af7282e96b167f28edbe9afffcc66b3a 1788 neovim-bufferline_4.9.1-3.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/vim-team/neovim-bufferline.git"
   ],
   "Version": [
-    "4.9.1-1"
+    "4.9.1-3"
   ]
 }

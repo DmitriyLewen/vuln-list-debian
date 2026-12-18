@@ -6,16 +6,16 @@
     "ruby-doorkeeper-openid-connect"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 14), gem2deb (\u003e= 2.1~), rake, ruby-activerecord, ruby-doorkeeper (\u003e= 5.5~), ruby-factory-bot, ruby-jwt (\u003e= 2.5~), ruby-rails-controller-testing, ruby-railties, ruby-rspec-rails, ruby-sqlite3"
+    "debhelper-compat (= 14), dh-sequence-single-binary, gem2deb (\u003e= 2.1~), rake, ruby-activerecord, ruby-doorkeeper (\u003e= 5.5), ruby-factory-bot, ruby-jwt (\u003e= 2.5), ruby-rails-controller-testing, ruby-railties, ruby-rspec-rails, ruby-sqlite3 (\u003e= 1.3.6)"
   ],
   "Checksums-Sha256": [
-    "7c14d17245be231a12cef8a22dcb62f6c48541f56c8c40f1657dc75daaa64f9a 2397 ruby-doorkeeper-openid-connect_2.0.0-1.dsc 52f44faa317440ecf04ac23e428afcf76453682f40015cee9e50223d116a6293 125690 ruby-doorkeeper-openid-connect_2.0.0.orig.tar.gz a7a0a2bccbbe4bd4b460467672be19b5ae92bfb48b1b6bd9f74852dc89fd7f85 4112 ruby-doorkeeper-openid-connect_2.0.0-1.debian.tar.xz"
+    "4616988ff45a82aa7c88c8a959f76c3161603625e072fd72071082289ff00451 2433 ruby-doorkeeper-openid-connect_2.1.1-1.dsc 517ba8ea341afb82195e346ac8aa764c491a5af128b0b2b5c6c4ba0b3acba4e0 138024 ruby-doorkeeper-openid-connect_2.1.1.orig.tar.gz 0c9344b006251d23c7760057c72b13c50451930e19f3124998c05ce75bf62b99 4360 ruby-doorkeeper-openid-connect_2.1.1-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/ruby-doorkeeper-openid-connect"
   ],
   "Files": [
-    "7eea21d4d4e4d23dc3436e3399027d43 2397 ruby-doorkeeper-openid-connect_2.0.0-1.dsc 070694a68d372c6ffcefa32bea23edfd 125690 ruby-doorkeeper-openid-connect_2.0.0.orig.tar.gz 194d4a93aee036b3316b1f261cae7ae9 4112 ruby-doorkeeper-openid-connect_2.0.0-1.debian.tar.xz"
+    "c2538bc2677ef0dc7a8d05061c853eaf 2433 ruby-doorkeeper-openid-connect_2.1.1-1.dsc 84e8abce271ad6a420a2780b2c29d55a 138024 ruby-doorkeeper-openid-connect_2.1.1.orig.tar.gz a2be0102794a10145786aff1f2357194 4360 ruby-doorkeeper-openid-connect_2.1.1-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/ruby-team/ruby-doorkeeper-openid-connect.git"
   ],
   "Version": [
-    "2.0.0-1"
+    "2.1.1-1"
   ]
 }

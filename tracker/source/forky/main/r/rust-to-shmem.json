@@ -12,13 +12,13 @@
     "cargo:native \u003c!nocheck\u003e, rustc:native \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "6b31dc9ff6db7be090e0b242225fcd83712354e065abc6af9c573b6add3bf6cc 2185 rust-to-shmem_0.5.0-1.dsc b8c81cee0d28327337a94f3f32a1a77c03bbfd926510f3b42956f9d914e7810c 6469 rust-to-shmem_0.5.0.orig.tar.gz 55e86bdefdeeb85c532242add7783f81428f8cade757c17f0922985cbbeb9383 2684 rust-to-shmem_0.5.0-1.debian.tar.xz"
+    "9dc22410e65b11d659b84362586ad6a23a695026973b45d61403ea5bb8ca52a8 2185 rust-to-shmem_0.6.0-2.dsc bbf077da8dd01cc18453bd7d9bc3a945c262f5f344562e5f6deb3914b4dd6f14 9014 rust-to-shmem_0.6.0.orig.tar.gz 1929e972d5831a08fdccc73a8595444ea8fc5215fc4a6bb3894b8e223c30b5ca 2672 rust-to-shmem_0.6.0-2.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/rust-to-shmem"
   ],
   "Files": [
-    "6e937325e014517b81b9bac7a00d9906 2185 rust-to-shmem_0.5.0-1.dsc 10537d28359af9e50e290c38d2d129f7 6469 rust-to-shmem_0.5.0.orig.tar.gz b71350242d1a24a04e47fe2663ed0b4f 2684 rust-to-shmem_0.5.0-1.debian.tar.xz"
+    "40047e5d6d1d5f997228441be3e7810c 2185 rust-to-shmem_0.6.0-2.dsc 3f0f433775cbb9d730db43fe9d968708 9014 rust-to-shmem_0.6.0.orig.tar.gz c1c71919d0582bec91a5184a6695289c 2672 rust-to-shmem_0.6.0-2.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/rust-team/debcargo-conf.git [src/to-shmem]"
   ],
   "Version": [
-    "0.5.0-1"
+    "0.6.0-2"
   ]
 }

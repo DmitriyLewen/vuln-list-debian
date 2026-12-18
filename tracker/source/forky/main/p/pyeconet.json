@@ -9,22 +9,22 @@
     "debhelper-compat (= 14), dh-sequence-python3, dh-sequence-single-binary, pybuild-plugin-pyproject, python3-all, python3-setuptools"
   ],
   "Checksums-Sha256": [
-    "cec23dd30ceced87f9ad018f8914a82016de7fc0c03a947cd4f92c03cdabc422 2316 pyeconet_0.3.1-1.dsc dd2051d4419f43c6fc2081cf6d700170f35e1d96e3a83f66bf279800aefc4efb 20240 pyeconet_0.3.1.orig.tar.xz 3f25557248dff51b33b8bdc5aab6797a2f2df75468f93e0a36f89d472ba023f0 2484 pyeconet_0.3.1-1.debian.tar.xz"
+    "c079bc90820c116b0e510aa270bc4a0188be51e65c9499b47f7c961d47cb99ab 2316 pyeconet_0.3.3-1.dsc 2d5917d2a6f41e1652bef79b0d80067ddf31ea2c9a056fad245dde2954d2d633 20440 pyeconet_0.3.3.orig.tar.xz 882e912feaebdc8389569e20a81802dbfb89f4fcfcdd09e225bd34480473fb60 2508 pyeconet_0.3.3-1.debian.tar.xz"
   ],
   "Dgit": [
-    "91f51b2699674392faf8a152435356a1cccff85c debian archive/debian/0.3.1-1 https://git.dgit.debian.org/pyeconet"
+    "0a369f067b06806bd4f1be6e74452563a3e8794d debian archive/debian/0.3.3-1 https://git.dgit.debian.org/pyeconet"
   ],
   "Directory": [
     "pool/main/p/pyeconet"
   ],
   "Files": [
-    "7b8d0a6afa620de77f349b7ef4d8df36 2316 pyeconet_0.3.1-1.dsc 9dfc439e66e7faa3c21e1841a1a98213 20240 pyeconet_0.3.1.orig.tar.xz d3d25033108caeb9d1b358131e7a9768 2484 pyeconet_0.3.1-1.debian.tar.xz"
+    "d565f47c6343a72fe6905bb05141f638 2316 pyeconet_0.3.3-1.dsc 8a75e9a841a9d1df887183c86fa48096 20440 pyeconet_0.3.3.orig.tar.xz 7e302a3a7422e4340f775a55f16db465 2508 pyeconet_0.3.3-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Git-Tag-Info": [
-    "tag=dc6aa2b877b82a0262995a78740a9941a8aa1d04 fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
+    "tag=1f1ed30ce5e24a1365d2a7970401eed68848537a fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
   ],
   "Git-Tag-Tagger": [
     "Edward Betts \u003cedward@4angle.com\u003e"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/homeassistant-team/deps/pyeconet.git"
   ],
   "Version": [
-    "0.3.1-1"
+    "0.3.3-1"
   ]
 }

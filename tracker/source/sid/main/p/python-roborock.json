@@ -9,25 +9,25 @@
     "debhelper-compat (= 14), dh-sequence-python3, dh-sequence-single-binary, pybuild-plugin-pyproject, python3-all, python3-hatchling"
   ],
   "Build-Depends-Indep": [
-    "python3-aiohttp \u003c!nocheck\u003e, python3-aioresponses \u003c!nocheck\u003e, python3-asyncio-mqtt \u003c!nocheck\u003e, python3-construct \u003c!nocheck\u003e, python3-freezegun \u003c!nocheck\u003e, python3-paho-mqtt \u003c!nocheck\u003e, python3-protobuf \u003c!nocheck\u003e, python3-pycryptodome \u003c!nocheck\u003e, python3-pyrate-limiter \u003c!nocheck\u003e, python3-pytest \u003c!nocheck\u003e, python3-pytest-asyncio \u003c!nocheck\u003e, python3-pytest-cov \u003c!nocheck\u003e, python3-pytest-timeout \u003c!nocheck\u003e, python3-syrupy \u003c!nocheck\u003e, python3-vacuum-map-parser-base \u003c!nocheck\u003e, python3-vacuum-map-parser-roborock \u003c!nocheck\u003e, python3-zmqtt \u003c!nocheck\u003e"
+    "python3-aiohttp \u003c!nocheck\u003e, python3-aioresponses \u003c!nocheck\u003e, python3-asyncio-mqtt \u003c!nocheck\u003e, python3-construct \u003c!nocheck\u003e, python3-freezegun \u003c!nocheck\u003e, python3-paho-mqtt \u003c!nocheck\u003e, python3-protobuf \u003c!nocheck\u003e, python3-pycryptodome \u003c!nocheck\u003e, python3-pyrate-limiter \u003c!nocheck\u003e, python3-pytest \u003c!nocheck\u003e, python3-pytest-asyncio \u003c!nocheck\u003e, python3-pytest-benchmark \u003c!nocheck\u003e, python3-pytest-cov \u003c!nocheck\u003e, python3-pytest-timeout \u003c!nocheck\u003e, python3-syrupy \u003c!nocheck\u003e, python3-vacuum-map-parser-base \u003c!nocheck\u003e, python3-vacuum-map-parser-roborock \u003c!nocheck\u003e, python3-zmqtt \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "0d9176210c9d1fd2be8faaa8fd1afed8b67295c16e22c08a3f4de8491852ff96 3054 python-roborock_7.13.0-1.dsc 180b1a3db1728b6b5b64e01dab1abe4aa9e31064efd345ce61124812e470b4a4 528552 python-roborock_7.13.0.orig.tar.xz 6be46e1fbf5bcb3d4e7c8cc56d55e61040a0b2fe7b8d624d8bb023d8041593e2 5380 python-roborock_7.13.0-1.debian.tar.xz"
+    "1892e904211aa8445867bc4a9715f062b48d848d2db757d67bab26ac9238732f 3091 python-roborock_7.41.0-1.dsc e18bba4d28d3d8c48c83b48688ce63cc2594f59b4f3ab7d5cd451c7fc319d6cd 654652 python-roborock_7.41.0.orig.tar.xz d64fbc329b5e2b2282857948e2328e226e8f6489eb3b9fb1bf087d9621b879d1 5496 python-roborock_7.41.0-1.debian.tar.xz"
   ],
   "Dgit": [
-    "5da9dbab5c1abf978ab836591f6e7110eadfaecf debian archive/debian/7.13.0-1 https://git.dgit.debian.org/python-roborock"
+    "aa99ed354a889429101ba635fe1917acda70f975 debian archive/debian/7.41.0-1 https://git.dgit.debian.org/python-roborock"
   ],
   "Directory": [
     "pool/main/p/python-roborock"
   ],
   "Files": [
-    "6b116a2a9eaa3cea2057ec1cbcd191f6 3054 python-roborock_7.13.0-1.dsc 29dd140dd4d8b62da9c74f29b8972edd 528552 python-roborock_7.13.0.orig.tar.xz 50b06c24fa471e627f1ea82d32bc8d2a 5380 python-roborock_7.13.0-1.debian.tar.xz"
+    "ebda48596bd2365a71c6e86bc6006cca 3091 python-roborock_7.41.0-1.dsc ed07235ea3ac4398190db9baa9188ac1 654652 python-roborock_7.41.0.orig.tar.xz df4203ccc7ee69f03603f850d67b5336 5496 python-roborock_7.41.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Git-Tag-Info": [
-    "tag=d13de6904474f3f924c0fe73a9a01cd4d5ed4d1e fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
+    "tag=5fd12015063d6e6513ecb4a38318361eaa6991dd fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
   ],
   "Git-Tag-Tagger": [
     "Edward Betts \u003cedward@4angle.com\u003e"
@@ -66,6 +66,6 @@
     "https://salsa.debian.org/homeassistant-team/deps/python-roborock.git"
   ],
   "Version": [
-    "7.13.0-1"
+    "7.41.0-1"
   ]
 }

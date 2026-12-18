@@ -1,0 +1,56 @@
+{
+  "Architecture": [
+    "all"
+  ],
+  "Binary": [
+    "puppet-module-vswitch"
+  ],
+  "Build-Depends": [
+    "debhelper-compat (= 11), openstack-pkg-tools, python3-all, python3-pbr, python3-setuptools"
+  ],
+  "Checksums-Sha256": [
+    "7124c660c89d785137a44790a75dec6041c543274c0e5b6d21dd1b385e11b077 2138 puppet-module-vswitch_25.0.0-1.dsc c2b792ba8cc82a5a461a9d5e9132f846d6ddb117a5a04c3f52eb5cae574f80c9 30568 puppet-module-vswitch_25.0.0.orig.tar.xz 29572bb48e41b8c1c5f93d79951e95053b3e4893e618fd9e8b22a8bdc3ee2362 3396 puppet-module-vswitch_25.0.0-1.debian.tar.xz"
+  ],
+  "Directory": [
+    "pool/main/p/puppet-module-vswitch"
+  ],
+  "Files": [
+    "ec43e2876a547723a27549dfb3f37c90 2138 puppet-module-vswitch_25.0.0-1.dsc fca67f3de160c54ffe2503c2aa871c15 30568 puppet-module-vswitch_25.0.0.orig.tar.xz 19736afeb7512d11cddfb6af16023dfa 3396 puppet-module-vswitch_25.0.0-1.debian.tar.xz"
+  ],
+  "Format": [
+    "3.0 (quilt)"
+  ],
+  "Homepage": [
+    "https://github.com/openstack/puppet-vswitch"
+  ],
+  "Maintainer": [
+    "Debian OpenStack \u003cteam+openstack@tracker.debian.org\u003e"
+  ],
+  "Package": [
+    "puppet-module-vswitch"
+  ],
+  "Package-List": [
+    "puppet-module-vswitch deb admin optional arch=all"
+  ],
+  "Priority": [
+    "optional"
+  ],
+  "Section": [
+    "misc"
+  ],
+  "Standards-Version": [
+    "4.5.0"
+  ],
+  "Uploaders": [
+    "Thomas Goirand \u003czigo@debian.org\u003e"
+  ],
+  "Vcs-Browser": [
+    "https://salsa.debian.org/openstack-team/puppet/puppet-module-vswitch"
+  ],
+  "Vcs-Git": [
+    "https://salsa.debian.org/openstack-team/puppet/puppet-module-vswitch.git"
+  ],
+  "Version": [
+    "25.0.0-1"
+  ]
+}

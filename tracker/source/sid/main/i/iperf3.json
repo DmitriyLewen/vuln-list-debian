@@ -1,36 +1,36 @@
 {
   "Architecture": [
-    "any"
+    "any all"
   ],
   "Binary": [
-    "iperf3, libiperf0, libiperf-dev"
+    "iperf3, iperf3-client, iperf3-server, libiperf-dev, libiperf0"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), libssl-dev, libsctp-dev [linux-any], po-debconf"
+    "debhelper-compat (= 14), libsctp-dev [linux-any], libssl-dev"
   ],
   "Checksums-Sha256": [
-    "3ec85260cae75426c0a72e93fd2d24c7351bdea5120f86815ab63f15a9bec207 1353 iperf3_3.22-0.1.dsc 88ece405c56e70d1504e220b5ae3805bd1aaed40efd160e83a49a9aa0d734c45 638780 iperf3_3.22.orig.tar.xz 4501e4c42e93f8811e5ba6594ad82318e2fccb240ac0bd1ed9987fb653bb77d2 17108 iperf3_3.22-0.1.debian.tar.xz"
+    "d20bbab4762eac4149e08295cf097bc79b8f5ef60953c78bc61c5b76be4ae966 1463 iperf3_3.22.1-4.dsc 5e01bd0b180406777361af415b985a62d11fd72b3a463510bec71cc46e4b9f59 640256 iperf3_3.22.1.orig.tar.xz e8a6d728ef88bee1e06b37e56eb2697169582f042257aca4b0c0a5a775c6d154 17240 iperf3_3.22.1-4.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/i/iperf3"
   ],
   "Files": [
-    "cc4a657b03c6f96c85aceb974781c54e 1353 iperf3_3.22-0.1.dsc f572295b83d81879416b7727b080c0ab 638780 iperf3_3.22.orig.tar.xz 85159810f3593973fde1afefef39a894 17108 iperf3_3.22-0.1.debian.tar.xz"
+    "ebdcddf00b94b42a3c4355808ea28e0b 1463 iperf3_3.22.1-4.dsc 7ee72f77dac5c7fdd6bf72604dc1cd21 640256 iperf3_3.22.1.orig.tar.xz 0e5ee0b79f0391520ff28f36ae268d4b 17240 iperf3_3.22.1-4.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Homepage": [
-    "https://software.es.net/iperf/"
+    "https://github.com/esnet/iperf"
   ],
   "Maintainer": [
-    "Roberto Lumbreras \u003crover@debian.org\u003e"
+    "Daniel Baumann \u003cdaniel@debian.org\u003e"
   ],
   "Package": [
     "iperf3"
   ],
   "Package-List": [
-    "iperf3 deb net optional arch=any libiperf-dev deb libdevel optional arch=any libiperf0 deb libs optional arch=any"
+    "iperf3 deb oldlibs optional arch=all iperf3-client deb net optional arch=any iperf3-server deb net optional arch=all libiperf-dev deb libdevel optional arch=any libiperf0 deb libs optional arch=any"
   ],
   "Priority": [
     "optional"
@@ -42,12 +42,12 @@
     "4.7.4"
   ],
   "Vcs-Browser": [
-    "https://salsa.debian.org/debian/iperf3"
+    "https://forgejo.debian.net/linux/iperf3"
   ],
   "Vcs-Git": [
-    "https://salsa.debian.org/debian/iperf3.git"
+    "https://forgejo.debian.net/linux/iperf3"
   ],
   "Version": [
-    "3.22-0.1"
+    "3.22.1-4"
   ]
 }

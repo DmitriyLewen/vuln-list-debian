@@ -6,16 +6,16 @@
     "ckermit"
   ],
   "Build-Depends": [
-    "libncurses-dev, debhelper-compat (= 13), libssl-dev, libpam0g-dev, openssl, zlib1g-dev, python3-pyftpdlib, python3-pytest, python3-pytest-xdist, python3-pytest-timeout, lrzsz, check"
+    "libncurses-dev, debhelper-compat (= 13), libcrypt-dev, libssl-dev, libpam0g-dev, openssl, zlib1g-dev, python3-pyftpdlib, python3-pytest, python3-pytest-xdist, python3-pytest-timeout, lrzsz, check"
   ],
   "Checksums-Sha256": [
-    "dec742cbf94b0aff7ea008e156ef13c44ba641e3a3d70619ffe0744b1e7b3732 2001 ckermit_11.1.515-2.dsc 3f4fe923999dc59fea985be191b051d0798a20c4ef0ecbf1039177bf67c06b3b 3543754 ckermit_11.1.515.orig.tar.gz 64d88161ac00218324898e3137901144d633c0f95ec6a527e05be147c67f6792 24952 ckermit_11.1.515-2.debian.tar.xz"
+    "147aa3bc3d108ef96eaf443e3affec0a247f82f57dfdae4fe93f09efd606b2ea 2015 ckermit_11.1.524-1.dsc 77dcfa24227c65210fced11c42697285148507c59402b34580dbbad2db5b9cc1 3644404 ckermit_11.1.524.orig.tar.gz cd01e0ad707b80eb8c3cc09e2cb9c8af900b3b38bd485d1ff7ecb35e1142d4fb 25032 ckermit_11.1.524-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/c/ckermit"
   ],
   "Files": [
-    "48bc1dc6a223849bb96873c5cf4a491e 2001 ckermit_11.1.515-2.dsc 70a8c3a65819e4934abd8b41c190526a 3543754 ckermit_11.1.515.orig.tar.gz c5f7ce18712b2fbdadee50227bb95fa7 24952 ckermit_11.1.515-2.debian.tar.xz"
+    "c962cb27a8889d0cccfeb71006135b54 2015 ckermit_11.1.524-1.dsc c673c73732f045172866adac96135749 3644404 ckermit_11.1.524.orig.tar.gz b365a3895d59fa09aef3c6fa740576d9 25032 ckermit_11.1.524-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -48,6 +48,6 @@
     "https://salsa.debian.org/debian/ckermit.git"
   ],
   "Version": [
-    "1:11.1.515-2"
+    "1:11.1.524-1"
   ]
 }

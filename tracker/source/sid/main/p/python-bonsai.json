@@ -6,16 +6,16 @@
     "python3-bonsai, python3-bonsai-doc"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-sequence-python3, furo \u003c!nodoc\u003e, libldap2-dev, libkrb5-dev, libsasl2-dev, python3-all-dev, python3-gevent, python3-pytest, python3-pytest-timeout, python3-setuptools, python3-sphinx \u003c!nodoc\u003e, python3-tornado, python3-trio"
+    "debhelper-compat (= 13), dh-sequence-python3, furo \u003c!nodoc\u003e, libldap2-dev, libkrb5-dev, libsasl2-dev, pybuild-plugin-pyproject, python3-all-dev, python3-gevent, python3-pytest, python3-pytest-timeout, python3-setuptools (\u003e= 77.0.0), python3-sphinx \u003c!nodoc\u003e, python3-tornado, python3-trio, python3-wheel"
   ],
   "Checksums-Sha256": [
-    "1a9fb28f53fcfd560ce163f310df24055bac5ce25d8f5c5a5a7aee85d1ae2ffd 2531 python-bonsai_1.5.3+ds-1.dsc e940a72971dd74be89ba309347e82c9056fd71bd5f178409900f5d8deb8bdfed 136068 python-bonsai_1.5.3+ds.orig.tar.xz f3a38685ee1955d87c5eec872fa96d9f8f9b452d0fe5523895e227ca2086a0dc 5972 python-bonsai_1.5.3+ds-1.debian.tar.xz"
+    "384587ea14c0c8b79d7661ef076608cfe175d29c095df08b67e5a14b98487865 2586 python-bonsai_1.6.0+ds-1.dsc c005ad8bf20eaf7e9d9ba8ba8da249bb5efdf9993a84229ea6403e94f559f036 164632 python-bonsai_1.6.0+ds.orig.tar.xz 05db4bdef1bc9f78c10faffc3b9ecc5bf623df4d82a89982e8bd0a6e7628c9da 6544 python-bonsai_1.6.0+ds-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/p/python-bonsai"
   ],
   "Files": [
-    "df6e3f3ceddcaf7fd1664f1feadaed5a 2531 python-bonsai_1.5.3+ds-1.dsc 6bbdc209aa048eb829ceac418eb5f7cc 136068 python-bonsai_1.5.3+ds.orig.tar.xz 0b83e1e7adf9bc65fc2dab12ac6ca6a0 5972 python-bonsai_1.5.3+ds-1.debian.tar.xz"
+    "46d0c4c8fa6a9af9d6424310292786b4 2586 python-bonsai_1.6.0+ds-1.dsc a1f42507e756881640fbd38889bbca73 164632 python-bonsai_1.6.0+ds.orig.tar.xz 1b38351d82feec1767159426c985cbc1 6544 python-bonsai_1.6.0+ds-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -39,13 +39,13 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.6.1"
+    "4.7.4"
   ],
   "Testsuite": [
     "autopkgtest"
   ],
   "Testsuite-Triggers": [
-    "krb5-admin-server, krb5-kdc, krb5-user, ldap-utils, libsasl2-modules-gssapi-mit, openssl, python3-gevent, python3-pytest, python3-pytest-timeout, python3-tornado, sasl2-bin, slapd"
+    "krb5-admin-server, krb5-kdc, krb5-user, ldap-utils, libsasl2-modules-gssapi-mit, openssl, python3-all, python3-gevent, python3-pytest, python3-pytest-timeout, python3-tornado, python3-trio, sasl2-bin, slapd"
   ],
   "Uploaders": [
     "Robin Jarry \u003crobin@jarry.cc\u003e"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/python-team/packages/python-bonsai.git"
   ],
   "Version": [
-    "1.5.3+ds-1"
+    "1.6.0+ds-1"
   ]
 }

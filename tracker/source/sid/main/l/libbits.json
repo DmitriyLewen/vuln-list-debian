@@ -1,0 +1,62 @@
+{
+  "Architecture": [
+    "any"
+  ],
+  "Binary": [
+    "libbits-dev"
+  ],
+  "Build-Depends": [
+    "debhelper-compat (= 14), architecture-is-64-bit, architecture-is-little-endian, cmake, doctest-dev"
+  ],
+  "Checksums-Sha256": [
+    "fce7c31b0225818b57b806c7f14f3886bd09bad49cf2e7548f98dfcb71a5a11b 2209 libbits_0.0~git20261030.c449567-2.dsc df4ae39bc76de66bc2e851d045e98707fbd38d3bc9caa68cdb004694ab4d3458 29820 libbits_0.0~git20261030.c449567.orig.tar.xz ce370b4da8efe593cfc6c0c059b4375a81efaea914065494757ffdbe0ea555d9 9688 libbits_0.0~git20261030.c449567-2.debian.tar.xz"
+  ],
+  "Directory": [
+    "pool/main/libb/libbits"
+  ],
+  "Files": [
+    "09889c52ea86edc816b1cc5cd76c23a9 2209 libbits_0.0~git20261030.c449567-2.dsc edc72cae1742a968fc37d4a22fe94198 29820 libbits_0.0~git20261030.c449567.orig.tar.xz f8eb6f7fa70bbacaf12bd6be09c87676 9688 libbits_0.0~git20261030.c449567-2.debian.tar.xz"
+  ],
+  "Format": [
+    "3.0 (quilt)"
+  ],
+  "Homepage": [
+    "https://github.com/jermp/bits/"
+  ],
+  "Maintainer": [
+    "Debian Med Packaging Team \u003cdebian-med-packaging@lists.alioth.debian.org\u003e"
+  ],
+  "Package": [
+    "libbits"
+  ],
+  "Package-List": [
+    "libbits-dev deb libdevel optional arch=any"
+  ],
+  "Priority": [
+    "optional"
+  ],
+  "Section": [
+    "libdevel"
+  ],
+  "Standards-Version": [
+    "4.7.4"
+  ],
+  "Testsuite": [
+    "autopkgtest"
+  ],
+  "Testsuite-Triggers": [
+    "build-essential, doctest-dev, pkgconf"
+  ],
+  "Uploaders": [
+    "Andreas Tille \u003ctille@debian.org\u003e"
+  ],
+  "Vcs-Browser": [
+    "https://salsa.debian.org/med-team/libbits"
+  ],
+  "Vcs-Git": [
+    "https://salsa.debian.org/med-team/libbits.git"
+  ],
+  "Version": [
+    "0.0~git20261030.c449567-2"
+  ]
+}

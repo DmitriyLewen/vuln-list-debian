@@ -6,25 +6,25 @@
     "guile-fibers"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), guile-3.0-dev, libevent-dev [hurd-any], texinfo"
+    "debhelper-compat (= 14), guile-3.0-dev, libevent-dev [hurd-any], texinfo"
   ],
   "Checksums-Sha256": [
-    "2dc4ff12c97ee46bac2ced8dd25e5249b1368c7b5b81c54d2748fcc08746f6aa 2346 guile-fibers_1.4.3-1.dsc 7401a43271bc8de8e1c3d331ed5a34d50951349266b84290bc8ad49e99712e1e 101260 guile-fibers_1.4.3.orig.tar.xz 69b9ae74cf2ccc07c8f1da4f1cbbd702cce8c78d59866728afc00daa94326164 8932 guile-fibers_1.4.3-1.debian.tar.xz"
+    "16047d73d92a11db1beaa791cb37464b68e38ee4838636897ca3007cf418ae07 2346 guile-fibers_2.0.2-1.dsc f300bb766977048c2a71937cc860f0f7c51ed90ee9cc8c422c9e34954814cddb 104736 guile-fibers_2.0.2.orig.tar.xz 592ea22d544a07a769cd8da9a182200c37c211e470b7b68cef3283585e1991bd 9032 guile-fibers_2.0.2-1.debian.tar.xz"
   ],
   "Dgit": [
-    "2d2e4c40ec81dcb643090245e1730f5fa4d009ea debian archive/debian/1.4.3-1 https://git.dgit.debian.org/guile-fibers"
+    "f796988f3b252b368450d9ac49f53060091bb848 debian archive/debian/2.0.2-1 https://git.dgit.debian.org/guile-fibers"
   ],
   "Directory": [
     "pool/main/g/guile-fibers"
   ],
   "Files": [
-    "a8fa06d0cefa98382aa7596775608e1b 2346 guile-fibers_1.4.3-1.dsc d59852eea497c956109f7ee49510c3dc 101260 guile-fibers_1.4.3.orig.tar.xz 7aa60512bc1ec06e53c6e55d398f8f2c 8932 guile-fibers_1.4.3-1.debian.tar.xz"
+    "e973a24cdf19b427edefff1f9dfb0478 2346 guile-fibers_2.0.2-1.dsc 22b95e3313710228c01e7d68b61f67bf 104736 guile-fibers_2.0.2.orig.tar.xz 1b493f47b3f1bb6a3394c14ecdd2f421 9032 guile-fibers_2.0.2-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Git-Tag-Info": [
-    "tag=57f0467aec022694a041a3d794e6b86d61b8ec13 fp=a3cc9c870b9d310abad4cf2f51722b08fe4745a2"
+    "tag=9e2d8e7cf7aeebb1b90637b762f77a51fd2fa09f fp=a3cc9c870b9d310abad4cf2f51722b08fe4745a2"
   ],
   "Git-Tag-Tagger": [
     "Simon Josefsson \u003csimon@josefsson.org\u003e"
@@ -66,6 +66,6 @@
     "https://salsa.debian.org/debian/guile-fibers.git"
   ],
   "Version": [
-    "1.4.3-1"
+    "2.0.2-1"
   ]
 }

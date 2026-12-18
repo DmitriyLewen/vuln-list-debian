@@ -1,0 +1,59 @@
+{
+  "Architecture": [
+    "any all"
+  ],
+  "Binary": [
+    "libvielotus0, ibus-vielotus, fcitx5-vielotus, vielotus-settings, vielotus"
+  ],
+  "Build-Depends": [
+    "debhelper-compat (= 13), cmake (\u003e= 3.16), extra-cmake-modules, g++ (\u003e= 4:11), ninja-build, pkgconf, python3:any, fcitx5-modules-dev, libfcitx5config-dev, libfcitx5core-dev, libfcitx5utils-dev, libibus-1.0-dev, libglib2.0-dev"
+  ],
+  "Checksums-Sha256": [
+    "2a769dbba053ea5ef52aa6968a2488534e244bf47ac5aaa4b6013a1492e632d7 2427 vielotus_2.1.5+dfsg-1.dsc 666d5512458772a4a006eb293eceff52332d7b2c760b5998b54bb6350ae16387 2184320 vielotus_2.1.5+dfsg.orig.tar.gz 53747a72fe741df8aae6a4014d36d2bbfdca2d6b439e6341948b13d8b558859f 27760 vielotus_2.1.5+dfsg-1.debian.tar.xz"
+  ],
+  "Directory": [
+    "pool/main/v/vielotus"
+  ],
+  "Files": [
+    "bbcf32d000ee1a8c15d96bb9e1e75db5 2427 vielotus_2.1.5+dfsg-1.dsc 08c1d5318465aeef58982a3a6d99f7d1 2184320 vielotus_2.1.5+dfsg.orig.tar.gz ea7891fb49f817d3b1f6e127709fa392 27760 vielotus_2.1.5+dfsg-1.debian.tar.xz"
+  ],
+  "Format": [
+    "3.0 (quilt)"
+  ],
+  "Homepage": [
+    "https://github.com/stevedat/VieLotus-IM"
+  ],
+  "Maintainer": [
+    "Trần Phát Đạt (Steve Dat) \u003cttd1232004@gmail.com\u003e"
+  ],
+  "Package": [
+    "vielotus"
+  ],
+  "Package-List": [
+    "fcitx5-vielotus deb utils optional arch=any ibus-vielotus deb utils optional arch=any libvielotus0 deb libs optional arch=any vielotus deb metapackages optional arch=all vielotus-settings deb utils optional arch=all"
+  ],
+  "Priority": [
+    "optional"
+  ],
+  "Section": [
+    "utils"
+  ],
+  "Standards-Version": [
+    "4.7.4"
+  ],
+  "Testsuite": [
+    "autopkgtest"
+  ],
+  "Testsuite-Triggers": [
+    "binutils, python3"
+  ],
+  "Vcs-Browser": [
+    "https://github.com/stevedat/VieLotus-IM"
+  ],
+  "Vcs-Git": [
+    "https://github.com/stevedat/VieLotus-IM.git [CrossPlatform/packaging]"
+  ],
+  "Version": [
+    "2.1.5+dfsg-1"
+  ]
+}

@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), tex-common, libjpeg-dev, libpng-dev, libwebp-dev (\u003e= 0.5.0), dh-exec, texlive-latex-base \u003c!nocheck\u003e, texlive-latex-extra \u003c!nocheck\u003e, texlive-lang-other \u003c!nocheck\u003e, texlive-lang-czechslovak \u003c!nocheck\u003e, texlive-fonts-recommended \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "8a7e066a90f9f0cf9978c14ffe93f4184157df2d95cd1e61896cdca4dc6501c7 1909 wp2latex_4.25~ds-1.dsc bf8f186d167b1ba9910c826f03c0e9388f5918dde38c4ad0311c8c56726b52e9 2036596 wp2latex_4.25~ds.orig.tar.xz 7adf5d5481cf7c964fc6cc0a2fca14ef88fd14ac9ef8b755ba12b8a673dfc8cd 19056 wp2latex_4.25~ds-1.debian.tar.xz"
+    "95682b39da524a708d2605e7f60873e7c3fdfc8e5fe58f91460a8b61aa1d2ecc 1909 wp2latex_4.27~ds-1.dsc be88a4565468b456f42804e0aaeb01d7eb72f5b56fd1b4abc7df2a4bb9860506 1990396 wp2latex_4.27~ds.orig.tar.xz eedf2508c2cf78ecf320fa22f387e18f85beeef199ce2e8993bbe5cbc4780906 19476 wp2latex_4.27~ds-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/w/wp2latex"
   ],
   "Files": [
-    "7ebfd31e635709052c39d6745f958af2 1909 wp2latex_4.25~ds-1.dsc 999ebd838fd4d04cee588319f4539688 2036596 wp2latex_4.25~ds.orig.tar.xz bf331314732aa0f953d6f443103bc7cd 19056 wp2latex_4.25~ds-1.debian.tar.xz"
+    "c6b845bb39f75a9e92448be7212bb54f 1909 wp2latex_4.27~ds-1.dsc df09ef23c6011c8efe690ee0876fd5c3 1990396 wp2latex_4.27~ds.orig.tar.xz 7efbff93f4d976e29b8223e333e7b3c1 19476 wp2latex_4.27~ds-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/hilmar/wp2latex.git"
   ],
   "Version": [
-    "4.25~ds-1"
+    "4.27~ds-1"
   ]
 }

@@ -6,22 +6,31 @@
     "python3-overseerr"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-poetry-core"
+    "debhelper-compat (= 14), dh-sequence-python3, dh-sequence-single-binary, pybuild-plugin-pyproject, python3-all, python3-poetry-core"
   ],
   "Build-Depends-Indep": [
-    "python3-aiohttp \u003c!nocheck\u003e, python3-aioresponses \u003c!nocheck\u003e, python3-mashumaro \u003c!nocheck\u003e, python3-orjson \u003c!nocheck\u003e, python3-pytest \u003c!nocheck\u003e, python3-pytest-asyncio \u003c!nocheck\u003e, python3-pytest-cov \u003c!nocheck\u003e, python3-syrupy \u003c!nocheck\u003e, python3-yarl \u003c!nocheck\u003e"
+    "python3-aiohttp \u003c!nocheck\u003e, python3-aiointercept \u003c!nocheck\u003e, python3-mashumaro \u003c!nocheck\u003e, python3-orjson \u003c!nocheck\u003e, python3-pytest \u003c!nocheck\u003e, python3-pytest-asyncio \u003c!nocheck\u003e, python3-pytest-cov \u003c!nocheck\u003e, python3-syrupy \u003c!nocheck\u003e, python3-yarl \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "60c62ec1cdfef4f0d17d75ce28fd00908c316ba03cca2acba3f8d07c5af2fd6b 2426 python-overseerr_0.9.0-1.dsc 968b4ea6e6eb2010631e06ebd557b2f19d269322e4ee09a1263cdb844d25f769 198259 python-overseerr_0.9.0.orig.tar.gz f14f3885994dc637042f90d982060c6c6b1164bb33326afd4c0b72f279dc1712 2296 python-overseerr_0.9.0-1.debian.tar.xz"
+    "0b3e8c692ae883a881b3dfbdc7302461f0b4e1e9248825e1091d3cc3ab15fd2c 2735 python-overseerr_0.10.1-1.dsc 707e41a2f46a84107d4d08737f1270ed9e3b42e1f17e43798b04b70b5d239f82 152152 python-overseerr_0.10.1.orig.tar.xz b0bce11403edfd197fb1c9376d9d46b988d0d9d78807b607e15dcf267356ce72 2376 python-overseerr_0.10.1-1.debian.tar.xz"
+  ],
+  "Dgit": [
+    "a865cdfc53773f99b2418405282d552173bd1520 debian archive/debian/0.10.1-1 https://git.dgit.debian.org/python-overseerr"
   ],
   "Directory": [
     "pool/main/p/python-overseerr"
   ],
   "Files": [
-    "0b647074593556ace1e85401505787f6 2426 python-overseerr_0.9.0-1.dsc 55aafdb5e163607871a6597ef1fa69fe 198259 python-overseerr_0.9.0.orig.tar.gz de6e831f07f06328b2e20137585a454f 2296 python-overseerr_0.9.0-1.debian.tar.xz"
+    "e7c46c75f33460d712482f479b710123 2735 python-overseerr_0.10.1-1.dsc 6a8bd9ae25a52db7eac3a3cf8034c4c4 152152 python-overseerr_0.10.1.orig.tar.xz b92ecc65d59d494aa8e911b7a5235f4f 2376 python-overseerr_0.10.1-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
+  ],
+  "Git-Tag-Info": [
+    "tag=d72d89eedbd0357bec47371769bb33cf2a4cdcaa fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
+  ],
+  "Git-Tag-Tagger": [
+    "Edward Betts \u003cedward@4angle.com\u003e"
   ],
   "Homepage": [
     "https://github.com/joostlek/python-overseerr"
@@ -42,7 +51,7 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.7.3"
+    "4.7.4"
   ],
   "Testsuite": [
     "autopkgtest-pkg-pybuild"
@@ -57,6 +66,6 @@
     "https://salsa.debian.org/homeassistant-team/deps/python-overseerr.git"
   ],
   "Version": [
-    "0.9.0-1"
+    "0.10.1-1"
   ]
 }

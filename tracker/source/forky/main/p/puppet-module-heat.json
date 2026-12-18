@@ -1,0 +1,56 @@
+{
+  "Architecture": [
+    "all"
+  ],
+  "Binary": [
+    "puppet-module-heat"
+  ],
+  "Build-Depends": [
+    "debhelper-compat (= 11), openstack-pkg-tools, python3-all, python3-pbr, python3-setuptools"
+  ],
+  "Checksums-Sha256": [
+    "c50ca4a6f3d2b73da86f2e9f5ede0789ecdbb6c9346c9dd4344698af61acd1ea 2102 puppet-module-heat_29.0.0-1.dsc 1e93ca4df68992d9e8f33a3af115d3ef789662b65079707126738ccf385d3587 59076 puppet-module-heat_29.0.0.orig.tar.xz d6d7f0d6f525be9842fac36c0de1b2cfed2f1acf268971fb8308ed2ad70e045e 3576 puppet-module-heat_29.0.0-1.debian.tar.xz"
+  ],
+  "Directory": [
+    "pool/main/p/puppet-module-heat"
+  ],
+  "Files": [
+    "c231e7719b6471909db5a445990d21ac 2102 puppet-module-heat_29.0.0-1.dsc 5c8de906fda93365ef93d3b7bc6ea3f2 59076 puppet-module-heat_29.0.0.orig.tar.xz 6a57f78a92791f647af2a7e1fa0a30e3 3576 puppet-module-heat_29.0.0-1.debian.tar.xz"
+  ],
+  "Format": [
+    "3.0 (quilt)"
+  ],
+  "Homepage": [
+    "https://github.com/openstack/puppet-heat"
+  ],
+  "Maintainer": [
+    "Debian OpenStack \u003cteam+openstack@tracker.debian.org\u003e"
+  ],
+  "Package": [
+    "puppet-module-heat"
+  ],
+  "Package-List": [
+    "puppet-module-heat deb admin optional arch=all"
+  ],
+  "Priority": [
+    "optional"
+  ],
+  "Section": [
+    "misc"
+  ],
+  "Standards-Version": [
+    "4.5.0"
+  ],
+  "Uploaders": [
+    "Thomas Goirand \u003czigo@debian.org\u003e"
+  ],
+  "Vcs-Browser": [
+    "https://salsa.debian.org/openstack-team/puppet/puppet-module-heat"
+  ],
+  "Vcs-Git": [
+    "https://salsa.debian.org/openstack-team/puppet/puppet-module-heat.git"
+  ],
+  "Version": [
+    "29.0.0-1"
+  ]
+}

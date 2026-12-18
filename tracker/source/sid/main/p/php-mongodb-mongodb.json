@@ -1,0 +1,62 @@
+{
+  "Architecture": [
+    "all"
+  ],
+  "Binary": [
+    "php-mongodb-mongodb"
+  ],
+  "Build-Depends": [
+    "debhelper-compat (= 14), dh-sequence-phpcomposer, php-mongodb \u003c!nocheck\u003e, php-psr-log \u003c!nocheck\u003e, php-symfony-polyfill-php85, phpab, phpunit \u003c!nocheck\u003e"
+  ],
+  "Checksums-Sha256": [
+    "353d975d6c9a40125da285c085d4c929d664793c4427c6429cf95777468141f4 1934 php-mongodb-mongodb_2.6.0-1.dsc 6f565496d8655412d36d13fb2901dff4222e1db6725721070ef71de3551a61c7 2106712 php-mongodb-mongodb_2.6.0.orig.tar.xz 3f993ec30626a78007c54439f573e2f445ffb78c90645105bee0288e820932fa 19016 php-mongodb-mongodb_2.6.0-1.debian.tar.xz"
+  ],
+  "Directory": [
+    "pool/main/p/php-mongodb-mongodb"
+  ],
+  "Files": [
+    "642c7362b5808f32d6e4cd18230afcbb 1934 php-mongodb-mongodb_2.6.0-1.dsc 7cadedbcf7f0ed9eb8b44126403e782c 2106712 php-mongodb-mongodb_2.6.0.orig.tar.xz 0391fb5119b138c20b63c3afecf6819a 19016 php-mongodb-mongodb_2.6.0-1.debian.tar.xz"
+  ],
+  "Format": [
+    "3.0 (quilt)"
+  ],
+  "Homepage": [
+    "https://www.mongodb.com/docs/php-library/current/"
+  ],
+  "Maintainer": [
+    "Debian PHP PEAR Maintainers \u003cpkg-php-pear@lists.alioth.debian.org\u003e"
+  ],
+  "Package": [
+    "php-mongodb-mongodb"
+  ],
+  "Package-List": [
+    "php-mongodb-mongodb deb php optional arch=all"
+  ],
+  "Priority": [
+    "optional"
+  ],
+  "Section": [
+    "php"
+  ],
+  "Standards-Version": [
+    "4.7.4"
+  ],
+  "Testsuite": [
+    "autopkgtest"
+  ],
+  "Testsuite-Triggers": [
+    "phpab, phpunit, pkg-php-tools"
+  ],
+  "Uploaders": [
+    "David Prévot \u003ctaffit@debian.org\u003e"
+  ],
+  "Vcs-Browser": [
+    "https://salsa.debian.org/php-team/pear/php-mongodb-mongodb"
+  ],
+  "Vcs-Git": [
+    "https://salsa.debian.org/php-team/pear/php-mongodb-mongodb.git"
+  ],
+  "Version": [
+    "2.6.0-1"
+  ]
+}

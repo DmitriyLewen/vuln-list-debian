@@ -6,16 +6,16 @@
     "mrbayes, mrbayes-mpi, mrbayes-doc"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 14), libreadline-dev, mpi-default-bin, mpi-default-dev, libhmsbeagle-dev, autoconf-archive, pkgconf"
+    "debhelper-compat (= 14), autoconf-archive, libhmsbeagle-dev, libreadline-dev, mpi-default-bin, mpi-default-dev, pkgconf"
   ],
   "Checksums-Sha256": [
-    "cd390ebbe8b928a976c57fab5d4b203b4725b07f8d599e811d37e68b266bdadf 2198 mrbayes_3.2.7a-8.dsc 3eed2e3b1d9e46f265b6067a502a89732b6f430585d258b886e008e846ecc5c6 9819346 mrbayes_3.2.7a.orig.tar.gz 9747b71d1b8fdcd76c9e8d18878db7ca6cfe295789c1f1351b1526ede5a78e5d 7408 mrbayes_3.2.7a-8.debian.tar.xz"
+    "64f7d1b3f47248451a76bc205ebc84caf551f063d2eb51221f932b87108cbd0b 2191 mrbayes_3.2.9-2.dsc f5b359b4e8bd0c360d60878633f10de91dfe72b06e690e5078747a12d74ab37e 4844146 mrbayes_3.2.9.orig.tar.gz 005f0a06d5e3e31aaddb8f35ba5129323a12ed58e30de3f75bdd930b069b3979 9856 mrbayes_3.2.9-2.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/m/mrbayes"
   ],
   "Files": [
-    "3986491975471c00f61041db7071dd65 2198 mrbayes_3.2.7a-8.dsc 504236626ce9a2de1066a8520672f0cc 9819346 mrbayes_3.2.7a.orig.tar.gz 2267f1fe6300b0a4d1b8d9bd55450a42 7408 mrbayes_3.2.7a-8.debian.tar.xz"
+    "4b1a6fe53e0c0e3ec119c750a203beb2 2191 mrbayes_3.2.9-2.dsc 11105db39e4b6c5d7aab43dc92f9b879 4844146 mrbayes_3.2.9.orig.tar.gz a288490a948af0cbdd7f968b48035763 9856 mrbayes_3.2.9-2.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/med-team/mrbayes.git"
   ],
   "Version": [
-    "3.2.7a-8"
+    "3.2.9-2"
   ]
 }

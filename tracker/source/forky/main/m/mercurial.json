@@ -6,16 +6,16 @@
     "mercurial-common, mercurial"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 14), dh-sequence-python3, bash-completion, gettext, less \u003c!nocheck\u003e, netbase \u003c!nocheck\u003e, patchutils \u003c!nocheck\u003e, pybuild-plugin-pyproject, python3-all-dev, python3-docutils, python3-packaging \u003c!nocheck\u003e, python3-roman, python3-setuptools, python3-setuptools-scm, python3-venv \u003c!nocheck\u003e, rename \u003c!nocheck\u003e, unzip \u003c!nocheck\u003e, zip \u003c!nocheck\u003e"
+    "debhelper-compat (= 14), dh-sequence-python3, bash-completion, gettext, less \u003c!nocheck\u003e, netbase \u003c!nocheck\u003e, patchutils \u003c!nocheck\u003e, pybuild-plugin-pyproject, python3-all-dev, python3-docutils, python3-packaging \u003c!nocheck\u003e, python3-roman, python3-setuptools, python3-setuptools-scm, python3-venv \u003c!nocheck\u003e, python3-zstandard \u003c!nocheck\u003e, rename \u003c!nocheck\u003e, unzip \u003c!nocheck\u003e, zip \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "ed2d49637a8073cedb49bdbd363e284a8ad84b47686c4d7c3b1f12b553f257e2 2365 mercurial_7.2.4-2.dsc 85839e0f39e6cb893a88932aa36ef661759f3c5c5de4551ad26bd9df53cb71a2 9304061 mercurial_7.2.4.orig.tar.gz 08629fb9929026cfde1a6662dedab6ff24b644b5c1f8f36ba8fcd37e6c467601 56260 mercurial_7.2.4-2.debian.tar.xz"
+    "abc930bcf47c4448ce983841b7baecc2d93a685be00dd7214af29ba9bb16cc60 2952 mercurial_7.2.6-2.dsc 925cae0dda1a97406ef999e53c92a1d18ef375add42e2d35415bf48115a31799 9456543 mercurial_7.2.6.orig.tar.gz 40e555cf27795d6403730cbc1b109f1b01d228f5e36c249e764e18316ba59ea4 659 mercurial_7.2.6.orig.tar.gz.asc d3d9c468f0b973670c52483f1cd291d270431ebedad9d8debce750e7a2207b2b 57292 mercurial_7.2.6-2.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/m/mercurial"
   ],
   "Files": [
-    "df5b7cc8cc1f068a086527c7ce1752d6 2365 mercurial_7.2.4-2.dsc 625110ea71d1b872f1e3c59227842db5 9304061 mercurial_7.2.4.orig.tar.gz b93dbd647d541d5849a899087166e495 56260 mercurial_7.2.4-2.debian.tar.xz"
+    "b8c4bf5f992c9eab77c3c19881d5b349 2952 mercurial_7.2.6-2.dsc b6d9dab45715d2bd83155b41321261a3 9456543 mercurial_7.2.6.orig.tar.gz 73ea35de781ca04f36432a345b130d72 659 mercurial_7.2.6.orig.tar.gz.asc b30e8ea9d2947075d0b281705907bcd4 57292 mercurial_7.2.6-2.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -42,7 +42,10 @@
     "4.7.4"
   ],
   "Testsuite": [
-    "autopkgtest-pkg-pybuild"
+    "autopkgtest"
+  ],
+  "Testsuite-Triggers": [
+    "bzip2, bzr, clang-format, cvs, darcs, gcc, gettext, git, less, make, netbase, pylint, python3-dev, python3-docutils, python3-fuzzywuzzy, python3-packaging, python3-pygit2, python3-pygments, python3-subversion, python3-vcr, sqlite3, subversion, tzdata-legacy, unzip, zip"
   ],
   "Uploaders": [
     "Julien Cristau \u003cjcristau@debian.org\u003e,"
@@ -54,6 +57,6 @@
     "https://salsa.debian.org/python-team/packages/mercurial.git"
   ],
   "Version": [
-    "7.2.4-2"
+    "7.2.6-2"
   ]
 }

@@ -12,13 +12,13 @@
     "python3-breathe \u003c!nodoc\u003e, python3-sphinx \u003c!nodoc\u003e, python3-sphinx-rtd-theme \u003c!nodoc\u003e"
   ],
   "Checksums-Sha256": [
-    "866d7eb9e1ca59da0204bf839c1e97b4981d68fc28409600d61ec3b6f20b47de 3069 wireplumber_0.5.18-1.dsc 24e354acc86de423f26973d38d7cb67e2b0c6ef8cce7f7d3c4418960138623ee 702506 wireplumber_0.5.18.orig.tar.gz fe25cbd34cc65113cc212aa4d21a069d449e84677583b0ad4f1686ea29280add 13428 wireplumber_0.5.18-1.debian.tar.xz"
+    "914d9486541306f71e219264112e02347c3dd9811500d44651b3ed131a198483 3069 wireplumber_0.5.21-1.dsc 0dda5d2731eda080dcddde0367d17ef0d71194ad348e9ab2e6e4d8c3a29d7d31 724306 wireplumber_0.5.21.orig.tar.gz 30bf362b1e42f2a4d581774f1d302814414a702d9b85880ac77c696f6a8d2ec7 13484 wireplumber_0.5.21-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/w/wireplumber"
   ],
   "Files": [
-    "457430a9325d75f89457dc3b71a02a61 3069 wireplumber_0.5.18-1.dsc 8eff7234cafc6306e00011740f71d7f9 702506 wireplumber_0.5.18.orig.tar.gz ce174a4e99586ea1b3deb414fe4fe710 13428 wireplumber_0.5.18-1.debian.tar.xz"
+    "ee8ec0a23a9436b412dbc4cfd4112a71 3069 wireplumber_0.5.21-1.dsc b69f446d64babd328ad7f0bc27938ca3 724306 wireplumber_0.5.21.orig.tar.gz ea07a1fa8ddf999786efa7ca7f5fe050 13484 wireplumber_0.5.21-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/utopia-team/wireplumber.git"
   ],
   "Version": [
-    "0.5.18-1"
+    "0.5.21-1"
   ]
 }

@@ -1,0 +1,59 @@
+{
+  "Architecture": [
+    "amd64 arm64 all"
+  ],
+  "Binary": [
+    "xtds, xtds-data"
+  ],
+  "Build-Depends": [
+    "debhelper-compat (= 14), default-jdk-headless, gfortran, librsvg2-bin, meson (\u003e= 0.60), python3:any"
+  ],
+  "Checksums-Sha256": [
+    "cbe9ba8f9e5f0a06e1f0da4c4211b50b7c0b170db27ed6d17299f176616f22b9 2080 xtds_2.0.2+ds-1.dsc dd1c5c26c74af8519a0620002f1d44b01897a03fe80e4bcdbe231d18952947ee 12892560 xtds_2.0.2+ds.orig.tar.xz 173d5c950c7496882085a0f63cbe1798906ccbab9f8e041a6e4ac686556bdb91 5280 xtds_2.0.2+ds-1.debian.tar.xz"
+  ],
+  "Directory": [
+    "pool/main/x/xtds"
+  ],
+  "Files": [
+    "67aeccc7ab12ba1fc0ab2228467ae3b3 2080 xtds_2.0.2+ds-1.dsc bf2e0b0c49dbd39cfb861c81c5acbac5 12892560 xtds_2.0.2+ds.orig.tar.xz 51251f4956aeac1e29d6840dea1c1d84 5280 xtds_2.0.2+ds-1.debian.tar.xz"
+  ],
+  "Format": [
+    "3.0 (quilt)"
+  ],
+  "Homepage": [
+    "https://gitlab.com/labicb/xtds"
+  ],
+  "Maintainer": [
+    "Debian Science Maintainers \u003cdebian-science-maintainers@lists.alioth.debian.org\u003e"
+  ],
+  "Package": [
+    "xtds"
+  ],
+  "Package-List": [
+    "xtds deb science optional arch=amd64,arm64 xtds-data deb science optional arch=all"
+  ],
+  "Priority": [
+    "optional"
+  ],
+  "Section": [
+    "science"
+  ],
+  "Standards-Version": [
+    "4.7.4"
+  ],
+  "Testsuite": [
+    "autopkgtest"
+  ],
+  "Uploaders": [
+    "Cyril Richard \u003ccyril.richard@ube.fr\u003e"
+  ],
+  "Vcs-Browser": [
+    "https://salsa.debian.org/science-team/xtds"
+  ],
+  "Vcs-Git": [
+    "https://salsa.debian.org/science-team/xtds.git"
+  ],
+  "Version": [
+    "2.0.2+ds-1"
+  ]
+}

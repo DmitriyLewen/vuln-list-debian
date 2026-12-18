@@ -6,16 +6,16 @@
     "python3-jupyterlab-macaulay2"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-nodejs, dh-sequence-python3, jest, jupyter-core, jupyterlab, node-codemirror-lang-macaulay2, node-codemirror-language, node-duplicate-package-checker-webpack-plugin, pybuild-plugin-pyproject, python3-all, python3-hatch-nodejs-version, python3-hatchling"
+    "debhelper-compat (= 13), dh-nodejs, dh-sequence-python3, jest, jupyter-core, jupyterlab, node-codemirror-lang-macaulay2, node-duplicate-package-checker-webpack-plugin, node-lezer-common, pybuild-plugin-pyproject, python3-all, python3-hatch-nodejs-version, python3-hatchling"
   ],
   "Checksums-Sha256": [
-    "d3c91b26e4ed0503b15578c3ba99541f1dc11c01171d6b9fc827767a8fe1e3b8 2375 jupyterlab-macaulay2_0.3.0-1.dsc cf862ddb04a554d3bbb52881bc7f99036165df1668a862c132863051438bc6da 176294 jupyterlab-macaulay2_0.3.0.orig.tar.gz 4dd488ecef0f38f941d2e57c030bcdeff8e02a0e030ff135f796281027b9eff7 3512 jupyterlab-macaulay2_0.3.0-1.debian.tar.xz"
+    "9ea4e5b2e3f9e2f6a7b3350bf0c779b0e7dc89d7e7e8ceb7b50714c039e3f755 2368 jupyterlab-macaulay2_0.6.0-1.dsc 3af276e417519b15de8c24ba1521fdcaeffaf6e6d126d9b19e81f5e96aaf4420 186572 jupyterlab-macaulay2_0.6.0.orig.tar.gz aaef16c1f3e91ed8a4a8ddcb1f5b9e71c9c99436c3d78e5aa62c3709dc78cfed 3984 jupyterlab-macaulay2_0.6.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/j/jupyterlab-macaulay2"
   ],
   "Files": [
-    "07cf349dbec269ebd9e89eb7ee95e21f 2375 jupyterlab-macaulay2_0.3.0-1.dsc 9967947643c3596ae19de115965ba3d1 176294 jupyterlab-macaulay2_0.3.0.orig.tar.gz 85ee0e8cc00adf872ee294b49432a859 3512 jupyterlab-macaulay2_0.3.0-1.debian.tar.xz"
+    "f4ae9b4a99641d72bd686a26acc7ac25 2368 jupyterlab-macaulay2_0.6.0-1.dsc 17857c1a65a2a566fbe9d71c2ec92539 186572 jupyterlab-macaulay2_0.6.0.orig.tar.gz 665c55db1cb2574f92ade767665748e0 3984 jupyterlab-macaulay2_0.6.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/math-team/jupyterlab-macaulay2.git"
   ],
   "Version": [
-    "0.3.0-1"
+    "0.6.0-1"
   ]
 }

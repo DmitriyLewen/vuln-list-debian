@@ -6,19 +6,28 @@
     "golang-github-in-toto-go-witness-dev"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-sequence-golang, golang-any, golang-github-cyclonedx-cyclonedx-go-dev, golang-github-digitorus-pkcs7-dev, golang-github-digitorus-timestamp-dev, golang-github-edwarnicke-gitoid-dev, golang-github-fkautz-omnitrail-go-dev, golang-github-gabriel-vasile-mimetype-dev, golang-github-gitleaks-gitleaks-dev, golang-github-go-git-go-git-dev, golang-github-go-jose-go-jose-dev, golang-github-gobwas-glob-dev, golang-github-in-toto-archivista-dev \u003c!pkg.golang-github-in-toto-go-witness.no-archivista\u003e, golang-github-in-toto-attestation-dev, golang-github-invopop-jsonschema-dev, golang-github-jellydator-ttlcache-dev, golang-github-mattn-go-isatty-dev, golang-github-mitchellh-go-homedir-dev, golang-github-open-policy-agent-opa-dev, golang-github-openvex-go-vex-dev, golang-github-owenrumney-go-sarif-dev, golang-github-sigstore-fulcio-dev, golang-github-sigstore-sigstore-dev, golang-github-smallstep-crypto-dev, golang-github-spdx-tools-golang-dev, golang-github-spiffe-go-spiffe-dev, golang-golang-x-sys-dev, golang-google-api-dev (\u003e\u003e 0.276.0~), golang-google-cloud-dev (\u003e\u003e 0.115.0~), golang-google-grpc-dev, golang-gopkg-square-go-jose.v2-dev (\u003e\u003e 2.6.3-4~), golang-gopkg-yaml.v3-dev, golang-k8s-sigs-structured-merge-diff-dev"
+    "debhelper-compat (= 14), dh-sequence-golang, golang-any, golang-github-aws-aws-sdk-go-v2-dev, golang-github-cilium-ebpf-dev, golang-github-cyclonedx-cyclonedx-go-dev, golang-github-digitorus-pkcs7-dev, golang-github-digitorus-timestamp-dev, golang-github-edwarnicke-gitoid-dev, golang-github-fkautz-omnitrail-go-dev, golang-github-gabriel-vasile-mimetype-dev, golang-github-gitleaks-gitleaks-dev, golang-github-go-git-go-git-dev, golang-github-go-jose-go-jose-dev, golang-github-gobwas-glob-dev, golang-github-google-go-containerregistry-dev, golang-github-in-toto-archivista-dev \u003c!pkg.golang-github-in-toto-go-witness.no-archivista\u003e, golang-github-in-toto-attestation-dev, golang-github-invopop-jsonschema-dev, golang-github-jellydator-ttlcache-dev, golang-github-mattn-go-isatty-dev, golang-github-mitchellh-go-homedir-dev, golang-github-open-policy-agent-opa-dev, golang-github-openvex-go-vex-dev, golang-github-owenrumney-go-sarif-dev, golang-github-secure-systems-lab-go-securesystemslib-dev, golang-github-sigstore-fulcio-dev, golang-github-sigstore-sigstore-dev, golang-github-smallstep-crypto-dev, golang-github-spdx-tools-golang-dev, golang-github-spf13-viper-dev, golang-github-spiffe-go-spiffe-dev, golang-github-stretchr-testify-dev, golang-golang-x-mod-dev, golang-golang-x-sys-dev, golang-google-api-dev (\u003e\u003e 0.276.0~), golang-google-cloud-dev (\u003e\u003e 0.115.0~), golang-google-grpc-dev, golang-google-protobuf-dev, golang-gopkg-yaml.v3-dev, golang-k8s-api-dev, golang-k8s-apimachinery-dev, golang-k8s-client-go-dev"
   ],
   "Checksums-Sha256": [
-    "acc3bd9d89f01e77e06a3cde9aceb17e90217ec41fe086bfc858cce4e65f8571 3524 golang-github-in-toto-go-witness_0.10.0-3.dsc a72746ff7decee705558fde91ec4047217d085e1744b8b1a0a328d88989eac9e 256532 golang-github-in-toto-go-witness_0.10.0.orig.tar.xz 71ec77f00154648297fc946f01f50a9b7cfb09db53ad3f46d169e9c14dc36685 4700 golang-github-in-toto-go-witness_0.10.0-3.debian.tar.xz"
+    "d56ff751c5fd1e09f3e84de1fea1b97b91469287650a943cc8032d055d6203b4 4070 golang-github-in-toto-go-witness_0.12.0-3.dsc 2696d62f4699d0cab6d851b032d8d491ccdbc9de6d04f28ec6e9a73c9ab3a746 382920 golang-github-in-toto-go-witness_0.12.0.orig.tar.xz d04f80d38183544c65488a88a67c72a159d68e810afa59c38510d2b4a7496e2b 4324 golang-github-in-toto-go-witness_0.12.0-3.debian.tar.xz"
+  ],
+  "Dgit": [
+    "dae57a167c3864b02aca9d585aa281dcd34de27e debian archive/debian/0.12.0-3 https://git.dgit.debian.org/golang-github-in-toto-go-witness"
   ],
   "Directory": [
     "pool/main/g/golang-github-in-toto-go-witness"
   ],
   "Files": [
-    "b67111e1e41f10a3b21a91d7c607f4ff 3524 golang-github-in-toto-go-witness_0.10.0-3.dsc ca82c5d63746811e21374617b375c0ab 256532 golang-github-in-toto-go-witness_0.10.0.orig.tar.xz ba5f6a6059c5069253ba587bf44837d7 4700 golang-github-in-toto-go-witness_0.10.0-3.debian.tar.xz"
+    "a2d4bdff68ce56dccb4be1846154e492 4070 golang-github-in-toto-go-witness_0.12.0-3.dsc 51dc95051a9ecdbec426cb5c34ebdc8c 382920 golang-github-in-toto-go-witness_0.12.0.orig.tar.xz 59b7044d1f0c9879f7b05cc88193b520 4324 golang-github-in-toto-go-witness_0.12.0-3.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
+  ],
+  "Git-Tag-Info": [
+    "tag=804a1b1c7ee9a05dcfe5fd5624c23efa13dd6678 fp=a3cc9c870b9d310abad4cf2f51722b08fe4745a2"
+  ],
+  "Git-Tag-Tagger": [
+    "Simon Josefsson \u003csimon@josefsson.org\u003e"
   ],
   "Go-Import-Path": [
     "github.com/in-toto/go-witness"
@@ -57,6 +66,6 @@
     "https://salsa.debian.org/go-team/packages/golang-github-in-toto-go-witness.git"
   ],
   "Version": [
-    "0.10.0-3"
+    "0.12.0-3"
   ]
 }

@@ -6,16 +6,16 @@
     "openstack-pkg-tools, python3-pkgos"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 12), devscripts, dh-python, git, jq, libdistro-info-perl, python3-all, python3-cliff, python3-debian, python3-oslo.config, python3-pbr, python3-requests, python3-stestr, python3-wheel"
+    "debhelper-compat (= 12), devscripts, dh-python, git, jq, libdistro-info-perl, python3-all, python3-cliff, python3-debian, python3-jenkins, python3-oslo.config, python3-pbr, python3-requests, python3-stestr, python3-wheel"
   ],
   "Checksums-Sha256": [
-    "0fc6bfd50f54245f2af2a0cb31069d1be42371a2c159f573713e8fb4ea096e28 2095 openstack-pkg-tools_158.dsc 0e4dbb8c40ed86dc4543faed6d428e3bcb2e134ad327a6a8d80bb6775e17494d 189516 openstack-pkg-tools_158.tar.xz"
+    "0027dcb322794f0000bc588cba67afc02c681df165e1abe30da935031057dbd4 2112 openstack-pkg-tools_163.dsc d87ceed8b5574014c270955e1fb03ad61ea4f6479e294e18f45dbe41fefbf968 208876 openstack-pkg-tools_163.tar.xz"
   ],
   "Directory": [
     "pool/main/o/openstack-pkg-tools"
   ],
   "Files": [
-    "aac4cda663d83ac2e4f54de413515c4b 2095 openstack-pkg-tools_158.dsc ab845fa3ac393456d117e7c613800535 189516 openstack-pkg-tools_158.tar.xz"
+    "a62f90c0d1fca3e15f343f4518402bd8 2112 openstack-pkg-tools_163.dsc 5d723781626c726137f95ac1d37e155d 208876 openstack-pkg-tools_163.tar.xz"
   ],
   "Format": [
     "3.0 (native)"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/openstack-team/debian/openstack-pkg-tools.git"
   ],
   "Version": [
-    "158"
+    "163"
   ]
 }

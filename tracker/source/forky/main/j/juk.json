@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), dh-sequence-kf6, cmake (\u003e= 3.16~), extra-cmake-modules (\u003e= 5.240.0~), gettext, libkf6completion-dev (\u003e= 5.240.0~), libkf6config-dev (\u003e= 5.240.0~), libkf6coreaddons-dev (\u003e= 5.240.0~), libkf6crash-dev (\u003e= 5.240.0~), libkf6dbusaddons-dev (\u003e= 5.240.0~), libkf6doctools-dev (\u003e= 5.240.0~), libkf6globalaccel-dev (\u003e= 5.240.0~), libkf6i18n-dev (\u003e= 5.240.0~), libkf6iconthemes-dev (\u003e= 5.240.0~), libkf6jobwidgets-dev (\u003e= 5.240.0~), libkf6kio-dev (\u003e= 5.240.0~), libkf6notifications-dev (\u003e= 5.240.0~), libkf6statusnotifieritem-dev (\u003e= 5.240.0~), libkf6textwidgets-dev (\u003e= 5.240.0~), libkf6wallet-dev (\u003e= 5.240.0~), libkf6widgetsaddons-dev (\u003e= 5.240.0~), libkf6windowsystem-dev (\u003e= 5.240.0~), libkf6xmlgui-dev (\u003e= 5.240.0~), libopusfile-dev, libtag-dev (\u003e= 1.6), pkgconf, qt6-base-dev, qt6-svg-dev, qt6-multimedia-dev"
   ],
   "Checksums-Sha256": [
-    "479a160f7ec991ef438e4fa5eb84cc28be77286166d71a5550bee8f7e00bd4c3 2970 juk_26.08.1-1.dsc aedbb4558959a4fb6e854461ed47afa84ca07726423c9a223f8eac3b339af816 1941832 juk_26.08.1.orig.tar.xz 61ef020bbed9ee0477ce82e03cab347a36b59dd01e8b08412dc39ce0a5267ae8 833 juk_26.08.1.orig.tar.xz.asc d8870ec73fe601fb24b576400d117e5753610eaa8863dbf5c4c947afd4976223 18764 juk_26.08.1-1.debian.tar.xz"
+    "4feb212204c77b58f8b587907a7d849831395bd0199ce1580afdd256d8d40336 2970 juk_26.12.0-1.dsc 122a0d7ba69c46137a7a7c854075452223103af2a938206f975917ad0f20ab3b 1963356 juk_26.12.0.orig.tar.xz 37eec9f93a706f45e04b0189406e26bfcb32fadcf1c40e88b07ddb731f9fc6ba 833 juk_26.12.0.orig.tar.xz.asc 518434f7de156fce8dcfe71abcc61058b068ab8092277ec8d2e0318d9c20522f 18792 juk_26.12.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/j/juk"
   ],
   "Files": [
-    "4b8e436133100a6ef87d25ab2376be5d 2970 juk_26.08.1-1.dsc 9c5b3a3710447f811412c8246f5d7169 1941832 juk_26.08.1.orig.tar.xz 38709c794681b848ecac3a0403e4fdd5 833 juk_26.08.1.orig.tar.xz.asc 15076618f7dc7aec475ad37dbc0aa9b2 18764 juk_26.08.1-1.debian.tar.xz"
+    "f102467b5a59f2c5d74914bcffbb7950 2970 juk_26.12.0-1.dsc 325d3732d395b3bc7e060ae3fa297c22 1963356 juk_26.12.0.orig.tar.xz 44986f62d8bc088e5867fcc9d4a7e1a4 833 juk_26.12.0.orig.tar.xz.asc a4f8fc36fc747543175f4aec9c22a3d2 18792 juk_26.12.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/qt-kde-team/kde/juk.git"
   ],
   "Version": [
-    "4:26.08.1-1"
+    "4:26.12.0-1"
   ]
 }

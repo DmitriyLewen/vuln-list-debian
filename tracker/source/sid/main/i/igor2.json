@@ -9,13 +9,13 @@
     "debhelper-compat (= 14), dh-sequence-python3, dh-sequence-single-binary, pybuild-plugin-pyproject, python3-all, python3-matplotlib \u003c!nocheck\u003e, python3-numpy, python3-pytest \u003c!nocheck\u003e, python3-setuptools, python3-setuptools-scm"
   ],
   "Checksums-Sha256": [
-    "01726d0cbf6558c2c9760ed7fc36cb6191237ee32288fd4860ac02d1f83dd049 2161 igor2_0.5.9-4.dsc da872d001e3b6fd9f8169624abfa6baf6db27cbcd4338295c7c42e7306a9386a 57110 igor2_0.5.9.orig.tar.gz 321cd870c6029124560b88807ea044ec921c7dc149b10b060cb52e081e0ffbd6 3172 igor2_0.5.9-4.debian.tar.xz"
+    "2f27924239dad9ebb994b20913beac6e1a7c349814e7bce6497a9d35579f9107 2146 igor2_0.5.16-2.dsc 4a4c1fe91f70a91f29fb7f966cedb35eacfa679090914289de79b50408c1538a 154095 igor2_0.5.16.orig.tar.gz 8d1e08a04a518b502451d5d005f5597cd477b6bfc72ec50d1f63f7067bf29c4e 4728 igor2_0.5.16-2.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/i/igor2"
   ],
   "Files": [
-    "9bb388504b15a46e3e8302ed5d910562 2161 igor2_0.5.9-4.dsc d4338cc39b9624794a783cdf23e4bf1d 57110 igor2_0.5.9.orig.tar.gz cfb210867dcf4abae8b8aa0c53541985 3172 igor2_0.5.9-4.debian.tar.xz"
+    "e3e5442d7ce99659d0cdaa0993e66b3d 2146 igor2_0.5.16-2.dsc 0bf53acf56ed5972ee18b858d5a8f2a4 154095 igor2_0.5.16.orig.tar.gz ac6617313ce3a7aafdbde8bbf0173781 4728 igor2_0.5.16-2.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/python-team/packages/igor2.git"
   ],
   "Version": [
-    "0.5.9-4"
+    "0.5.16-2"
   ]
 }

@@ -6,16 +6,16 @@
     "python3-scikit-build-core"
   ],
   "Build-Depends": [
-    "cmake \u003c!nocheck\u003e, debhelper-compat (= 13), dh-sequence-python3, pybind11-dev \u003c!nocheck\u003e, pybuild-plugin-pyproject, python3-all-dev, python3-cattr \u003c!nocheck\u003e, python3-fastjsonschema \u003c!nocheck\u003e, python3-hatch-fancy-pypi-readme \u003c!nocheck\u003e, python3-hatch-vcs, python3-hatchling, python3-numpy \u003c!nocheck\u003e, python3-pyproject-metadata \u003c!nocheck\u003e, python3-pytest \u003c!nocheck\u003e, python3-pytest-subprocess \u003c!nocheck\u003e, python3-pytest-xdist \u003c!nocheck\u003e, python3-setuptools \u003c!nocheck\u003e, python3-setuptools-scm \u003c!nocheck\u003e, python3-validate-pyproject \u003c!nocheck\u003e, python3-venv \u003c!nocheck\u003e, python3-virtualenv \u003c!nocheck\u003e"
+    "debhelper-compat (= 14), dh-sequence-python3, cmake \u003c!nocheck\u003e, pybuild-plugin-pyproject, python3-all, python3-all-dev \u003c!nocheck\u003e, python3-cattr \u003c!nocheck\u003e, python3-fastjsonschema \u003c!nocheck\u003e, python3-hatch-fancy-pypi-readme \u003c!nocheck\u003e, python3-hatch-vcs, python3-hatchling, python3-numpy \u003c!nocheck\u003e, python3-packaging \u003c!nocheck\u003e, python3-pathspec \u003c!nocheck\u003e, python3-pybind11 \u003c!nocheck\u003e, python3-pyproject-metadata \u003c!nocheck\u003e, python3-pytest \u003c!nocheck\u003e, python3-pytest-subprocess \u003c!nocheck\u003e, python3-pytest-xdist \u003c!nocheck\u003e, python3-setuptools \u003c!nocheck\u003e, python3-setuptools-scm \u003c!nocheck\u003e, python3-validate-pyproject \u003c!nocheck\u003e, python3-venv \u003c!nocheck\u003e, python3-virtualenv \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "7af84bdac5a6e418366ddf38b3d97186a7381ffd3f71979a4a4028c1389f5fe7 2686 scikit-build-core_0.12.2-1.dsc a938e333126d51b40007c715b833e1cbf28059655a37aac85e158d9578ead113 317113 scikit-build-core_0.12.2.orig.tar.gz 81b28feac35249215ac274137855fdc955d67bcc76faf2d0f9b660dea8d961b3 6036 scikit-build-core_0.12.2-1.debian.tar.xz"
+    "f568ef4abc432c4ac08bc01a4531fcca1dd8ab7526ca16ebd88efb59784cbb48 2136 scikit-build-core_1.2.0-1.dsc c79f3db7061f15afedd61fc9b0a3334fdfcfe99929b308f42b1f1e72c8c09f4e 562551 scikit-build-core_1.2.0.orig.tar.gz 3e1d2295a466f83f0a0b07a3f696f3e0c7d4ea9c672106b739f154aafe2c1438 4764 scikit-build-core_1.2.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/s/scikit-build-core"
   ],
   "Files": [
-    "8c888ed45e55243c0626a5b36a081e8e 2686 scikit-build-core_0.12.2-1.dsc a4cf39302b3ba13b152c3ec85edb73a2 317113 scikit-build-core_0.12.2.orig.tar.gz 37a383680f01b2586b3e761af33a13b4 6036 scikit-build-core_0.12.2-1.debian.tar.xz"
+    "599da17023ac7472fe5c4b084588db09 2136 scikit-build-core_1.2.0-1.dsc 655514b339988a73e78458fb000878c2 562551 scikit-build-core_1.2.0.orig.tar.gz 75813d48ddde53cc31b2e72d1ae76cfb 4764 scikit-build-core_1.2.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/python-team/packages/scikit-build-core.git"
   ],
   "Version": [
-    "0.12.2-1"
+    "1.2.0-1"
   ]
 }

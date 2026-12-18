@@ -12,13 +12,13 @@
     "libjs-jquery"
   ],
   "Checksums-Sha256": [
-    "2a315a609f90054e5293cadd85e67f1ba2c3ec7503635b9ca73be0a3da3c8a7f 2790 python-django_5.2.17-2.dsc 9d4d93be539a18ab80d058eb515900e10951e04c537c5a6b394fc49528d3251f 10889740 python-django_5.2.17.orig.tar.gz b4481d5b6e67bababceb6650e7211f844f7e6a3f3136f7a7278e7b851b66cbf4 43036 python-django_5.2.17-2.debian.tar.xz"
+    "e7b3e8988353d555eda7f086adbc4474af8f0e18f3dabe5057c68b8aa9522779 2790 python-django_5.2.20-1.dsc 37a2895b4039ad388ffc8fb62603aba497b0c2fe884eb40ead3e8ad7a3ccad57 10975285 python-django_5.2.20.orig.tar.gz 957b9fabb19d7c823732e9b1bfea275ce92bc830cd9db4e8e119288c58d0db05 46044 python-django_5.2.20-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/p/python-django"
   ],
   "Files": [
-    "2db3efd59c4b6fa76926b29f2c1cbf9b 2790 python-django_5.2.17-2.dsc d3e9f9ca5c6d7d044a97675def960297 10889740 python-django_5.2.17.orig.tar.gz 267c12b7e7b095943ae8c8efe50d5fe7 43036 python-django_5.2.17-2.debian.tar.xz"
+    "920f4b47aca7173781a82292de9d3860 2790 python-django_5.2.20-1.dsc e866ee5b5b34aa26613aa1021589a2fe 10975285 python-django_5.2.20.orig.tar.gz de4ed48961c383043846a00bb54bef9d 46044 python-django_5.2.20-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/python-team/packages/python-django.git"
   ],
   "Version": [
-    "3:5.2.17-2"
+    "3:5.2.20-1"
   ]
 }

@@ -6,16 +6,16 @@
     "witr"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-sequence-golang, golang-any, golang-github-spf13-cobra-dev, golang-github-charmbracelet-bubbles-dev, golang-github-charmbracelet-bubbletea-dev, golang-github-charmbracelet-lipgloss-dev, golang-github-muesli-reflow-dev"
+    "debhelper-compat (= 13), dh-sequence-golang, golang-go:native, golang-github-spf13-cobra-dev, golang-github-charmbracelet-bubbles-dev, golang-github-charmbracelet-bubbletea-dev, golang-github-charmbracelet-lipgloss-dev, golang-github-muesli-reflow-dev, golang-github-godbus-dbus-dev, golang-github-coreos-go-systemd-dev"
   ],
   "Checksums-Sha256": [
-    "5220d0403d1501b291b6e9086779c8625416bfd0f347fc317cb4a1b38cfdb053 2193 witr_0.3.1+ds-1.dsc 78184e4c7f26b4eedfc36adc973b43f0df879c38138aea535b1d421ed390746e 100268 witr_0.3.1+ds.orig.tar.xz 6ac241aec93a141119b5cfb9e61d297aa6542b5a210ea9f9c4c7d57cd15ef71b 3672 witr_0.3.1+ds-1.debian.tar.xz"
+    "23db60eca54dc6cba27936b75df86cce652b66404a85ebd5df5c6883fd98e38f 2267 witr_0.3.4+ds-2.dsc f624fa6fc5f1e6a682b99757d0bfdb09428477141f44821616c2600cbc41f7ac 423424 witr_0.3.4+ds.orig.tar.xz 8f387c949622552a9942f055e521362773e8bb490e7f91dab172a40710b577a5 4188 witr_0.3.4+ds-2.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/w/witr"
   ],
   "Files": [
-    "36c1cc97164c57d2abb60b0c56c2b154 2193 witr_0.3.1+ds-1.dsc 0ca521aeb6e01a3f0be932522d9f334c 100268 witr_0.3.1+ds.orig.tar.xz 73cc02948278ce3382c27776955c8f08 3672 witr_0.3.1+ds-1.debian.tar.xz"
+    "ccbce7a9dc6eec53f87dd8d249298722 2267 witr_0.3.4+ds-2.dsc 17f48d28433f54f926153fb77b91f345 423424 witr_0.3.4+ds.orig.tar.xz e4f95bd648efe8ef147cdf31db6b4481 4188 witr_0.3.4+ds-2.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/go-team/packages/witr.git"
   ],
   "Version": [
-    "0.3.1+ds-1"
+    "0.3.4+ds-2"
   ]
 }

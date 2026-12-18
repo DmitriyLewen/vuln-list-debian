@@ -9,13 +9,13 @@
     "debhelper-compat (= 14), dh-sequence-golang, dh-sequence-single-binary, dpkg-build-api (= 1), golang-1.26, golang-codeberg-git-pages-go-redirects-dev, golang-github-google-uuid-dev, golang-github-klauspost-compress-dev, golang-github-spf13-pflag-dev, golang-golang-x-net-dev"
   ],
   "Checksums-Sha256": [
-    "b37e9babc9e8f23b26fd50baf4f8a3542b2a331d5a9e683501b959c4ecdffdf1 1625 git-pages-cli_1.12.1-1.dsc a25aa5dbc15208c65326e71876aea46007eb908e67e8804f397d5d640a701435 14712 git-pages-cli_1.12.1.orig.tar.xz fe98e7ca14a929181bc0ce56acfa08e22fc40ff79c01a99784d7f8d52392aeff 2180 git-pages-cli_1.12.1-1.debian.tar.xz"
+    "3badc4548e6927e26c34082858f3683679cb353960ce3ef4ee07feb43ddaecc1 1625 git-pages-cli_1.13.2-1.dsc 8bd3116128979edb80670192f10aa41a69dd6d5f245414211c48a593569b3b5f 16520 git-pages-cli_1.13.2.orig.tar.xz 393a9f82780b1e9ef9843cd905167ce33f7cf3814b92faf0f50025cfac090077 2208 git-pages-cli_1.13.2-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/g/git-pages-cli"
   ],
   "Files": [
-    "08b2b7c73fc1997e0b72e577cd6767a4 1625 git-pages-cli_1.12.1-1.dsc efe68edbe74083a25b7886f96966d7f9 14712 git-pages-cli_1.12.1.orig.tar.xz a02af75624f7e2e6c646836ad986426b 2180 git-pages-cli_1.12.1-1.debian.tar.xz"
+    "2c3a4f341ac9e8509569fd17a0fe0cb3 1625 git-pages-cli_1.13.2-1.dsc 5a215dd29de0cb955ce959ef2bcef0db 16520 git-pages-cli_1.13.2.orig.tar.xz 73f88dc2c1b239f8ec8f75e8c1045095 2208 git-pages-cli_1.13.2-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -54,6 +54,6 @@
     "https://forgejo.debian.net/git-pages/git-pages-cli"
   ],
   "Version": [
-    "1.12.1-1"
+    "1.13.2-1"
   ]
 }

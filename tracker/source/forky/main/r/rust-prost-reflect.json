@@ -12,13 +12,13 @@
     "cargo:native \u003c!nocheck\u003e, rustc:native (\u003e= 1.82.0) \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-prost-0.14+default-dev \u003c!nocheck\u003e, librust-prost-types-0.14+default-dev \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "9f9a17212bcc0ae1efd10989548ff8dfbfcbe850ebbea871ee7f1195036730eb 2067 rust-prost-reflect_0.16.5-1.dsc 01b80ea363c31af2de2b92e3c07ed1156628f7838c4afb4df75ee78a37fedbd1 116826 rust-prost-reflect_0.16.5.orig.tar.gz 260b910627fb2f2298c5d0d347c634858a654340a7cc18a1f14a25e232089c8e 3800 rust-prost-reflect_0.16.5-1.debian.tar.xz"
+    "c5a095886757c32c1f0f40b43be22b01c919a7de0f304ac88990f2a5da795dc7 2672 rust-prost-reflect_0.16.5-3.dsc 01b80ea363c31af2de2b92e3c07ed1156628f7838c4afb4df75ee78a37fedbd1 116826 rust-prost-reflect_0.16.5.orig.tar.gz 88e60dc3ac98d118af192d77f8b207f52d6a24808cb0f511fb5cad834963f1ca 3852 rust-prost-reflect_0.16.5-3.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/rust-prost-reflect"
   ],
   "Files": [
-    "6e41ebf768416c41502aaa35ec6df8d1 2067 rust-prost-reflect_0.16.5-1.dsc 8cf4acb7eb245f808888ff288d9f125c 116826 rust-prost-reflect_0.16.5.orig.tar.gz e13065377fbd3d35e79fe55a33c2248f 3800 rust-prost-reflect_0.16.5-1.debian.tar.xz"
+    "ce98968a63719b69c45e639e51de76d6 2672 rust-prost-reflect_0.16.5-3.dsc 8cf4acb7eb245f808888ff288d9f125c 116826 rust-prost-reflect_0.16.5.orig.tar.gz edb54c205a34df854b203d41d9cd724d 3852 rust-prost-reflect_0.16.5-3.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/rust-team/debcargo-conf.git [src/prost-reflect]"
   ],
   "Version": [
-    "0.16.5-1"
+    "0.16.5-3"
   ]
 }

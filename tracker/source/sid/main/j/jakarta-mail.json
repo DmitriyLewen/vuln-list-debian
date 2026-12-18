@@ -6,22 +6,22 @@
     "libjakarta-mail-java"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), default-jdk, javahelper, junit4, libjakarta-activation-java, libbuild-helper-maven-plugin-java, libmaven-bundle-plugin-java (\u003e= 2.3.7-2~), libmaven-dependency-plugin-java, libmaven-install-plugin-java, libmaven-source-plugin-java (\u003e= 2.1), maven-debian-helper (\u003e= 1.6.7)"
+    "debhelper-compat (= 13), default-jdk, junit4, libeclipse-angus-activation-java, libbuild-helper-maven-plugin-java, libmaven-bundle-plugin-java (\u003e= 2.3.7-2~), maven-debian-helper (\u003e= 1.6.7)"
   ],
   "Checksums-Sha256": [
-    "5bce9335f1389ed32b03b54e04ebbc25293ed864045fda1e18c4a68f0a73cf66 2272 jakarta-mail_2.0.0-2.dsc 5fcffdff37cb7102eca2af2a06ee84ab6d38beba652c5b914de0b7e6eff3241b 660648 jakarta-mail_2.0.0.orig.tar.xz 1611a00180b8280a31643a145597ef9cae8923158f39982af6b7a86d0af04aaf 11760 jakarta-mail_2.0.0-2.debian.tar.xz"
+    "4609d8e93d2ad90ffea3a102f9591bc52041f57ae595d984f2895979a1698357 2166 jakarta-mail_2.1.5-1.dsc bca907986f00d0f41421ea7128766e27b37bbb7062f36b1886980d56440c5702 286468 jakarta-mail_2.1.5.orig.tar.xz 42300ad409605cc11a3ddce94a5ca0588f0a0a7fbb9192d3b61b819105b61908 14072 jakarta-mail_2.1.5-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/j/jakarta-mail"
   ],
   "Files": [
-    "2d1abda14e233580e5cbd600e54d190e 2272 jakarta-mail_2.0.0-2.dsc 63f9067d781a59bde9be87825e706cb4 660648 jakarta-mail_2.0.0.orig.tar.xz a89f971a32924e011a521c8a01e11f3e 11760 jakarta-mail_2.0.0-2.debian.tar.xz"
+    "a07235fe2b026b47f31e62e0af063ab6 2166 jakarta-mail_2.1.5-1.dsc 698bd052bdf9f3b5d1891de6102d27c1 286468 jakarta-mail_2.1.5.orig.tar.xz eddd0f109dbe8edcc44355c43ad86462 14072 jakarta-mail_2.1.5-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Homepage": [
-    "https://eclipse-ee4j.github.io/mail/"
+    "https://jakartaee.github.io/mail-api/"
   ],
   "Maintainer": [
     "Debian Java Maintainers \u003cpkg-java-maintainers@lists.alioth.debian.org\u003e"
@@ -39,7 +39,7 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.5.0"
+    "4.7.4"
   ],
   "Uploaders": [
     "Emmanuel Bourg \u003cebourg@apache.org\u003e"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/java-team/jakarta-mail.git"
   ],
   "Version": [
-    "2.0.0-2"
+    "2.1.5-1"
   ]
 }

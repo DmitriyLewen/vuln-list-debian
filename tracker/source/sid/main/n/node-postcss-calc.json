@@ -1,0 +1,71 @@
+{
+  "Architecture": [
+    "all"
+  ],
+  "Binary": [
+    "node-postcss-calc"
+  ],
+  "Build-Depends": [
+    "debhelper-compat (= 14), dh-nodejs, dh-sequence-nodejs-no-lerna, dh-sequence-single-binary"
+  ],
+  "Build-Depends-Indep": [
+    "node-csstools-css-calc \u003c!nocheck\u003e, node-csstools-css-tokenizer \u003c!nocheck\u003e, node-postcss \u003c!nocheck\u003e"
+  ],
+  "Checksums-Sha256": [
+    "976ca81e82429cfced80f73478764524141a19777fa5c26b9c575948ae5f2cf6 2575 node-postcss-calc_11.3.0+dfsg-1.dsc 8cc155011bb25bebd2e6b4acaf14e2b1689617ea804ba992de3ca2b1bae86fa8 202768 node-postcss-calc_11.3.0+dfsg.orig.tar.xz 575cc9aecec8234206cf4faf7326bd3baf650518bf45bb20566486a72568fb36 3688 node-postcss-calc_11.3.0+dfsg-1.debian.tar.xz"
+  ],
+  "Dgit": [
+    "c4e110ca10161f73a84144a2fdeb767a2afa2df0 debian archive/debian/11.3.0+dfsg-1 https://git.dgit.debian.org/node-postcss-calc"
+  ],
+  "Directory": [
+    "pool/main/n/node-postcss-calc"
+  ],
+  "Files": [
+    "daab308e27b6fdca624c90d7f7e93cae 2575 node-postcss-calc_11.3.0+dfsg-1.dsc 3d5965c52c7ebed37ca0ce4586dbfcc1 202768 node-postcss-calc_11.3.0+dfsg.orig.tar.xz 4fc040fd4535625d2fb158c51ebc3f11 3688 node-postcss-calc_11.3.0+dfsg-1.debian.tar.xz"
+  ],
+  "Format": [
+    "3.0 (quilt)"
+  ],
+  "Git-Tag-Info": [
+    "tag=53e00bd20b207d6f5013c6b21381e3e3dfbbd43e fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
+  ],
+  "Git-Tag-Tagger": [
+    "Edward Betts \u003cedward@4angle.com\u003e"
+  ],
+  "Homepage": [
+    "https://github.com/postcss/postcss-calc"
+  ],
+  "Maintainer": [
+    "Home Assistant Team \u003cteam+homeassistant@tracker.debian.org\u003e"
+  ],
+  "Package": [
+    "node-postcss-calc"
+  ],
+  "Package-List": [
+    "node-postcss-calc deb javascript optional arch=all"
+  ],
+  "Priority": [
+    "optional"
+  ],
+  "Section": [
+    "javascript"
+  ],
+  "Standards-Version": [
+    "4.7.4"
+  ],
+  "Testsuite": [
+    "autopkgtest-pkg-nodejs"
+  ],
+  "Uploaders": [
+    "Edward Betts \u003cedward@4angle.com\u003e"
+  ],
+  "Vcs-Browser": [
+    "https://salsa.debian.org/homeassistant-team/js/node-postcss-calc"
+  ],
+  "Vcs-Git": [
+    "https://salsa.debian.org/homeassistant-team/js/node-postcss-calc.git"
+  ],
+  "Version": [
+    "11.3.0+dfsg-1"
+  ]
+}

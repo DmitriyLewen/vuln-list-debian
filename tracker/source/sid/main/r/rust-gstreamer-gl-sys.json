@@ -12,13 +12,13 @@
     "cargo:native \u003c!nocheck\u003e, rustc:native (\u003e= 1.92) \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-glib-sys-0.22+default-dev \u003c!nocheck\u003e, librust-gobject-sys-0.22+default-dev \u003c!nocheck\u003e, librust-gstreamer-base-sys-0.25+default-dev \u003c!nocheck\u003e, librust-gstreamer-sys-0.25+default-dev \u003c!nocheck\u003e, librust-gstreamer-video-sys-0.25+default-dev \u003c!nocheck\u003e, librust-libc-0.2+default-dev \u003c!nocheck\u003e, librust-system-deps-9+default-dev \u003c!nocheck\u003e, libgstreamer-plugins-base1.0-dev (\u003e= 1.28) \u003c!nocheck\u003e, libgstreamer1.0-dev (\u003e= 1.28) \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "4136799cd88e1bcb75af92c97c0ae43432be2a1273d8e1735efdd093617527fd 2809 rust-gstreamer-gl-sys_0.25.4-1.dsc f533eaf84f0155f105cadddc61e4191e933bd9cf784dcb121dc503ecefc0bc9e 57485 rust-gstreamer-gl-sys_0.25.4.orig.tar.gz 0c7cebda0f89c3402de6da3e6f92523e537df8af5104a44b0d95881dae13ff12 3916 rust-gstreamer-gl-sys_0.25.4-1.debian.tar.xz"
+    "6c12ca36acf31a5378edc363e098d4cafd84bde2704b0fd4a813323dbc81ae97 2809 rust-gstreamer-gl-sys_0.25.4-3.dsc f533eaf84f0155f105cadddc61e4191e933bd9cf784dcb121dc503ecefc0bc9e 57485 rust-gstreamer-gl-sys_0.25.4.orig.tar.gz a8fff703244dc7f263888f9c346eb20e44475f2fce341c306f57b5d8371e073e 4060 rust-gstreamer-gl-sys_0.25.4-3.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/rust-gstreamer-gl-sys"
   ],
   "Files": [
-    "5383960cae110836d92cb3805b96dccc 2809 rust-gstreamer-gl-sys_0.25.4-1.dsc 8c704ccd5122998b2a2ef60a7c240c00 57485 rust-gstreamer-gl-sys_0.25.4.orig.tar.gz b6e604259673c0acf960a7b422425434 3916 rust-gstreamer-gl-sys_0.25.4-1.debian.tar.xz"
+    "3c7410a7db25b0b8370e7671176c9851 2809 rust-gstreamer-gl-sys_0.25.4-3.dsc 8c704ccd5122998b2a2ef60a7c240c00 57485 rust-gstreamer-gl-sys_0.25.4.orig.tar.gz ac268bad8385b007186c0d2b3542c00c 4060 rust-gstreamer-gl-sys_0.25.4-3.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/rust-team/debcargo-conf.git [src/gstreamer-gl-sys]"
   ],
   "Version": [
-    "0.25.4-1"
+    "0.25.4-3"
   ]
 }

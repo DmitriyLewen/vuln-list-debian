@@ -9,13 +9,13 @@
     "debhelper-compat (= 14), dh-sequence-python3, python3-all, pybuild-plugin-pyproject, python3-setuptools, python3-magic \u003c!nodoc\u003e, python3-pytest \u003c!nocheck\u003e, gfortran | fortran-compiler, click-man"
   ],
   "Checksums-Sha256": [
-    "0aefdd67ff43e3b8633a333c2c4c3f388cadd7930f89c8fe5b5d4faedad216d6 1962 dh-fortran_0.86.dsc bc47149bd9be1671ddc89b95c37635244c4bdf5e2ff56e72997ba45cb6b71a82 77616 dh-fortran_0.86.tar.xz"
+    "2da3848fe1ce7348c9256b526b0c0103e5ec7ecdbdae97df0e6d8b8beab1879e 1937 dh-fortran_0.92.dsc 316645eb871594671ac537baf216643114bd92a5a3238b7885213172bf4285c7 78272 dh-fortran_0.92.tar.xz"
   ],
   "Directory": [
     "pool/main/d/dh-fortran"
   ],
   "Files": [
-    "a6365457e3d04d9ad381e354a6fdebef 1962 dh-fortran_0.86.dsc 05d38d3f16178123a3e021fc8bfae944 77616 dh-fortran_0.86.tar.xz"
+    "fa5f613ecebf3d0e63ffd75c36840bd3 1937 dh-fortran_0.92.dsc ebf63a34194d507516fd486e1b7610a2 78272 dh-fortran_0.92.tar.xz"
   ],
   "Format": [
     "3.0 (native)"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/science-team/dh-fortran.git -b debian/latest"
   ],
   "Version": [
-    "0.86"
+    "0.92"
   ]
 }

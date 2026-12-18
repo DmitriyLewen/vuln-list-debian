@@ -12,13 +12,13 @@
     "doxygen, doxygen-latex, graphviz, libxml2-utils, xsltproc, jdupes, rsync, fonts-tuffy (\u003e= 20120614-3~)"
   ],
   "Checksums-Sha256": [
-    "eeb862a3c3da2842b56a0e5eb4372d3732abfd12429f43ab21789189f4bdb26c 5227 imagemagick_7.1.2.34+dfsg1-1.dsc 6d52375ec5cff51322c96b2c03e90d9e26aeceea0ddd4088af3c21a647cf0f77 10268808 imagemagick_7.1.2.34+dfsg1.orig.tar.xz 67a761a86e6a7d9b7d6b32958379d37bc6c5128083638668cf0eb4a861a648aa 281256 imagemagick_7.1.2.34+dfsg1-1.debian.tar.xz"
+    "087e8cb1ab32fe930875ee8a1a7613512c0d28e2f45da3bca0edf4f116f570ca 5129 imagemagick_7.1.2.36+dfsg1-2.dsc 5c5fef84cd3c98fe39d61ec40b6dcbc5392b9e9cca390fd82d36fe675d6eb2a2 10304880 imagemagick_7.1.2.36+dfsg1.orig.tar.xz 57d2dc659e3e3b8634fd46503794c15528ac854361d55ea0ad99955e3bcf9873 295468 imagemagick_7.1.2.36+dfsg1-2.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/i/imagemagick"
   ],
   "Files": [
-    "e7220c00cbbccea98aaabcdb06a9c464 5227 imagemagick_7.1.2.34+dfsg1-1.dsc 9e2f10e5d10e67f89ef51fc78da11e3e 10268808 imagemagick_7.1.2.34+dfsg1.orig.tar.xz 2159ea1bc38643fa662247d95dbe7c73 281256 imagemagick_7.1.2.34+dfsg1-1.debian.tar.xz"
+    "13fd251b5ec38c5687dbec9b863c6191 5129 imagemagick_7.1.2.36+dfsg1-2.dsc 8f39b7ff2436a1cd66b1b775b8ece502 10304880 imagemagick_7.1.2.36+dfsg1.orig.tar.xz 3d89ca0430ca7e5d99911938709c2428 295468 imagemagick_7.1.2.36+dfsg1-2.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/debian/imagemagick.git"
   ],
   "Version": [
-    "8:7.1.2.34+dfsg1-1"
+    "8:7.1.2.36+dfsg1-2"
   ]
 }

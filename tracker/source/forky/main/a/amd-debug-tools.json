@@ -6,22 +6,22 @@
     "amd-debug-tools"
   ],
   "Build-Depends": [
-    "dh-sequence-python3, python3, help2man, debhelper-compat (= 13), pybuild-plugin-pyproject, python3-pyudev, python3-packaging, python3-pandas, python3-pytest, python3-tabulate, python3-jinja2, python3-seaborn, python3-setuptools, python3-setuptools-scm"
+    "dh-sequence-python3, python3, help2man, debhelper-compat (= 13), pybuild-plugin-pyproject, python3-pyudev, python3-packaging, python3-pandas, python3-pytest, python3-tabulate, python3-jinja2, python3-seaborn, python3-setuptools, python3-setuptools-scm, python3-textual"
   ],
   "Checksums-Sha256": [
-    "a566202e6975c0ba5f09dbe6a55d3c8262286aa1320c1fb07fb3760c441329d6 2215 amd-debug-tools_0.2.22-1.dsc 116eb8703a6115048d1162740d5878d0e8ead6871f357519d96c9076f16fb6ad 132659 amd-debug-tools_0.2.22.orig.tar.gz b8e7149b79ce6caeac15c1c1974b4e0976c727cefadf503feaef91225f21f584 2896 amd-debug-tools_0.2.22-1.debian.tar.xz"
+    "1525b16c68c140a1d11588327830ceafe96aefc1abcfaa417b0527fded436620 2184 amd-debug-tools_0.3.2-1.dsc 1b5d6e1d876637837d2970f7cf8ca59d0cab8bd94125ae0c107600eec99d70a3 241790 amd-debug-tools_0.3.2.orig.tar.gz 75887b4fabdc66ec5bea3b47796c976f92fbd793d9c98cc757c68cd476f71c0f 3000 amd-debug-tools_0.3.2-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/a/amd-debug-tools"
   ],
   "Files": [
-    "c71379405a652af82bf8d2c69cf2a9d7 2215 amd-debug-tools_0.2.22-1.dsc 317dced459bbfc9239e5961d6f70039c 132659 amd-debug-tools_0.2.22.orig.tar.gz b1de312da335bebb3d8bff24f2213aeb 2896 amd-debug-tools_0.2.22-1.debian.tar.xz"
+    "638f824e383e1503426ede6ea8cd876f 2184 amd-debug-tools_0.3.2-1.dsc 726dc18d57ce783a3dcf1085d25a7826 241790 amd-debug-tools_0.3.2.orig.tar.gz bef0d37eb1d3cdca0804d542c818ff5d 3000 amd-debug-tools_0.3.2-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Homepage": [
-    "https://web.git.kernel.org/pub/scm/linux/kernel/git/superm1/amd-debug-tools.git/"
+    "https://github.com/ROCm/amd-debug-tools"
   ],
   "Maintainer": [
     "Mario Limonciello \u003csuperm1@debian.org\u003e"
@@ -48,6 +48,6 @@
     "https://salsa.debian.org/debian/amd-debug-tools.git"
   ],
   "Version": [
-    "0.2.22-1"
+    "0.3.2-1"
   ]
 }

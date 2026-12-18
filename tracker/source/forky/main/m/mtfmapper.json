@@ -1,0 +1,65 @@
+{
+  "Architecture": [
+    "any"
+  ],
+  "Binary": [
+    "mtfmapper"
+  ],
+  "Build-Depends": [
+    "debhelper-compat (= 13), libdebhelper-perl, cmake, libopencv-dev, libeigen3-dev, libtclap-dev, qtbase5-dev, libqt5charts5-dev, asciidoc-dblatex"
+  ],
+  "Checksums-Sha256": [
+    "5df1bff1dffab08e3e235062b4d6b87c3d4e8a23a01fcad167a4812248e67a67 2334 mtfmapper_0.7.43-1.dsc d2b02c02203d7b4d054e2e08d11d84e693ed1d0043ccf0f768d2f1927212415c 10064124 mtfmapper_0.7.43.orig.tar.xz 84ba6580761e0bc5fae8d197d122d6172c9c5d1f4f0eb1158f9bd63a8fd6413a 3504 mtfmapper_0.7.43-1.debian.tar.xz"
+  ],
+  "Dgit": [
+    "ed70636061de3542a42336ae0a4f0847bb72fe94 debian archive/debian/0.7.43-1 https://git.dgit.debian.org/mtfmapper"
+  ],
+  "Directory": [
+    "pool/main/m/mtfmapper"
+  ],
+  "Files": [
+    "1785976690a66d303ac7e3988804fd73 2334 mtfmapper_0.7.43-1.dsc 96516516ff2264f2a3cef1bb82dfbc1b 10064124 mtfmapper_0.7.43.orig.tar.xz c0b4e66f6130fbb35800b733f2a776b3 3504 mtfmapper_0.7.43-1.debian.tar.xz"
+  ],
+  "Format": [
+    "3.0 (quilt)"
+  ],
+  "Git-Tag-Info": [
+    "tag=dadd4ec08d2ae49617c4b03d182899140dda2ddb fp=b5e2fa190fdf9afe218889cfacc7c2cf30941188"
+  ],
+  "Git-Tag-Tagger": [
+    "Dima Kogan \u003cdkogan@debian.org\u003e"
+  ],
+  "Homepage": [
+    "https://sourceforge.net/p/mtfmapper/"
+  ],
+  "Maintainer": [
+    "Debian Science Maintainers \u003cdebian-science-maintainers@lists.alioth.debian.org\u003e"
+  ],
+  "Package": [
+    "mtfmapper"
+  ],
+  "Package-List": [
+    "mtfmapper deb devel optional arch=any"
+  ],
+  "Priority": [
+    "optional"
+  ],
+  "Section": [
+    "devel"
+  ],
+  "Standards-Version": [
+    "4.7.4"
+  ],
+  "Uploaders": [
+    "Dima Kogan \u003cdkogan@debian.org\u003e"
+  ],
+  "Vcs-Browser": [
+    "https://salsa.debian.org/science-team/mtfmapper"
+  ],
+  "Vcs-Git": [
+    "https://salsa.debian.org/science-team/mtfmapper.git"
+  ],
+  "Version": [
+    "0.7.43-1"
+  ]
+}

@@ -9,16 +9,25 @@
     "debhelper-compat (= 13), dh-sequence-apache2, dh-sequence-installsysusers"
   ],
   "Checksums-Sha256": [
-    "62ff0b976847483cdc1e8f4f1d892ecf0c885586aff39af8cd77cfb0e450bda9 2296 qemu-web-desktop_26.10.11+ds1-1.dsc 0da180ef63ca2bdb5cd3c718db7dcfcb7715fcd2c862b479dc2b070ae978081c 4018316 qemu-web-desktop_26.10.11+ds1.orig.tar.xz 00c03243da49d2bdf155f651188496a4ea3cc97547c358071778661ac3b28252 15736 qemu-web-desktop_26.10.11+ds1-1.debian.tar.xz"
+    "572d9f36ad378f40fed1b5c195725dd4dbe30c23e1dc438b0bb990d4a6f2acb9 2552 qemu-web-desktop_26.11.08+ds1-2.dsc 0b728ff5e4ab39488142055d7bda3e7d5ada649232411b26ba9e995e44da2363 4018304 qemu-web-desktop_26.11.08+ds1.orig.tar.xz 1ea18ea7fed32986c8c0758c4aee404d1626fe46c7835f3e821e653a70ee3e92 15900 qemu-web-desktop_26.11.08+ds1-2.debian.tar.xz"
+  ],
+  "Dgit": [
+    "81d42e88075672c08b09ace3b1258ee747593107 debian archive/debian/26.11.08+ds1-2 https://git.dgit.debian.org/qemu-web-desktop"
   ],
   "Directory": [
     "pool/main/q/qemu-web-desktop"
   ],
   "Files": [
-    "3943ed6e2a986613eacd9a51e03d65fd 2296 qemu-web-desktop_26.10.11+ds1-1.dsc dfb00f2c41c4fb57671071946ff27b68 4018316 qemu-web-desktop_26.10.11+ds1.orig.tar.xz 0c4d853775cd0aeb56174ed08ee5b133 15736 qemu-web-desktop_26.10.11+ds1-1.debian.tar.xz"
+    "d9a27e651efa6b00706cdd7f51f600da 2552 qemu-web-desktop_26.11.08+ds1-2.dsc 692491ff3bdc4b4cde39e02f44a7c3c4 4018304 qemu-web-desktop_26.11.08+ds1.orig.tar.xz eebc3911169fbd155c2efa40e49d59d8 15900 qemu-web-desktop_26.11.08+ds1-2.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
+  ],
+  "Git-Tag-Info": [
+    "tag=487f0625d2eaa3b45b38270c84d3e8aace45056f fp=d9b453b799b8830d945e6a0a5bf54e5e12b900bb"
+  ],
+  "Git-Tag-Tagger": [
+    "Picca Frédéric-Emmanuel \u003cpicca@debian.org\u003e"
   ],
   "Homepage": [
     "https://gitlab.com/soleil-data-treatment/soleil-software-projects/remote-desktop"
@@ -51,6 +60,6 @@
     "https://salsa.debian.org/debian/qemu-web-desktop.git"
   ],
   "Version": [
-    "26.10.11+ds1-1"
+    "26.11.08+ds1-2"
   ]
 }

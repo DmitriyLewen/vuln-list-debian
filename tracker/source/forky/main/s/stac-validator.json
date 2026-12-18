@@ -9,7 +9,7 @@
     "debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-all, python3-click, python3-fastapi, python3-fastjsonschema, python3-jsonschema, python3-pytest \u003c!nocheck\u003e, python3-requests, python3-requests-mock \u003c!nocheck\u003e, python3-referencing, python3-setuptools, python3-stac-pydantic, python3-tqdm, python3-unicorn, python3-yaml"
   ],
   "Checksums-Sha256": [
-    "ebae491e2d687ebb17605ec1381025cda763f08bb8bfc4016044ffa590a7824c 2729 stac-validator_4.6.1-1.dsc e2f24bba479ba031f953f5434b54fe81a010133dcd932e79ce64a57f9ff18f41 12302411 stac-validator_4.6.1.orig.tar.gz 6339606d7a90dfbeade12a5f88015d164fc85008f9e7b6ccbb402d2603302c3d 20344 stac-validator_4.6.1-1.debian.tar.xz"
+    "7fdeab492ab0186eb280bab24795dd82605caeca16de379f8dc955c00c84ef23 2729 stac-validator_4.9.1-1.dsc 770f9154c1ea9c990843c677942745a3d44edf0c6376efd334598d710023bfbc 12459884 stac-validator_4.9.1.orig.tar.gz ad34b74f444a4b7342cea71d8bc323b19a060e9653b8d4676b30b69821244412 20552 stac-validator_4.9.1-1.debian.tar.xz"
   ],
   "Description": [
     "Python package to validate STAC files stac-validator is a library and cli tool for validating SpatioTemporal Asset Catalogs (STAC). It is written in Python and can be used to validate STAC Items, Collections, and Catalogs."
@@ -18,7 +18,7 @@
     "pool/main/s/stac-validator"
   ],
   "Files": [
-    "fd710553179bfc1754ccad6b8e6d38b6 2729 stac-validator_4.6.1-1.dsc a337c273d0e6eb8a10d8c979de8c54aa 12302411 stac-validator_4.6.1.orig.tar.gz 0323ebaaff4f97d10465ebdfbb8db2d7 20344 stac-validator_4.6.1-1.debian.tar.xz"
+    "f747be938b963fdf60769d1e91f1abe5 2729 stac-validator_4.9.1-1.dsc dbffd3df4d10b2585a2a455c7fc9045a 12459884 stac-validator_4.9.1.orig.tar.gz a834ae8fbb53d2329b6f43562df9a9cc 20552 stac-validator_4.9.1-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/debian-gis-team/stac-validator.git"
   ],
   "Version": [
-    "4.6.1-1"
+    "4.9.1-1"
   ]
 }

@@ -9,16 +9,16 @@
     "debhelper-compat (= 13), dh-sequence-cargo"
   ],
   "Build-Depends-Arch": [
-    "cargo:native \u003c!nocheck\u003e, rustc:native (\u003e= 1.67.0) \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-crc32fast-1+default-dev (\u003e= 1.2.0) \u003c!nocheck\u003e, librust-miniz-oxide+simd-dev (\u003c\u003c 0.10) \u003c!nocheck\u003e, librust-miniz-oxide+simd-dev (\u003e= 0.7) \u003c!nocheck\u003e, librust-miniz-oxide+with-alloc-dev (\u003c\u003c 0.10) \u003c!nocheck\u003e, librust-miniz-oxide+with-alloc-dev (\u003e= 0.7) \u003c!nocheck\u003e"
+    "cargo:native \u003c!nocheck\u003e, rustc:native (\u003e= 1.67.0) \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-crc32fast-1+std-dev (\u003e= 1.2.0) \u003c!nocheck\u003e, librust-crc32fast-1-dev (\u003e= 1.2.0) \u003c!nocheck\u003e, librust-miniz-oxide-0.9+default-dev \u003c!nocheck\u003e, librust-miniz-oxide-0.9+simd-dev \u003c!nocheck\u003e, librust-zlib-rs-0.6+rust-allocator-dev (\u003e= 0.6.7) \u003c!nocheck\u003e, librust-zlib-rs-0.6+std-dev (\u003e= 0.6.7) \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "077c5c21088c5edde193acdd11a8e95ab3a41628da8539b4472b7b21f5014d53 2567 rust-flate2_1.1.9-2.dsc 843fba2746e448b37e26a819579957415c8cef339bf08564fe8b7ddbd959573c 82745 rust-flate2_1.1.9.orig.tar.gz f7dc70f71431d38ee9f4664625cfab57c8b3c9866bd31d64da48e0e37c7d6bc1 5848 rust-flate2_1.1.9-2.debian.tar.xz"
+    "9bd93211fd8f7f6ea07bfbeeb374d9390036b49b98a028625742824f3f5a4059 2579 rust-flate2_1.1.11-1.dsc 626d4928326b646e70f65ed36fc7cf9f206bdb68a0019ee7c6b4709da4e084c4 89270 rust-flate2_1.1.11.orig.tar.gz 9cd35e7f14ddbd50951730a8291a640f52aef43323fafa5d5cb8dbb79f31a72b 5968 rust-flate2_1.1.11-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/rust-flate2"
   ],
   "Files": [
-    "1c02a95c79272aaa0a28458f38e37ed6 2567 rust-flate2_1.1.9-2.dsc c9206a31d6f150dbb558bf9da78ec0e2 82745 rust-flate2_1.1.9.orig.tar.gz deff0425b2de9e28558eb00ea00a60b4 5848 rust-flate2_1.1.9-2.debian.tar.xz"
+    "e36e53da928dba06f7a7303e070ed887 2579 rust-flate2_1.1.11-1.dsc e645ac17b5719bee270c75deac307409 89270 rust-flate2_1.1.11.orig.tar.gz f7d827cdf337bb1d5ca385984fe9627a 5968 rust-flate2_1.1.11-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -42,7 +42,7 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.7.3"
+    "4.7.4"
   ],
   "Testsuite": [
     "autopkgtest"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/rust-team/debcargo-conf.git [src/flate2]"
   ],
   "Version": [
-    "1.1.9-2"
+    "1.1.11-1"
   ]
 }

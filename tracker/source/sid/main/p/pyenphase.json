@@ -12,22 +12,22 @@
     "python3-aiohttp (\u003e= 3.12.15) \u003c!nocheck\u003e, python3-aioresponses \u003c!nocheck\u003e, python3-awesomeversion \u003c!nocheck\u003e, python3-envoy-utils \u003c!nocheck\u003e, python3-jsonpath \u003c!nocheck\u003e, python3-jwt \u003c!nocheck\u003e, python3-lxml \u003c!nocheck\u003e, python3-myst-parser \u003c!nodoc\u003e, python3-orjson \u003c!nocheck\u003e, python3-pytest \u003c!nocheck\u003e, python3-pytest-asyncio \u003c!nocheck\u003e, python3-pytest-cov \u003c!nocheck\u003e, python3-pytest-timeout \u003c!nocheck\u003e, python3-respx \u003c!nocheck\u003e, python3-sphinx \u003c!nodoc\u003e, python3-sphinx-autodoc-typehints \u003c!nodoc\u003e, python3-sphinx-rtd-theme \u003c!nodoc\u003e, python3-syrupy \u003c!nocheck\u003e, python3-tenacity \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "3e61bd09902144c9bbd602e218bf7bfe978bef02177224e7d5d542f52ef16d61 3025 pyenphase_4.4.1-1.dsc 12f883552ab778ecd7bd47dacf9db2b32552f3f4ebca3e7ef31a61787f8bd69e 436356 pyenphase_4.4.1.orig.tar.xz 6286088522583649e57669413962185d912817dd9992ebedfcfdf580976e7ca0 3256 pyenphase_4.4.1-1.debian.tar.xz"
+    "b56a905346e2cbbf34e7344ee274f830bd920fef3bc5b9b492425748e26d7de5 3025 pyenphase_6.1.0-1.dsc 8a9e20c502cf8ef5fd45b544eb4e9bab5db6d3d605e87107cc5ffcc22b574cc8 435476 pyenphase_6.1.0.orig.tar.xz 3dcafb9a5e1ddd6d23cd3f2b581951d0bddbe59d6a7c8d6a1571888b853d971c 3276 pyenphase_6.1.0-1.debian.tar.xz"
   ],
   "Dgit": [
-    "7214ef2fe81d3d3b958e865dd975688d73237a30 debian archive/debian/4.4.1-1 https://git.dgit.debian.org/pyenphase"
+    "e71cee6ebc118849e246533fb73af52a00013c51 debian archive/debian/6.1.0-1 https://git.dgit.debian.org/pyenphase"
   ],
   "Directory": [
     "pool/main/p/pyenphase"
   ],
   "Files": [
-    "c906dc08cd32a9253d9df13e1f4d5db6 3025 pyenphase_4.4.1-1.dsc 36e571fdb2b57ff9064de278cda9bb78 436356 pyenphase_4.4.1.orig.tar.xz 30213d919ff53a77eb2178b8ca933ec0 3256 pyenphase_4.4.1-1.debian.tar.xz"
+    "bb730f5550f3acb0ad45d7709a0d652a 3025 pyenphase_6.1.0-1.dsc de5f4135baeb3565647985b73c593cd6 435476 pyenphase_6.1.0.orig.tar.xz 95ae8e184b49668ab090a0d233f7330e 3276 pyenphase_6.1.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Git-Tag-Info": [
-    "tag=249079f8f1d980144a6acef920c242550132a86e fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
+    "tag=8529cfd0cae4b3e622c50c94b1464f5a1f3f8701 fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
   ],
   "Git-Tag-Tagger": [
     "Edward Betts \u003cedward@4angle.com\u003e"
@@ -66,6 +66,6 @@
     "https://salsa.debian.org/homeassistant-team/deps/pyenphase.git"
   ],
   "Version": [
-    "4.4.1-1"
+    "6.1.0-1"
   ]
 }

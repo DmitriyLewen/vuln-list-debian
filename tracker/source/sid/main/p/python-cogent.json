@@ -9,13 +9,13 @@
     "architecture-is-64-bit, architecture-is-little-endian, cython3, debhelper-compat (= 14), dh-sequence-python3, pandoc, pybuild-plugin-pyproject, python3-all-dev, python3-charset-normalizer, python3-isort, python3-loky, python3-matplotlib, python3-numba, python3-numpy, python3-numpy-dev, python3-numpydoc, python3-pandas, python3-plotly, python3-pytest \u003c!nocheck\u003e, python3-pytest-cov \u003c!nocheck\u003e, python3-pytest-xdist \u003c!nocheck\u003e, python3-scinexus, python3-scipy, python3-scitrack, python3-stevedore, python3-tinydb, python3-tqdm, python3-typeguard, python3-typing-extensions, python3-uv-build"
   ],
   "Checksums-Sha256": [
-    "f64894f45b0aa6e42794790f6a5de1a197f2915b8f0915112f30ef4ccdaa221c 2653 python-cogent_2026.10.15-1.dsc 8ecf39b0c834df640caf66263e8ba7badd6c0cd30334ca6f2464ac01ff5fc117 18546387 python-cogent_2026.10.15.orig.tar.gz bd7243380d333505a77e14ccca3195db0240e122db97518d3d543243dfebd0f9 11136 python-cogent_2026.10.15-1.debian.tar.xz"
+    "6f9a5572777f36f8c7f8b1206dc8de4f57952f3b7086f82728a0816f67a55d65 2646 python-cogent_2026.12.6-1.dsc 98a137c2f23f75ba4dc582e0f481cafbb9e3a1805527ea16dce4d6138f739a24 18638841 python-cogent_2026.12.6.orig.tar.gz 1b0603c17b3ac0406ff4a52d4709a0f4e4980c3c7254b7f9037f30ab70c5bbc9 11196 python-cogent_2026.12.6-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/p/python-cogent"
   ],
   "Files": [
-    "ec4cc8ae9781dd33def8cd108009b429 2653 python-cogent_2026.10.15-1.dsc 0170f46c217c862c4b3ba06476b5878b 18546387 python-cogent_2026.10.15.orig.tar.gz c8b276874bfe548473a8f5896a6a2346 11136 python-cogent_2026.10.15-1.debian.tar.xz"
+    "e26c5168c0b9ff797c98f01abf8f78cc 2646 python-cogent_2026.12.6-1.dsc fba85b84c4e8c14d5cbbc082fc16753d 18638841 python-cogent_2026.12.6.orig.tar.gz 2065236b6545eda2571b361af3073392 11196 python-cogent_2026.12.6-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/med-team/python-cogent.git"
   ],
   "Version": [
-    "2026.10.15-1"
+    "2026.12.6-1"
   ]
 }

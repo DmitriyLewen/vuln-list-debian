@@ -9,16 +9,16 @@
     "debhelper-compat (= 13), dh-sequence-cargo"
   ],
   "Build-Depends-Arch": [
-    "cargo:native \u003c!nocheck\u003e, rustc:native (\u003e= 1.92) \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-glib-sys-0.22+default-dev \u003c!nocheck\u003e, librust-gobject-sys-0.22+default-dev \u003c!nocheck\u003e, librust-gstreamer-sys-0.25+default-dev \u003c!nocheck\u003e, librust-libc-0.2+default-dev \u003c!nocheck\u003e, librust-system-deps-7+default-dev \u003c!nocheck\u003e, libgstreamer-plugins-base1.0-dev \u003c!nocheck\u003e"
+    "cargo:native \u003c!nocheck\u003e, rustc:native (\u003e= 1.92) \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-glib-sys-0.22+default-dev \u003c!nocheck\u003e, librust-gobject-sys-0.22+default-dev \u003c!nocheck\u003e, librust-gstreamer-sys-0.25+default-dev \u003c!nocheck\u003e, librust-libc-0.2+default-dev \u003c!nocheck\u003e, librust-system-deps-9+default-dev \u003c!nocheck\u003e, libgstreamer-plugins-base1.0-dev (\u003e= 1.28) \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "db385c12298532a015d815b9f8d48acb15c8dab082fc38fe8e2334708f44d850 2650 rust-gstreamer-tag-sys_0.25.0-3.dsc e6bfa5a12fdd4489a50d0022ebd40439e3c4c29e3df96e2ab77fcc354f0d64b4 43610 rust-gstreamer-tag-sys_0.25.0.orig.tar.gz c34f85f6a05e78dac00066fcdfc6fde4bbbb2ab960742e5dff92f70fc52829a4 3300 rust-gstreamer-tag-sys_0.25.0-3.debian.tar.xz"
+    "757e841632add2823260ee15d54f910248cc0e2908621643a60f39442913e1ae 2660 rust-gstreamer-tag-sys_0.25.4-3.dsc ae01f8c50fca5b69d7002337a4aefc81a3c5574da9232c80b5aaf2301b641647 44036 rust-gstreamer-tag-sys_0.25.4.orig.tar.gz eeaadb89d8ba89bd8038da968d1c1d4b6a2c14676d6e28b42d3d1a77a69c151b 3492 rust-gstreamer-tag-sys_0.25.4-3.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/rust-gstreamer-tag-sys"
   ],
   "Files": [
-    "fd454da549a6f0f23125b48c6051eb30 2650 rust-gstreamer-tag-sys_0.25.0-3.dsc 74aebb6008444e6971a3e5808cfe5db1 43610 rust-gstreamer-tag-sys_0.25.0.orig.tar.gz 84b9469ce682544581608d032638d9cc 3300 rust-gstreamer-tag-sys_0.25.0-3.debian.tar.xz"
+    "5d8e02ccfdb0a88c2fc8c7dd6682cfce 2660 rust-gstreamer-tag-sys_0.25.4-3.dsc 7e0515f4b10f94286bc70b850ec2614e 44036 rust-gstreamer-tag-sys_0.25.4.orig.tar.gz 1642cc54f350b06b459cd9ec2b4ac2bc 3492 rust-gstreamer-tag-sys_0.25.4-3.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/rust-team/debcargo-conf.git [src/gstreamer-tag-sys]"
   ],
   "Version": [
-    "0.25.0-3"
+    "0.25.4-3"
   ]
 }

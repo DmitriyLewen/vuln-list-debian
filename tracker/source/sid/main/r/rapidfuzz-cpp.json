@@ -15,7 +15,7 @@
     "doxygen, graphviz, texlive-binaries"
   ],
   "Checksums-Sha256": [
-    "b0715d5dbeea2e71a7b8680c58fce242e608ae792b221e186d00921e7d51aebe 2890 rapidfuzz-cpp_3.3.4-1.dsc 260a0c8a3b67ca51a0a721adce15bb210cfe1dadbbf806525abaed7e59a732c1 314621 rapidfuzz-cpp_3.3.4.orig.tar.gz 09c03dc87826c5e406ff0b56140278f8b8213e4bb6156c096f33cef931a81144 4396 rapidfuzz-cpp_3.3.4-1.debian.tar.xz"
+    "75ec25b4f306fddbf5ebc15700d73cb74a53733274148cd546a9e8a7cc918783 2313 rapidfuzz-cpp_3.4.0-1.dsc 5e2376763347dc1656e195aa1bf8e83da3ebb9c94f8a6b00c330b4e18e9f62ad 349804 rapidfuzz-cpp_3.4.0.orig.tar.gz d61b376a3c4554dfce486bbddbb8c52c0746dbbbbb1a29d1fa7df49e6f1bb593 4668 rapidfuzz-cpp_3.4.0-1.debian.tar.xz"
   ],
   "Description": [
     "Rapid fuzzy string matching library RapidFuzz is a fast string matching library for Python and C++, providing Levenshtein and other distances.  This is similar to the functionality of the python3-fuzzywuzzy package.  There are a few significant differences between these packages: . 1) RapidFuzz is MIT licensed. 2) RapidFuzz provides many string metrics, such as Hamming and Jaro-Winkler, which are not included in FuzzyWuzzy. 3) RapidFuzz is mostly written in C++, and has further algorithmic improvements to make string matching even faster. 4) RapidFuzz fixes multiple bugs in the `partial_ratio` implementation."
@@ -24,7 +24,7 @@
     "pool/main/r/rapidfuzz-cpp"
   ],
   "Files": [
-    "2d2b062314a3a306c19eec222846dba1 2890 rapidfuzz-cpp_3.3.4-1.dsc e0c20e672a3532ff61c3990adff22ba8 314621 rapidfuzz-cpp_3.3.4.orig.tar.gz 3f457e249da9330c34dd7f0f30111eca 4396 rapidfuzz-cpp_3.3.4-1.debian.tar.xz"
+    "8fae755f16b9e08702551603892a445e 2313 rapidfuzz-cpp_3.4.0-1.dsc caaf8dbe4bd63465a00a1d42976510d4 349804 rapidfuzz-cpp_3.4.0.orig.tar.gz 5a2774293c59ccf76ba84ecfa6e4167e 4668 rapidfuzz-cpp_3.4.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -39,7 +39,7 @@
     "rapidfuzz-cpp"
   ],
   "Package-List": [
-    "librapidfuzz-cpp-dev deb libdevel unknown arch=any librapidfuzz-cpp-doc deb doc unknown arch=all profile=!nodoc"
+    "librapidfuzz-cpp-dev deb libdevel optional arch=any librapidfuzz-cpp-doc deb doc optional arch=all profile=!nodoc profile:v1=!nodoc"
   ],
   "Priority": [
     "optional"
@@ -54,10 +54,10 @@
     "autopkgtest"
   ],
   "Testsuite-Triggers": [
-    "catch2, cmake, g++"
+    "catch2, cmake, dpkg-dev, g++"
   ],
   "Uploaders": [
-    "Julian Gilbey \u003cjdg@debian.org\u003e,"
+    "Julian Gilbey \u003cjdg@debian.org\u003e"
   ],
   "Vcs-Browser": [
     "https://salsa.debian.org/python-team/packages/rapidfuzz-cpp"
@@ -66,6 +66,6 @@
     "https://salsa.debian.org/python-team/packages/rapidfuzz-cpp.git"
   ],
   "Version": [
-    "3.3.4-1"
+    "3.4.0-1"
   ]
 }

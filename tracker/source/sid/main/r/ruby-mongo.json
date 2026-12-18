@@ -6,22 +6,22 @@
     "ruby-mongo"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 14), gem2deb, ruby-bson (\u003c\u003c 6.0.0), ruby-bson (\u003e= 4.14.1~)"
+    "debhelper-compat (= 14), dh-sequence-single-binary, gem2deb, ruby-bson (\u003c\u003c 6.0.0), ruby-bson (\u003e= 4.14.1~)"
   ],
   "Checksums-Sha256": [
-    "485ebcf4cb139776ba49ae9942b4d444fa08697f370117464f8e5852fec920c2 2034 ruby-mongo_2.26.0-1.dsc 68754d4e5914bad806200041b96b250732f09f8cc13655f636e4639d10382f14 1650824 ruby-mongo_2.26.0.orig.tar.gz 03e8e7a5466152a59a11c82af9c6776a01228db1d15839fdbf91d2562d73378a 2864 ruby-mongo_2.26.0-1.debian.tar.xz"
+    "6824b9662284b3b00d2f76834705e31808bfc55880a34cdcbb3ae14899c2a2d0 2107 ruby-mongo_2.26.2-1.dsc 6aeff4a64c7c97d5bf7ed8bf510539c8430582a63b0d1f0ccf3dcc2c15501b77 1698853 ruby-mongo_2.26.2.orig.tar.gz fd575eb48f710a2ee192415bc1c49769f764bb96bfb85fb7b41397e230428c97 3304 ruby-mongo_2.26.2-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/ruby-mongo"
   ],
   "Files": [
-    "126ec36be7d5c903c5534eefd7134215 2034 ruby-mongo_2.26.0-1.dsc 781275464ad4f49b6c7cce38f8d0d8cc 1650824 ruby-mongo_2.26.0.orig.tar.gz 4cb84cadf1ef4e38491bf21989d39459 2864 ruby-mongo_2.26.0-1.debian.tar.xz"
+    "e7ed6e1dc1e231c458448fc07196a1c7 2107 ruby-mongo_2.26.2-1.dsc 9c9b9b5918091ac72fa8cdfc424aee65 1698853 ruby-mongo_2.26.2.orig.tar.gz 68c2c52eeb5a9698e0b2ef68a42354bd 3304 ruby-mongo_2.26.2-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Homepage": [
-    "https://www.mongodb.org"
+    "https://mongodb.com/docs/ruby-driver/"
   ],
   "Maintainer": [
     "Debian Ruby Team \u003cpkg-ruby-extras-maintainers@lists.alioth.debian.org\u003e"
@@ -41,6 +41,9 @@
   "Standards-Version": [
     "4.7.4"
   ],
+  "Testsuite": [
+    "autopkgtest-pkg-ruby"
+  ],
   "Uploaders": [
     "Prach Pongpanich \u003cprachpub@gmail.com\u003e, Apollon Oikonomopoulos \u003capoikos@debian.org\u003e"
   ],
@@ -51,6 +54,6 @@
     "https://salsa.debian.org/ruby-team/ruby-mongo.git"
   ],
   "Version": [
-    "2.26.0-1"
+    "2.26.2-1"
   ]
 }

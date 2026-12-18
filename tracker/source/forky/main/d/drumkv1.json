@@ -9,13 +9,13 @@
     "cmake, debhelper-compat (= 14), ladspa-sdk, libasound2-dev, libjack-dev | libjack-jackd2-dev, liblo-dev, libsndfile1-dev, libx11-dev, lv2-dev, pkgconf, qt6-base-dev, qt6-svg-dev, qt6-tools-dev-tools"
   ],
   "Checksums-Sha256": [
-    "fbb4b8159d664e772fb0a918a53fe11405c79d01e4fd1adab4ad7592f409b914 2359 drumkv1_1.5.0-1.dsc 7fe6a110ce558bf21110e91e299bc5ee117e6dbefdd01ffd1b8e48b5811c2698 1380796 drumkv1_1.5.0.orig.tar.gz 6ac276df00311b8e5960c8df8b8053be0473a51a4faf7480e086bc9bf90ab99d 8644 drumkv1_1.5.0-1.debian.tar.xz"
+    "f31008d01d881d86c8d55bd8541abcc8061caf8bf7c4eb4938f07e4dde84b9b9 2475 drumkv1_1.5.2-1.dsc e2b47424db50382e5ada285cfd9d05e3ead2132e5a48b37216ee58cd8845e8e8 1699632 drumkv1_1.5.2.orig.tar.gz cf09b4dfa51485a6b8c79de053106a200182d3eb5b2f22616d6d239925002416 20644 drumkv1_1.5.2-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/d/drumkv1"
   ],
   "Files": [
-    "af50c362adb53ee52db1fd60fe636cae 2359 drumkv1_1.5.0-1.dsc b5e506c768c6bde3ed94ed08242e65e7 1380796 drumkv1_1.5.0.orig.tar.gz f8d458957c79e0b0cd41a2a24438bdda 8644 drumkv1_1.5.0-1.debian.tar.xz"
+    "5850a17b05dfb28efb982b296b7e09fe 2475 drumkv1_1.5.2-1.dsc 73b09c65f7a77270fee8a08586069b86 1699632 drumkv1_1.5.2.orig.tar.gz 147647daf161e8e147fd72c1cbb4640c 20644 drumkv1_1.5.2-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -44,6 +44,9 @@
   "Testsuite": [
     "autopkgtest"
   ],
+  "Testsuite-Triggers": [
+    "gcc, jackd2, libc6-dev, libjack-dev, libjack-jackd2-dev, liblilv-dev, lv2-dev, pkgconf, xvfb"
+  ],
   "Uploaders": [
     "Dennis Braun \u003csnd@debian.org\u003e, Jaromír Mikeš \u003cmira.mikes@seznam.cz\u003e,"
   ],
@@ -54,6 +57,6 @@
     "https://salsa.debian.org/multimedia-team/drumkv1.git"
   ],
   "Version": [
-    "1.5.0-1"
+    "1.5.2-1"
   ]
 }

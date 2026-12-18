@@ -6,22 +6,28 @@
     "libb-utils-perl"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), libextutils-depends-perl, libtask-weaken-perl, perl-xs-dev, perl:native"
+    "debhelper-compat (= 13), libextutils-depends-perl, libtask-weaken-perl \u003c!nocheck\u003e, perl-xs-dev, perl:native"
   ],
   "Checksums-Sha256": [
-    "a7b2d1eb0ee96046d8077e3c2dc626d146353f862c166013eca30dded40b3e68 2294 libb-utils-perl_0.27-3.dsc f97f53f6a3050109aa414feeb184cad101812d41760e952b5d84993f6685ffea 74612 libb-utils-perl_0.27.orig.tar.gz 04fa6451269161769dd16f5d4c94f2650735004dd787a6537e9ebed33efdf256 3760 libb-utils-perl_0.27-3.debian.tar.xz"
+    "80e123e77b5a09eb12e7233fd6fe0521437518806a5c85c0a43e57c7a23f261a 2434 libb-utils-perl_0.29-1.dsc 8b0d4b3635a746159f3b3fc5e0aeb4cb54c8ffa0369f2ea5c19e9f8d06a14487 159427 libb-utils-perl_0.29.orig.tar.gz d403923a1503e5b31b4451e636016c2b8a278a1290e0a7ae52605cef930fe94e 3876 libb-utils-perl_0.29-1.debian.tar.xz"
   ],
   "Dgit": [
-    "0352b47c7cd2828428c38091b1542a919e39eea8 debian archive/debian/0.27-3 https://git.dgit.debian.org/libb-utils-perl"
+    "0e2013527bbe24e8ed7fccdbb79853df4b4b98ca debian archive/debian/0.29-1 https://git.dgit.debian.org/libb-utils-perl"
   ],
   "Directory": [
     "pool/main/libb/libb-utils-perl"
   ],
   "Files": [
-    "941438e8dd207941305d049df6283406 2294 libb-utils-perl_0.27-3.dsc 340d6461afcec016ce6d0a0ba27290ba 74612 libb-utils-perl_0.27.orig.tar.gz d6c0e157ef17e347c1a6f24269b5d312 3760 libb-utils-perl_0.27-3.debian.tar.xz"
+    "4ee46f5e51a1d404e5769b1e64778469 2434 libb-utils-perl_0.29-1.dsc bec2ec5769d018143690b67e8efd7202 159427 libb-utils-perl_0.29.orig.tar.gz f43600bafffcf96b49805503300ec5a1 3876 libb-utils-perl_0.29-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
+  ],
+  "Git-Tag-Info": [
+    "tag=ed646585814bdf979112587bc007ba0870e1bbd2 fp=d1e1316e93a760a8104d85fabb3a68018649aa06"
+  ],
+  "Git-Tag-Tagger": [
+    "gregor herrmann \u003cgregoa@debian.org\u003e"
   ],
   "Homepage": [
     "https://metacpan.org/release/B-Utils"
@@ -42,7 +48,7 @@
     "perl"
   ],
   "Standards-Version": [
-    "4.6.2"
+    "4.7.4"
   ],
   "Testsuite": [
     "autopkgtest-pkg-perl"
@@ -57,6 +63,6 @@
     "https://salsa.debian.org/perl-team/modules/packages/libb-utils-perl.git"
   ],
   "Version": [
-    "0.27-3"
+    "0.29-1"
   ]
 }

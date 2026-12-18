@@ -6,19 +6,16 @@
     "python3-eumdac"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-sequence-python3, python3-setuptools, python3-all, python3-requests \u003c!nocheck\u003e, python3-responses \u003c!nocheck\u003e, python3-pytest \u003c!nocheck\u003e"
+    "debhelper-compat (= 13), dh-sequence-python3, pybuild-plugin-pyproject, python3-uv-build (\u003e= 0.9.17), python3-all, python3-requests \u003c!nocheck\u003e, python3-paho-mqtt \u003c!nocheck\u003e, python3-yaml \u003c!nocheck\u003e, python3-responses \u003c!nocheck\u003e, python3-pytest \u003c!nocheck\u003e, python3-pyfakefs \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "a917889a0c097d30ad3802fb83ce2211dfcbc52d80d258d9cb59c30b0f59617b 2171 eumdac_3.0.0-2.dsc 3ca67309e2d4535b0337e9fae166d1b1179b36af61779602f912f0299d7c7fc6 179179 eumdac_3.0.0.orig.tar.gz eea14d03503d78a397813eb72430318f5626c8f864c0e3f947c193acaf0d4c34 2984 eumdac_3.0.0-2.debian.tar.xz"
-  ],
-  "Dgit": [
-    "373d13c08a941ad1f93a83ab91b47eb625205a6d debian archive/debian/3.0.0-2 https://git.dgit.debian.org/eumdac"
+    "d71acbdef76d42b4c1de721e2e9decf96fd301051351064f9e9191ee1f00b036 2199 eumdac_4.0.0-1.dsc f4807324e936cb292e3295337bd067c3222a57c03e171312621112975e9a2e69 309085 eumdac_4.0.0.orig.tar.gz 8e94b077227243eabb509a3c3fc121ec1db64fd8484e19c2073aeafd4df2436b 8472 eumdac_4.0.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/e/eumdac"
   ],
   "Files": [
-    "cf41ddd326eccf3c618524e6471c8927 2171 eumdac_3.0.0-2.dsc f94c734236be0f0963a2d1154a53ea6c 179179 eumdac_3.0.0.orig.tar.gz aa131471666bc1f5f56611d0e88206dd 2984 eumdac_3.0.0-2.debian.tar.xz"
+    "e1fe2dd9b51054237c2ac03f831c2925 2199 eumdac_4.0.0-1.dsc 25a93ec241a5223d22927796faad7e9f 309085 eumdac_4.0.0.orig.tar.gz 730e2dead370f512112915d8ca4dc979 8472 eumdac_4.0.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -42,10 +39,13 @@
     "misc"
   ],
   "Standards-Version": [
-    "4.6.2"
+    "4.7.4"
   ],
   "Testsuite": [
-    "autopkgtest-pkg-python"
+    "autopkgtest, autopkgtest-pkg-python"
+  ],
+  "Testsuite-Triggers": [
+    "@builddeps@"
   ],
   "Vcs-Browser": [
     "https://salsa.debian.org/science-team/eumdac"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/science-team/eumdac.git"
   ],
   "Version": [
-    "3.0.0-2"
+    "4.0.0-1"
   ]
 }

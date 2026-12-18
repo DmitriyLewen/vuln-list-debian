@@ -6,16 +6,16 @@
     "ruby-rubocop-discourse"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 14), gem2deb (\u003e= 2.2.8~), ruby-activesupport (\u003e= 2:6.1), ruby-lint-roller (\u003e= 1.1.0), ruby-rubocop-capybara (\u003e= 2.23.0), ruby-rubocop-discourse-base (\u003e= 1.0.0), ruby-rubocop-factory-bot (\u003e= 2.27.0), ruby-rubocop-rails (\u003e= 2.30.3), ruby-rubocop-rspec (\u003e= 3.0.1), ruby-rubocop-rspec-rails (\u003e= 2.31.0)"
+    "debhelper-compat (= 14), dh-sequence-single-binary, gem2deb (\u003e= 2.2.8~), rubocop (\u003e= 1.82.0), ruby-activesupport (\u003e= 2:6.1), ruby-lint-roller (\u003e= 1.1.0), ruby-rspec, ruby-rubocop-ast (\u003e= 1.50.0-2), ruby-rubocop-capybara (\u003e= 2.23.0), ruby-rubocop-discourse-base (\u003e= 1.0.0), ruby-rubocop-factory-bot (\u003e= 2.27.0), ruby-rubocop-rails (\u003e= 2.30.3), ruby-rubocop-rspec (\u003e= 3.0.1), ruby-rubocop-rspec-rails (\u003e= 2.31.0)"
   ],
   "Checksums-Sha256": [
-    "9e87ae1a520d29967096bc42251dfec33767a50636530ec9a8ed9f83f5cc7a44 2408 ruby-rubocop-discourse_3.20.0-1.dsc 3323f43d7daac30d38ebeeabce1373780a88b538fbb8c66f4298648b47290693 19079 ruby-rubocop-discourse_3.20.0.orig.tar.gz 096c6561973f9c7603b9c903cfdb8eb9618a3674123b78bdf0f1d53511ab03ba 2236 ruby-rubocop-discourse_3.20.0-1.debian.tar.xz"
+    "2ba7ab77672936d7b3c265f3fc7bd174c3ebbc6726fbe0263f749283091be531 2493 ruby-rubocop-discourse_4.1.0-1.dsc c3fae9cc84c02734bbed0391e498139eb59ae4fe3333b8816f6b3de8ae2ac555 23189 ruby-rubocop-discourse_4.1.0.orig.tar.gz 1228daf6d01c63532e66c9f3e5c9988219496e32a4876f661545ff76773f56a7 2892 ruby-rubocop-discourse_4.1.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/ruby-rubocop-discourse"
   ],
   "Files": [
-    "3032f85df3e700b2c45807e8821839a9 2408 ruby-rubocop-discourse_3.20.0-1.dsc 0bc6d07dff4425bd0c0033eda6e6db1e 19079 ruby-rubocop-discourse_3.20.0.orig.tar.gz 0bc2e2f41f2374b815718e31c73551d5 2236 ruby-rubocop-discourse_3.20.0-1.debian.tar.xz"
+    "730f345b2a6c8c66a56691d8e2c945c1 2493 ruby-rubocop-discourse_4.1.0-1.dsc da822698c36ddf39860df71637499baf 23189 ruby-rubocop-discourse_4.1.0.orig.tar.gz 714229e9235175f0a4cd0af5a002196c 2892 ruby-rubocop-discourse_4.1.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/ruby-team/ruby-rubocop-discourse.git"
   ],
   "Version": [
-    "3.20.0-1"
+    "4.1.0-1"
   ]
 }

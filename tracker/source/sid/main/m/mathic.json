@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), libgtest-dev, libmemtailor-dev, pkgconf"
   ],
   "Checksums-Sha256": [
-    "10605e7e5976b36139cde09e1cf0da20ad9296e1dc492355c95e29719302bf12 2095 mathic_1.5-1.dsc 42acb4886bdae84e3117aca52ec63b64693cbd0c7e3ca288fc789661d556ea20 477685 mathic_1.5.orig.tar.gz 3a6c49599c5b6f8b9d31580342dd7d5a6bff499937b9e8778ee47c49452c8317 4772 mathic_1.5-1.debian.tar.xz"
+    "8236f8b1545fdae757feaa90207cba23fe35217596ca58aae257bc5ef9b6cdb8 2095 mathic_1.7-1.dsc 99e55dba14db57e327abcac02c2c495cf7b02411eb85dc0d58b514fbaa358d8b 479377 mathic_1.7.orig.tar.gz e249bfbe8a575acb5201e05e633cba89f3a076c4b3078b84fc1e41d9ee59e696 4804 mathic_1.7-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/m/mathic"
   ],
   "Files": [
-    "bc3d7e271927ce3d6e1cf5fc20002a30 2095 mathic_1.5-1.dsc 4b6fb66c7ba282b31d4d88bb79cccc75 477685 mathic_1.5.orig.tar.gz cea331c3830ad9abfc66b198b6dd7051 4772 mathic_1.5-1.debian.tar.xz"
+    "2bebcd2b84e8d4b319dbdfe724a815ea 2095 mathic_1.7-1.dsc d42d2d34c68b20158db6bb936ccea77c 479377 mathic_1.7.orig.tar.gz 3aa2ceafb25df0817506828b529680f7 4804 mathic_1.7-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/math-team/mathic.git"
   ],
   "Version": [
-    "1.5-1"
+    "1.7-1"
   ]
 }

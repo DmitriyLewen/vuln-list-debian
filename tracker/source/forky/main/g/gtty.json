@@ -1,0 +1,62 @@
+{
+  "Architecture": [
+    "any"
+  ],
+  "Binary": [
+    "gtty"
+  ],
+  "Build-Depends": [
+    "debhelper-compat (= 14), architecture-is-64-bit, cmake, libadwaita-1-dev, libcodec2-dev, libcurl4-openssl-dev, libfftw3-dev, libgtk-4-dev, libhamlib-dev, libsamplerate0-dev, libsndfile1-dev, libsqlite3-dev, pkgconf, portaudio19-dev"
+  ],
+  "Checksums-Sha256": [
+    "c9c6888859347b0dc71568475af77c03a6eba355a14bed9887a855f978031f40 2164 gtty_0.5.2-1.dsc f226ad93e9b86608a4198f13844c298da943659e484ef37929c15a4fdd7fe46e 783552 gtty_0.5.2.orig.tar.gz 407ddb0d8477b676a33e181f55fdc02067689e86b64103e7f9604323fdfadf4d 4000 gtty_0.5.2-1.debian.tar.xz"
+  ],
+  "Directory": [
+    "pool/main/g/gtty"
+  ],
+  "Files": [
+    "4288431c5992a5cc6465c180a614fe26 2164 gtty_0.5.2-1.dsc 01becce45109b3e456b90d76e33cd84a 783552 gtty_0.5.2.orig.tar.gz d9414ec064b4b96c8cf9546d40ebb8d0 4000 gtty_0.5.2-1.debian.tar.xz"
+  ],
+  "Format": [
+    "3.0 (quilt)"
+  ],
+  "Homepage": [
+    "https://github.com/gjyoung1974/GTTY"
+  ],
+  "Maintainer": [
+    "Debian Hamradio Maintainers \u003cdebian-hams@lists.debian.org\u003e"
+  ],
+  "Package": [
+    "gtty"
+  ],
+  "Package-List": [
+    "gtty deb hamradio optional arch=any"
+  ],
+  "Priority": [
+    "optional"
+  ],
+  "Section": [
+    "hamradio"
+  ],
+  "Standards-Version": [
+    "4.7.4"
+  ],
+  "Testsuite": [
+    "autopkgtest"
+  ],
+  "Testsuite-Triggers": [
+    "dbus-daemon, python3, xauth, xvfb"
+  ],
+  "Uploaders": [
+    "Christoph Berg \u003cmyon@debian.org\u003e"
+  ],
+  "Vcs-Browser": [
+    "https://salsa.debian.org/debian-hamradio-team/gtty"
+  ],
+  "Vcs-Git": [
+    "https://salsa.debian.org/debian-hamradio-team/gtty.git"
+  ],
+  "Version": [
+    "0.5.2-1"
+  ]
+}

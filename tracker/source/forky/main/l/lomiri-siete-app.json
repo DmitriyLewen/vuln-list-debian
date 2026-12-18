@@ -1,0 +1,56 @@
+{
+  "Architecture": [
+    "all"
+  ],
+  "Binary": [
+    "lomiri-siete-app"
+  ],
+  "Build-Depends": [
+    "cmake, debhelper-compat (= 13), gettext, qtbase5-dev, qtdeclarative5-dev"
+  ],
+  "Checksums-Sha256": [
+    "cfca6a273487cd2b512e3ff1317a178e529b345fa5ad221d940e78956059cbef 2046 lomiri-siete-app_1.1.6-1.dsc 2968f98a2d45489837f9edf60e04a34ceb1cb10c0da6d75a41a7d9fb0e724458 670780 lomiri-siete-app_1.1.6.orig.tar.bz2 5f88205f2f124f289075693ef7d8f36670f1304fd07e804214eb5928bcebe1d4 3300 lomiri-siete-app_1.1.6-1.debian.tar.xz"
+  ],
+  "Directory": [
+    "pool/main/l/lomiri-siete-app"
+  ],
+  "Files": [
+    "94d773cdba7f6b9ad47e937698572403 2046 lomiri-siete-app_1.1.6-1.dsc c645c1da9d8b14e7a53a9a4b3495d5d0 670780 lomiri-siete-app_1.1.6.orig.tar.bz2 57fefef059dc509e856162603ed5a255 3300 lomiri-siete-app_1.1.6-1.debian.tar.xz"
+  ],
+  "Format": [
+    "3.0 (quilt)"
+  ],
+  "Homepage": [
+    "https://gitlab.com/alaskalinuxuser/siete"
+  ],
+  "Maintainer": [
+    "Debian UBports Team \u003cteam+ubports@tracker.debian.org\u003e"
+  ],
+  "Package": [
+    "lomiri-siete-app"
+  ],
+  "Package-List": [
+    "lomiri-siete-app deb misc optional arch=all"
+  ],
+  "Priority": [
+    "optional"
+  ],
+  "Section": [
+    "misc"
+  ],
+  "Standards-Version": [
+    "4.7.4.1"
+  ],
+  "Uploaders": [
+    "Amin Bandali \u003cbandali@debian.org\u003e"
+  ],
+  "Vcs-Browser": [
+    "https://salsa.debian.org/ubports-team/lomiri-siete-app"
+  ],
+  "Vcs-Git": [
+    "https://salsa.debian.org/ubports-team/lomiri-siete-app.git"
+  ],
+  "Version": [
+    "1.1.6-1"
+  ]
+}

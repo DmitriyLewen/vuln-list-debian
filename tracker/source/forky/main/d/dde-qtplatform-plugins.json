@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), cmake, libcairo2-dev, libdbus-1-dev, libegl-dev, libfontconfig-dev, libfreetype-dev, libglib2.0-dev, libmtdev-dev, libsm-dev, libudev-dev, libx11-xcb-dev, libxcb-composite0-dev, libxcb-cursor-dev, libxcb-damage0-dev, libxcb-icccm4-dev, libxcb-image0-dev, libxcb-keysyms1-dev, libxcb-randr0-dev, libxcb-render-util0-dev, libxcb-render0-dev, libxcb-shape0-dev, libxcb-shm0-dev, libxcb-sync-dev, libxcb-util-dev, libxcb-xfixes0-dev, libxcb-xinerama0-dev, libxcb-xinput-dev, libxcb-xkb-dev, libxcb1-dev, libxi-dev, libxkbcommon-x11-dev, libxrender-dev, pkgconf, qt6-base-dev, qt6-base-private-dev"
   ],
   "Checksums-Sha256": [
-    "86de110405b5e87ef2523e488f8772845c5668b9f622163ff1e7e7e2c5ea27b6 2843 dde-qtplatform-plugins_6.7.47-2.dsc 5a4419548f9f813114e83baa6c7fe45fd8c8034d19a712c4c24d94b3c094dc13 1668537 dde-qtplatform-plugins_6.7.47.orig.tar.gz e5e3fa06444f7d226e3ecfbd784e98ea5e31fc49c1b7325cf581e7856ffed00c 33064 dde-qtplatform-plugins_6.7.47-2.debian.tar.xz"
+    "271668b55b19e390a7adaa05e2a223ac729d4e5139c405b2e492c4f1aae5c3ce 2843 dde-qtplatform-plugins_6.7.53-1.dsc 76eebb78129618a6dd98629fdc318cbf8b644e189547e8f296f541da6cd5a766 1671923 dde-qtplatform-plugins_6.7.53.orig.tar.gz 1df34e8f09ec8d689f9eabba950d47f0f045281775de5a02ca7bdd2c346dd31f 33116 dde-qtplatform-plugins_6.7.53-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/d/dde-qtplatform-plugins"
   ],
   "Files": [
-    "f7d2179528832ee5ad05f1e4cf29e354 2843 dde-qtplatform-plugins_6.7.47-2.dsc eaf2b2ca5ed94e7bb281d3d1f0109ed9 1668537 dde-qtplatform-plugins_6.7.47.orig.tar.gz 60ebaca4e5096ee918cabca933a17763 33064 dde-qtplatform-plugins_6.7.47-2.debian.tar.xz"
+    "a9d73fc52c26962b3339d157e76787af 2843 dde-qtplatform-plugins_6.7.53-1.dsc 08bf1cc039b44717de404fd7987ec427 1671923 dde-qtplatform-plugins_6.7.53.orig.tar.gz 4b607237b771de92e2a23f5f7dce0196 33116 dde-qtplatform-plugins_6.7.53-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/pkg-deepin-team/dde-qtplatform-plugins.git"
   ],
   "Version": [
-    "6.7.47-2"
+    "6.7.53-1"
   ]
 }

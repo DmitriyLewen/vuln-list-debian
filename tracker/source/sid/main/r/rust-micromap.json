@@ -12,13 +12,13 @@
     "cargo:native \u003c!nocheck\u003e, rustc:native (\u003e= 1.79) \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "8a86972b99dfac8c603b59ebfd5ab53d587fd5bfcfd16ab93439607e1d3a5893 2592 rust-micromap_0.3.0-1.dsc c2a86d3146ed3995b5913c414f6664344b9617457320782e64f0bb44afd49d74 59760 rust-micromap_0.3.0.orig.tar.gz fa5630e8e0bd91425ee8d05e978fcfb1cacb143711ceb1d19545524c38969247 4016 rust-micromap_0.3.0-1.debian.tar.xz"
+    "72542172aad77cd5ce5cc01808e7b2958042bc73a950a912f483af9241d3f873 2592 rust-micromap_0.3.0-3.dsc c2a86d3146ed3995b5913c414f6664344b9617457320782e64f0bb44afd49d74 59760 rust-micromap_0.3.0.orig.tar.gz 833ddb7fce6ba48cdf88c39bf9d588bc0dc8f25a706346839499024e6c85d201 6132 rust-micromap_0.3.0-3.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/rust-micromap"
   ],
   "Files": [
-    "9d5412ce04c42c74dba7b84b4238b6ab 2592 rust-micromap_0.3.0-1.dsc 9ef793b464e4b64f1ba27a6a713647e3 59760 rust-micromap_0.3.0.orig.tar.gz 18276748ad9ac4cf44132effd528de7c 4016 rust-micromap_0.3.0-1.debian.tar.xz"
+    "25ac2bbaa367d4e4fc59aee58ff751f6 2592 rust-micromap_0.3.0-3.dsc 9ef793b464e4b64f1ba27a6a713647e3 59760 rust-micromap_0.3.0.orig.tar.gz 56769d6b8143384fad6d93e0ff7282e4 6132 rust-micromap_0.3.0-3.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/rust-team/debcargo-conf.git [src/micromap]"
   ],
   "Version": [
-    "0.3.0-1"
+    "0.3.0-3"
   ]
 }

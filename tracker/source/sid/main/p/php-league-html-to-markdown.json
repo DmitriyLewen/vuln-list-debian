@@ -9,13 +9,13 @@
     "debhelper-compat (= 14), dh-sequence-phpcomposer, help2man, php-shellcommand \u003c!nocheck\u003e, phpab, phpunit"
   ],
   "Checksums-Sha256": [
-    "79a97cd42c566a9d2a75191e946853f15ea47fe269b84e25231edeecc6d56a27 1989 php-league-html-to-markdown_5.2.3-1.dsc b61c4c61bf862bd5652c43647781e73598f11763453c5ebb9fc9c80c2d057b71 47316 php-league-html-to-markdown_5.2.3.orig.tar.xz 5e955f6b86b6bf3c5f7390b1f9644554f639a3d9f91f3bf7b7a171ca8195c8ea 6728 php-league-html-to-markdown_5.2.3-1.debian.tar.xz"
+    "13709189108e1bd9b27d09d3e1e90e619f8d5f56213e6b5566814dc27e8da1e5 1989 php-league-html-to-markdown_5.2.5-1.dsc 79aeff866e8ee549928bba74d8d0a9fabef62937e0e844dcc88f9e29d958dbc8 50916 php-league-html-to-markdown_5.2.5.orig.tar.xz 875f6900d02d218e06de89b704400f93359b21e1a59e99c414fede69cf3fb6f6 6156 php-league-html-to-markdown_5.2.5-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/p/php-league-html-to-markdown"
   ],
   "Files": [
-    "e0d3d1a0ba2c427726320e93aae48d88 1989 php-league-html-to-markdown_5.2.3-1.dsc 177f23941981b86e82347f81cab57d43 47316 php-league-html-to-markdown_5.2.3.orig.tar.xz f42e0b0373c35a9c18e9a1a2a722f35b 6728 php-league-html-to-markdown_5.2.3-1.debian.tar.xz"
+    "9ff85e035eec39775bd0f5c94c83191d 1989 php-league-html-to-markdown_5.2.5-1.dsc 438fbbb26c6455ae4894b14908a8f2d5 50916 php-league-html-to-markdown_5.2.5.orig.tar.xz 9902116b260fce74128e6ca58150b7cb 6156 php-league-html-to-markdown_5.2.5-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/php-team/pear/php-league-html-to-markdown.git"
   ],
   "Version": [
-    "5.2.3-1"
+    "5.2.5-1"
   ]
 }

@@ -9,13 +9,13 @@
     "debhelper-compat (= 14), dh-sequence-kf6, cmake (\u003e= 3.16~), extra-cmake-modules (\u003e= 6.3.0~), gettext, libgpgme-dev, libkf6completion-dev (\u003e= 6.3.0~), libkf6config-dev (\u003e= 6.3.0~), libkf6configwidgets-dev (\u003e= 6.3.0~), libkf6coreaddons-dev (\u003e= 6.3.0~), libkf6crash-dev (\u003e= 6.3.0~), libkf6dbusaddons-dev (\u003e= 6.3.0~), libkf6doctools-dev (\u003e= 6.3.0~), libkf6i18n-dev (\u003e= 6.3.0~), libkf6iconthemes-dev (\u003e= 6.3.0~), libkf6itemviews-dev (\u003e= 6.3.0~), libkf6kcmutils-dev (\u003e= 6.3.0~), libkf6kio-dev (\u003e= 6.3.0~), libkf6notifications-dev (\u003e= 6.3.0~), libkf6notifyconfig-dev (\u003e= 6.3.0~), libkf6statusnotifieritem-dev (\u003e= 6.3.0~), libkf6wallet-dev (\u003e= 6.3.0~), libkf6widgetsaddons-dev (\u003e= 6.3.0~), libkf6windowsystem-dev (\u003e= 6.3.0~), libkf6xmlgui-dev (\u003e= 6.3.0~), libktorrent-dev (\u003e= 23.11.70~), libqgpgmeqt6-dev (\u003e= 1.7.0~), libsqlite3-dev, pkgconf, qt6-base-dev (\u003e= 6.7.0~), xauth \u003c!nocheck\u003e, xvfb \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "cf7ab91f7d4d34c6f96c225470230f351cd99a938c71bd023c6b64abf741d41e 3044 kget_26.08.2-1.dsc 3a99c78592e1d53940002a0e57e4dd3fc058dc4b3af6ba372b77f8123c7730ae 4850520 kget_26.08.2.orig.tar.xz 4d165a1f9449058aa52c1dee93e2a9ec17efff5472d021e06a164737c7811edf 833 kget_26.08.2.orig.tar.xz.asc 629f56cb3353966db149853365eb3fb55a0d7d334232c02f89960c723e580651 15916 kget_26.08.2-1.debian.tar.xz"
+    "56e2bbebe19c376f8e3def086094c398ea74ae3f7e910a8068297987a1e73aa4 3044 kget_26.12.0-1.dsc c0de25ca301194812854270a35afe70321d68c4c8790583fa54c094870beae7e 4853728 kget_26.12.0.orig.tar.xz 0ca8de5acb9b790830bed41100efe561472c41a437ab6eecaca486162722f54e 833 kget_26.12.0.orig.tar.xz.asc 634e11ebd3dd9081912ee29617a87912bf58d4d0d5ce06915bd1bf54766c0fbf 15880 kget_26.12.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/k/kget"
   ],
   "Files": [
-    "2a8cc232ad64c5cfb63d10c23a77d3ed 3044 kget_26.08.2-1.dsc d6963338b077e65474becf5bb5d2bb3b 4850520 kget_26.08.2.orig.tar.xz ac5878b1e38696eecda9b92ca5436fd9 833 kget_26.08.2.orig.tar.xz.asc 803fd93270d66244ab19fc97a55d0553 15916 kget_26.08.2-1.debian.tar.xz"
+    "0f3b27cd53bef71e18ca0696305334d0 3044 kget_26.12.0-1.dsc 02070d0d0e3a8513c9beb984530b9eb0 4853728 kget_26.12.0.orig.tar.xz 11cf2a0b1a73ad749791b1f2ee1265ae 833 kget_26.12.0.orig.tar.xz.asc 6751abb9046cf9eb845325ef204a11ac 15880 kget_26.12.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/qt-kde-team/kde/kget.git"
   ],
   "Version": [
-    "4:26.08.2-1"
+    "4:26.12.0-1"
   ]
 }

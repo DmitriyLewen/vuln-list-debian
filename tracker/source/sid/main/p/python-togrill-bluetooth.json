@@ -1,0 +1,71 @@
+{
+  "Architecture": [
+    "all"
+  ],
+  "Binary": [
+    "python3-togrill-bluetooth"
+  ],
+  "Build-Depends": [
+    "debhelper-compat (= 14), dh-sequence-python3, dh-sequence-single-binary, pybuild-plugin-pyproject, python3-all, python3-hatchling"
+  ],
+  "Build-Depends-Indep": [
+    "python3-bleak \u003c!nocheck\u003e, python3-bleak-retry-connector \u003c!nocheck\u003e, python3-pytest \u003c!nocheck\u003e"
+  ],
+  "Checksums-Sha256": [
+    "b43a8bc5b17584b92d228a7d947d7944917c284b3284fa7ef81d1ab532e2a6f7 2657 python-togrill-bluetooth_0.11.0-1.dsc 8492c7686d017396c299737cc393160d365ec58a608ded2fa997b028970908e5 56384 python-togrill-bluetooth_0.11.0.orig.tar.xz f56e3f9f10e75a2d14afff6a459a14aba96a06c5c2e6d749cf1cfb00810f813d 2368 python-togrill-bluetooth_0.11.0-1.debian.tar.xz"
+  ],
+  "Dgit": [
+    "e1c967b3c945988f63c2ae5305d0d500608c2275 debian archive/debian/0.11.0-1 https://git.dgit.debian.org/python-togrill-bluetooth"
+  ],
+  "Directory": [
+    "pool/main/p/python-togrill-bluetooth"
+  ],
+  "Files": [
+    "89f5ee1e707fdc20d65d1103f3d428ab 2657 python-togrill-bluetooth_0.11.0-1.dsc f3226a8fabf6621d743e921cd91a035a 56384 python-togrill-bluetooth_0.11.0.orig.tar.xz 0033990f65a7e3223b0771a0d3d617c1 2368 python-togrill-bluetooth_0.11.0-1.debian.tar.xz"
+  ],
+  "Format": [
+    "3.0 (quilt)"
+  ],
+  "Git-Tag-Info": [
+    "tag=bb42de5429cb71099e71bbf8cad90007596b8554 fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
+  ],
+  "Git-Tag-Tagger": [
+    "Edward Betts \u003cedward@4angle.com\u003e"
+  ],
+  "Homepage": [
+    "https://github.com/elupus/togrill-bluetooth"
+  ],
+  "Maintainer": [
+    "Home Assistant Team \u003cteam+homeassistant@tracker.debian.org\u003e"
+  ],
+  "Package": [
+    "python-togrill-bluetooth"
+  ],
+  "Package-List": [
+    "python3-togrill-bluetooth deb python optional arch=all"
+  ],
+  "Priority": [
+    "optional"
+  ],
+  "Section": [
+    "python"
+  ],
+  "Standards-Version": [
+    "4.7.4"
+  ],
+  "Testsuite": [
+    "autopkgtest-pkg-pybuild"
+  ],
+  "Uploaders": [
+    "Edward Betts \u003cedward@4angle.com\u003e"
+  ],
+  "Vcs-Browser": [
+    "https://salsa.debian.org/homeassistant-team/deps/python-togrill-bluetooth"
+  ],
+  "Vcs-Git": [
+    "https://salsa.debian.org/homeassistant-team/deps/python-togrill-bluetooth.git"
+  ],
+  "Version": [
+    "0.11.0-1"
+  ]
+}

@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), cmake (\u003e= 3.16~), extra-cmake-modules (\u003e= 6.0.0~), libkdegames6-dev (\u003e= 4:6.0.0~), libkf6config-dev (\u003e= 6.0.0~), libkf6configwidgets-dev (\u003e= 6.0.0~), libkf6coreaddons-dev (\u003e= 6.0.0~), libkf6crash-dev (\u003e= 6.0.0~), libkf6dbusaddons-dev (\u003e= 6.0.0~), libkf6i18n-dev (\u003e= 6.0.0~), libkf6kio-dev (\u003e= 6.0.0~), libkf6widgetsaddons-dev (\u003e= 6.0.0~), libkf6xmlgui-dev (\u003e= 6.0.0~), qt6-base-dev (\u003e= 6.5.0~)"
   ],
   "Checksums-Sha256": [
-    "aa2e6610920677ac2d670c03d30156a06dd2ff2f8ef8d13da7dd9fcf8e96f790 2607 skladnik_26.08.2-1.dsc 2b4f5bd7ea4e0cd78e37285eec237930dce6f646692dbe273b9a37ab635614ad 423892 skladnik_26.08.2.orig.tar.xz e0dcaafe3406a0bc85688b347fe91b3d510b0a07bff5a2101a2c0ec9604f14ce 833 skladnik_26.08.2.orig.tar.xz.asc 3631bc1dda8cc37ac52f62d6fd054e68553ef7bb660a7dfdb84d82d4d8babcb2 11168 skladnik_26.08.2-1.debian.tar.xz"
+    "65dee0ea18db7c485db047972d7f2cca23ef51bd828267b3eab8448db256dc8f 2607 skladnik_26.12.0-1.dsc a007489e15cc1a146191400c81ea567f273190b14d2a196d1f01c5b4f9c1612d 428436 skladnik_26.12.0.orig.tar.xz bdbcc950a4cd16a31855d0e451266c9411daf88ece25d83256a39d3544a1ce7d 833 skladnik_26.12.0.orig.tar.xz.asc 1d4ac50fa7cbe8bde9f7cdb3cf8f3b18ef3f02e189a4303e496580f27df914ca 11192 skladnik_26.12.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/s/skladnik"
   ],
   "Files": [
-    "a3f350fae2c044b9a31ba5fd3b7bfa7f 2607 skladnik_26.08.2-1.dsc f22ed21dfbd6097a4ca799c23b527f53 423892 skladnik_26.08.2.orig.tar.xz a9c2474d00b4a5e8cc33b0daf3ede7d4 833 skladnik_26.08.2.orig.tar.xz.asc 87a3a7474b281713db51be8c2d64bbbe 11168 skladnik_26.08.2-1.debian.tar.xz"
+    "3c5df71f6833431532a445af64b424d2 2607 skladnik_26.12.0-1.dsc 7632abc081b17357bc321eed8588c564 428436 skladnik_26.12.0.orig.tar.xz 6cedc151a35f44f7ea69fa624b3f6c73 833 skladnik_26.12.0.orig.tar.xz.asc 28409350cf56dcaee42af262eddff644 11192 skladnik_26.12.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/qt-kde-team/kde/skladnik.git"
   ],
   "Version": [
-    "26.08.2-1"
+    "26.12.0-1"
   ]
 }

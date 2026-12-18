@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), libdebconfclient0-dev, libdebian-installer4-dev, po-debconf, libiw-dev [!s390 !s390x !sparc !hurd-any], check, libsubunit-dev"
   ],
   "Checksums-Sha256": [
-    "53df857fd42e32ca62ac3d49d2843ed071244dd050e2a31f3a874ed1eea8fa9b 1794 netcfg_1.206.dsc 75a954694be464732fd815b2f4af2a4546b7a34848e592924a17f6350e165399 440872 netcfg_1.206.tar.xz"
+    "e2f22d2db5cf2b65c008ec8635316d5450b00c1a81face0a1baa83e4f2e6cdc7 1794 netcfg_1.208.dsc aa05621161765d0b867b558e469ff6bb241b4676d79aff37a1e7323c4742d829 446144 netcfg_1.208.tar.xz"
   ],
   "Directory": [
     "pool/main/n/netcfg"
   ],
   "Files": [
-    "256518da21a24c5e53030182f3ce65db 1794 netcfg_1.206.dsc 923947aca8cfad240f350e929a36746b 440872 netcfg_1.206.tar.xz"
+    "03c036b6c7201a474d40e54bad5c1885 1794 netcfg_1.208.dsc 7d8203a3e63e3242d6b51f936e683899 446144 netcfg_1.208.tar.xz"
   ],
   "Format": [
     "3.0 (native)"
@@ -45,6 +45,6 @@
     "https://salsa.debian.org/installer-team/netcfg.git"
   ],
   "Version": [
-    "1.206"
+    "1.208"
   ]
 }

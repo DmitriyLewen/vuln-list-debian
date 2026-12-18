@@ -9,13 +9,13 @@
     "debhelper-compat (= 14), dh-r, libcurl4-openssl-dev, libssl-dev, pkgconf, r-base-dev"
   ],
   "Checksums-Sha256": [
-    "7e266448cf715d7181763bff9ad0c670e6abaa0abbcfdd2782090ebc21f804c3 2256 r-cran-curl_8.1.0+dfsg-1.dsc 4cc1fd5ef2bf438b43d61c09f61e61a11be890eaca2e051c48f88052ce731755 114160 r-cran-curl_8.1.0+dfsg.orig.tar.xz f45a2df16eaffb3e587d4d50901a64c028e266918b5dd8c0abf6f5d3b517a9da 5276 r-cran-curl_8.1.0+dfsg-1.debian.tar.xz"
+    "b36f16a56eba1f513ea2bbcd83430884de6dc52ff8bd7f0dfffe53abb8bb1a7a 2256 r-cran-curl_8.3.0+dfsg-1.dsc 91e7b682325c4d422e6b8ee3daae0161c4663485687bf420068114a7254e3ea8 116120 r-cran-curl_8.3.0+dfsg.orig.tar.xz f1ccc0aa6c80c6d412a077f94cc2ba3eac9fddf5983e1f2d8cb69049982492b1 5172 r-cran-curl_8.3.0+dfsg-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/r-cran-curl"
   ],
   "Files": [
-    "51ff8dbae54ecef49957a22f552b5bc4 2256 r-cran-curl_8.1.0+dfsg-1.dsc 9d5cbfc333e9858a7dfba695fe8c5219 114160 r-cran-curl_8.1.0+dfsg.orig.tar.xz d5b55494f66074502a8ae05b578cd0d6 5276 r-cran-curl_8.1.0+dfsg-1.debian.tar.xz"
+    "bc82f0b599934f1c4226c8eb92047853 2256 r-cran-curl_8.3.0+dfsg-1.dsc 539fab9dd0aac4169d30de536542242a 116120 r-cran-curl_8.3.0+dfsg.orig.tar.xz 0af671a1cce3418b5d17f6ea3f7e15fb 5172 r-cran-curl_8.3.0+dfsg-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/r-pkg-team/r-cran-curl.git"
   ],
   "Version": [
-    "8.1.0+dfsg-1"
+    "8.3.0+dfsg-1"
   ]
 }

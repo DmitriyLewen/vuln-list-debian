@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), dh-sequence-kf6, cmake (\u003e= 3.16~), extra-cmake-modules (\u003e= 5.240.0~), gettext, gnupg2, gpg-agent, libakonadicontact-dev (\u003e= 4:24.12.0~), libgpgme-dev, libkf6archive-dev (\u003e= 5.240.0~), libkf6codecs-dev (\u003e= 5.240.0~), libkf6contacts-dev (\u003e= 5.240.0~), libkf6coreaddons-dev (\u003e= 5.240.0~), libkf6crash-dev (\u003e= 5.240.0~), libkf6dbusaddons-dev (\u003e= 5.240.0~), libkf6doctools-dev (\u003e= 5.240.0~), libkf6i18n-dev (\u003e= 5.240.0~), libkf6jobwidgets-dev (\u003e= 5.240.0~), libkf6kio-dev (\u003e= 5.240.0~), libkf6notifications-dev (\u003e= 5.240.0~), libkf6service-dev (\u003e= 5.240.0~), libkf6statusnotifieritem-dev (\u003e= 5.240.0~), libkf6textwidgets-dev (\u003e= 5.240.0~), libkf6widgetsaddons-dev (\u003e= 5.240.0~), libkf6windowsystem-dev (\u003e= 5.240.0~), libkf6xmlgui-dev (\u003e= 5.240.0~), pkgconf, qt6-base-dev (\u003e= 6.4.0+dfsg~), xauth \u003c!nocheck\u003e, xvfb \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "34ca3f592c0180f538f1edbc81a7cdf9fe04abc5b2a59689ae61640cbdf52bf4 3004 kgpg_26.08.1-1.dsc 76b71fa853e24d6ab521caaf0e180faca06aa5a0e4103c78a59bc932f4c55381 3053092 kgpg_26.08.1.orig.tar.xz 69cb1f1ef841f3401064803720ffd2161dff498b23a9e3af28e46340f88953a9 833 kgpg_26.08.1.orig.tar.xz.asc b7d3256b9f8a348951fee89be005ba388ecece33b80fbbbe755b3fa43e50b5ed 21940 kgpg_26.08.1-1.debian.tar.xz"
+    "036a698772328d48b0b1cc10c04214fe8423f302f1ef95e953aa79354ac99713 3004 kgpg_26.08.3-1.dsc 7ebc207545aeac3b8797d2dd3dd06e28f25e87fa4e0410407100869dbcd1d361 3051536 kgpg_26.08.3.orig.tar.xz 419c7477a5dc7383fe93514b3e00a698618be51ea73a9fe2cd85397c2aab2581 833 kgpg_26.08.3.orig.tar.xz.asc 9b24ba4701ae535b3b11eecd5acc09af60d55c313aa1aef98e8d2e94cbe41cda 21956 kgpg_26.08.3-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/k/kgpg"
   ],
   "Files": [
-    "320e5136985174ccf15a90faf1327700 3004 kgpg_26.08.1-1.dsc 2bc8b8a03fc289b5bde367df5f629425 3053092 kgpg_26.08.1.orig.tar.xz ec97207182d3f88d126241e694752930 833 kgpg_26.08.1.orig.tar.xz.asc 2246120f16c02039c6fb6a4b422a92f5 21940 kgpg_26.08.1-1.debian.tar.xz"
+    "d6ccedbb484a0e034b600101b39d38c6 3004 kgpg_26.08.3-1.dsc f2b5ef7eae41200355729612c7815e46 3051536 kgpg_26.08.3.orig.tar.xz 9a80d96980990e6ed083f2df06135052 833 kgpg_26.08.3.orig.tar.xz.asc 337a3495e509fa3d7822ae539cf4f27f 21956 kgpg_26.08.3-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/qt-kde-team/kde/kgpg.git"
   ],
   "Version": [
-    "4:26.08.1-1"
+    "4:26.08.3-1"
   ]
 }

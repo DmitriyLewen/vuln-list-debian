@@ -6,22 +6,22 @@
     "python3-xapp"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-sequence-python3, gettext, meson, python3-all, python3-psutil"
+    "debhelper-compat (= 13), dh-sequence-python3, gettext, meson, python3-all"
   ],
   "Checksums-Sha256": [
-    "cd5a7e79c92aa6d16a77fdfcd7e57d857b10f76fe9e72d73543ebd7b5e45b1cf 2179 python-xapp_3.0.3-1.dsc 032de6b2478bc259e9addb3f0dea7ed5726c05859890609633e3965ec13edccd 41373 python-xapp_3.0.3.orig.tar.gz 371dfc1f5ef99974b227082b013fd7f56964df915e1a306a6a613d429280ff9b 3292 python-xapp_3.0.3-1.debian.tar.xz"
+    "0794ee3606f91113a73f287627960ea87fc8c8b414309e163a40c22a58c9cd82 2163 python-xapp_3.0.6-1.dsc 5d9d1d40f5c15ab2e8039df2a506a5390492e3305a3872c05dcb552215023e45 46319 python-xapp_3.0.6.orig.tar.gz 2676668950047e9fb8d39644d5d36ba376c6a6282ddf76fd727a8dc37309dde7 3368 python-xapp_3.0.6-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/p/python-xapp"
   ],
   "Files": [
-    "f14e3752056d976da50b13657902a54f 2179 python-xapp_3.0.3-1.dsc c3a71ac5b67209a33a0859f11675b286 41373 python-xapp_3.0.3.orig.tar.gz bf2615c70cd40d173d42408388682c7d 3292 python-xapp_3.0.3-1.debian.tar.xz"
+    "69439cfe9ac4fde121f1fe6d751e90f0 2163 python-xapp_3.0.6-1.dsc a158e0e4e4ff97e642a8c94dd00ff7ec 46319 python-xapp_3.0.6.orig.tar.gz c41c5fb9c0dac57ced5dc519285ae83d 3368 python-xapp_3.0.6-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Homepage": [
-    "https://github.com/linuxmint/python-xapp/"
+    "https://github.com/linuxmint/python3-xapp"
   ],
   "Maintainer": [
     "Debian Cinnamon Team \u003cdebian-cinnamon@lists.debian.org\u003e"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/cinnamon-team/python-xapp.git"
   ],
   "Version": [
-    "3.0.3-1"
+    "3.0.6-1"
   ]
 }

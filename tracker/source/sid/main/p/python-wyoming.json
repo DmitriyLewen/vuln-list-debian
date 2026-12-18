@@ -12,22 +12,22 @@
     "python3-flask \u003c!nocheck\u003e, python3-pytest \u003c!nocheck\u003e, python3-pytest-asyncio \u003c!nocheck\u003e, python3-zeroconf \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "773adbd3c91da090781520d27caafa243b9b60f7655807a132c0ec06eaf7450d 2551 python-wyoming_1.10.2-1.dsc b67b53b5f0ddae91394e369d2c45d4207341005dee6affbcf4889827d88e6977 36036 python-wyoming_1.10.2.orig.tar.xz 82ccb23dddbedca5786b843708101dc83f64eaf827dccb744f836dd35801dda3 3500 python-wyoming_1.10.2-1.debian.tar.xz"
+    "25d88d2467aa6d6fdc878e0534ffc5ed2713c2258c21f73091da4a50837651a1 2551 python-wyoming_1.12.0-1.dsc 6f67f8e9c6f739f03c4424d118e7cc247afb1eae0898da4464e906dee562e3f7 41776 python-wyoming_1.12.0.orig.tar.xz ac734f74191931529c52096e1fbe136bf0da1299b5471057655a237f190efcb0 3528 python-wyoming_1.12.0-1.debian.tar.xz"
   ],
   "Dgit": [
-    "e04b39714a4854bf4c3bded1321b5201afc0f5a9 debian archive/debian/1.10.2-1 https://git.dgit.debian.org/python-wyoming"
+    "63949021ff93c477c9a7bcae29579b26aed5c4f7 debian archive/debian/1.12.0-1 https://git.dgit.debian.org/python-wyoming"
   ],
   "Directory": [
     "pool/main/p/python-wyoming"
   ],
   "Files": [
-    "0148364449fdf4c4dcba0f313913f3be 2551 python-wyoming_1.10.2-1.dsc 37992419db36622297aca519ae351db0 36036 python-wyoming_1.10.2.orig.tar.xz ba42fd2e384c1539769509de85b96aab 3500 python-wyoming_1.10.2-1.debian.tar.xz"
+    "c6b7753e89cfb47ded5ddffe56287033 2551 python-wyoming_1.12.0-1.dsc eb570aba7823f0872a180c622e4bf90e 41776 python-wyoming_1.12.0.orig.tar.xz 142ee85a080e02dc3916f56c4b5b2d57 3528 python-wyoming_1.12.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Git-Tag-Info": [
-    "tag=ae60e3a3c946373c24fcdded10d1afe817f5823a fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
+    "tag=ba3499d3cf8aa7b366a65eb098978d1577d0da74 fp=fb8acfa78c726089c38ad0269605a1098c63b92a"
   ],
   "Git-Tag-Tagger": [
     "Edward Betts \u003cedward@4angle.com\u003e"
@@ -66,6 +66,6 @@
     "https://salsa.debian.org/homeassistant-team/deps/python-wyoming.git"
   ],
   "Version": [
-    "1.10.2-1"
+    "1.12.0-1"
   ]
 }

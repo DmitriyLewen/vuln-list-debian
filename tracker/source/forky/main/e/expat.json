@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), docbook-to-man, docbook2x \u003c!stage1\u003e, libbsd-dev [hurd-any]"
   ],
   "Checksums-Sha256": [
-    "b5ad165baca0f2f2ac2a02b6b4b66d68ee890f582df398da9f86399679ca9c29 1970 expat_2.9.0-1.dsc 6e8ce7b52ebbaa423c59becc7cf1e6875c42e49228c062ac8123c10e700cec27 8488503 expat_2.9.0.orig.tar.gz d23e632b05f10e269ee5426ff1ea962b4aec17fcd179c4dec14390a6793da764 14360 expat_2.9.0-1.debian.tar.xz"
+    "cbbbdbec639a88d42326901157cfb8e63f0ddf4ecb53a29fd9b294c34fa6a8a6 1977 expat_2.11.0-2.dsc 4b85df712560046e50a272887c0d558ad0c58528dd49fd40cae3630993d4e813 8519306 expat_2.11.0.orig.tar.gz 977704c1bc582ad0aba847aa2c78afa50bb30e3f62172de3065798996ace6f67 15176 expat_2.11.0-2.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/e/expat"
   ],
   "Files": [
-    "00f4d09ec86636b75a493ee8b7e0b327 1970 expat_2.9.0-1.dsc a33aef07840ad21397f99299e43b033a 8488503 expat_2.9.0.orig.tar.gz 67c8f5330967623f6eac5700d04bd168 14360 expat_2.9.0-1.debian.tar.xz"
+    "96a4763d9bbab78550c3e61b4ca5e53b 1977 expat_2.11.0-2.dsc e29333d102bc5b54e95d23f0d09c72d5 8519306 expat_2.11.0.orig.tar.gz 4e277294c4e68a8e5c4c652fd96ddfc1 15176 expat_2.11.0-2.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -42,6 +42,6 @@
     "4.7.2"
   ],
   "Version": [
-    "2.9.0-1"
+    "2.11.0-2"
   ]
 }

@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), dh-sequence-cruft, dh-sequence-installsysusers, po-debconf, python3, dh-sequence-python3, dh-linktree, libjs-jquery, libjs-jquery-livequery, yui-compressor, bash-completion"
   ],
   "Checksums-Sha256": [
-    "753fec5881e257f3a1a2a645aaf8b179f3f6720590de51d5f64b82b49ab7d02d 2477 gnumed-client_1.8.25+dfsg-1.dsc 97157bc0ba801c138a1e3377df1a7e11205e53489dcac8fc3af3dc4a277a5784 3991124 gnumed-client_1.8.25+dfsg.orig.tar.xz c170791343fcc33869b08863c6c3ad1b82793434091f885ea571ed3a808fc5be 79252 gnumed-client_1.8.25+dfsg-1.debian.tar.xz"
+    "8487e9ebf60e3fa23830cd812c3211ddb3f92d439af8c46d19f618b5d1b85912 2470 gnumed-client_1.9.0+dfsg-1.dsc 76bb01a3e4aa99c8505ee029d86171a28760c2b0b4e7560f21b4893ce322d62e 3892280 gnumed-client_1.9.0+dfsg.orig.tar.xz 7571d600a46d1c00a9e2ee6069de67f64658d5e0774515ecee0f2cd961795a60 78912 gnumed-client_1.9.0+dfsg-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/g/gnumed-client"
   ],
   "Files": [
-    "d5ae70a87e5e5b62f5b5694218398ca0 2477 gnumed-client_1.8.25+dfsg-1.dsc 9f14f6d8476e408906b7ecbf83209347 3991124 gnumed-client_1.8.25+dfsg.orig.tar.xz 02c7d10e63631232278842c205ea9498 79252 gnumed-client_1.8.25+dfsg-1.debian.tar.xz"
+    "c1b85c02491284bb30db7533f74438ae 2470 gnumed-client_1.9.0+dfsg-1.dsc 264970275fb7163aa4f6bfbd4e7d1bd3 3892280 gnumed-client_1.9.0+dfsg.orig.tar.xz bac9b661a892803651ca46c7fbce497a 78912 gnumed-client_1.9.0+dfsg-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/med-team/gnumed-client.git"
   ],
   "Version": [
-    "1.8.25+dfsg-1"
+    "1.9.0+dfsg-1"
   ]
 }

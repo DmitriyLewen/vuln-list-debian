@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), dh-sequence-kf6, dh-sequence-pkgkde-symbolshelper, cmake (\u003e= 3.16~), extra-cmake-modules (\u003e= 6.0.0~), gettext, libkf6codecs-dev (\u003e= 6.0.0~), libkf6config-dev (\u003e= 6.0.0~), libkf6coreaddons-dev (\u003e= 6.0.0~), libkf6doctools-dev (\u003e= 6.0.0~), libkf6i18n-dev (\u003e= 6.0.0~), libkf6iconthemes-dev (\u003e= 6.0.0~), libkf6jobwidgets-dev (\u003e= 6.0.0~), libkf6parts-dev (\u003e= 6.0.0~), libkf6texteditor-dev (\u003e= 6.0.0~), libkf6widgetsaddons-dev (\u003e= 6.0.0~), libkomparediff2-dev (\u003e= 4:24.08~), qt6-base-dev (\u003e= 6.5.0~)"
   ],
   "Checksums-Sha256": [
-    "5e7bb79ccfb36921717c7bda9712a41373940ed1ec3c613ba3ece75833460365 3040 kompare_26.08.2-1.dsc b1bee9df5873ef81746d8069255c286c00cae179bb8ab38870f616806f61b776 965880 kompare_26.08.2.orig.tar.xz 75e087e6a9fa75b4848c019d1482ed489a2335dbdec8607676e716156764e847 833 kompare_26.08.2.orig.tar.xz.asc 18ce8ffc924ad119bef7daee72d1576fde90685dd568b6beeb910ba4b062a830 14604 kompare_26.08.2-1.debian.tar.xz"
+    "177c7ec52731a0f63e166d962009dc6505bfb7d9dbbe8e32018934f2c8272d50 2967 kompare_26.12.0-1.dsc 4beca890bca31ba25e456c1732bc4003d415f893d14a394a9646f7dd1a6935fe 973512 kompare_26.12.0.orig.tar.xz a6b4f2b1d2756e59e65632e7e51fd399bb1a220d44517be0eabaa40b27d4aa99 833 kompare_26.12.0.orig.tar.xz.asc ecb7aba5c692e24568c31205a5ef1ad839fd6b1475593919291ec62330400a2a 14584 kompare_26.12.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/k/kompare"
   ],
   "Files": [
-    "18623670b01e69ff6f505beb68908cf2 3040 kompare_26.08.2-1.dsc c9e83ed944dbb45306cd38fe00ad938e 965880 kompare_26.08.2.orig.tar.xz 7040e81d48ec0378250be3fb55f5f654 833 kompare_26.08.2.orig.tar.xz.asc eb7b431ca85b04c1f41bf26ba710a51c 14604 kompare_26.08.2-1.debian.tar.xz"
+    "24f04432c801f8e9610cbe68d0456478 2967 kompare_26.12.0-1.dsc 945fb0917c0af5b47388b618bf6cdcb4 973512 kompare_26.12.0.orig.tar.xz f2b8b0f99b243014e760982e222f8385 833 kompare_26.12.0.orig.tar.xz.asc 34216aa86649f1fe0fec277d8efa0ba1 14584 kompare_26.12.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/qt-kde-team/kde/kompare.git"
   ],
   "Version": [
-    "4:26.08.2-1"
+    "4:26.12.0-1"
   ]
 }

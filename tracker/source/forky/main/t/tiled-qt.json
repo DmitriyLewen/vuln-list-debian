@@ -1,0 +1,47 @@
+{
+  "Architecture": [
+    "any"
+  ],
+  "Binary": [
+    "tiled, libtiled1, libtiled-dev"
+  ],
+  "Build-Depends": [
+    "debhelper-compat (= 13), default-jdk, docbook-xsl, libqt5opengl5-dev, libqt5svg5-dev, libzstd-dev, maven-debian-helper (\u003e= 2.1), netpbm, pkgconf, qbs, qtdeclarative5-dev, qttools5-dev-tools, xsltproc, zlib1g-dev"
+  ],
+  "Checksums-Sha256": [
+    "f1bdf428a9d3edd56d5451670fc3bb8a5153c3f58b07208ebb0442cc8a684b0a 2051 tiled-qt_1.12.2-1.dsc 3564bd1601b1b170dc894c7e66a2e5c61849b3fb8612e944c84fd97115cce248 17866060 tiled-qt_1.12.2.orig.tar.gz fe2caa9d158b6b242ca03b4eea346fdb460baa2ea353243734655fd0d3f8b3fc 18700 tiled-qt_1.12.2-1.debian.tar.xz"
+  ],
+  "Directory": [
+    "pool/main/t/tiled-qt"
+  ],
+  "Files": [
+    "0b54876c82203a9e5f48d8798487f353 2051 tiled-qt_1.12.2-1.dsc 4ab9bb590a1a7da248a1e08c789da635 17866060 tiled-qt_1.12.2.orig.tar.gz 967983a0cc54edf9e1e8b073096773c8 18700 tiled-qt_1.12.2-1.debian.tar.xz"
+  ],
+  "Format": [
+    "3.0 (quilt)"
+  ],
+  "Homepage": [
+    "http://www.mapeditor.org/"
+  ],
+  "Maintainer": [
+    "Ying-Chun Liu (PaulLiu) \u003cpaulliu@debian.org\u003e"
+  ],
+  "Package": [
+    "tiled-qt"
+  ],
+  "Package-List": [
+    "libtiled-dev deb libdevel optional arch=any libtiled1 deb libs optional arch=any tiled deb utils optional arch=any"
+  ],
+  "Priority": [
+    "optional"
+  ],
+  "Section": [
+    "utils"
+  ],
+  "Standards-Version": [
+    "4.4.1"
+  ],
+  "Version": [
+    "1.12.2-1"
+  ]
+}

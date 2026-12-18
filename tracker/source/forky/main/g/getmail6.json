@@ -9,13 +9,13 @@
     "debhelper-compat (= 14), dh-python, python3-setuptools, python3-all"
   ],
   "Checksums-Sha256": [
-    "66e3e2143ea550ce522a3a885051e1552ca4510c5088c3791bfa31f6d4003da2 2105 getmail6_6.20.01-1.dsc d18915005052c8a065336ccc41b12148d40d4524a0ce2e8dc973b033f9b3cb14 219497 getmail6_6.20.01.orig.tar.gz ae4ffa0a80ab0dcd3b3f1bff5de1354093fbe46e085ffe2c3aad9b6c77e4dae1 4768 getmail6_6.20.01-1.debian.tar.xz"
+    "055ab7498a898f641a2bd27ce4ef785c4baef87fdec864414bf083140d6e64c5 2105 getmail6_6.21.03-1.dsc 2ba94658e160b29f116698290dad5d4f55bc64c81c1633462230ae489367126a 230005 getmail6_6.21.03.orig.tar.gz a1c7cf302dfb5b6d5cfce5f8e08df1192627b71654a6fd5ab03f0bca4f175222 4792 getmail6_6.21.03-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/g/getmail6"
   ],
   "Files": [
-    "bed18f9e3947ee2328aa3df4e9296313 2105 getmail6_6.20.01-1.dsc e9811e85b4fb9c3b2db6f96220498509 219497 getmail6_6.20.01.orig.tar.gz 40253616018068539f6ce0438db7b2da 4768 getmail6_6.20.01-1.debian.tar.xz"
+    "75bc4f93adf623d456f22ef3869a16b6 2105 getmail6_6.21.03-1.dsc 82da0798505ced46554925223dcb396a 230005 getmail6_6.21.03.orig.tar.gz 5c9e1abb3fd3688db83551e3b4535152 4792 getmail6_6.21.03-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/python-team/packages/getmail6.git"
   ],
   "Version": [
-    "6.20.01-1"
+    "6.21.03-1"
   ]
 }

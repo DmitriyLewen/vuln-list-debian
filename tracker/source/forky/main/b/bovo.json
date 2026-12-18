@@ -9,13 +9,13 @@
     "debhelper-compat (= 14), dh-sequence-kf6, dh-sequence-single-binary, cmake (\u003e= 3.16~), extra-cmake-modules (\u003e= 6.0.0~), gettext, libkdegames6-dev (\u003e= 4:6.0.0~), libkf6coreaddons-dev (\u003e= 6.0.0~), libkf6crash-dev (\u003e= 6.0.0~), libkf6dbusaddons-dev (\u003e= 6.0.0~), libkf6doctools-dev (\u003e= 6.0.0~), libkf6i18n-dev (\u003e= 6.0.0~), libkf6iconthemes-dev (\u003e= 6.0.0~), libkf6widgetsaddons-dev (\u003e= 6.0.0~), libkf6xmlgui-dev (\u003e= 6.0.0~), qt6-base-dev (\u003e= 6.5.0~), qt6-svg-dev (\u003e= 6.5.0~)"
   ],
   "Checksums-Sha256": [
-    "40b8d98ce4a5ed3251976f08dfef837e3f5d40c68ae199f658ab88ea781edd76 2568 bovo_26.08.2-1.dsc 43704ff6e1199b2fec1c6a611cb4c273aa1bacf5162abb891be81cabde55a385 222148 bovo_26.08.2.orig.tar.xz 8d4bbbbc8217d29c17c250351f0ad709d2b86d4c06982a48e29b71bbced039d9 833 bovo_26.08.2.orig.tar.xz.asc 2035fa8f75e68c38519a5be9b0ce2d505035ad8820950479da070be1e2173885 12464 bovo_26.08.2-1.debian.tar.xz"
+    "94af69abc004657e41892bf8092b1d48b51a97eca7b8b5dbb4a2263c2508ac07 2593 bovo_26.12.0-1.dsc 829faf1ce9bba0ea3632789d6e6004f00a532f7061c9faaaa8292b85ffff02b1 224568 bovo_26.12.0.orig.tar.xz 587cc6d9a137dc655bb1c504b2e4b3817188419ded537dcb66b19a72bd2a11e7 833 bovo_26.12.0.orig.tar.xz.asc 98a3d06bfd89577e525a54ad48f6a15850857d0f7df2838f324857a57046baf9 12452 bovo_26.12.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/b/bovo"
   ],
   "Files": [
-    "7350d1a0a7f603611c6b42610dda7a50 2568 bovo_26.08.2-1.dsc b3250d575dbdfb2455a7fb63a1bec71c 222148 bovo_26.08.2.orig.tar.xz 6490e18c5119b27b94ef33d5b42c6460 833 bovo_26.08.2.orig.tar.xz.asc 28eb8b60b93cf007962f77fc33ec7edb 12464 bovo_26.08.2-1.debian.tar.xz"
+    "a1d5fbadb8d7521f29320d09f6d2d7d7 2593 bovo_26.12.0-1.dsc 6298d5d0d98112df0b261d468fc9e622 224568 bovo_26.12.0.orig.tar.xz d0cf97f285d2e8dfe122c682cb59992b 833 bovo_26.12.0.orig.tar.xz.asc c33b165499770ad9f49540a8f9f72327 12452 bovo_26.12.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/qt-kde-team/kde/bovo.git"
   ],
   "Version": [
-    "4:26.08.2-1"
+    "4:26.12.0-1"
   ]
 }

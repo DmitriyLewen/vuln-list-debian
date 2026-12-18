@@ -1,0 +1,56 @@
+{
+  "Architecture": [
+    "all"
+  ],
+  "Binary": [
+    "puppet-module-gnocchi"
+  ],
+  "Build-Depends": [
+    "debhelper-compat (= 11), openstack-pkg-tools, python3-all, python3-pbr, python3-setuptools"
+  ],
+  "Checksums-Sha256": [
+    "d5dc24a7ba9afcf04d3018702af4a867291e34a92e00b08cd26969ac0986df72 2138 puppet-module-gnocchi_29.0.0-1.dsc 835b76708aee425f959414f6ad7de50a9fe70b8326de6bf6ae9fe54ad9a4fd22 41220 puppet-module-gnocchi_29.0.0.orig.tar.xz b194dd307c4ac5f442e7d30a067f8574f5e73d8d2f2fdf11984e85d584882191 5480 puppet-module-gnocchi_29.0.0-1.debian.tar.xz"
+  ],
+  "Directory": [
+    "pool/main/p/puppet-module-gnocchi"
+  ],
+  "Files": [
+    "8e06afa53d204ce7e4acf221225314fc 2138 puppet-module-gnocchi_29.0.0-1.dsc c1ef5667d967a442b0ab157b318355ec 41220 puppet-module-gnocchi_29.0.0.orig.tar.xz 224ab5d70daa3f29b39956f7a3141537 5480 puppet-module-gnocchi_29.0.0-1.debian.tar.xz"
+  ],
+  "Format": [
+    "3.0 (quilt)"
+  ],
+  "Homepage": [
+    "https://github.com/openstack/puppet-gnocchi"
+  ],
+  "Maintainer": [
+    "Debian OpenStack \u003cteam+openstack@tracker.debian.org\u003e"
+  ],
+  "Package": [
+    "puppet-module-gnocchi"
+  ],
+  "Package-List": [
+    "puppet-module-gnocchi deb admin optional arch=all"
+  ],
+  "Priority": [
+    "extra"
+  ],
+  "Section": [
+    "misc"
+  ],
+  "Standards-Version": [
+    "4.5.1"
+  ],
+  "Uploaders": [
+    "Thomas Goirand \u003czigo@debian.org\u003e"
+  ],
+  "Vcs-Browser": [
+    "https://salsa.debian.org/openstack-team/puppet/puppet-module-gnocchi"
+  ],
+  "Vcs-Git": [
+    "https://salsa.debian.org/openstack-team/puppet/puppet-module-gnocchi.git"
+  ],
+  "Version": [
+    "29.0.0-1"
+  ]
+}

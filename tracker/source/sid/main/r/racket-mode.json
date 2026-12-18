@@ -9,16 +9,16 @@
     "debhelper-compat (= 14), dh-elpa (\u003e= 2.0), emacs (\u003e= 1:30.1) \u003c!nocheck\u003e, elpa-paredit \u003c!nocheck\u003e, elpa-pos-tip \u003c!nocheck\u003e, git \u003c!nocheck\u003e, libcairo2-dev, libfontconfig-dev, libjpeg-dev, libpango1.0-dev, racket, texinfo"
   ],
   "Checksums-Sha256": [
-    "0e6be4262bf87b349dd14ca9d3f97acadd67b74baf3356c63e77ec4b8e7bc4b9 2553 racket-mode_20261025~git.1ba63e2-1.dsc a0611f1bb9c372e47f82f95fd14fb30aaecefab7a513215865a82285a9320cb0 311712 racket-mode_20261025~git.1ba63e2.orig.tar.xz 000672085ee28408995ca48c3f737ef186791ea9009c540f3d6075f53700c784 7276 racket-mode_20261025~git.1ba63e2-1.debian.tar.xz"
+    "34a3e40fbd446eb3f8f00af9332a34a2cc1d78d2cf7afee87c733514c29b44d1 2553 racket-mode_20261210~git.a2369d5-1.dsc 522904fba5bff8811d91b8348f7b6a3bee237a2baad649f1e736bf975814d319 311696 racket-mode_20261210~git.a2369d5.orig.tar.xz bf33cb231baf46879d21c299cb3b3f0576d4855b4229377c90043c47c1aaf001 7320 racket-mode_20261210~git.a2369d5-1.debian.tar.xz"
   ],
   "Dgit": [
-    "5cb01ff4744af66209f8b307f2e17204d6f9966c debian archive/debian/20261025_git.1ba63e2-1 https://git.dgit.debian.org/racket-mode"
+    "914eb9a3536740c70053d549eadc4ae56ab08ed3 debian archive/debian/20261210_git.a2369d5-1 https://git.dgit.debian.org/racket-mode"
   ],
   "Directory": [
     "pool/main/r/racket-mode"
   ],
   "Files": [
-    "0a3f79b49c5d42d738190209ca429af5 2553 racket-mode_20261025~git.1ba63e2-1.dsc d574f66d4550c75ba6a988f5221e0ccd 311712 racket-mode_20261025~git.1ba63e2.orig.tar.xz db552810da34bc318993bb477dda4896 7276 racket-mode_20261025~git.1ba63e2-1.debian.tar.xz"
+    "d496dcca0848caa4ed0ca64e0d2a2b55 2553 racket-mode_20261210~git.a2369d5-1.dsc 91a38795313208f85e533141cd561b32 311696 racket-mode_20261210~git.a2369d5.orig.tar.xz 55fa9378c48ea6c0621d0eea845658fc 7320 racket-mode_20261210~git.a2369d5-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/emacsen-team/racket-mode.git"
   ],
   "Version": [
-    "20261025~git.1ba63e2-1"
+    "20261210~git.a2369d5-1"
   ]
 }

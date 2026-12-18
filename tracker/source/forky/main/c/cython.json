@@ -12,19 +12,28 @@
     "dh-sequence-sphinxdoc \u003c!nodoc\u003e, python3-sphinx \u003c!nodoc\u003e, python3-sphinx-issues \u003c!nodoc\u003e, python3-sphinx-tabs \u003c!nodoc\u003e"
   ],
   "Checksums-Sha256": [
-    "5a9742063a37eeaf16e812cdb16d69b3bfb3224ab55a8512edfd297dda4445ef 3039 cython_3.1.6+dfsg-4.dsc 9de56310c9a51b1de840ae817899cd287d72e8b9a42da529044fbfd7334fa77c 2557448 cython_3.1.6+dfsg.orig.tar.xz 28f18803330e1d69b6f98320a472c0a311ea098da4ebf8a6b3c23afbb3ca04e3 33328 cython_3.1.6+dfsg-4.debian.tar.xz"
+    "18f97b1be26de4f1c336baa3be3364eb19d1dbaba94e94e685cf619c507d112f 3306 cython_3.3.2+dfsg-1.dsc 9f25e6b8cb1eaf1300cf86c26aadb2fe01d347c66bb93dfd1cef9faf9066c5ff 2960132 cython_3.3.2+dfsg.orig.tar.xz cc9e9e9dc4c1155ffa193fc2b2bd3c0017c7bddfece633c8b9d1d74f47e5b4e1 33156 cython_3.3.2+dfsg-1.debian.tar.xz"
   ],
   "Description": [
     "C-Extensions for Python 3 Cython is a language that makes writing C extensions for the Python language as easy as Python itself. Cython is based on the well-known Pyrex, but supports more cutting edge functionality and optimizations. . The Cython language is very close to the Python language, but Cython additionally supports calling C functions and declaring C types on variables and class attributes. This allows the compiler to generate very efficient C code from Cython code. . This makes Cython the ideal language for wrapping external C libraries, and for fast C modules that speed up the execution of Python code."
+  ],
+  "Dgit": [
+    "e8574e77a5aa24583a1d42bad1731cd91752cc06 debian archive/debian/3.3.2+dfsg-1 https://git.dgit.debian.org/cython"
   ],
   "Directory": [
     "pool/main/c/cython"
   ],
   "Files": [
-    "05aa4ab687435e7c60f9531b330ea4f7 3039 cython_3.1.6+dfsg-4.dsc c47c94c4af6f7b62fdf1bd43acdd5c28 2557448 cython_3.1.6+dfsg.orig.tar.xz 946675eeb5e03b723b4cd3017a7f4ee4 33328 cython_3.1.6+dfsg-4.debian.tar.xz"
+    "113e2b9cfbeae2a76c7ecaec2ac38c5b 3306 cython_3.3.2+dfsg-1.dsc ba0f42c5050584389d05d3b20bd6ad14 2960132 cython_3.3.2+dfsg.orig.tar.xz 67d691fd14cbf6e50306922c47ce7378 33156 cython_3.3.2+dfsg-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
+  ],
+  "Git-Tag-Info": [
+    "tag=aaec3431e083689da7f0e6017d9fbae11ad6b14b fp=7e7729476d87d6f11d91accbc293e7b461825ace"
+  ],
+  "Git-Tag-Tagger": [
+    "Boyuan Yang \u003cbyang@debian.org\u003e"
   ],
   "Homepage": [
     "http://cython.org/"
@@ -63,6 +72,6 @@
     "https://salsa.debian.org/python-team/packages/cython.git"
   ],
   "Version": [
-    "3.1.6+dfsg-4"
+    "3.3.2+dfsg-1"
   ]
 }

@@ -1,0 +1,38 @@
+{
+  "Header": {
+    "Original": "CVE-2026-XXXX [Fix falling back to insecure IMAP/SMTP/Managesieve connection when TLS is configured but no capability reported.]",
+    "ID": "TEMP-1155011-8AFC51",
+    "Description": "[Fix falling back to insecure IMAP/SMTP/Managesieve connection when TLS is configured but no capability reported.]"
+  },
+  "Annotations": [
+    {
+      "Original": "- roundcube 1.6.22+dfsg-1 (bug #1155011)",
+      "Type": "package",
+      "Package": "roundcube",
+      "Kind": "fixed",
+      "Version": "1.6.22+dfsg-1",
+      "BugNo": 1155011
+    },
+    {
+      "Original": "[trixie] - roundcube 1.6.22+dfsg-0+deb13u1",
+      "Type": "package",
+      "Release": "trixie",
+      "Package": "roundcube",
+      "Kind": "fixed",
+      "Version": "1.6.22+dfsg-0+deb13u1"
+    },
+    {
+      "Original": "[bookworm] - roundcube 1.6.5+dfsg-1+deb12u14",
+      "Type": "package",
+      "Release": "bookworm",
+      "Package": "roundcube",
+      "Kind": "fixed",
+      "Version": "1.6.5+dfsg-1+deb12u14"
+    },
+    {
+      "Original": "NOTE: https://github.com/roundcube/roundcubemail/commit/13854fc280ecf22c433125f3b159d502fd6b44eb",
+      "Type": "NOTE",
+      "Description": "https://github.com/roundcube/roundcubemail/commit/13854fc280ecf22c433125f3b159d502fd6b44eb"
+    }
+  ]
+}

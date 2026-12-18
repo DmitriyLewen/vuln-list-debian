@@ -6,16 +6,16 @@
     "ruby-aws-sdk-cloudformation"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 14), gem2deb (\u003e= 1), ruby-aws-sdk-core (\u003e= 3.256.0), ruby-aws-sigv4 (\u003e= 1.1~)"
+    "debhelper-compat (= 14), dh-sequence-single-binary, gem2deb (\u003e= 1), ruby-aws-sdk-core (\u003e= 3.274.0), ruby-aws-sigv4 (\u003e= 1.5~)"
   ],
   "Checksums-Sha256": [
-    "58933ddb287e2c5241d464c8eba4d361ebbd9f51d275a9ec80199535b8d706c4 2241 ruby-aws-sdk-cloudformation_1.159.0-1.dsc 44ea87a9a5ecb9ef3210e020a5362765e7b7551cd6e9c38e82ae12f9158da285 226443 ruby-aws-sdk-cloudformation_1.159.0.orig.tar.gz 0af0973579c4a187e35f2ac82fb4fc69921baceb68abe010a61cf0484ad8e09e 2252 ruby-aws-sdk-cloudformation_1.159.0-1.debian.tar.xz"
+    "5d66899eafd132a6715d0e8b379ef95f09388994110655afd671e65e95db0bfb 2268 ruby-aws-sdk-cloudformation_1.177.0-1.dsc 58786a9beb7a1d09b9d37a9871b5af57d3d9a56c125abed9b5dd244b78159eab 241640 ruby-aws-sdk-cloudformation_1.177.0.orig.tar.gz 73184c5952f47b1956eaeebccc2db5ab65eab56c3c7f940f9c5b927548954b62 2516 ruby-aws-sdk-cloudformation_1.177.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/ruby-aws-sdk-cloudformation"
   ],
   "Files": [
-    "21fc7a0c13945a40602cfab6be4e19b8 2241 ruby-aws-sdk-cloudformation_1.159.0-1.dsc 7025d1965353308e6acbbd80e1412e6f 226443 ruby-aws-sdk-cloudformation_1.159.0.orig.tar.gz dfb9460d78ea61c4f1054e1942a58403 2252 ruby-aws-sdk-cloudformation_1.159.0-1.debian.tar.xz"
+    "277f7772cfcc284ce3fe58cdf9568809 2268 ruby-aws-sdk-cloudformation_1.177.0-1.dsc ec8e94a66d09957dab5966f1c852eda2 241640 ruby-aws-sdk-cloudformation_1.177.0.orig.tar.gz a3a1fd7866bc9c769ea007d0fd17e0aa 2516 ruby-aws-sdk-cloudformation_1.177.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/ruby-team/ruby-aws-sdk-cloudformation.git"
   ],
   "Version": [
-    "1.159.0-1"
+    "1.177.0-1"
   ]
 }

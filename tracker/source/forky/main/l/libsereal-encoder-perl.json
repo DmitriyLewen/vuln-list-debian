@@ -6,25 +6,25 @@
     "libsereal-encoder-perl"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), libdevel-checklib-perl, libextutils-parsexs-perl, libscalar-list-utils-perl \u003c!nocheck\u003e, libsereal-decoder-perl (\u003e= 5.011) \u003c!nocheck\u003e, libtest-deep-perl \u003c!nocheck\u003e, libtest-differences-perl \u003c!nocheck\u003e, libtest-longstring-perl \u003c!nocheck\u003e, libtest-simple-perl \u003c!nocheck\u003e, libtest-warn-perl \u003c!nocheck\u003e, libzstd-dev (\u003e= 1.5.7), perl-xs-dev, perl:native"
+    "debhelper-compat (= 13), libdevel-checklib-perl, libextutils-parsexs-perl, libio-compress-perl \u003c!nocheck\u003e, libscalar-list-utils-perl \u003c!nocheck\u003e, libsereal-decoder-perl (\u003e= 7.013) \u003c!nocheck\u003e, libtest-simple-perl (\u003e= 1.302200) \u003c!nocheck\u003e | libtest2-suite-perl \u003c!nocheck\u003e, libzstd-dev (\u003e= 1.5.7), perl-xs-dev, perl:native"
   ],
   "Checksums-Sha256": [
-    "d3c99e2a875cbf4a6fa6e3212e707a640053436f901b4f692367046a8c8ece04 2797 libsereal-encoder-perl_5.011+ds-1.dsc 42ca68cb4e4d16a74d754b2de5e153b92303f09bccff8479f71757b2fcc5c3ed 338004 libsereal-encoder-perl_5.011+ds.orig.tar.xz 49a4f94eda7e892123b65eb317109efb580f43be04ae7725a40f6ad7d5c35ea6 6752 libsereal-encoder-perl_5.011+ds-1.debian.tar.xz"
+    "5813770bc6eb573cbc517db47b6036a4c9247973f5ea10a2b549dbd3f7271e61 2743 libsereal-encoder-perl_7.013+ds-1.dsc 2d84f4d80207acefefed4dcf10d045f4351330c176c0ae2e93b193e0197cf8c8 658196 libsereal-encoder-perl_7.013+ds.orig.tar.xz f0734aac95ff70c9475d43249b8a508a4f2ae7026e0ca37954ffc348869a46fa 7132 libsereal-encoder-perl_7.013+ds-1.debian.tar.xz"
   ],
   "Dgit": [
-    "7449ba62020e4a21df0bb44c1d8bb66d849bbf4b debian archive/debian/5.011+ds-1 https://git.dgit.debian.org/libsereal-encoder-perl"
+    "ebcd2a09fe6554316eefc13931f5d9ae9a86eade debian archive/debian/7.013+ds-1 https://git.dgit.debian.org/libsereal-encoder-perl"
   ],
   "Directory": [
     "pool/main/libs/libsereal-encoder-perl"
   ],
   "Files": [
-    "2805f11195cae987f693dbeabf3c0620 2797 libsereal-encoder-perl_5.011+ds-1.dsc 25b17b6ccdf8990dac2f3cb84bf76cc3 338004 libsereal-encoder-perl_5.011+ds.orig.tar.xz 2e88811573908274e8709e5f3ae3b44e 6752 libsereal-encoder-perl_5.011+ds-1.debian.tar.xz"
+    "d5de3513b0e034c667238658e61747d0 2743 libsereal-encoder-perl_7.013+ds-1.dsc 2792fec1f7c3fb6b130bd767e208e904 658196 libsereal-encoder-perl_7.013+ds.orig.tar.xz 6bdfdca73dff51dc9d2cebe47cade8b2 7132 libsereal-encoder-perl_7.013+ds-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
   ],
   "Git-Tag-Info": [
-    "tag=924783d67b83b4144077817c205f86327d828b18 fp=d1e1316e93a760a8104d85fabb3a68018649aa06"
+    "tag=bdae7bd08c5f61120b626e2aebdbfc7f3ef628b0 fp=d1e1316e93a760a8104d85fabb3a68018649aa06"
   ],
   "Git-Tag-Tagger": [
     "gregor herrmann \u003cgregoa@debian.org\u003e"
@@ -63,6 +63,6 @@
     "https://salsa.debian.org/perl-team/modules/packages/libsereal-encoder-perl.git"
   ],
   "Version": [
-    "5.011+ds-1"
+    "7.013+ds-1"
   ]
 }

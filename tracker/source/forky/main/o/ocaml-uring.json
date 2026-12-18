@@ -9,25 +9,19 @@
     "debhelper-compat (= 14), dh-ocaml (\u003e= 3.3~), liburing-dev, libcstruct-ocaml-dev, libdune-configurator-ocaml-dev, liblwt-ocaml-dev \u003c!nocheck\u003e, liblogs-ocaml-dev \u003c!nocheck\u003e, libcmdliner-ocaml-dev \u003c!nocheck\u003e, libfmt-ocaml-dev, liboptint-ocaml-dev, libmdx-ocaml-dev \u003c!nocheck\u003e, ocaml-dune, ocaml"
   ],
   "Checksums-Sha256": [
-    "e48061e516ffcc93cc141b848fdb8d3172d9a26b5ec2997dfb288687e6008eaa 2610 ocaml-uring_2.15.0+dfsg-3.dsc e06f70c952fd7fc0c5c00070f1567b1f942eeb10126b4017f9a39dde187f6c61 53348 ocaml-uring_2.15.0+dfsg.orig.tar.xz 35468957d3d53cf40e3dcd1a393af5f0daaeaa2857c283a09535263c6bd170d4 4068 ocaml-uring_2.15.0+dfsg-3.debian.tar.xz"
+    "c3aee93f690e5b1996fa9edcf6a8c9e6f8474af97238cbaf663585fd7ca82f3b 2135 ocaml-uring_2.15.2+dfsg-1.dsc e18f0ae0600dcecc7f3d4c50725b79c17de89f8cc31bc681eb47671419c2e097 56968 ocaml-uring_2.15.2+dfsg.orig.tar.xz c254a146a2b795caf750a5c8a8540043034e9af060c4fb70e5cd8eac9b221290 3244 ocaml-uring_2.15.2+dfsg-1.debian.tar.xz"
   ],
   "Dgit": [
-    "ca0be0b7ced83f4abb5b78c71698f58693a10f66 debian archive/debian/2.15.0+dfsg-3 https://git.dgit.debian.org/ocaml-uring"
+    "0d841cc1f890ad001080eb2718ad8d653208d0b7 debian archive/debian/2.15.2+dfsg-1 https://git.dgit.debian.org/ocaml-uring"
   ],
   "Directory": [
     "pool/main/o/ocaml-uring"
   ],
   "Files": [
-    "bac19c900788541409bc8437c08244ec 2610 ocaml-uring_2.15.0+dfsg-3.dsc c9e4c997839d03a329aae0676c20573b 53348 ocaml-uring_2.15.0+dfsg.orig.tar.xz e71bacfb0c0fa52e848416d3c05167bd 4068 ocaml-uring_2.15.0+dfsg-3.debian.tar.xz"
+    "aebc490a28375c23dc8f8d05a3ec0e1d 2135 ocaml-uring_2.15.2+dfsg-1.dsc 322573be421c8d87227d2291eeadf0cd 56968 ocaml-uring_2.15.2+dfsg.orig.tar.xz bc03962fa69277d7269a543bcdd90301 3244 ocaml-uring_2.15.2+dfsg-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
-  ],
-  "Git-Tag-Info": [
-    "tag=0f0fa4bf2a9df2895383a5937ca9c37a9ac1b74c fp=6de24e97eca886cc56e6250e21b8eef1b1893081"
-  ],
-  "Git-Tag-Tagger": [
-    "Stephane Glondu \u003csteph@glondu.net\u003e"
   ],
   "Homepage": [
     "https://github.com/ocaml-multicore/ocaml-uring"
@@ -60,6 +54,6 @@
     "https://salsa.debian.org/ocaml-team/ocaml-uring.git"
   ],
   "Version": [
-    "2.15.0+dfsg-3"
+    "2.15.2+dfsg-1"
   ]
 }

@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), dh-sequence-kf6, cmake (\u003e= 3.16.0~), extra-cmake-modules (\u003e= 6.3.0~), gettext, libgphoto2-dev (\u003e= 2.5.0~), libkf6config-dev (\u003e= 6.3.0~), libkf6configwidgets-dev (\u003e= 6.3.0~), libkf6doctools-dev (\u003e= 6.3.0~), libkf6i18n-dev (\u003e= 6.3.0~), libkf6kcmutils-dev (\u003e= 6.3.0~), libkf6kio-dev (\u003e= 6.3.0~), libkf6xmlgui-dev (\u003e= 6.3.0~), qt6-base-dev (\u003e= 6.6.0+dfsg~)"
   ],
   "Checksums-Sha256": [
-    "51e5795fd3322d72cf87252f8b0a05db27ce0bad826c3f629b789c28c85234d8 2576 kamera_26.04.0-1.dsc a67fde23047ea136afb9415b8ecbc5cb4b275a7311d889bebc027ec2a40e3053 133072 kamera_26.04.0.orig.tar.xz fe8f192f8771430fb7472cb5d9e5bdcc19360e15e48b46680bdbfcf1a3c98614 833 kamera_26.04.0.orig.tar.xz.asc c24a6c758171b0e547ec556b451cf61b977f1807d412910c8a9b9217b80a9b41 21616 kamera_26.04.0-1.debian.tar.xz"
+    "0930e7725b73db68a2f1896c5ad1b53fa0254b76b4ec0345211d523f10f40138 2572 kamera_26.12.0-1.dsc bf1360610ee02d68158847ff2a2390b03ce460296e9aa287f412379899b66bf1 135196 kamera_26.12.0.orig.tar.xz 4ff71ad280d4a47b0b0f3ba38c1e7c18b6fcc8d634d7d6c152d97c9d7db0b7b0 833 kamera_26.12.0.orig.tar.xz.asc 3dd05e3c62cb80588d5848c7d09fb406ee51ffba40616519389f7fa9a6088150 21636 kamera_26.12.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/k/kamera"
   ],
   "Files": [
-    "5aaf8fcf6b339f7da7620d87a0454000 2576 kamera_26.04.0-1.dsc efcc2ddf0fa486cc128277dfcf62347e 133072 kamera_26.04.0.orig.tar.xz 74eaecfeff3c4980f61a10edb00226aa 833 kamera_26.04.0.orig.tar.xz.asc eeca3a9eaa6812363617600c467eb51e 21616 kamera_26.04.0-1.debian.tar.xz"
+    "70f31d0c8effdb7ad20919b6a538759c 2572 kamera_26.12.0-1.dsc 4427e9e382b14cba8022f59c05072a2b 135196 kamera_26.12.0.orig.tar.xz 375d16374b43bac758160e4087a855c0 833 kamera_26.12.0.orig.tar.xz.asc 9de7aa86434ad759025559696cd28049 21636 kamera_26.12.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/qt-kde-team/kde/kamera.git"
   ],
   "Version": [
-    "4:26.04.0-1"
+    "4:26.12.0-1"
   ]
 }

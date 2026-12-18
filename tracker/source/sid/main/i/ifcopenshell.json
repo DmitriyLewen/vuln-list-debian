@@ -3,31 +3,22 @@
     "any"
   ],
   "Binary": [
-    "ifcopenshell, libifcopenshell0.8.1, libifcopenshell-dev, python3-ifcopenshell"
+    "ifcopenshell, libifcopenshell0.9, libifcopenshell-dev, python3-ifcopenshell"
   ],
   "Build-Depends": [
-    "cmake, debhelper-compat (= 14), dh-python, dh-sequence-python3, guess-concurrency, libaec-dev, libboost-all-dev, libcgal-dev, libeigen3-dev, libhdf5-dev, libocct-data-exchange-dev, libocct-draw-dev, libocct-foundation-dev, libocct-modeling-algorithms-dev, libocct-modeling-data-dev, libocct-ocaf-dev, libocct-visualization-dev, libsvgpp-dev, libxml2-dev, pybuild-plugin-pyproject, python3-all-dev, python3-setuptools, swig"
+    "cmake, debhelper-compat (= 14), dh-python, dh-sequence-python3, guess-concurrency, libboost-all-dev, libcgal-dev, libeigen3-dev, libocct-data-exchange-dev, libocct-draw-dev, libocct-foundation-dev, libocct-modeling-algorithms-dev, libocct-modeling-data-dev, libocct-ocaf-dev, libocct-visualization-dev, libsvgpp-dev, libxml2-dev, python3-all-dev, swig"
   ],
   "Checksums-Sha256": [
-    "a36031a6d19ddddcf76cce82e1026952a261e732768d4974c95de08c2be55df8 2933 ifcopenshell_0.8.1+dfsg1-10.dsc 943d9a85a32320488434dde75df238e75022758e4496678e9f5fd841be15c410 129109356 ifcopenshell_0.8.1+dfsg1.orig.tar.xz 471874c56563bd1d0cadc194acc3964845f4267efe413b2f4ef20f8702068a00 19860 ifcopenshell_0.8.1+dfsg1-10.debian.tar.xz"
-  ],
-  "Dgit": [
-    "7b5d39297e0764add256ed4a439f8d1ac6f8fee3 debian archive/debian/0.8.1+dfsg1-10 https://git.dgit.debian.org/ifcopenshell"
+    "1ca40278a048c653a1897aef6f1ec402154194893dce39f83d1ee735ac1a8d66 2607 ifcopenshell_0.9.0+dfsg2-1.dsc 2f33d790a5975b1ee9f47a74238e33a16e8bfd33ae179c37308577fa9c5f260b 50448924 ifcopenshell_0.9.0+dfsg2.orig.tar.xz 64198e211cda54ae6ac3aeea3934d5cd951c9f4f31f107ec26355157c5e92ad4 11836 ifcopenshell_0.9.0+dfsg2-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/i/ifcopenshell"
   ],
   "Files": [
-    "bba9f6f6cfc39677895e17c9d53c34a4 2933 ifcopenshell_0.8.1+dfsg1-10.dsc 310c0342bcf35811da0a0d3e2af44aec 129109356 ifcopenshell_0.8.1+dfsg1.orig.tar.xz 4e0ccd99d44688171854172149f51a07 19860 ifcopenshell_0.8.1+dfsg1-10.debian.tar.xz"
+    "854a3998193ad8fa1d906913059bc752 2607 ifcopenshell_0.9.0+dfsg2-1.dsc 60b241e04383c6d0397b19b504fc3a65 50448924 ifcopenshell_0.9.0+dfsg2.orig.tar.xz dad634eb93e53333819cff7a5290d925 11836 ifcopenshell_0.9.0+dfsg2-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
-  ],
-  "Git-Tag-Info": [
-    "tag=8e33af37636c90eae567a749ddc8583759551dca fp=bbbd45ea818ab86ff67e7285d3e17383cfa7ff06"
-  ],
-  "Git-Tag-Tagger": [
-    "Anton Gladky \u003cgladk@debian.org\u003e"
   ],
   "Homepage": [
     "https://ifcopenshell.org/"
@@ -39,7 +30,7 @@
     "ifcopenshell"
   ],
   "Package-List": [
-    "ifcopenshell deb science optional arch=any libifcopenshell-dev deb libdevel optional arch=any libifcopenshell0.8.1 deb libs optional arch=any python3-ifcopenshell deb python optional arch=any"
+    "ifcopenshell deb science optional arch=any libifcopenshell-dev deb libdevel optional arch=any libifcopenshell0.9 deb libs optional arch=any python3-ifcopenshell deb python optional arch=any"
   ],
   "Priority": [
     "optional"
@@ -53,6 +44,9 @@
   "Testsuite": [
     "autopkgtest"
   ],
+  "Testsuite-Triggers": [
+    "python3-all"
+  ],
   "Uploaders": [
     "Anton Gladky \u003cgladk@debian.org\u003e"
   ],
@@ -63,6 +57,6 @@
     "https://salsa.debian.org/science-team/ifcopenshell.git"
   ],
   "Version": [
-    "0.8.1+dfsg1-10"
+    "0.9.0+dfsg2-1"
   ]
 }

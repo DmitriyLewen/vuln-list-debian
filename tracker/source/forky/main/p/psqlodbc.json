@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), libpq-dev, postgresql, postgresql-common, postgresql-server-dev-all, unixodbc-dev"
   ],
   "Checksums-Sha256": [
-    "e4b3a342fd27cbeecfcc1577cd2804634ef2e9bc79a37acf0585456ed4668cff 2133 psqlodbc_18.00.0006-1.dsc c9b995f29ebd5a6d889d32fe55dd1705388486ae9ddb42bc02106086d70f2beb 689604 psqlodbc_18.00.0006.orig.tar.gz 79609a4cf65fabaa0fc77f182980e060d575daa7ba703ff3b133e968b6a6840f 9736 psqlodbc_18.00.0006-1.debian.tar.xz"
+    "e1f1faaab7c0e4d0d504bfd0bfbf2c54a0e317995d918d70a27dc74ea868c294 2139 psqlodbc_18.00.0009-1.dsc 10d28d0426c6c08e2ccebc200297eb4ac9e169c8477ec8c80f226c3d27da48c7 1010965 psqlodbc_18.00.0009.orig.tar.gz 3955b8cb8d5d083cf7c814c0f42b4f6a528d1446ca483ec9e10d88c6c9642fca 10504 psqlodbc_18.00.0009-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/p/psqlodbc"
   ],
   "Files": [
-    "adb10c58d4a178b4667078fbd7569be7 2133 psqlodbc_18.00.0006-1.dsc 9a0d316feb451baf71e81bb7ef6457f9 689604 psqlodbc_18.00.0006.orig.tar.gz c6d9008053c888e5fe2188c596b4c940 9736 psqlodbc_18.00.0006-1.debian.tar.xz"
+    "eeef9df5806bb4149ff8be41a5863dc1 2139 psqlodbc_18.00.0009-1.dsc 19d9ce0ce3ca88f13f6112e2be352e8c 1010965 psqlodbc_18.00.0009.orig.tar.gz 61b398b54f08317b256e7ae49b193fbc 10504 psqlodbc_18.00.0009-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/postgresql/psqlodbc.git"
   ],
   "Version": [
-    "1:18.00.0006-1"
+    "1:18.00.0009-1"
   ]
 }

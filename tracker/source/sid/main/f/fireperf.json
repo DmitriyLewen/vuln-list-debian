@@ -1,0 +1,53 @@
+{
+  "Architecture": [
+    "any all"
+  ],
+  "Binary": [
+    "fireperf-client, fireperf-server"
+  ],
+  "Build-Depends": [
+    "debhelper-compat (= 14), asciidoc, autopoint, docbook-xml, docbook-xsl, gettext, intltool, iperf-client \u003c!nocheck\u003e | iperf (\u003c\u003c 2.2.2+dfsg2-4~) \u003c!nocheck\u003e, iperf3-client \u003c!nocheck\u003e | iperf3 (\u003c\u003c 3.22-8~) \u003c!nocheck\u003e, libncurses-dev, liburing-dev, pkgconf, python3 \u003c!nocheck\u003e, xsltproc"
+  ],
+  "Checksums-Sha256": [
+    "ba7aff4c4b87f3a93d202ff70450a4023ce4be83cc6157639b40c706ffeb690a 1617 fireperf_0.3.0+20261020-3.dsc d1558249f8ad918ee1aef1b985055eee8579e7087bd0476cb7b3861a30189de0 309856 fireperf_0.3.0+20261020.orig.tar.xz 5c684b1be231308a47897330be88b926de9c102885d959cc488a90141cef8b90 2008 fireperf_0.3.0+20261020-3.debian.tar.xz"
+  ],
+  "Directory": [
+    "pool/main/f/fireperf"
+  ],
+  "Files": [
+    "3a217478b8d5a804bd59cc0bdaea8b5a 1617 fireperf_0.3.0+20261020-3.dsc 7be490c71b15e4631a501e36091ccbeb 309856 fireperf_0.3.0+20261020.orig.tar.xz 5b6e84bc53d3c9388222a8d2109c5d55 2008 fireperf_0.3.0+20261020-3.debian.tar.xz"
+  ],
+  "Format": [
+    "3.0 (quilt)"
+  ],
+  "Homepage": [
+    "https://git.ipfire.org/?p=fireperf.git"
+  ],
+  "Maintainer": [
+    "Daniel Baumann \u003cdaniel@debian.org\u003e"
+  ],
+  "Package": [
+    "fireperf"
+  ],
+  "Package-List": [
+    "fireperf-client deb net optional arch=any fireperf-server deb net optional arch=all"
+  ],
+  "Priority": [
+    "optional"
+  ],
+  "Section": [
+    "net"
+  ],
+  "Standards-Version": [
+    "4.7.4"
+  ],
+  "Vcs-Browser": [
+    "https://forgejo.debian.net/linux/fireperf"
+  ],
+  "Vcs-Git": [
+    "https://forgejo.debian.net/linux/fireperf"
+  ],
+  "Version": [
+    "0.3.0+20261020-3"
+  ]
+}

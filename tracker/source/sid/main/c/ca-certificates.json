@@ -12,13 +12,13 @@
     "python3, openssl, python3-cryptography"
   ],
   "Checksums-Sha256": [
-    "78e252455467cf37bb96ead84c053a86cc7d8000b9ecf290d89ace7b41adfc95 1912 ca-certificates_20260816+nmu1.dsc 914416a1e44a25733aff51092fe4e27fdec1c9f6e8d1db0b8364922486153134 271776 ca-certificates_20260816+nmu1.tar.xz"
+    "d236161cb57c98632c2891c8688aed901c3c9e88a4c27c1c78d2a2ad33e1e9aa 1766 ca-certificates_20261130.dsc d469c8dd18e7a86ea8eb2a6ec15b7febdcc7aaf97793dcb63b4ceecb3e9a6e20 270044 ca-certificates_20261130.tar.xz"
   ],
   "Directory": [
     "pool/main/c/ca-certificates"
   ],
   "Files": [
-    "f541a4fcd8238245dc7ebf98fb790f02 1912 ca-certificates_20260816+nmu1.dsc 2584834e1555a1f195a4466abee498fe 271776 ca-certificates_20260816+nmu1.tar.xz"
+    "bd21502c0793fa93852094797ffa9da9 1766 ca-certificates_20261130.dsc 4868583527d12040e8b85730e33baacc 270044 ca-certificates_20261130.tar.xz"
   ],
   "Format": [
     "3.0 (native)"
@@ -48,6 +48,6 @@
     "https://salsa.debian.org/debian/ca-certificates.git"
   ],
   "Version": [
-    "20260816+nmu1"
+    "20261130"
   ]
 }

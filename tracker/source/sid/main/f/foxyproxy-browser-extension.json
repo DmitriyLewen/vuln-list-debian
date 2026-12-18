@@ -1,0 +1,53 @@
+{
+  "Architecture": [
+    "all"
+  ],
+  "Binary": [
+    "webext-foxyproxy"
+  ],
+  "Build-Depends": [
+    "debhelper-compat (= 14), dh-sequence-single-binary"
+  ],
+  "Checksums-Sha256": [
+    "f8396d95c0d14bf4a2d004fb4e28c5296e30fe96aa29ac96b0461944abf81626 1458 foxyproxy-browser-extension_9.10+ds-1.dsc 5288f192fb9a41a2788f18be663d00eee071116269be18ced4887a088af5ca6a 204700 foxyproxy-browser-extension_9.10+ds.orig.tar.xz 3c5e19967b309618cbf05df82386961d9666d3fc09c398504e1b4215591e1022 3524 foxyproxy-browser-extension_9.10+ds-1.debian.tar.xz"
+  ],
+  "Directory": [
+    "pool/main/f/foxyproxy-browser-extension"
+  ],
+  "Files": [
+    "3ac6a5f227b53eb06109ba74bec30c1a 1458 foxyproxy-browser-extension_9.10+ds-1.dsc 294d0d64be0a8041e28bbee311e3a412 204700 foxyproxy-browser-extension_9.10+ds.orig.tar.xz 595eb511afe23d311a74fb86b00142d4 3524 foxyproxy-browser-extension_9.10+ds-1.debian.tar.xz"
+  ],
+  "Format": [
+    "3.0 (quilt)"
+  ],
+  "Homepage": [
+    "https://github.com/foxyproxy/browser-extension"
+  ],
+  "Maintainer": [
+    "Daniel Baumann \u003cdaniel@debian.org\u003e"
+  ],
+  "Package": [
+    "foxyproxy-browser-extension"
+  ],
+  "Package-List": [
+    "webext-foxyproxy deb web optional arch=all"
+  ],
+  "Priority": [
+    "optional"
+  ],
+  "Section": [
+    "web"
+  ],
+  "Standards-Version": [
+    "4.7.4"
+  ],
+  "Vcs-Browser": [
+    "https://forgejo.debian.net/mozilla/foxyproxy-browser-extension"
+  ],
+  "Vcs-Git": [
+    "https://forgejo.debian.net/mozilla/foxyproxy-browser-extension"
+  ],
+  "Version": [
+    "9.10+ds-1"
+  ]
+}

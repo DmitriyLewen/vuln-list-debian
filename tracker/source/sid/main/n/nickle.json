@@ -1,21 +1,21 @@
 {
   "Architecture": [
-    "any"
+    "any all"
   ],
   "Binary": [
-    "nickle"
+    "nickle, elpa-nickle-mode"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), libreadline-dev, asciidoctor-pdf, bison, flex, meson, ninja-build, pkgconf, bc, libgmp-dev"
+    "debhelper-compat (= 14), dh-elpa, libreadline-dev, asciidoctor-pdf, bison, flex, meson, ninja-build, pkgconf, bc, libgmp-dev"
   ],
   "Checksums-Sha256": [
-    "0dd5021405bcaca45483822edf3e90481d8e7af1e45cd22cbddbf8857028f571 1545 nickle_2.110.dsc 19cb01227cb1c8d228dbff1d67d515ef76ff95b9ffc66616d45f9f0b950c08c4 2194620 nickle_2.110.tar.xz"
+    "359a653e00704013762bee1fdfc3129a3dda5b6eea4f855ae27340965b88688b 1728 nickle_2.118.dsc 6d4e9ae9a5cef64f2b9becc148cf9be119b81fc32a145e9d97dd71c199e6e5f0 2422952 nickle_2.118.tar.xz"
   ],
   "Directory": [
     "pool/main/n/nickle"
   ],
   "Files": [
-    "20c7cd2d0882356ac0cfe29ffd1a8f47 1545 nickle_2.110.dsc a3ed225483cd8825c9794315acc45fba 2194620 nickle_2.110.tar.xz"
+    "3ec03ee8614f08e4d48ae0f93a874c19 1728 nickle_2.118.dsc 13882fec2a7c7a8ea8d50be5fab36520 2422952 nickle_2.118.tar.xz"
   ],
   "Format": [
     "3.0 (native)"
@@ -30,7 +30,7 @@
     "nickle"
   ],
   "Package-List": [
-    "nickle deb interpreters optional arch=any"
+    "elpa-nickle-mode deb editors optional arch=all nickle deb interpreters optional arch=any"
   ],
   "Priority": [
     "optional"
@@ -39,12 +39,18 @@
     "interpreters"
   ],
   "Standards-Version": [
-    "4.7.0"
+    "4.7.4"
   ],
   "Testsuite": [
     "autopkgtest"
   ],
+  "Vcs-Browser": [
+    "https://salsa.debian.org/debian/nickle"
+  ],
+  "Vcs-Git": [
+    "https://salsa.debian.org/debian/nickle.git"
+  ],
   "Version": [
-    "2.110"
+    "2.118"
   ]
 }

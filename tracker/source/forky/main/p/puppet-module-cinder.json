@@ -1,0 +1,56 @@
+{
+  "Architecture": [
+    "all"
+  ],
+  "Binary": [
+    "puppet-module-cinder"
+  ],
+  "Build-Depends": [
+    "debhelper-compat (= 11), openstack-pkg-tools, python3-all, python3-pbr, python3-setuptools"
+  ],
+  "Checksums-Sha256": [
+    "aa3eac7e8a0aac68f4d7769a71b6f25f6004863380844a4a7258ef93d4434b07 2129 puppet-module-cinder_29.0.0-1.dsc bc2a982edffed274bccbc66338bc0b7303e75a0fc5849be8d87f1ba387341eab 101516 puppet-module-cinder_29.0.0.orig.tar.xz 3b1a624e26608347e2b6084cbb4563021e037ecaff789236f12fa8ade1c7d552 4056 puppet-module-cinder_29.0.0-1.debian.tar.xz"
+  ],
+  "Directory": [
+    "pool/main/p/puppet-module-cinder"
+  ],
+  "Files": [
+    "2f9eb6b00ab64b75d71429fa5062ac63 2129 puppet-module-cinder_29.0.0-1.dsc 3de32cf0d60d373a00d9bbcaff2cb114 101516 puppet-module-cinder_29.0.0.orig.tar.xz 8a4372049bcd6c4f93a85f46c9858183 4056 puppet-module-cinder_29.0.0-1.debian.tar.xz"
+  ],
+  "Format": [
+    "3.0 (quilt)"
+  ],
+  "Homepage": [
+    "https://github.com/openstack/puppet-cinder"
+  ],
+  "Maintainer": [
+    "Debian OpenStack \u003cteam+openstack@tracker.debian.org\u003e"
+  ],
+  "Package": [
+    "puppet-module-cinder"
+  ],
+  "Package-List": [
+    "puppet-module-cinder deb admin optional arch=all"
+  ],
+  "Priority": [
+    "optional"
+  ],
+  "Section": [
+    "misc"
+  ],
+  "Standards-Version": [
+    "4.5.0"
+  ],
+  "Uploaders": [
+    "Thomas Goirand \u003czigo@debian.org\u003e"
+  ],
+  "Vcs-Browser": [
+    "https://salsa.debian.org/openstack-team/puppet/puppet-module-cinder"
+  ],
+  "Vcs-Git": [
+    "https://salsa.debian.org/openstack-team/puppet/puppet-module-cinder.git"
+  ],
+  "Version": [
+    "29.0.0-1"
+  ]
+}

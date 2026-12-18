@@ -6,16 +6,16 @@
     "ruby-aws-sdk-kms"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 14), gem2deb, ruby-aws-sdk-core (\u003e= 3.256), ruby-aws-sigv4 (\u003e= 1.5)"
+    "debhelper-compat (= 14), dh-sequence-single-binary, gem2deb, ruby-aws-sdk-core (\u003e= 3.274.0), ruby-aws-sigv4 (\u003e= 1.5)"
   ],
   "Checksums-Sha256": [
-    "e3216f4b5487df063e51e922fcd3d360003f4045a454eb195ba30617c6cd5e0c 2117 ruby-aws-sdk-kms_1.132.0-1.dsc 17fbd2bc6ace00b41c1ac0ca66530ba81fbfa057a0586e5fceaa371eae4e9ff9 176902 ruby-aws-sdk-kms_1.132.0.orig.tar.gz e4efc41c53efb8f0ca42649e738d564f967c1d13dca2fdf7cfdb6c473afb4929 2548 ruby-aws-sdk-kms_1.132.0-1.debian.tar.xz"
+    "84c4757be65c38a85b8606e6b5a725efbc438a831c5786cb5c421d0a911aa129 2146 ruby-aws-sdk-kms_1.146.0-1.dsc 59141f5ddcad0cb1c9a886b4545c7805a5712deaa1823c673fd2fc3a67650e39 185980 ruby-aws-sdk-kms_1.146.0.orig.tar.gz 0ac01c40b4e0d8e27287fe947cf8e1a0ee77dde95f4ceb8e6c9adeb8e5e68406 2816 ruby-aws-sdk-kms_1.146.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/ruby-aws-sdk-kms"
   ],
   "Files": [
-    "0b6656e63ec6f027f3be55adccdbe92c 2117 ruby-aws-sdk-kms_1.132.0-1.dsc 3968bc5f44aa5e364523ee038c1bb4f8 176902 ruby-aws-sdk-kms_1.132.0.orig.tar.gz 1485f13d48f16670f21741e3b4c480dd 2548 ruby-aws-sdk-kms_1.132.0-1.debian.tar.xz"
+    "ed1332ef1e95d63f9376780a0ff3a310 2146 ruby-aws-sdk-kms_1.146.0-1.dsc a5684d52cd7c5dddbb33cebb09c52dff 185980 ruby-aws-sdk-kms_1.146.0.orig.tar.gz f99db2f75e54c30a0cdf68171a1d475c 2816 ruby-aws-sdk-kms_1.146.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/ruby-team/ruby-aws-sdk-kms.git"
   ],
   "Version": [
-    "1.132.0-1"
+    "1.146.0-1"
   ]
 }

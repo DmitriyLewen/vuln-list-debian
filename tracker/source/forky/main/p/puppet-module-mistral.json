@@ -1,0 +1,56 @@
+{
+  "Architecture": [
+    "all"
+  ],
+  "Binary": [
+    "puppet-module-mistral"
+  ],
+  "Build-Depends": [
+    "debhelper-compat (= 11), openstack-pkg-tools, python3-all, python3-pbr, python3-setuptools"
+  ],
+  "Checksums-Sha256": [
+    "e2e40089150b5cd61c7f57e131a086d0580c1d9d879ae355390f5ed9b3717f42 2139 puppet-module-mistral_29.0.0-1.dsc 20a0181fc7cd88ed5bca23e320eca66727e4a35706e7401e77d356e4123d332e 44664 puppet-module-mistral_29.0.0.orig.tar.xz 7c17cfbb788a611b1f89d0ba98cc8873941205a49642df3e407b8b512c98703e 2708 puppet-module-mistral_29.0.0-1.debian.tar.xz"
+  ],
+  "Directory": [
+    "pool/main/p/puppet-module-mistral"
+  ],
+  "Files": [
+    "acc4f50a59de82f007056fa57f394a2d 2139 puppet-module-mistral_29.0.0-1.dsc e5a1dcd5a43663815b482a043f8bb007 44664 puppet-module-mistral_29.0.0.orig.tar.xz 05a91a11cc16c48b208141a27def3b9a 2708 puppet-module-mistral_29.0.0-1.debian.tar.xz"
+  ],
+  "Format": [
+    "3.0 (quilt)"
+  ],
+  "Homepage": [
+    "https://opendev.org/openstack/puppet-mistral"
+  ],
+  "Maintainer": [
+    "Debian OpenStack \u003cteam+openstack@tracker.debian.org\u003e"
+  ],
+  "Package": [
+    "puppet-module-mistral"
+  ],
+  "Package-List": [
+    "puppet-module-mistral deb admin optional arch=all"
+  ],
+  "Priority": [
+    "optional"
+  ],
+  "Section": [
+    "misc"
+  ],
+  "Standards-Version": [
+    "4.5.1"
+  ],
+  "Uploaders": [
+    "Thomas Goirand \u003czigo@debian.org\u003e"
+  ],
+  "Vcs-Browser": [
+    "https://salsa.debian.org/openstack-team/puppet/puppet-module-mistral"
+  ],
+  "Vcs-Git": [
+    "https://salsa.debian.org/openstack-team/puppet/puppet-module-mistral.git"
+  ],
+  "Version": [
+    "29.0.0-1"
+  ]
+}

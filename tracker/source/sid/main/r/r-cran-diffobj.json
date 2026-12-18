@@ -6,16 +6,16 @@
     "r-cran-diffobj"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 14), dh-r, r-base-dev, r-cran-crayon, r-pkg-team-core-architecture"
+    "debhelper-compat (= 14), dh-r, r-base-dev, r-cran-crayon"
   ],
   "Checksums-Sha256": [
-    "69acac3b11031473305a8a9bbaed5d17500922e8ee93d5fa7a3be2be4b947cfc 2179 r-cran-diffobj_0.3.9-1.dsc ac5502b9fb37b28dd2cd09061a0a973e7eeea66997b87a7f76f006499e5693bd 472998 r-cran-diffobj_0.3.9.orig.tar.gz f96714bda7bb7ba26e1d190f6b09a31a17ce4b90cfaa3d552351550515859796 3752 r-cran-diffobj_0.3.9-1.debian.tar.xz"
+    "4eb38c789dce026a62d5f0f3db9b192ba2d1f079a7267edc2b2055445d62ca61 2156 r-cran-diffobj_0.3.10-3.dsc 216927655cc63b44c4822b39838d3855a86a47a06e21c3136510fccac907ba81 481260 r-cran-diffobj_0.3.10.orig.tar.gz 985508cb0b9f04dc7c57b4fe1c5d261d39fa3a37110cca9dff577bf1d30ac490 3736 r-cran-diffobj_0.3.10-3.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/r-cran-diffobj"
   ],
   "Files": [
-    "0d3905841234761a49ecd822157d3e80 2179 r-cran-diffobj_0.3.9-1.dsc 2211ade9964a649d33567a67bbbac2de 472998 r-cran-diffobj_0.3.9.orig.tar.gz 449179489eab66ce172a7bd372d8e27b 3752 r-cran-diffobj_0.3.9-1.debian.tar.xz"
+    "83cd0be768701cf83f2e24f7a50d6387 2156 r-cran-diffobj_0.3.10-3.dsc b5a1dc88ccdd18229343946d39a0e672 481260 r-cran-diffobj_0.3.10.orig.tar.gz 52c4eaa19c16ab6c7427b21e929eeab9 3736 r-cran-diffobj_0.3.10-3.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/r-pkg-team/r-cran-diffobj.git"
   ],
   "Version": [
-    "0.3.9-1"
+    "0.3.10-3"
   ]
 }

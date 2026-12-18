@@ -12,13 +12,13 @@
     "cargo:native \u003c!nocheck\u003e, rustc:native (\u003e= 1.92) \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-glib-sys-0.22+default-dev \u003c!nocheck\u003e, librust-gstreamer-base-sys-0.25+default-dev \u003c!nocheck\u003e, librust-gstreamer-sys-0.25+default-dev \u003c!nocheck\u003e, librust-libc-0.2+default-dev \u003c!nocheck\u003e, librust-system-deps-9+default-dev \u003c!nocheck\u003e, libgstreamer-plugins-base1.0-dev (\u003e= 1.28) \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "ac69df86b1c8c68825b07abd58acee39792d0d365b8982228e5d4a4634100216 2672 rust-gstreamer-app-sys_0.25.4-1.dsc 0798b8aef6694341d40bb81edc759f8979b896b59f9f0f45d8cfa3bb7bf2e743 42397 rust-gstreamer-app-sys_0.25.4.orig.tar.gz 825dbb20b530d76499152bf8e064136377a72267e39d3423ead2cc111b017007 3356 rust-gstreamer-app-sys_0.25.4-1.debian.tar.xz"
+    "d517685eb94c9e0b45b63537ce57fc66a2a1a1dc605d7ec9293568cb20df6e00 2672 rust-gstreamer-app-sys_0.25.4-3.dsc 0798b8aef6694341d40bb81edc759f8979b896b59f9f0f45d8cfa3bb7bf2e743 42397 rust-gstreamer-app-sys_0.25.4.orig.tar.gz 94f4e0ad53b6b47bd790f457043483593526367a78efa8555433be5978b26954 3528 rust-gstreamer-app-sys_0.25.4-3.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/rust-gstreamer-app-sys"
   ],
   "Files": [
-    "a452b15610bda67699b826c8ae88ed7d 2672 rust-gstreamer-app-sys_0.25.4-1.dsc fe3f5e75aacc48c016d495de65db9ef0 42397 rust-gstreamer-app-sys_0.25.4.orig.tar.gz 1f01bd5f758f11263a3e7bce8ea35e57 3356 rust-gstreamer-app-sys_0.25.4-1.debian.tar.xz"
+    "5a3b06ba1af3321f899e7ffd652dbd74 2672 rust-gstreamer-app-sys_0.25.4-3.dsc fe3f5e75aacc48c016d495de65db9ef0 42397 rust-gstreamer-app-sys_0.25.4.orig.tar.gz 1c0bed4544ff75c750d0dbab14c5e06e 3528 rust-gstreamer-app-sys_0.25.4-3.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/rust-team/debcargo-conf.git [src/gstreamer-app-sys]"
   ],
   "Version": [
-    "0.25.4-1"
+    "0.25.4-3"
   ]
 }

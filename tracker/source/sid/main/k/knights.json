@@ -9,13 +9,13 @@
     "debhelper-compat (= 14), dh-sequence-kf6, dh-sequence-single-binary, cmake (\u003e= 3.16~), extra-cmake-modules (\u003e= 6.0.0~), libkdegames6-dev (\u003e= 4:6.0.0~), libkf6configwidgets-dev (\u003e= 6.0.0~), libkf6coreaddons-dev (\u003e= 6.0.0~), libkf6crash-dev (\u003e= 6.0.0~), libkf6dbusaddons-dev (\u003e= 6.0.0~), libkf6doctools-dev (\u003e= 6.0.0~), libkf6i18n-dev (\u003e= 6.0.0~), libkf6kio-dev (\u003e= 6.0.0~), libkf6plotting-dev (\u003e= 6.0.0~), libkf6svg-dev (\u003e= 6.0.0~), libkf6textwidgets-dev (\u003e= 6.0.0~), libkf6wallet-dev (\u003e= 6.0.0~), libkf6xmlgui-dev (\u003e= 6.0.0~), libplasma-dev (\u003e= 6.0.0~), qt6-base-dev (\u003e= 6.5.0~), qt6-speech-dev (\u003e= 6.5.0~), qt6-svg-dev (\u003e= 6.5.0~)"
   ],
   "Checksums-Sha256": [
-    "2a1259292fa7366b27efb05b9ee81ef0f813833c491713b4cd5e6cd84f4ea8b1 2777 knights_26.08.2-1.dsc 339c1259a82e0e12bb71ca5178d1454247d0a4b23f2648c0fab05261f98af3df 2500760 knights_26.08.2.orig.tar.xz 3bc117feb6ab0951814dd065f96a61cb46f8e4c69e59e67df2fdd45a1863f283 833 knights_26.08.2.orig.tar.xz.asc 6a75b5fe58b9545fb0120c137035993374e0ac9195c3ac0ca7f9373525014f9b 12792 knights_26.08.2-1.debian.tar.xz"
+    "52123ae49bd78d93085ea13ba4f36a0704450f75f795051ae847ba795cbc6b7a 2777 knights_26.12.0-1.dsc a9f76a81b26f3427d8e2c6883c96b18e2ae975fee7b1eb56f2f7bdcd1734e76e 2511260 knights_26.12.0.orig.tar.xz a51d2c7126be4572c3dfa39d0cbba5953fc2f08802c05ba0ab869645003e14c2 833 knights_26.12.0.orig.tar.xz.asc 2a50adf608bfb051ae57ad88d19b4eb77084d0071f0ac30ae64c9a112c480158 12792 knights_26.12.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/k/knights"
   ],
   "Files": [
-    "a05471f7c9b08f7289b343a7c1942f89 2777 knights_26.08.2-1.dsc 0c90177bd420a575db7f35f9de278d3d 2500760 knights_26.08.2.orig.tar.xz 3cb70d56da8d6ee5bec628cb66a157cc 833 knights_26.08.2.orig.tar.xz.asc 69242988950e3a8f17f28680e49a7929 12792 knights_26.08.2-1.debian.tar.xz"
+    "97aedcdeb9e600f662c9dcb69c661fc7 2777 knights_26.12.0-1.dsc 983322d2cce31c741dbb139fda6df0a1 2511260 knights_26.12.0.orig.tar.xz 88a72953d332f09831a7e0ada0aa836d 833 knights_26.12.0.orig.tar.xz.asc ee02880bccc42dc81f39b8a7f9b9470f 12792 knights_26.12.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/qt-kde-team/kde/knights.git"
   ],
   "Version": [
-    "26.08.2-1"
+    "26.12.0-1"
   ]
 }

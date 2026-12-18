@@ -6,16 +6,16 @@
     "macaulay2-jupyter-kernel"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-sequence-python3, jupyter-client, macaulay2, pybuild-plugin-pyproject, python3-all, python3-html2text, python3-jupyter-kernel-test, python3-metakernel, python3-setuptools"
+    "debhelper-compat (= 13), dh-sequence-python3, jupyter-client, macaulay2, pybuild-plugin-pyproject, python3-all, python3-jupyter-kernel-test, python3-metakernel, python3-setuptools"
   ],
   "Checksums-Sha256": [
-    "37de5779bada3bc4253a162e7d84ff0df8079133ce7be9992139a471afa568ff 2325 macaulay2-jupyter-kernel_0.8.2-1.dsc 7a6a0c47e32cf9ad3716d2de6255bcbd65e0be14d0c11d998ef9ecc273a962a4 1433329 macaulay2-jupyter-kernel_0.8.2.orig.tar.gz e58ea342a19fbd06b53c517bad71f481184e2054b5cfb07ad68bac00f9b7837f 3948 macaulay2-jupyter-kernel_0.8.2-1.debian.tar.xz"
+    "dcb50890f1aa729d4d56f76d25251e4c20dc9a6fa8711326e3f23d4b46b5cdb8 2319 macaulay2-jupyter-kernel_0.9.0-1.dsc f2e908cf00d1f4ccab2798b2eb0adb9d132ad0a62638f10c42d7d5852880d4d8 1450038 macaulay2-jupyter-kernel_0.9.0.orig.tar.gz 1530a28700ab3f713a437ff934e60af88884c118d0b3cfe83d7bffa9ff796950 4284 macaulay2-jupyter-kernel_0.9.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/m/macaulay2-jupyter-kernel"
   ],
   "Files": [
-    "7c2bba5b726944a0617dac18d5f7904d 2325 macaulay2-jupyter-kernel_0.8.2-1.dsc 085dd49a7cd90da9c8075291c9c5b3e7 1433329 macaulay2-jupyter-kernel_0.8.2.orig.tar.gz 488fae82be843db59409e6c17b73474e 3948 macaulay2-jupyter-kernel_0.8.2-1.debian.tar.xz"
+    "b924fd740875a755ca42264005fe09ac 2319 macaulay2-jupyter-kernel_0.9.0-1.dsc 02061e206a7b7ad1abcdbb0352d44aca 1450038 macaulay2-jupyter-kernel_0.9.0.orig.tar.gz c90b57f3f4e39ca074b81118b55bed65 4284 macaulay2-jupyter-kernel_0.9.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -42,7 +42,7 @@
     "4.7.4"
   ],
   "Testsuite": [
-    "autopkgtest-pkg-pybuild"
+    "autopkgtest, autopkgtest-pkg-pybuild"
   ],
   "Uploaders": [
     "Doug Torrance \u003cdtorrance@debian.org\u003e"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/math-team/macaulay2-jupyter-kernel.git"
   ],
   "Version": [
-    "0.8.2-1"
+    "0.9.0-1"
   ]
 }

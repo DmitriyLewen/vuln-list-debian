@@ -6,16 +6,16 @@
     "libdnnl-dev, libdnnl3.6"
   ],
   "Build-Depends": [
-    "cmake, debhelper-compat (= 13), ninja-build, libtbb-dev, libspdlog-dev, libgtest-dev, libsimde-dev (\u003e= 0.7.0)"
+    "cmake, debhelper-compat (= 13), ninja-build, libkleidiai-dev (\u003e= 1.32.0~) [arm64], libtbb-dev, libspdlog-dev, libgtest-dev, libsimde-dev (\u003e= 0.7.0), opencl-c-headers"
   ],
   "Checksums-Sha256": [
-    "ffce872da5e2e87acbdc656813d539aa85963591e877a082eaadfee835b63572 1959 onednn_3.12.1+ds-3.dsc ad5de846b22e866b7798b874730cdf6d6407f57152384b5584f3dae9849bc59e 9857288 onednn_3.12.1+ds.orig.tar.xz cb8b39a92ca466e70f4366150ea5a7b319b2967813ae446b2bcdfcb5b2d74645 15544 onednn_3.12.1+ds-3.debian.tar.xz"
+    "60131983c10fea5acfcec6d9610846f18cb7b5fd1eada122035d2d90d36b02e0 2018 onednn_3.14.2+ds-1.dsc c2769094a8dbdb9b2fdfb3b78f2293d97d7a2be251e033fbf851cb619a8a4cc3 10371532 onednn_3.14.2+ds.orig.tar.xz 664dcb70c9cbfa3360913827cd36f6c6a95b9f12c7f4109fe3a6ec8790a453b6 15048 onednn_3.14.2+ds-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/o/onednn"
   ],
   "Files": [
-    "f233dc814cb3fc76ddabe835f9863a0d 1959 onednn_3.12.1+ds-3.dsc 7e553a333fa44b04222a1f74bbe3b1b2 9857288 onednn_3.12.1+ds.orig.tar.xz f5bc43a429d0d67362d14f9e5bb3f08f 15544 onednn_3.12.1+ds-3.debian.tar.xz"
+    "b8d082c57980632883b58ff73f86c7c7 2018 onednn_3.14.2+ds-1.dsc 9c4e384c7339efaee10b688bc484112b 10371532 onednn_3.14.2+ds.orig.tar.xz 5d077ed350a0f042aaa58e258b807288 15048 onednn_3.14.2+ds-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -57,6 +57,6 @@
     "https://salsa.debian.org/deeplearning-team/onednn.git"
   ],
   "Version": [
-    "3.12.1+ds-3"
+    "3.14.2+ds-1"
   ]
 }

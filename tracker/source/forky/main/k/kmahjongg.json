@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), cmake (\u003e= 3.16~), extra-cmake-modules (\u003e= 6.0.0~), gettext, libkdegames6-dev (\u003e= 4:6.0.0~), libkf6completion-dev (\u003e= 6.0.0~), libkf6config-dev (\u003e= 6.0.0~), libkf6coreaddons-dev (\u003e= 6.0.0~), libkf6crash-dev (\u003e= 6.0.0~), libkf6dbusaddons-dev (\u003e= 6.0.0~), libkf6declarative-dev (\u003e= 6.0.0~), libkf6doctools-dev (\u003e= 6.0.0~), libkf6i18n-dev (\u003e= 6.0.0~), libkf6newstuff-dev (\u003e= 6.0.0~), libkf6xmlgui-dev (\u003e= 6.0.0~), libkmahjongg-dev, pkg-kde-tools, qt6-base-dev (\u003e= 6.5.0~), qt6-svg-dev (\u003e= 6.5.0~)"
   ],
   "Checksums-Sha256": [
-    "13756168289d691d8a511326243aeaa91ae1e9fd2439b3d331f76a600e7bfe79 2852 kmahjongg_26.08.1-1.dsc fbe7e808aa34eabbb2c5c0fade4aa6013a2ec39d54e1fe33cd4bff5de5cc0f74 3723452 kmahjongg_26.08.1.orig.tar.xz d5488194b312b0cd93ad0387b347ab815f83f895209e4be7203d645b11c62ac0 833 kmahjongg_26.08.1.orig.tar.xz.asc 4c81dbe521d3cc8fcce3afc442e90a5e33b04c6df2b469b2d235f7f4235074a4 12680 kmahjongg_26.08.1-1.debian.tar.xz"
+    "0c70222339e41c8d43cb054696417e008cae80946371e1cf5553f959cdc45d4b 2852 kmahjongg_26.08.3-1.dsc 1d6af8403da4f521bf334342317f0fa6fe57551c485327c24681bfb729931c9c 3723752 kmahjongg_26.08.3.orig.tar.xz 178666b988235222bd99e2add3f13124c2aac1a7a41972dcae7d5fea1336a202 833 kmahjongg_26.08.3.orig.tar.xz.asc 8646f7ddee038f8662a52aa20d4bedf51857c6adc34c0eda53441cf3fc547b56 12696 kmahjongg_26.08.3-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/k/kmahjongg"
   ],
   "Files": [
-    "51f8455af05275afde3b96b12a1a9ed0 2852 kmahjongg_26.08.1-1.dsc 17159a83cdbde01d23254347d8d8ac72 3723452 kmahjongg_26.08.1.orig.tar.xz 8e66f568f2af2e5879e2c502f92a5297 833 kmahjongg_26.08.1.orig.tar.xz.asc 8683c171243a39bccee8980ca14ad923 12680 kmahjongg_26.08.1-1.debian.tar.xz"
+    "cc553b6ee54da48c5ea24e05ff3f7844 2852 kmahjongg_26.08.3-1.dsc 30b1c6d517ec4c3c7d0c1ecfd5afa323 3723752 kmahjongg_26.08.3.orig.tar.xz c42aabe9889bb9a1335be3f3bff3049b 833 kmahjongg_26.08.3.orig.tar.xz.asc 3808aad3d91ddfa936deb0594f211857 12696 kmahjongg_26.08.3-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/qt-kde-team/kde/kmahjongg.git"
   ],
   "Version": [
-    "4:26.08.1-1"
+    "4:26.08.3-1"
   ]
 }

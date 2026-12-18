@@ -6,16 +6,16 @@
     "m1n1"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-exec, dh-sequence-cargo, cargo:native (\u003e= 1.95.0+dfsg1-~), imagemagick (\u003e= 8:6.9.11.60~), librust-bitflags-2-dev, librust-chrono-0.4-dev, librust-log-0.4-dev, librust-uuid-1-dev, rust-src (\u003e= 1.95.0+dfsg1-~), rustc:native (\u003e= 1.95.0+dfsg1-~)"
+    "debhelper-compat (= 13), dh-exec, dh-sequence-cargo, cargo:native (\u003e= 1.95.0+dfsg1-~), imagemagick (\u003e= 8:6.9.11.60~), librust-bitflags-2-dev, librust-chrono-0.4-dev, librust-log-0.4-dev, librust-sha1-smol-1.0-dev, librust-uuid-1-dev, rust-src (\u003e= 1.95.0+dfsg1-~), rustc:native (\u003e= 1.95.0+dfsg1-~)"
   ],
   "Checksums-Sha256": [
-    "64ab2fee8a6476404fb2c25e7fcf53f14929af5875dd14dee03b199632939974 1530 m1n1_1.6.1-1.dsc 7099fcf6e94b6a6a8e57f8a3d434e7a66dbe476737f0f02f7bb3349586aa3b85 937559 m1n1_1.6.1.orig.tar.gz 4b80ba283c67b3f493a50280928804825e6bf8a515bff0fcb32b6e2244bfa7be 75196 m1n1_1.6.1-1.debian.tar.xz"
+    "50cb06ffad59cd716f197ede4ddb37dabbd858b622ebcef796ab45628d545ecc 1560 m1n1_2.0.1-1.dsc 0f647c6ae49010bfb898c01d2cf1899a4d1a2aac98a9955736825b09728e10a1 1025215 m1n1_2.0.1.orig.tar.gz 35b0c91fde57d16c667ccdec75f3484073aeda5d1833abfacfdfc27d54ef4b5f 75396 m1n1_2.0.1-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/m/m1n1"
   ],
   "Files": [
-    "c42270aa873370c2a49e9e6a299e915e 1530 m1n1_1.6.1-1.dsc 4e4985c77f390d25412afbce9c4d4a8d 937559 m1n1_1.6.1.orig.tar.gz 48a5004469b78bf023eeda60857032c6 75196 m1n1_1.6.1-1.debian.tar.xz"
+    "59d657ace1ae2ae8cdc39ef005071e72 1560 m1n1_2.0.1-1.dsc f7aae85d33ba929a7de33a8c3e9c617a 1025215 m1n1_2.0.1.orig.tar.gz 90d0ccdd7ff8096ac6273da3f9cd475f 75396 m1n1_2.0.1-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/bananas-team/m1n1.git"
   ],
   "Version": [
-    "1.6.1-1"
+    "2.0.1-1"
   ]
 }

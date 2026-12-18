@@ -12,13 +12,13 @@
     "cargo:native \u003c!nocheck\u003e, rustc:native (\u003e= 1.88) \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-aho-corasick-1+default-dev (\u003e= 1.1.1) \u003c!nocheck\u003e, librust-bstr-1+std-dev (\u003e= 1.6.2) \u003c!nocheck\u003e, librust-log-0.4+default-dev (\u003e= 0.4.20) \u003c!nocheck\u003e, librust-regex-automata-0.4+hybrid-dev (\u003e= 0.4.18) \u003c!nocheck\u003e, librust-regex-automata-0.4+meta-dev (\u003e= 0.4.18) \u003c!nocheck\u003e, librust-regex-automata-0.4+nfa-dev (\u003e= 0.4.18) \u003c!nocheck\u003e, librust-regex-automata-0.4+perf-dev (\u003e= 0.4.18) \u003c!nocheck\u003e, librust-regex-automata-0.4+std-dev (\u003e= 0.4.18) \u003c!nocheck\u003e, librust-regex-automata-0.4+syntax-dev (\u003e= 0.4.18) \u003c!nocheck\u003e, librust-regex-syntax-0.8+std-dev \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "439605060c44e757d2acac1456b9bc0a8f256ba3078ecac68b7860f55f751bed 2858 rust-globset_0.4.20-1.dsc 07c34a9410465b45bd9787443bc7370f37735bad04b0f0cd57ff1a3186c98988 29724 rust-globset_0.4.20.orig.tar.gz 4398e53f6cd7b88dff3024757917a137f8ce88834f24d5ed1ee8f61f8461b7f7 4164 rust-globset_0.4.20-1.debian.tar.xz"
+    "8ba18aabc1977213ca2784b1826814f8d86c8d77bcbd92a93d65f5b15feb68e6 2858 rust-globset_0.4.22-1.dsc 71217a07f20b48b4938c14203b77b610f8a7fa6762c3f75394a10c5f31e5aee0 33339 rust-globset_0.4.22.orig.tar.gz 41253a69d80e54a6c3ac3902ec1c9e57bb0fc6208b07b9b424ff0b83349a76b2 4228 rust-globset_0.4.22-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/rust-globset"
   ],
   "Files": [
-    "ca36a8a682820c74f6fae849f896962b 2858 rust-globset_0.4.20-1.dsc c8ecc353fdba5df8b49ee2dc31218c0d 29724 rust-globset_0.4.20.orig.tar.gz 1c4b9e1cdf0ff49581a230274fd6ceee 4164 rust-globset_0.4.20-1.debian.tar.xz"
+    "d3baa4a11770b40930d165328f3f9486 2858 rust-globset_0.4.22-1.dsc a5f6cf16c480c140377b2bb1ca1717ab 33339 rust-globset_0.4.22.orig.tar.gz dbb2ef9d8882ad73275e562a306e98a9 4228 rust-globset_0.4.22-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/rust-team/debcargo-conf.git [src/globset]"
   ],
   "Version": [
-    "0.4.20-1"
+    "0.4.22-1"
   ]
 }

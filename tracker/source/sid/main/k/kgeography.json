@@ -9,13 +9,13 @@
     "debhelper-compat (= 13), cmake (\u003e= 3.16~), extra-cmake-modules (\u003e= 6.0.0~), gettext, libkf6configwidgets-dev (\u003e= 6.0.0~), libkf6coreaddons-dev (\u003e= 6.0.0~), libkf6crash-dev (\u003e= 6.0.0~), libkf6doctools-dev (\u003e= 6.0.0~), libkf6i18n-dev (\u003e= 6.0.0~), libkf6iconthemes-dev (\u003e= 6.0.0~), libkf6itemviews-dev (\u003e= 6.0.0~), libkf6widgetsaddons-dev (\u003e= 6.0.0~), libkf6xmlgui-dev (\u003e= 6.0.0~), pkg-kde-tools, qt6-base-dev (\u003e= 6.5.0~)"
   ],
   "Checksums-Sha256": [
-    "f51d0cc49e70384002645aae63e0e6d803a2c839b97b5cef06ed3c9b523eed74 2733 kgeography_26.08.2-1.dsc fde7bd9e275786e60118390cf0d10696413c404e07725b420559ecdbafaaee4d 12474916 kgeography_26.08.2.orig.tar.xz 3db11e57a0c8e37880e78d57d70367c3540abda4f79ab6d51138e0c87f2b4336 833 kgeography_26.08.2.orig.tar.xz.asc 2e46de76cbd029f8b54d617db104233610ca7df1bb1eec2abe08663794aa74a8 17388 kgeography_26.08.2-1.debian.tar.xz"
+    "8e8087861432d252bdca7aef4f22a1155c7798aafa0de7e4463fa2ce1509b767 2708 kgeography_26.12.0-1.dsc 27b0c06d1c935566a4026a81f3765efc0fdec0ba13a1e8da6279d002c8c57d27 12482356 kgeography_26.12.0.orig.tar.xz 1455dbde115056a73fa02d33df5b1d56d1c0d7a7e02225f1d3b93a6e3e6546b4 833 kgeography_26.12.0.orig.tar.xz.asc 99692f4cc320e914e9a67e9bded9fa51574df544ca71735787d704f8d203476a 17404 kgeography_26.12.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/k/kgeography"
   ],
   "Files": [
-    "25c7d2f039aad97c11db1dc7a5c074bc 2733 kgeography_26.08.2-1.dsc a8dcc35b8bef4d5b274fc5622e05c9f3 12474916 kgeography_26.08.2.orig.tar.xz c4400343a680e3564486371788968b07 833 kgeography_26.08.2.orig.tar.xz.asc b92b23e363de8df9ee0d6c0aa30d7bc6 17388 kgeography_26.08.2-1.debian.tar.xz"
+    "9ce821fd7d1ca289d6eeedd4af52638e 2708 kgeography_26.12.0-1.dsc 4484009e964c6658a98cb1b25a557c9d 12482356 kgeography_26.12.0.orig.tar.xz 7cc624cf176e12da708761be3592f4a5 833 kgeography_26.12.0.orig.tar.xz.asc 7e557c91acfd23f51d9e713a170db741 17404 kgeography_26.12.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -51,6 +51,6 @@
     "https://salsa.debian.org/qt-kde-team/kde/kgeography.git"
   ],
   "Version": [
-    "4:26.08.2-1"
+    "4:26.12.0-1"
   ]
 }

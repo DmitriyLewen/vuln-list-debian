@@ -9,16 +9,16 @@
     "debhelper-compat (= 13), dh-sequence-cargo, dh-shell-completions"
   ],
   "Build-Depends-Arch": [
-    "cargo:native, rustc:native, libstd-rust-dev, librust-chrono-0.4+default-dev, librust-clap-4+default-dev (\u003e= 4.4), librust-clap-4+derive-dev (\u003e= 4.4), librust-clap-complete-4+default-dev (\u003e= 4.4), librust-clap-mangen-0.3+default-dev, librust-config-file-0.2+default-dev, librust-ctrlc-3+default-dev, librust-lscolors-0.21+default-dev, librust-nu-ansi-term-0.50+default-dev, librust-portable-atomic-1+default-dev (\u003e= 1.4), librust-rayon-1+default-dev, librust-regex-1+default-dev, librust-rustc-hash-2+default-dev, librust-serde-1+default-dev, librust-serde-1+derive-dev, librust-serde-json-1+default-dev, librust-stfu8-0.2+default-dev, librust-sysinfo-0.39+default-dev, librust-terminal-size-0.4+default-dev, librust-thousands-0.2+default-dev, librust-unicode-width-0.2+default-dev"
+    "cargo:native, rustc:native, libstd-rust-dev, librust-chrono-0.4+default-dev, librust-clap-4+default-dev (\u003e= 4.4), librust-clap-4+derive-dev (\u003e= 4.4), librust-clap-complete-4+default-dev (\u003e= 4.4), librust-clap-mangen-0.3+default-dev, librust-config-file-0.2+default-dev, librust-ctrlc-3+default-dev, librust-lscolors-0.21+default-dev, librust-nu-ansi-term-0.50+default-dev, librust-portable-atomic-1+default-dev (\u003e= 1.4), librust-rayon-1+default-dev, librust-regex-1+default-dev, librust-rustc-hash-2+default-dev, librust-serde-1+default-dev, librust-serde-1+derive-dev, librust-serde-json-1+default-dev, librust-stfu8-0.2+default-dev, librust-terminal-size-0.4+default-dev, librust-thousands-0.2+default-dev, librust-unicode-width-0.2+default-dev"
   ],
   "Checksums-Sha256": [
-    "27c1517f4dc726b314faee7e13245a6b2d3e95d1a2aee9867fad18b505763d2d 2909 rust-du-dust_1.2.6-1.dsc 8d48117bb65500358b37f6fe336d379de9cc676aff5aabe0c23593aab6671d28 384026 rust-du-dust_1.2.6.orig.tar.gz fc1bf7ce6b5414d04dd2011c2dd74820b8916be9c34aab6d5a026f23b1d660f1 4176 rust-du-dust_1.2.6-1.debian.tar.xz"
+    "0e3bce6c1e99b5d28ab4c0836dd1ef29299724e74f6b78ed8dd0b36793ed4ffa 2875 rust-du-dust_1.2.8-1.dsc 1aed0b0eeee8a8dcec512271af635f95d150a9d5a71db6331f3eaa891c52d0f5 388828 rust-du-dust_1.2.8.orig.tar.gz 9f44a79603a6fcb95675ef4a6814e2a9d563f2d56f4fbb0e30da52988893a8ed 4200 rust-du-dust_1.2.8-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/rust-du-dust"
   ],
   "Files": [
-    "9e819b7a88f3c652d787a3cfc2c0aab0 2909 rust-du-dust_1.2.6-1.dsc 33f30e8d13daee096e3a6feec8d2d6ca 384026 rust-du-dust_1.2.6.orig.tar.gz e608659fe967a161f097e045d6b5bea5 4176 rust-du-dust_1.2.6-1.debian.tar.xz"
+    "9011d45f1c97ed2bcc7d53e838114840 2875 rust-du-dust_1.2.8-1.dsc e8c83aef596a9329d7d67f6e3d00cead 388828 rust-du-dust_1.2.8.orig.tar.gz 134a3324218081579057a9e8ee3f5ac2 4200 rust-du-dust_1.2.8-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/rust-team/debcargo-conf.git [src/du-dust]"
   ],
   "Version": [
-    "1.2.6-1"
+    "1.2.8-1"
   ]
 }

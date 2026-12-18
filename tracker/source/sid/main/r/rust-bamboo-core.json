@@ -12,13 +12,13 @@
     "cargo:native \u003c!nocheck\u003e, rustc:native (\u003e= 1.88) \u003c!nocheck\u003e, libstd-rust-dev \u003c!nocheck\u003e, librust-bitflags-2+default-dev (\u003e= 2.11.1) \u003c!nocheck\u003e, librust-phf+default-dev (\u003c\u003c 0.14) \u003c!nocheck\u003e, librust-phf+default-dev (\u003e= 0.11) \u003c!nocheck\u003e, librust-phf+macros-dev (\u003c\u003c 0.14) \u003c!nocheck\u003e, librust-phf+macros-dev (\u003e= 0.11) \u003c!nocheck\u003e, librust-rustc-hash-2+default-dev \u003c!nocheck\u003e"
   ],
   "Checksums-Sha256": [
-    "a6d107fe70374ffc2095de9e439f80531aa4065488c9688d7400d091123b5ce5 2592 rust-bamboo-core_0.5.3-1.dsc 8d07b3564eddcc81279855db6bdef675d9d294934130ceae6c666887f6db50f5 167053 rust-bamboo-core_0.5.3.orig.tar.gz f2e5e3f8850ccf3facc2ad4d089c81e181c100c7d1f8e4dea037ac12a67fed5c 3520 rust-bamboo-core_0.5.3-1.debian.tar.xz"
+    "f4e13ad559af915fdf18edec07dc76712bace4d67a56e9e850951fccf3188fb3 2592 rust-bamboo-core_0.7.0-1.dsc 9980f85252401aa946e871fa0bbacffd88be2235c45548382d3d7fd73155001c 232494 rust-bamboo-core_0.7.0.orig.tar.gz cc628ba2fe68dd23a26485c6e9aa50415f85eeac800fa199f9f97764e38141be 3916 rust-bamboo-core_0.7.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/r/rust-bamboo-core"
   ],
   "Files": [
-    "c111334fb64affff31460813538b6c20 2592 rust-bamboo-core_0.5.3-1.dsc 86be2533cfa6a8fa4bfa45b6d4cd3dc3 167053 rust-bamboo-core_0.5.3.orig.tar.gz bf0c042a3eca970336b883d2708b19fa 3520 rust-bamboo-core_0.5.3-1.debian.tar.xz"
+    "5832fb79183272c4ebd7b47049e46d8f 2592 rust-bamboo-core_0.7.0-1.dsc eaeab7f789e3155739c770256f288571 232494 rust-bamboo-core_0.7.0.orig.tar.gz 8ae12208c1e2d253e1dc507ce345b5a8 3916 rust-bamboo-core_0.7.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -48,7 +48,7 @@
     "autopkgtest"
   ],
   "Testsuite-Triggers": [
-    "dh-cargo, librust-proptest-1+default-dev, librust-serial-test+default-dev, rustc"
+    "dh-cargo, librust-proptest+default-dev, librust-serial-test-4+default-dev, rustc"
   ],
   "Uploaders": [
     "Phi Nguyễn \u003cnguyenphidt@gmail.com\u003e"
@@ -60,6 +60,6 @@
     "https://salsa.debian.org/rust-team/debcargo-conf.git [src/bamboo-core]"
   ],
   "Version": [
-    "0.5.3-1"
+    "0.7.0-1"
   ]
 }

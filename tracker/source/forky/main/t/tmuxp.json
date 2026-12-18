@@ -6,16 +6,16 @@
     "tmuxp, python3-tmuxp"
   ],
   "Build-Depends": [
-    "debhelper-compat (= 13), dh-python, pybuild-plugin-pyproject, python3-all, python3-click, python3-docutils, python3-flake8, python3-hatchling, python3-isort, python3-libtmux (\u003e= 0.60.1~), python3-pygments, python3-setuptools, tmux, vulture"
+    "debhelper-compat (= 13), dh-python, pybuild-plugin-pyproject, python3-all, python3-click, python3-docutils, python3-flake8, python3-hatchling, python3-isort, python3-libtmux (\u003e= 0.70.0~), python3-pygments, python3-setuptools, tmux, vulture"
   ],
   "Checksums-Sha256": [
-    "5cfcc715be22cce30957e8e6f12e1298528aceb9f000643f6c83c263db87fd5a 1946 tmuxp_1.74.0-1.dsc 62c05ef6408e4b3b20699fae5ec63ed11f849c6f951ac4e11b89dbbbbf57333a 991208 tmuxp_1.74.0.orig.tar.xz 9f8b2fe01b0fecbd7ea94ba7f219b6e78ae757beafc4e39b702c4211890b7522 4892 tmuxp_1.74.0-1.debian.tar.xz"
+    "c6b825fd977360520ac4b1c5b648c26aa438dc99423180c1150da8b2ac44a9cf 1949 tmuxp_1.84.0-1.dsc 50f2b13268edd54b4c23df96da45727e157700da814fae47a6de24d1e71db739 1029148 tmuxp_1.84.0.orig.tar.xz 139be495835db3959de8c7d81469223a3d78aaaeafa82a3e5cc56ebbd8d3a065 4988 tmuxp_1.84.0-1.debian.tar.xz"
   ],
   "Directory": [
     "pool/main/t/tmuxp"
   ],
   "Files": [
-    "defc92f9161e785cea1713307238fffb 1946 tmuxp_1.74.0-1.dsc 8c959527023731843cf0f61df213966e 991208 tmuxp_1.74.0.orig.tar.xz 48b4388ce14e4bde4f4aec5cdea0a318 4892 tmuxp_1.74.0-1.debian.tar.xz"
+    "efd897f271664346131cf7dfeec28c20 1949 tmuxp_1.84.0-1.dsc e0d44b5c0bc750cd029c0b26f0ddf44f 1029148 tmuxp_1.84.0.orig.tar.xz 86da02e043ffcaf0c5ff658e46b92260 4988 tmuxp_1.84.0-1.debian.tar.xz"
   ],
   "Format": [
     "3.0 (quilt)"
@@ -54,6 +54,6 @@
     "https://salsa.debian.org/debian/tmuxp.git"
   ],
   "Version": [
-    "1.74.0-1"
+    "1.84.0-1"
   ]
 }
